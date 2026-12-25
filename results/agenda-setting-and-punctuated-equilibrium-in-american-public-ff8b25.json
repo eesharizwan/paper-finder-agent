@@ -1,0 +1,4284 @@
+{
+  "request": "agenda setting and punctuated equilibrium in American public policy change",
+  "plan": {
+    "topic": "Agenda setting and punctuated equilibrium as frameworks for explaining change in American public policy.",
+    "queries": [
+      "punctuated equilibrium theory policy change",
+      "agenda setting American policymaking",
+      "policy monopolies issue attention dynamics"
+    ],
+    "titles": [
+      {
+        "title": "Agendas and Instability in American Politics",
+        "author": "Baumgartner"
+      },
+      {
+        "title": "Agendas, Alternatives, and Public Policies",
+        "author": "Kingdon"
+      },
+      {
+        "title": "The Politics of Attention: How Government Prioritizes Problems",
+        "author": "Jones"
+      }
+    ],
+    "exclude": [],
+    "criteria": [
+      "Applies agenda setting and/or punctuated equilibrium theory",
+      "Focuses on American public policy or U.S. politics",
+      "Examines policy change, stability, or dynamics"
+    ],
+    "year_from": null,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "Punctuated-Equilibrium Theory",
+      "Stability and change in the public\u2019s policy agenda: a punctuated equilibrium approach",
+      "Punctuated Equilibrium and the Dynamics of U.S. Environmental Policy",
+      "Punctuated Equilibrium Public Policy Theory",
+      "The Politics of Partisan Issue Attention: Connecting Congress and Policy Subsystems",
+      "Cybersecurity Policy, Punctuated Equilibrium Theory, and the Biden Administration",
+      "Cultural Penetration and Punctuated Policy Change: Explaining the Evolution of U.S. Energy Policy",
+      "Measuring the stasis: Punctuated equilibrium theory and partisan polarization",
+      "The punctuated equilibrium model of policy evolution: An explanation for United States federal fire policy change",
+      "Agendas and instability in American politics"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W2037927976",
+      "title": "Agendas, alternatives, and public policies",
+      "year": 1984,
+      "type": "book",
+      "authors": [
+        "John W. Kingdon"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 10741,
+      "doi": null,
+      "abstract": "1. How Does an Idea's Time Come? 2. Participants on the Inside of Government 3. Outside of Government, But Not Just Looking In 4. Processes: Origins, Rationality, Incrementalism, and Garbage Cans 5. Problems 6. The Policy Primeval Soup 7. The Political Stream 8. The Policy Window, and Joining the Streams 9. Wrapping Things Up 10. Some Further Reflections: New Case Studies Thoughts About the Modeling Appendix on Methods: The Interviews Coding Case Studies Noninterview Measures of Agenda Status.",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2037927976"
+      ],
+      "search_rank": 54,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Kingdon's foundational agenda-setting analysis of American policymaking and policy change, though it predates punctuated equilibrium theory.",
+      "cocitation": 0.0996682665160926,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 1.0,
+        "internal": 1.0,
+        "issr": 0.9035,
+        "cocitation": 1.0
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W2058305429",
+      "title": "Information Processing and Policy Dynamics",
+      "year": 2009,
+      "type": "article",
+      "authors": [
+        "Samuel Workman",
+        "Bryan D. Jones",
+        "Ashley E. Jochim"
+      ],
+      "venue": "Policy Studies Journal",
+      "venue_type": "journal",
+      "citations": 272,
+      "doi": "https://doi.org/10.1111/j.1541-0072.2008.00296.x",
+      "abstract": "In this article, we trace the evolution of punctuated equilibrium theories of the policy process to the development of a full theory of government information processing. Noting that punctuated equilibrium is one realization of a larger theory of government information processing, we outline a research agenda for the study of agenda setting, policy dynamics, and information flows in the policy process. In doing so, we relate the study of government information processing to such important features of American government as inter\u2010institutional dynamics and delegation in the policy process.",
+      "references": [
+        "W204968792",
+        "W361650354",
+        "W610590659",
+        "W626932122",
+        "W1963912826",
+        "W1966792169",
+        "W1998470205",
+        "W2001397582",
+        "W2003478879",
+        "W2006374758",
+        "W2008429742",
+        "W2025101597",
+        "W2037927976",
+        "W2043285762",
+        "W2049587193",
+        "W2049910379",
+        "W2054799960",
+        "W2060642394",
+        "W2071398973",
+        "W2082894840",
+        "W2094775958",
+        "W2100882632",
+        "W2114500511",
+        "W2115385361",
+        "W2115425330",
+        "W2128003225",
+        "W2128446039",
+        "W2149101205",
+        "W2149768508",
+        "W2150459713",
+        "W2160164468",
+        "W2168036459",
+        "W2327000313",
+        "W2337394005",
+        "W2999915437",
+        "W4231212278",
+        "W4232663284",
+        "W4235019084",
+        "W4235671086",
+        "W4246959400",
+        "W4253759198",
+        "W4255773676",
+        "W4256313908",
+        "W4299797384",
+        "W6983157516",
+        "W7058678129"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2058305429"
+      ],
+      "search_rank": 56,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly develops punctuated equilibrium and agenda-setting theory for studying policy dynamics in American government.",
+      "cocitation": 0.029299664529843557,
+      "coupling": 0.04248173211904386,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8813,
+        "internal": 0.8734,
+        "issr": 0.8327,
+        "cocitation": 0.7882
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 4,
+        "internal": 3,
+        "issr": 2,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W2949203424",
+      "title": "Punctuated-Equilibrium Theory",
+      "year": 2007,
+      "type": "book-chapter",
+      "authors": [
+        "James L. True",
+        "Bryan D. Jones",
+        "Frank R. Baumgartner"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 57,
+      "doi": "https://doi.org/10.4324/9780367274689-6",
+      "abstract": "Punctuated-equilibrium theory seeks to explain a simple observation: political processes are generally characterized by stability and incrementalism, but occasionally they produce large-scale departures. Punctuated-equilibrium theory extends these observations by placing the policy process on a dual foundation of political institutions and boundedly rational decisionmaking. It emphasizes two related elements of the policy process: issue definition and agenda setting. The chapter examines punctuated-equilibrium theory and its foundations in the longitudinal study of political institutions and in political decisionmaking. It provides the punctuated-equilibrium theory to national budgeting and provide some recent evidence of punctuations and equilibria in US national government spending since World War II. The chapter shows how the theory has been generalized, including extensions to policymaking in US state and local governments as well as European national governments. It concludes with an assessment of the strengths and weaknesses of this approach to understanding public policymaking.",
+      "references": [
+        "W2082317989"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4375945124",
+        "W2949203424"
+      ],
+      "search_rank": 5,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Foundational PET chapter by the theory's originators emphasizing agenda setting and issue definition, with evidence from U.S. national budgeting and spending since WWII.",
+      "cocitation": 0.026592455163883734,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8312,
+        "internal": 0.7,
+        "issr": 0.74,
+        "cocitation": 0.78
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 6,
+        "internal": 7,
+        "issr": 13,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W2139680069",
+      "title": "The politics of attention: how government prioritizes problems",
+      "year": 2006,
+      "type": "book-review",
+      "authors": [],
+      "venue": "Choice Reviews Online",
+      "venue_type": "journal",
+      "citations": 276,
+      "doi": "https://doi.org/10.5860/choice.43-4321",
+      "abstract": "On any given day, policymakers are required to address a multitude of problems and make decisions about a variety of issues, from the economy and education to health care and defense. This has been true for years, but until now no studies have been conducted on how politicians manage the flood of information from a wide range of sources. How do they interpret and respond to such inundation? Which issues do they pay attention to and why? Bryan D. Jones and Frank R. Baumgartner answer these questions on decision-making processes and prioritization in The Politics of Attention. Analyzing fifty years of data, Jones and Baumgartner's book is the first study of American politics based on a new information-processing perspective. The authors bring together the allocation of attention and the operation of governing institutions into a single model that traces public policies, public and media attention to them, and governmental decisions across multiple institutions. The Politics of Attention offers a groundbreaking approach to American politics based on the responses of policymakers to the flow of information. It asks how the system solves, or fails to solve, problems rather than looking to how individual preferences are realized through political action.",
+      "references": [
+        "W11336552",
+        "W28957472",
+        "W39592964",
+        "W67284852",
+        "W78431059",
+        "W190565870",
+        "W196879726",
+        "W202510755",
+        "W279215054",
+        "W425270964",
+        "W563897759",
+        "W566045197",
+        "W570495451",
+        "W602028727",
+        "W623223196",
+        "W636815985",
+        "W653811856",
+        "W1492381003",
+        "W1494508915",
+        "W1513955264",
+        "W1515771701",
+        "W1521934078",
+        "W1542077694",
+        "W1554389949",
+        "W1556573274",
+        "W1558393125",
+        "W1562770622",
+        "W1570016355",
+        "W1580899010",
+        "W1589112945",
+        "W1595575180",
+        "W1637368659",
+        "W1648570772",
+        "W1763492562",
+        "W1933163190",
+        "W1967030322",
+        "W1969184700",
+        "W1972771549",
+        "W1974305747",
+        "W1977754428",
+        "W1982821891",
+        "W1983878267",
+        "W1985624324",
+        "W1986713131",
+        "W1988986692",
+        "W1990647126",
+        "W1991567646",
+        "W1992881264",
+        "W1993325457",
+        "W1994851532",
+        "W1997644161",
+        "W1998435329",
+        "W2002283638",
+        "W2003924113",
+        "W2006234453",
+        "W2008373375",
+        "W2012085894",
+        "W2013298331",
+        "W2018291456",
+        "W2018400246",
+        "W2019668364",
+        "W2020917353",
+        "W2026289728",
+        "W2028436159",
+        "W2029909441",
+        "W2030121826",
+        "W2031929243",
+        "W2037927976",
+        "W2038167754",
+        "W2039888227",
+        "W2041157860",
+        "W2041404167",
+        "W2048040242",
+        "W2049182572",
+        "W2052104221",
+        "W2052361262",
+        "W2053649033",
+        "W2054342105",
+        "W2055002820",
+        "W2059599711",
+        "W2059643969",
+        "W2060046943",
+        "W2060362170",
+        "W2060637692",
+        "W2060642394",
+        "W2062813049",
+        "W2062962096",
+        "W2063025108",
+        "W2063755965",
+        "W2072462756",
+        "W2075047239",
+        "W2076209196",
+        "W2077628819",
+        "W2078561014",
+        "W2079089981",
+        "W2079183812",
+        "W2080542487",
+        "W2080554424",
+        "W2083088977",
+        "W2085721224",
+        "W2087474658",
+        "W2087739851",
+        "W2088563966",
+        "W2089149838",
+        "W2090255830",
+        "W2092127068",
+        "W2093726615",
+        "W2094775958",
+        "W2097978133",
+        "W2098201978",
+        "W2100370123",
+        "W2101804891",
+        "W2107012356",
+        "W2108360848",
+        "W2120727354",
+        "W2126801828",
+        "W2128446039",
+        "W2129028979",
+        "W2132633925",
+        "W2133411018",
+        "W2134414156",
+        "W2134913167",
+        "W2141042444",
+        "W2144380346",
+        "W2147809281",
+        "W2154103107",
+        "W2158646977",
+        "W2160056670",
+        "W2161051934",
+        "W2162788513",
+        "W2169418030",
+        "W2171761177",
+        "W2267722600",
+        "W2313563931",
+        "W2313845862",
+        "W2313953460",
+        "W2316063291",
+        "W2316366329",
+        "W2316731658",
+        "W2317637510",
+        "W2318254168",
+        "W2319350549",
+        "W2324624154",
+        "W2327000313",
+        "W2330365269",
+        "W2330796870",
+        "W2331863120",
+        "W2332583914",
+        "W2332624808",
+        "W2333196491",
+        "W2335462613",
+        "W2412179905",
+        "W2478227765",
+        "W2478318629",
+        "W2483729614",
+        "W2493053520",
+        "W2495678321",
+        "W2642534790",
+        "W2767480026",
+        "W2796588464",
+        "W2798058877",
+        "W2798647320",
+        "W2798857752",
+        "W2799103378",
+        "W2799827382",
+        "W2802807550",
+        "W2890434398",
+        "W2980141070",
+        "W3043975471",
+        "W3121147769",
+        "W3135625804",
+        "W3193448076",
+        "W4205598956",
+        "W4231212278",
+        "W4300446428"
+      ],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2139680069"
+      ],
+      "search_rank": 55,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Jones and Baumgartner's study of attention and agenda setting in American politics, central to punctuated equilibrium accounts of policy dynamics.",
+      "cocitation": 0.02042838874680307,
+      "coupling": 0.019592950244531986,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8818,
+        "internal": 0.7867,
+        "issr": 0.7716,
+        "cocitation": 0.7615
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 3,
+        "internal": 5,
+        "issr": 5,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W2062962096",
+      "title": "Agendas and instability in American politics",
+      "year": 1993,
+      "type": "book-review",
+      "authors": [],
+      "venue": "Choice Reviews Online",
+      "venue_type": "journal",
+      "citations": 1177,
+      "doi": "https://doi.org/10.5860/choice.31-0574",
+      "abstract": "When Agendas and Instability in American Politics appeared fifteen years ago, offering a profoundly original account of how policy issues rise and fall on the national agenda, the Journal of Politics predicted that it would 'become a landmark study of public policy making and American politics'. That prediction proved true, and in this long-awaited second edition, Frank R. Baumgartner and Bryan D. Jones refine their influential argument and expand it to illuminate the workings of democracies beyond the United States. The authors retain all the substance of their contention that short-term, single-issue analysis cast public policy too narrowly as the result of cozy and dependable arrangements among politicians, interest groups, and the media. Baumgartner and Jones provide a different interpretation by taking the long view of several issues - including nuclear energy, urban affairs, smoking, and auto safety - to demonstrate that bursts of rapid, unpredictable policy change punctuate the patterns of stability more frequently associated with government. Featuring a new introduction and two additional chapters, this updated edition ensures that their findings will remain a touchstone of policy studies for many years to come.",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2062962096"
+      ],
+      "search_rank": 53,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Baumgartner and Jones' landmark study directly on agenda setting and punctuated equilibrium in American policy change.",
+      "cocitation": 0.01987079416746936,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.9286,
+        "internal": 0.8734,
+        "issr": 0.7834,
+        "cocitation": 0.7598
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 2,
+        "internal": 2,
+        "issr": 3,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W2343332355",
+      "title": "Punctuated Equilibrium Theory: Explaining Stability and Change in Public Policymaking",
+      "year": 2018,
+      "type": "book-chapter",
+      "authors": [
+        "Frank R. Baumgartner",
+        "Bryan D. Jones",
+        "Peter Bjerre Mortensen"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 516,
+      "doi": "https://doi.org/10.4324/9780429494284-3",
+      "abstract": "This chapter reviews Punctuated Equilibrium Theory (PET), and discusses new empirical studies in the United States and elsewhere. It deals with an assessment of the strengths and weaknesses of the PET approach to understanding public policymaking and notes the close linkage between the creation of a data infrastructure and the theoretical approach of analyzing policy dynamics. Political systems cannot simultaneously consider all the issues that face them at the highest level, so policy subsystems can be viewed as mechanisms that allow the political system to engage in parallel processing. When an issue area is on the macropolitical agenda, small changes in objective circumstances can cause large changes in policy, and it can be said that the system is undergoing a positive feedback process. Negative feedback maintains stability in a system, like a thermostat maintains constant temperature in a room. With its foundations in both political institutions and boundedly rational decision making, PET is at base a theory of organizational information processing.",
+      "references": [
+        "W1492995868"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2343332355"
+      ],
+      "search_rank": 19,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Founders' review of punctuated equilibrium theory explaining stability and change in policymaking, drawing on U.S. empirical studies among others.",
+      "cocitation": 0.03087654033945594,
+      "coupling": 0.018442777839082936,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.8627,
+        "internal": 0.8342,
+        "issr": 0.7457,
+        "cocitation": 0.7537
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 5,
+        "internal": 4,
+        "issr": 12,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W2898914421",
+      "title": "The Politics of Partisan Issue Attention: Connecting Congress and Policy Subsystems",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Tyler Hughes"
+      ],
+      "venue": "SHAREOK (University of Oklahoma; University of Central Oklahoma)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Attention is a disruptive force in politics; it is also a scarce resource. Decision-makers must prioritize which issues receive attention\u2014typically educing policy change\u2014and which issues are ignored. While issue attention is a key component of policymaking at various levels of analysis, these differing analytical constructs are often compartmentalized and treated as separate from a theoretical standpoint. This study uses the concept of issue attention to analyze connections between two such levels of policymaking abstraction: Congress and policy subsystems. Specifically, issue attention from the two major parties in Congress is analyzed using a unique dataset of over 43,000 speeches given on the floor of the House of Representatives. Times series analysis indicates the parties engage in a clear, substantive policy debate using these floor speeches. More importantly, the minority party is actually able to influence the majority party\u2019s level of attention to specific policy issues\u2014when the minority party shifts focus, the majority party responds. Finally, a case study on U.S. offshore oil and natural gas drilling policy demonstrates how changes to partisan issue attention interact with other exogenous effects\u2014e.g., economic indicators, public opinion, and focusing events\u2014to disrupt subsystem dynamics and result in significant policy change. Taken together, the findings from this study highlight how shifts in attention at the highest levels of decision-making directly impact lower levels of policymaking, such as policy subsystems. The policy process is broad and complex, but understanding these dynamic connections brings the system into sharper contrast.",
+      "references": [
+        "W1487583034",
+        "W1492995868",
+        "W1939092706",
+        "W1945426274",
+        "W1967015192",
+        "W1970178245",
+        "W1976315084",
+        "W1977192667",
+        "W1981357072",
+        "W1986006623",
+        "W1997324897",
+        "W1997438752",
+        "W2008429742",
+        "W2009368000",
+        "W2018400246",
+        "W2030197407",
+        "W2038168425",
+        "W2040976552",
+        "W2041225797",
+        "W2049182572",
+        "W2057117192",
+        "W2061603053",
+        "W2065775761",
+        "W2070082077",
+        "W2070726643",
+        "W2077575332",
+        "W2081615850",
+        "W2087474658",
+        "W2090535519",
+        "W2091109627",
+        "W2097392479",
+        "W2105117703",
+        "W2105500732",
+        "W2108747004",
+        "W2114241276",
+        "W2115385361",
+        "W2118008074",
+        "W2120587776",
+        "W2127028709",
+        "W2129875157",
+        "W2132566558",
+        "W2132723028",
+        "W2137475176",
+        "W2160065271",
+        "W2160543840",
+        "W2165491342",
+        "W2269205526",
+        "W2313563931",
+        "W2322336670",
+        "W2326725377",
+        "W2799051560",
+        "W4210447402",
+        "W4211079022",
+        "W4235671086",
+        "W4243342305",
+        "W4380764861",
+        "W6995852023",
+        "W7033891401",
+        "W7043325934",
+        "W7126019321"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2898914421"
+      ],
+      "search_rank": 34,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines issue attention and subsystem dynamics in the U.S. Congress with a policy change case study, squarely within the agenda setting/PET tradition.",
+      "cocitation": null,
+      "coupling": 0.028854845832732803,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7767,
+        "cocitation": 0.7331
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 13,
+        "internal": 11,
+        "issr": 4,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W4304975964",
+      "title": "Cybersecurity Policy, Punctuated Equilibrium Theory, and the Biden Administration",
+      "year": 2022,
+      "type": "preprint",
+      "authors": [
+        "Jacob Shively"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 3,
+      "doi": "https://doi.org/10.33774/apsa-2022-rcn85",
+      "abstract": "This paper extends research on national cybersecurity policy by testing whether punctuated equilibrium theory (PET) effectively explains the Biden administration\u2019s early positions on cyber and national security. Debate persists regarding whether and to what degree new administrations are able to chart new directions in major policy areas. Cybersecurity presents a particularly pressing challenge. Observers might expect a high degree of flexibility as strategic concepts, technical capabilities, and organization structures continue to evolve. Further, in the United States, transitions between presidential administrations and political parties represent major putative policy change. An earlier study found that, as predicted in PET, the Trump administration\u2019s cybersecurity remained relatively constrained within existing policy frameworks. This paper extends that work by testing whether the Biden national cybersecurity policy conforms to predictions made by punctuated equilibrium theory. It evaluates the origins and content of the Biden administration\u2019s major cybersecurity policies between early 2021 and mid-2022.",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4304975964"
+      ],
+      "search_rank": 37,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Tests punctuated equilibrium theory on U.S. cybersecurity policy under the Biden administration, directly matching the request.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7448,
+        "internal": 0.7,
+        "issr": 0.77,
+        "cocitation": 0.7331
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 12,
+        "internal": 12,
+        "issr": 6,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W2892732004",
+      "title": "The punctuated equilibrium model of policy evolution: An explanation for United States federal fire policy change",
+      "year": 2005,
+      "type": "dissertation",
+      "authors": [
+        "Tricia Mynster"
+      ],
+      "venue": "Digital Scholarship - UNLV (University of Nevada Reno)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.25669/v4oi-pcr5",
+      "abstract": "The organizational structure of federal land management agencies is designed to function in a static state for long periods of time. Policies in these bureaucracies tend to follow a punctuated equilibrium pattern of evolution. These policies are accompanied by reinforcing institutional arrangements and networks that resist changes. In order for change to occur, a catalyst is needed to cause a drastic change in policy. Following this change, new institutional arrangements will be created to support the new policy. A catalyst is needed at the lower levels of the bureaucracy to follow a policy through to implementation. Using the National Park Service and Yosemite National Park as case studies it is demonstrated that the punctuated equilibrium model is an accurate description of policy evolution.",
+      "references": [
+        "W2069427122",
+        "W2131587361",
+        "W2170493758",
+        "W2313563931",
+        "W7024376548"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2892732004"
+      ],
+      "search_rank": 48,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Uses the punctuated equilibrium model to explain U.S. federal fire policy change, fully matching all criteria.",
+      "cocitation": null,
+      "coupling": 0.023708408731969038,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.766,
+        "cocitation": 0.7331
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 14,
+        "internal": 15,
+        "issr": 8,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W2607332194",
+      "title": "Cultural Penetration and Punctuated Policy Change: Explaining the Evolution of U.S. Energy Policy",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Luke Fowler",
+        "Tonya T. Neaves",
+        "Jessica N. Terman",
+        "Arthur G. Cosby"
+      ],
+      "venue": "Review of Policy Research",
+      "venue_type": "journal",
+      "citations": 30,
+      "doi": "https://doi.org/10.1111/ropr.12240",
+      "abstract": "Punctuated equilibrium theory (PET) suggests that the policy process is characterized by long periods of incremental change and short periods of punctuated change. The impetus for the latter is usually a focusing event that breaks open policy monopolies, allowing for major changes in legislative decision making. While a burgeoning body of literature, a shortcoming in the PET literature is that it has yet to explain why focusing events and subsequent breakdowns in policy monopolies sometimes fail to result in punctuated policy. We integrate theories on cultural change with punctuated equilibrium to explain why focusing events do not always result in the dramatic policy changes that we might expect. Specifically, we use the context of national energy policy and the lexical database, Google Ngram Viewer, to trace punctuating energy\u2010related events and the occurrence or lack thereof subsequent policy change from 1952 to 2000.",
+      "references": [
+        "W4371184",
+        "W1566024147",
+        "W1804471600",
+        "W1964648684",
+        "W1968932337",
+        "W1998030594",
+        "W1998170952",
+        "W1998470205",
+        "W2008429742",
+        "W2011109956",
+        "W2019096529",
+        "W2024033536",
+        "W2034662077",
+        "W2069001028",
+        "W2106352077",
+        "W2114113831",
+        "W2145664819",
+        "W2157503639",
+        "W2161392352",
+        "W2170493758",
+        "W3121421445",
+        "W4241571378",
+        "W4249852187",
+        "W4252311371",
+        "W7019302529",
+        "W7028044439",
+        "W7058503534",
+        "W7065493184"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2607332194"
+      ],
+      "search_rank": 41,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies punctuated equilibrium theory to U.S. national energy policy change from 1952-2000, directly matching the request.",
+      "cocitation": 0.01041286079649251,
+      "coupling": 0.018152154549427497,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.811,
+        "internal": 0.7,
+        "issr": 0.7535,
+        "cocitation": 0.7313
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 9,
+        "internal": 13,
+        "issr": 11,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W4388291257",
+      "title": "Measuring the stasis: Punctuated equilibrium theory and partisan polarization",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Clare R. Brock",
+        "Daniel J. Mallinson"
+      ],
+      "venue": "Policy Studies Journal",
+      "venue_type": "journal",
+      "citations": 33,
+      "doi": "https://doi.org/10.1111/psj.12519",
+      "abstract": "The American policy process is characterized by a pattern known as \u201cPunctuated Equilibrium,\u201d manifesting as periods of stasis interspersed with large periods of change. Punctuated equilibrium suggests that friction in the policy process and uneven information processing result in a policy process that over\u2010 and underreacts to problems. Increasingly, American political institutions are also characterized by high levels of partisanship, which are rising steadily and represent one of many sources of institutional friction. We argue that with increased polarization, the policy process has become longer, exaggerating patterns of stasis and punctuation\u2014the periods of stasis being more prolonged and punctuations less frequent. In sum, increased partisan polarization in Congress amplifies patterns of punctuated equilibrium. We test this theory using data from the Comparative Agendas Project on the federal budget and public laws, using kurtosis scores to measure the relative force of punctuations versus statis. We find increasingly leptokurtic distributions of budget changes from 1948 to 2020, but a decreasingly leptokurtic distribution of public law passage across the same time. These findings indicate that polarization has resulted in exaggerated patterns of punctuated equilibrium in the legislative process, and a tendency toward fewer, higher\u2010stakes public laws.",
+      "references": [
+        "W604264524",
+        "W1481794564",
+        "W1558335739",
+        "W1803201975",
+        "W1972707698",
+        "W1977192667",
+        "W1979672194",
+        "W1996844791",
+        "W2003478879",
+        "W2009658376",
+        "W2054686101",
+        "W2057117192",
+        "W2079089981",
+        "W2094775958",
+        "W2104300977",
+        "W2120500560",
+        "W2124458169",
+        "W2133400597",
+        "W2140186016",
+        "W2141702353",
+        "W2149768508",
+        "W2150074937",
+        "W2166017867",
+        "W2169495003",
+        "W2243287487",
+        "W2279369089",
+        "W2290609833",
+        "W2292756802",
+        "W2314297586",
+        "W2397155236",
+        "W2491402725",
+        "W2535662523",
+        "W2560017363",
+        "W2598262476",
+        "W2709919805",
+        "W2891509039",
+        "W2897490793",
+        "W2905796636",
+        "W2909055311",
+        "W2951762241",
+        "W2999915437",
+        "W3003483085",
+        "W3127760416",
+        "W3136202946",
+        "W3172795376",
+        "W4221085563",
+        "W4234578252",
+        "W4238117659",
+        "W4239724672",
+        "W4249761288",
+        "W4256313908",
+        "W4282827608",
+        "W4312453813",
+        "W4366430693",
+        "W4380854305",
+        "W6997403980"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4388291257"
+      ],
+      "search_rank": 42,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Uses punctuated equilibrium theory to analyze stasis and change in the U.S. federal budget and public laws, squarely on topic.",
+      "cocitation": 0.01041286079649251,
+      "coupling": 0.02199390415254984,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.814,
+        "internal": 0.7,
+        "issr": 0.7615,
+        "cocitation": 0.7313
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 8,
+        "internal": 14,
+        "issr": 9,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W4220832163",
+      "title": "Stability and change in the public\u2019s policy agenda: a punctuated equilibrium approach",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Tevfik Murat Y\u0131ld\u0131r\u0131m"
+      ],
+      "venue": "Policy Sciences",
+      "venue_type": "journal",
+      "citations": 21,
+      "doi": "https://doi.org/10.1007/s11077-022-09458-2",
+      "abstract": "Much research within the punctuated equilibrium framework demonstrated that policy agendas are invariably punctuated, due in part to cognitive and institutional frictions that constitute barriers to change in attention. While the bulk of past scholarship explored the extent to which institutional friction varies by organizational design, little scholarly attention has been devoted to the empirical examination of the cognitive aspect of disproportionate information processing. In an attempt to close this gap, I utilize a newly available dataset that codes nearly a million Americans\u2019 responses to the \u2018most important problem\u2019 question from 1939 to 2015 to analyze the distribution of annual changes in the policy priorities of the American public. Drawing on the punctuated equilibrium theory literature, I argue and show that punctuations in the public\u2019s policy priorities are more severe and frequent than those in institutional agendas. These results emphasize the need for a more subtle treatment of disproportionate information processing within the public, calling for relaxing the implicit assumption that cognitive friction is constant within organizations and across issues.",
+      "references": [
+        "W462827484",
+        "W610590659",
+        "W1556235641",
+        "W1939483031",
+        "W2016377072",
+        "W2030117532",
+        "W2035285702",
+        "W2054799960",
+        "W2058797269",
+        "W2061802300",
+        "W2079089981",
+        "W2085721224",
+        "W2086555507",
+        "W2105117703",
+        "W2113278016",
+        "W2115385361",
+        "W2115425330",
+        "W2120130129",
+        "W2140186016",
+        "W2154103107",
+        "W2154766867",
+        "W2156093797",
+        "W2160065271",
+        "W2160257246",
+        "W2166549385",
+        "W2169495003",
+        "W2171576022",
+        "W2282657788",
+        "W2290609833",
+        "W2314878607",
+        "W2324588026",
+        "W2478303139",
+        "W2598073104",
+        "W2598262476",
+        "W2600937354",
+        "W2748131324",
+        "W2889547134",
+        "W2923648887",
+        "W2938850854",
+        "W2960635654",
+        "W2969891372",
+        "W2970605651",
+        "W2980141070",
+        "W3165823152",
+        "W4252075229",
+        "W4254398858",
+        "W4300170376"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4220832163"
+      ],
+      "search_rank": 6,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Uses PET to analyze stability and punctuated change in the American public's policy agenda using MIP data from 1939 to 2015.",
+      "cocitation": 0.008410636982065553,
+      "coupling": 0.02565890253913075,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7999,
+        "internal": 0.7,
+        "issr": 0.7661,
+        "cocitation": 0.7253
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 10,
+        "internal": 8,
+        "issr": 7,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W616593284",
+      "title": "Punctuated Equilibrium and the Dynamics of U.S. Environmental Policy",
+      "year": 2006,
+      "type": "book",
+      "authors": [
+        "Robert Repetto"
+      ],
+      "venue": "Yale University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 43,
+      "doi": "https://doi.org/10.2307/j.ctt1npq3m",
+      "abstract": "Although many environmental policy issues remain deadlocked for decades with little movement, sometimes breakthroughs occur abruptly. Why do deadlocks persist? Why do major policy shifts occur infrequently? Is it possible to judge when policies are ripe for change? This book presents new empirical evidence that the punctuated equilibrium theory of policy dynamics fits the facts of environmental policy change and can explain how stable policies can suddenly unravel in discontinuous change. The distinguished contributors to the volume apply the theory to a wide range of important environmental and resource issues and assess case histories in water, forestry, fisheries, public lands, energy and climate some of which resulted in breakthroughs, others in stalemate. They offer insights into the political conditions and tactics that are likely to produce these disparate outcomes. Every professional, activist, and student concerned with promoting (or resisting) change in environmental and natural resources policies will find this up-to-date book an invaluable guide.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W616593284"
+      ],
+      "search_rank": 8,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies punctuated equilibrium theory to explain long deadlocks and abrupt breakthroughs in U.S. environmental and natural resource policy.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8223,
+        "internal": 0.7,
+        "issr": 0.7535,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 7,
+        "internal": 9,
+        "issr": 10,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W3013137337",
+      "title": "Punctuated Equilibrium Public Policy Theory",
+      "year": 2020,
+      "type": "dissertation",
+      "authors": [
+        "Luke D. Matzke"
+      ],
+      "venue": "The Cupola: Scholarship at Gettysburg College (Gettysburg College)",
+      "venue_type": "repository",
+      "citations": 5,
+      "doi": null,
+      "abstract": "The punctuated equilibrium theory on public policy formulation is a useful tool in understanding the ways in which public institutions craft policy. The theory, developed by Frank Baumgartner and Bryan Jones in 1995, states policy changes inherently occur gradually. Factors including the polarization of political ideologies and cultural divides generally make policy formulation a slow, often stagnant process. However, a policy can change dramatically spurred by fundamental events that can motivate the public to pressure policymakers to implement a new policy. For example, the terrorist attacks of September 11, 2001 were a punctuated moment that resulted in dramatic changes our country\u2019s homeland security and defense policies In this paper, we will examine three areas in which the concepts of punctuated equilibrium theory can be used to illustrate and understand how the United States implemented rapid policy changes in three areas: environmental, gun-control, and homeland security. Each policy field can be directly applied to the punctual equilibrium theory because of their nature of having long periods of policy stability which are punctuated by quick shifts in policy driven by short, but intense periods of instability and change.",
+      "references": [
+        "W2620550928"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W3013137337"
+      ],
+      "search_rank": 12,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies punctuated equilibrium theory to U.S. policy change across environmental, gun-control, and homeland security policy, directly matching the request.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7579,
+        "internal": 0.7,
+        "issr": 0.7,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 11,
+        "internal": 10,
+        "issr": 15,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W7127562459",
+      "title": "Where Does Policy Come From? The Policy Process",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Kevin B. Smith",
+        "Christopher W. Larimer"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4324/9781003620860-5",
+      "abstract": "This chapter reviews on three dominant frameworks for explaining where policy comes from and what does change in the policy process look like, or what is commonly referred to as agenda setting: the advocacy coalition framework, punctuated equilibrium theory (PET), and the multiple streams approach, or policy windows. Scholars have long known that describing that accounting for set of actors, events, and institutions that affect the probability and size of policy change is incredibly complex. Criticism has been leveled at the three dominant frameworks mentioned above for their inability to rule out alternative explanations. Incrementalism is largely bounded rationality applied to policymaking, and for many years the incrementalist framework was the primary model for explaining stability in the policy process. However, it has an obvious flaw: policymaking is not always incremental. This is where PET and policy windows apply, explaining the factors that contribute to big policy change. The framework of boundedly rational actors in policy subsystems producing incremental change is unable to explain why public policy periodically undergoes radical change. Policy process is frustratingly complex and difficult to understand, but this has not stopped scholars\u2014particularly political scientists\u2014from trying to identify and understand systematic causal relationships. The rapid polarization of American politics has added to this complexity as hardened political attitudes may make citizens and the public less responsive to events normally predicted (by PET and policy windows) to be the precursors for major policy change. The special attraction of agenda setting for political science is not hard to fathom: the study of policy process is ultimately the study of political power.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7127562459"
+      ],
+      "search_rank": 39,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Reviews agenda setting and punctuated equilibrium as frameworks for explaining policy change and stability, with American politics context, though as a general theory review.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.6608,
+        "internal": 0.6608,
+        "issr": 0.7308,
+        "cocitation": 0.6939
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 17,
+        "internal": 16,
+        "issr": 14,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W2161392352",
+      "title": "The Evolution of the Theoretical Foundations of Punctuated Equilibrium Theory in Public Policy",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "Michael S. Givel"
+      ],
+      "venue": "Review of Policy Research",
+      "venue_type": "journal",
+      "citations": 109,
+      "doi": "https://doi.org/10.1111/j.1541-1338.2009.00437.x",
+      "abstract": "Punctuated equilibrium theory in public policy replicated from biological punctuated equilibrium theory has concluded that public policies alternate between stasis and punctuation. However, recent research on Pacific Northwest forest policy, U.S. state tobacco policy, and U.S federal auto efficiency policy have found no punctuations despite an attempt to do so. What is the efficacy of using biological punctuated equilibrium theory to also explain punctuated equilibrium in public policy? Significant differences exist between biological and public policy punctuated equilibrium theory including time frames for change, what constitutes outside disturbances of equilibrium, venues of punctuated equilibrium, levels of analysis for change, and patterns of change. Most policy research on punctuation has focused on the \u201ctone\u201d of media coverage related to change. Some recent studies concluding no punctuation occurred have focused on government action or inaction. Proving strong inference in scientific research requires a clear and viable syllogism linked to appropriate methodology. Both of these crucial elements are now in question in punctuated equilibrium research in public policy.",
+      "references": [
+        "W1854335913",
+        "W1964648684",
+        "W1979844660",
+        "W1993794127",
+        "W1998170952",
+        "W1999122027",
+        "W2001227292",
+        "W2003478879",
+        "W2006374758",
+        "W2008429742",
+        "W2013821356",
+        "W2014781793",
+        "W2045234895",
+        "W2070082077",
+        "W2071398973",
+        "W2077628819",
+        "W2100759260",
+        "W2115385361",
+        "W2138099467",
+        "W2157503639",
+        "W2332583914",
+        "W2479820470",
+        "W2480783488",
+        "W2601270582",
+        "W3136003616",
+        "W4244490382",
+        "W4299018472",
+        "W7005290121"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2161392352"
+      ],
+      "search_rank": 3,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Theoretical critique of PET's foundations grounded in U.S. policy cases (forest, state tobacco, federal auto efficiency) and questions of stasis versus punctuation.",
+      "cocitation": 0.026214349376114082,
+      "coupling": 0.038409907751869525,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.6965,
+        "internal": 0.718,
+        "issr": 0.6641,
+        "cocitation": 0.6235
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 15,
+        "internal": 6,
+        "issr": 16,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W4251651626",
+      "title": "Punctuated Equilibrium",
+      "year": 2012,
+      "type": "book-chapter",
+      "authors": [
+        "Paul Cairney"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 3,
+      "doi": "https://doi.org/10.1007/978-0-230-35699-3_9",
+      "abstract": "This chapter examines: -The meaning of punctuated equilibrium, policy community and monopoly. - The literature on agenda setting. - The use of venue shopping to explain issue expansion, shifts of attention and policy change. - The applicability of punctuated equilibrium within US and other political systems. - The value of this theory to the wider concerns of this book, such as: how do we identify power within a political system; and, why does policy change?",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4251651626"
+      ],
+      "search_rank": 11,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Chapter applies punctuated equilibrium and agenda-setting/venue shopping to policy change, discussing U.S. applicability but also other political systems.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5894,
+        "internal": 0.5446,
+        "issr": 0.6146,
+        "cocitation": 0.5777
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 20,
+        "internal": 23,
+        "issr": 20,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W4403545671",
+      "title": "Using punctuated equilibrium theory to explain changes in policy outputs: The case of the United States Coast Guard",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "John Charles Morris",
+        "Bennet Kwadzo Nyadzi"
+      ],
+      "venue": "Politics &amp Policy",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1111/polp.12638",
+      "abstract": "This article explores the utility of punctuated equilibrium (PE) theory in explaining revolutionary organizational change in the public sector and its effects on policy implementation, with a focus on the United States Coast Guard. We illustrate our model using data from in\u2010depth interviews with current and former senior Coast Guard officers and enlisted personnel, as well as secondary sources such as historical accounts and budget data. Through content analysis, we argue that PE theory begins with a change in the public sector organization's external environment, which then affects organizational strategy, structure, power distribution, and outputs. Punctuated equilibrium theory proves to be a valuable lens for understanding policy outputs in relation to organizational change. Related Articles Kwon, Sung\u2010Wook, and Sylvia Gonzalez\u2010Gorman. 2019. \u201cInfluence of Local Political Institutions on Policy Punctuation in Three Policy Areas.\u201d Politics & Policy 47(2): 300\u201325. https://doi.org/10.1111/polp.12295 . Neill, Katharine A., and John C. Morris. 2012. \u201cA Tangled Web of Principals and Agents: Examining the Deepwater Horizon Oil Spill through a Principal\u2013Agent Lens.\u201d Politics & Policy 40(4): 629\u201356. https://doi.org/10.1111/j.1747\u20101346.2012.00371.x . Peng, Peiwen, and Tangzhe Cao. 2023. \u201cAttention, Institutional Friction, and Punctuated Equilibrium in China's Budget: Changes in Social Security and Employment Expenditure.\u201d Politics & Policy 51(2): 256\u201382. https://doi.org/10.1111/polp.12523 .",
+      "references": [
+        "W180994989",
+        "W1558335739",
+        "W1593091137",
+        "W1802477924",
+        "W1854335913",
+        "W1917956281",
+        "W1970234529",
+        "W1970551484",
+        "W1976025742",
+        "W1979284649",
+        "W1995034474",
+        "W2003900108",
+        "W2019081850",
+        "W2053316083",
+        "W2058159152",
+        "W2062862484",
+        "W2070056300",
+        "W2078927042",
+        "W2100849952",
+        "W2114500511",
+        "W2122629516",
+        "W2124395890",
+        "W2135880658",
+        "W2148940838",
+        "W2149768508",
+        "W2154103107",
+        "W2314600401",
+        "W2319708529",
+        "W2321203604",
+        "W2329147620",
+        "W2331078568",
+        "W2580009963",
+        "W2748131324",
+        "W2794291693",
+        "W2886064944",
+        "W2923161323",
+        "W2999915437",
+        "W3121373249",
+        "W3127476499",
+        "W4240195964",
+        "W4241626147",
+        "W4251433464",
+        "W4311838116",
+        "W4324141290",
+        "W7058678129",
+        "W7204347263"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4403545671"
+      ],
+      "search_rank": 15,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Uses punctuated equilibrium theory to explain U.S. Coast Guard organizational change and policy outputs, though centered on organizational rather than broader policy change.",
+      "cocitation": null,
+      "coupling": 0.014588788547123796,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5916,
+        "cocitation": 0.5777
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 28,
+        "internal": 24,
+        "issr": 26,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W4239838726",
+      "title": "Punctuated-Equilibrium Theory and the Advocacy Coalition Framework",
+      "year": 2004,
+      "type": "book-chapter",
+      "authors": [
+        "Ronald H. Heck"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 1,
+      "doi": "https://doi.org/10.4324/9781410610430-13",
+      "abstract": "One challenge for researchers has been to explain or predict the unfolding of ideas, events, and actions that lead to policy decisions. Both of the approaches presented in this chapter, punctuated-equilibrium theory and the advocacy coalition framework, are well suited to studying how these processes evolve over considerable amounts of time. Punctuated equilibrium is a term referring to the tendency of policymaking to be generally incremental over long periods of time-punctuated with short periods of time where major policy change takes place (Baumgartner & Jones, 1993). This type of policy change often takes decades to track, as ideas move in and out of the government\u2019s policy agenda in our federalist system. In contrast, the advocacy coalition approach draws more attention to the efforts of numerous, competing groups to influence the policy development process over time by working within a particular policy domain or subsystem. Although both approaches focus on the movement of ideas and values over time, they differ most in terms of the relative importance of the general public versus policy elites-more specifically, punctuated-equilibrium focuses on the potential of the audience to become involved in policy conflicts.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4239838726"
+      ],
+      "search_rank": 17,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Compares punctuated equilibrium and advocacy coalition frameworks for long-term policy change in a U.S. federalist system, but is mainly a theory-comparison piece.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.567,
+        "internal": 0.5446,
+        "issr": 0.6146,
+        "cocitation": 0.5777
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 21,
+        "internal": 25,
+        "issr": 21,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W7249803422",
+      "title": "How Issues Move Up and Down the Government Agenda",
+      "year": null,
+      "type": "book",
+      "authors": [
+        "Emre Yildiz"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.3239/9783656481416",
+      "abstract": "(...) If policies are reactions to social problems, prior to action policymakers must determine what the most pressing issues are that deserve government attention. Policymakers are not only pushed by various interest groups, think tanks, and other organized constituents to pay attention to different issues, but are also in disagreement among each other regarding which issues merit space on the agenda (Dery, 2000, p. 39). The question therefore is: Who decides what a problem is and if it deserves government attention? And more importantly, how does policy agenda change and what role do policy actors play in this context? This essay attempts to find an answer to these questions. It aims to explain why, for instance, child care in the US suddenly moved from relative obscurity to the government agenda (Nelson, 1984). Further, what was decisive for education to become a highly important agenda item in the same period when child care became high-profile? This essay will show that neither the pluralist, nor the iron triangle framework is able to provide a convincing explanation. It will argue that agenda setting is a political power struggle in a highly complex and dynamic process where the way an issue is defined and perceived by the public matters most for agenda changes. It will show that the subsystem theory, the advocacy coalition framework, and the punctuated equilibrium model do all contribute to our understanding of how issues move up and down the agenda. However, it is, as the paper argues, Kingdon's policy window and three streams building up on the other theories that has the most explanatory power and is the most rigorous theoretical framework. The essay will first show in what way agenda setting is about political power. Secondly, it will turn to the early agenda-literature, the pluralist and the iron triangle frameworks. Thirdly, the essay will introduce Heclo's subsystems theory. In the fourth step, it will present Sabatier's Advocacy Coalition framework. After examining what Baumgartner and Jones put forward as \"punctuated equilibrium\", it will discuss Kingdon's policy window model and how it incorporates theoretical elements of the previous frameworks. In the end, the paper will give a conclusion.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7249803422"
+      ],
+      "search_rank": 52,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Engages agenda setting and the punctuated equilibrium model to explain US agenda change, but is a broad theoretical essay rather than a focused study.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6146,
+        "cocitation": 0.5777
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 29,
+        "internal": 27,
+        "issr": 22,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W1802477924",
+      "title": "Rethinking Punctuated Equilibrium Theory: A Public Administration Approach to Budgetary Changes",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Carla M. Flink"
+      ],
+      "venue": "Policy Studies Journal",
+      "venue_type": "journal",
+      "citations": 93,
+      "doi": "https://doi.org/10.1111/psj.12114",
+      "abstract": "What stimulates policy change in organizations? Punctuated equilibrium theory (PET) posits that over time policy moves slowly, but also experiences large, rapid changes. Explanations for punctuations have centered on institutional friction and disproportionate information processing. Lacking in PET literature is a theoretical understanding of policy change aside from structural and cognitive limitations. Other organizational features can create friction to slow or accelerate the policy process. This study utilizes both public policy and public administration theory by applying a public administration approach to studying budgetary change. Leveraging this approach, this work analyzes the pattern and explanations of budgetary changes. Centering on two concepts understudied in PET literature\u2014policy feedback and endogenous organizational change\u2014data from hundreds of organizations are used to demonstrate how organization performance and personnel instability contribute to budgetary changes for core organization activity. Results indicate that high levels of performance and low levels of personnel instability lead to incremental changes.",
+      "references": [
+        "W382967042",
+        "W610590659",
+        "W627392803",
+        "W1977153220",
+        "W1978301545",
+        "W1979844660",
+        "W2002638596",
+        "W2003478879",
+        "W2013298331",
+        "W2017133100",
+        "W2018426140",
+        "W2020212489",
+        "W2031723392",
+        "W2033995043",
+        "W2034133921",
+        "W2037894668",
+        "W2054799960",
+        "W2058305429",
+        "W2069684226",
+        "W2070577754",
+        "W2077628819",
+        "W2079089981",
+        "W2089149838",
+        "W2097173816",
+        "W2104300977",
+        "W2110057417",
+        "W2114500511",
+        "W2115425330",
+        "W2120727354",
+        "W2124177331",
+        "W2149768508",
+        "W2154103107",
+        "W2159574078",
+        "W2160164468",
+        "W2162788513",
+        "W2169495003",
+        "W2317637510",
+        "W2327142471",
+        "W2999915437",
+        "W3121373249",
+        "W4230363133",
+        "W4298524238",
+        "W7005290121",
+        "W7058678129"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1802477924"
+      ],
+      "search_rank": 25,
+      "relevance": 0.556,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies punctuated equilibrium to budgetary change in organizations, but the abstract gives no clear evidence of an American public policy focus.",
+      "cocitation": 0.05211924690824947,
+      "coupling": 0.03611618482055283,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.536,
+        "internal": 0.5626,
+        "issr": 0.5429,
+        "cocitation": 0.5461
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 33,
+        "internal": 20,
+        "issr": 32,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W4253685648",
+      "title": "The punctuated equilibrium theory of agenda-setting and policy change",
+      "year": 2012,
+      "type": "book-chapter",
+      "authors": [
+        "Graeme T Boushey"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 9,
+      "doi": "https://doi.org/10.4324/9780203097571.ch11",
+      "abstract": "This Handbook provides a comprehensive global survey of the policy process. Written by an outstanding line up of distinguished scholars and practitioners, the Handbook covers all aspects of the policy process including: Theory \u2013 from rational choice to the new institutionalism Frameworks \u2013 network theory, advocacy coalition and development models Key stages in the process \u2013 Formulation, implementation and evaluation Agenda setting and decision making The roles of key actors and institutions This is an invaluable resource for all scholars, graduate students and practitioners in public policy and policy analysis.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4253685648"
+      ],
+      "search_rank": 20,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Handbook chapter on punctuated equilibrium theory of agenda-setting and policy change, but the American focus is not evident from the abstract.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.619,
+        "internal": 0.5446,
+        "issr": 0.5981,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 18,
+        "internal": 26,
+        "issr": 25,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W2491402725",
+      "title": "The Transformation of Ideas: The Origin and Evolution of Punctuated Equilibrium Theory",
+      "year": 2016,
+      "type": "book-chapter",
+      "authors": [
+        "Rebecca Eissler",
+        "Annelise Russell",
+        "Bryan D. Jones"
+      ],
+      "venue": "International series on public policy",
+      "venue_type": "book series",
+      "citations": 32,
+      "doi": "https://doi.org/10.1007/978-3-032-06026-6_6",
+      "abstract": "How do we explain shifts in a less predictable policy process characterized by abrupt policy shifts and long periods of stability? This process of episodic change is the fundamental axiom behind Punctuated Equilibrium Theory (PET). This argument was initially applied to agenda setting, but PET has evolved over the years beyond its origins to include numerous facets of the policy process. Scholars studying attention and framing\u2014critical components of agenda setting, each worthy of individual consideration\u2014have utilized the PET framework to understand how policy is defined. These core components were further disassembled when studies examined the unifying component of information processing. The applicability of PET is not only due to its generalizability, but also due to scholars\u2019 efforts to understand the component parts of PET analysis.",
+      "references": [
+        "W242277057",
+        "W411324140",
+        "W462827484",
+        "W610590659",
+        "W1491546081",
+        "W1558335739",
+        "W1972234661",
+        "W1976667618",
+        "W1986486185",
+        "W1995960579",
+        "W2000684188",
+        "W2003934805",
+        "W2013115242",
+        "W2019834961",
+        "W2025327003",
+        "W2037927976",
+        "W2058305429",
+        "W2073824590",
+        "W2081553388",
+        "W2091087160",
+        "W2104300977",
+        "W2115385361",
+        "W2140186016",
+        "W2169495003",
+        "W2197482964",
+        "W2313563931",
+        "W2318003885",
+        "W2318323076",
+        "W2479820470",
+        "W2598073104",
+        "W2955532081",
+        "W2978672690",
+        "W2999915437",
+        "W3044311493",
+        "W4205645625",
+        "W4221085563",
+        "W4247035856",
+        "W4252075229",
+        "W4299797384",
+        "W4391672152",
+        "W6996627568",
+        "W7062717950",
+        "W7068145386"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2491402725"
+      ],
+      "search_rank": 7,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Traces PET's evolution from its agenda-setting origins and episodic policy change, but the abstract does not focus specifically on American policy.",
+      "cocitation": 0.012095055413469735,
+      "coupling": 0.055079240862983395,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6184,
+        "internal": 0.5921,
+        "issr": 0.6384,
+        "cocitation": 0.5418
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 19,
+        "internal": 18,
+        "issr": 18,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W2759610455",
+      "title": "NikolaosZahariadis (ed.) 2016: Handbook of Public Policy Agenda Setting. Cheltenham, UK and Northampton, MA: Edward Elgar. ISBN 978\u20101\u201078471\u2010591\u20105.",
+      "year": 2017,
+      "type": "book-review",
+      "authors": [
+        "Nikolaos Zahariadis"
+      ],
+      "venue": "European Policy Analysis",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1002/epa2.1011",
+      "abstract": "It is the first nearly exhaustive guide to the study of agenda setting from its origins to the present day and beyond. It introduces the most important theories and concepts such as multiple streams or punctuated equilibrium, paying attention to institutions such as the media or policy entrepreneurs, and comparatively applying theories to different issues in a variety of empirical settings, such as the US federal government, the European Union, natural disasters, and others. Aside from expanding the debate and charting likely future research agendas, the book also includes chapters on agenda setting's \u201cfounding fathers\u201d\u2014Cobb, Elder, and Kingdon\u2014providing context to individual scholarship in order to gain a better sense of why and how the field was created.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2759610455"
+      ],
+      "search_rank": 36,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "A comprehensive handbook on agenda setting theory including punctuated equilibrium, with U.S. federal government among its settings, but broad and comparative rather than focused on American policy change.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5502,
+        "internal": 0.5054,
+        "issr": 0.5754,
+        "cocitation": 0.5385
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 26,
+        "internal": 30,
+        "issr": 28,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W4313191483",
+      "title": "Punctuated Equilibrium",
+      "year": 2022,
+      "type": "book-chapter",
+      "authors": [
+        "Daniela Beyer",
+        "Graeme T Boushey",
+        "Christian Breunig"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 2,
+      "doi": "https://doi.org/10.1007/978-3-658-05678-0_13-2",
+      "abstract": "",
+      "references": [
+        "W411324140",
+        "W563086794",
+        "W610057229",
+        "W1552466412",
+        "W1590752826",
+        "W1604048308",
+        "W1913213778",
+        "W1939483031",
+        "W1963912826",
+        "W1971549441",
+        "W1977192667",
+        "W2017133100",
+        "W2030117532",
+        "W2037927976",
+        "W2047604420",
+        "W2076583243",
+        "W2085721224",
+        "W2098588068",
+        "W2104300977",
+        "W2110855363",
+        "W2115385361",
+        "W2115425330",
+        "W2130753825",
+        "W2132566558",
+        "W2140186016",
+        "W2151146877",
+        "W2154766867",
+        "W2160065271",
+        "W2169495003",
+        "W2197482964",
+        "W2313563931",
+        "W2319951792",
+        "W2343332355",
+        "W2598073104",
+        "W2607107269",
+        "W2792895444",
+        "W2800847620",
+        "W2901558046",
+        "W3006269949",
+        "W3095329575",
+        "W3126943430",
+        "W3129299022",
+        "W3133405594",
+        "W3159787190",
+        "W4200008744",
+        "W4210551420",
+        "W4213228184",
+        "W4249229434",
+        "W4252075229",
+        "W4280571532",
+        "W4283521467"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4313191483",
+        "W4361752450"
+      ],
+      "search_rank": 44,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "A general overview of punctuated equilibrium theory by leading PET scholars, but with no abstract or clear American policy focus.",
+      "cocitation": null,
+      "coupling": 0.06464789507562267,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5409,
+        "internal": 0.5054,
+        "issr": 0.6567,
+        "cocitation": 0.5385
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 30,
+        "internal": 31,
+        "issr": 17,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W7134873627",
+      "title": "Political Agenda-Setting and Policy Change in Comparative Perspective",
+      "year": 2009,
+      "type": "conference-paper",
+      "authors": [
+        "Henrik Bech Seeberg"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7134873627"
+      ],
+      "search_rank": 47,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines agenda setting and policy change but from a comparative perspective rather than an American one.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5754,
+        "cocitation": 0.5385
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 35,
+        "internal": 33,
+        "issr": 29,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W4412932758",
+      "title": "Punctuated Equilibria: A Review of Political Science Literature",
+      "year": 2025,
+      "type": "book-chapter",
+      "authors": [
+        "Steve Chan"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1017/9781009634502.003",
+      "abstract": "This chapter reviews the extensive and still growing literature in political science concerning the study of policy transformation using the perspective of punctuated equilibrium. Many areas of public policy, including tobacco use, public budgeting, same-sex marriage, and public safety and welfare have followed the trajectories suggested by this perspective. Studies from different countries and from international relations also show promising evidence in support of this perspective.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4412932758"
+      ],
+      "search_rank": 49,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Reviews punctuated equilibrium literature on policy transformation, but spans multiple countries and international relations rather than focusing on American policy.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5754,
+        "cocitation": 0.5385
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 36,
+        "internal": 34,
+        "issr": 30,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W3145009920",
+      "title": "Agenda-Setting in Comparative Perspective",
+      "year": 2021,
+      "type": "book-chapter",
+      "authors": [
+        "Emiliano Grossman",
+        "Friederike Richter"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 2,
+      "doi": "https://doi.org/10.4324/9780429270680-30",
+      "abstract": "This chapter focuses on public-policy analyses through the lens of agenda-setting. Approaches in this tradition assume that no objective fact is a problem in itself and that any problem needs to be constructed. Problems are necessary preconditions to policy change, but decision-makers\u2019 attention is limited and the competition for attention is fierce. Kingdon has proposed the most useful framework to think about the conditions for reaching the political agenda: feasibility, acceptability in the policy community, costs, public support and receptivity among decisionmakers. Baumgartner and Jones\u2019 research program has developed an influential coding system to classify attention by topics. This has allowed for the study of agenda-setting dynamics. They have shown that policy change tends to be characterized by Punctuated Equilibria: most policies are stable most of the time and when they finally change, they will tend to change radically. This program has been extended to more than 20 countries within the Comparative Agendas Project (CAP), providing a unique opportunity to compare agenda-setting dynamics across various institutional settings and situations. To illustrate the possibilities of CAP data, this chapter studies in detail the role of media and lawmaking in France, the UK and the US. We compare, in particular, environmental issues and issues related to police and justice. In line with classical media studies, we look at the extent to which the media may influence agenda-setting and lawmaking. The analysis shows that the relation between media and lawmaking in the area of environmental politics present no clear pattern. They feature attention peaks at different times, while following no clear trend. Police and justice present higher average levels of attention in the three countries, but \u2013 again \u2013 do not present univocal patterns. While attention has increased in France and the UK, the correlations with the lawmaking agenda are at best temporary. Overall, our quick analysis confirms that the driving forces of media and lawmaking diverge and that their relation, where it exists, is conditional on other factors that we do not observe here. This type of agenda-setting perspective provides the possibility to look at system-level dynamics and to understand the interaction between different topics. This chapter has illustrated some of the possibilities of this type of data that has allowed a renewal of the study of agenda-setting.",
+      "references": [
+        "W2138099467"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3145009920"
+      ],
+      "search_rank": 51,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies agenda-setting and punctuated equilibrium theory to policy dynamics, but its focus is comparative (France, UK, US) rather than American politics.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5409,
+        "internal": 0.5054,
+        "issr": 0.522,
+        "cocitation": 0.5385
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 31,
+        "internal": 35,
+        "issr": 35,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W4253509789",
+      "title": "Agenda Setting in Public Policy",
+      "year": 2006,
+      "type": "book-chapter",
+      "authors": [
+        "Thomas A. Birkland"
+      ],
+      "venue": "Public administration and public policy",
+      "venue_type": "book series",
+      "citations": 190,
+      "doi": "https://doi.org/10.1201/9781420017007.ch5",
+      "abstract": "",
+      "references": [
+        "W1963912826",
+        "W1982947803",
+        "W2019668364",
+        "W2074621047",
+        "W2079952929",
+        "W2119266541",
+        "W2138099467",
+        "W2144333240",
+        "W2170931819",
+        "W6999525202"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4253509789"
+      ],
+      "search_rank": 16,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Chapter on agenda setting in public policy grounded mainly in the U.S. agenda-setting literature, though no abstract is provided to confirm details.",
+      "cocitation": 0.0011904761904761906,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6752,
+        "internal": 0.5054,
+        "issr": 0.5072,
+        "cocitation": 0.509
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 16,
+        "internal": 29,
+        "issr": 37,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W4235925009",
+      "title": "Punctuated Equilibrium",
+      "year": 2007,
+      "type": "reference-entry",
+      "authors": [
+        "Scott E. Robinson"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 5,
+      "doi": "https://doi.org/10.1081/e-epap2-342",
+      "abstract": "Punctuated equilibrium theory has become a prominent tool for explaining policy change processes. At the most basic level, punctuated equilibrium theory is an account of policy change that predicts long-term policy equilibria that are infrequently, but dramatically, interrupted by periods of large change. The origins of punctuated equilibrium theory in the disputes between incremental and non-incremental theories of budgetary change are reviewed in this article.",
+      "references": [
+        "W1966773450",
+        "W2013298331",
+        "W2313563931"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4235925009"
+      ],
+      "search_rank": 9,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "General overview of PET as an account of policy change rooted in budgetary incrementalism debates, with no explicit American policy focus.",
+      "cocitation": 0.0,
+      "coupling": 0.047533498428164865,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5633,
+        "internal": 0.5054,
+        "issr": 0.6045,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 23,
+        "internal": 28,
+        "issr": 24,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W3013160587",
+      "title": "Agenda Setting, Policies, and Political Systems: A Comparative Approach",
+      "year": 2014,
+      "type": "book",
+      "authors": [
+        "Will Jennings",
+        "Shaun Bevan",
+        "Peter C. John"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 5,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3013160587"
+      ],
+      "search_rank": 45,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies agenda setting theory to policy change, but takes a comparative cross-national approach rather than focusing on the U.S.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5633,
+        "internal": 0.5054,
+        "issr": 0.5589,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 24,
+        "internal": 32,
+        "issr": 31,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W4414228647",
+      "title": "Punctuated equilibrium theory",
+      "year": 2025,
+      "type": "book-chapter",
+      "authors": [
+        "Christoffer Green\u2010Pedersen",
+        "Sebastiaan Princen"
+      ],
+      "venue": "Edward Elgar Publishing eBooks",
+      "venue_type": "ebook platform",
+      "citations": 2,
+      "doi": "https://doi.org/10.4337/9781035318513.00017",
+      "abstract": "Punctuated equilibrium theory (PET) has become one of the main theories of agenda setting in the policy studies literature. Over time, it has evolved from a theory focused on agenda setting in a narrow sense into a more general theory of information processing in politics and policymaking, in which the allocation and distribution of attention by policymakers occupies a central place. In addition, PET has expanded from its origins in US politics to a theory that can be (and has been) applied in a wide range of political systems. This chapter first sketches the historical and intellectual development of PET. It begins by outlining the intellectual predecessors of PET, which form the background against which the theory was developed. The development of PET itself is then reviewed along with the claims the literature has produced, looking both at the original and later versions of the theory. Subsequently, several important questions and controversies surrounding PET are discussed, followed by an assessment of the relevance of the theory and suggestions for a future research agenda in this field.",
+      "references": [
+        "W563086794",
+        "W751603751",
+        "W1488184033",
+        "W1531306147",
+        "W1552466412",
+        "W1590752826",
+        "W1942414756",
+        "W1963912826",
+        "W1964648684",
+        "W1971549441",
+        "W1973960749",
+        "W1974011445",
+        "W1999122027",
+        "W1999691883",
+        "W2003478879",
+        "W2006016241",
+        "W2006374758",
+        "W2008429742",
+        "W2013814189",
+        "W2017133100",
+        "W2032260798",
+        "W2035285702",
+        "W2037927976",
+        "W2042592422",
+        "W2059001971",
+        "W2063450219",
+        "W2076047010",
+        "W2082317989",
+        "W2104300977",
+        "W2110057417",
+        "W2111389915",
+        "W2115385361",
+        "W2117592571",
+        "W2134477971",
+        "W2148424556",
+        "W2148804058",
+        "W2153414840",
+        "W2153907576",
+        "W2154766867",
+        "W2156093797",
+        "W2165370323",
+        "W2169495003",
+        "W2212329561",
+        "W2237362591",
+        "W2313563931",
+        "W2318323076",
+        "W2598073104",
+        "W2745083300",
+        "W2748131324",
+        "W2895162286",
+        "W2997031222",
+        "W2999915437",
+        "W3037057707",
+        "W3135630760",
+        "W3186729462",
+        "W4210551420",
+        "W4221085563",
+        "W4280571532",
+        "W4366279050",
+        "W7036758464"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2796368127",
+        "W4414228647"
+      ],
+      "search_rank": 10,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Reviews PET's development from its U.S. agenda-setting origins into a general theory of attention and policymaking, without a specific American policy focus.",
+      "cocitation": null,
+      "coupling": 0.07195789947997688,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5024,
+        "internal": 0.4669,
+        "issr": 0.6335,
+        "cocitation": 0.5
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 37,
+        "internal": 37,
+        "issr": 19,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W4404455685",
+      "title": "Analysis on the Historical Changes of China\u2019s Basic Education Policy \u2014Based on Punctuated Equilibrium Theory",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Liang Yining"
+      ],
+      "venue": "Education Study",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.35534/es.0605165",
+      "abstract": "Punctuated equilibrium\u2019s theory was put forward by western scholars on the basis of western political system. This theory is widely used to study the process of political formulation and policy change. This theory focuses on the long-term policy change process, which puts the policy process on the dual basis of political system and bounded rational policy formulation. Applying this theory to analyze the changes of China\u2019s basic education policy since the founding of the People\u2019s Republic of China, it is found that it has gone through three major stages: policy balance period, policy discontinuity period and policy new balance period, showing an obvious development vein of punctuated equilibrium. By studying the historical changes of long-term equilibrium and short-term mutation of China\u2019s basic education policy, we can find its internal mechanism.",
+      "references": [
+        "W876186586",
+        "W3126564637"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4404455685"
+      ],
+      "search_rank": 33,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Uses punctuated equilibrium theory to analyze long-term policy change, but the case is China's basic education policy, not American policy.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4669,
+        "internal": 0.4669,
+        "issr": 0.4835,
+        "cocitation": 0.5
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 44,
+        "internal": 38,
+        "issr": 38,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W2766328892",
+      "title": "Punctuated gradualism : policy images, public opinion and policy change in tobacco control",
+      "year": 2017,
+      "type": "dissertation",
+      "authors": [
+        "Matia Vannoni"
+      ],
+      "venue": "UCL Discovery (University College London)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "This work poses the question: what explains policy change in tobacco control? To answer it, I draw on studies of public policy that focus on the role of ideas and societal actors in the policy process. In particular, the punctuated equilibrium theory examines how ideas framed in a certain way enter the political agenda and become rooted in society, and predicts that policies emerge dramatically after long periods of stability. Nonetheless, the impact of public opinion has been overlooked in this literature. To address this gap, the theory proposed in this study, called punctuated gradualism theory, refines the punctuated equilibrium theory by incorporating the role of public opinion. Under the punctuated gradualism theory, policies evolve through periods of stability and change, but in some instances they evolve more gradually than in others, depending on how public opinion reacts to how the policy is framed, namely the policy image. Relying on qualitative analysis of the introduction of smoking and advertisement bans in Ireland, France and Italy in the 1990s and 2000s and on the quantitative analysis of polls and surveys, the data collected for this study show that public opinion reactions to the policy image affect how an issue evolves in the agenda-setting process and influence how societal actors interact between each other, thus determining the final policy choice. The contribution of this study is both theoretical and empirical. First, it incorporates public opinion into the theory of policy change; second, it accounts for some important variation in policy dynamics, which the current literature cannot explain.",
+      "references": [
+        "W4371184",
+        "W84707737",
+        "W157449371",
+        "W573599649",
+        "W612205806",
+        "W615960309",
+        "W637424324",
+        "W1490868403",
+        "W1502798522",
+        "W1529377788",
+        "W1537287213",
+        "W1540958723",
+        "W1561018600",
+        "W1565035158",
+        "W1589874505",
+        "W1595305690",
+        "W1753361524",
+        "W1878925713",
+        "W1880262756",
+        "W1904524032",
+        "W1942414756",
+        "W1967450092",
+        "W1970178245",
+        "W1972101691",
+        "W1973235894",
+        "W1984659213",
+        "W1985442015",
+        "W1987936802",
+        "W1988323515",
+        "W1988632741",
+        "W1999691883",
+        "W2000684188",
+        "W2001898713",
+        "W2008040264",
+        "W2009658376",
+        "W2015672575",
+        "W2017133100",
+        "W2017184608",
+        "W2017889341",
+        "W2019735051",
+        "W2020212489",
+        "W2022142132",
+        "W2027702402",
+        "W2031442581",
+        "W2036599485",
+        "W2038559467",
+        "W2042436776",
+        "W2045770762",
+        "W2052420551",
+        "W2052684449",
+        "W2055102029",
+        "W2055838694",
+        "W2058345208",
+        "W2059001971",
+        "W2059390773",
+        "W2063104451",
+        "W2063450219",
+        "W2064311178",
+        "W2067516463",
+        "W2068702891",
+        "W2076839076",
+        "W2077556346",
+        "W2077818284",
+        "W2079918239",
+        "W2080542487",
+        "W2081142652",
+        "W2082317989",
+        "W2085721224",
+        "W2086463212",
+        "W2086995401",
+        "W2089678262",
+        "W2090619147",
+        "W2093109410",
+        "W2094736317",
+        "W2095655043",
+        "W2096481561",
+        "W2096735723",
+        "W2096974619",
+        "W2099535958",
+        "W2100056252",
+        "W2104300977",
+        "W2104776366",
+        "W2105669779",
+        "W2106230029",
+        "W2107139009",
+        "W2108360848",
+        "W2109860650",
+        "W2110536255",
+        "W2110603447",
+        "W2111658633",
+        "W2111770475",
+        "W2112196972",
+        "W2112620965",
+        "W2114242548",
+        "W2115425330",
+        "W2115809718",
+        "W2119266541",
+        "W2120506703",
+        "W2122103679",
+        "W2123278191",
+        "W2123972665",
+        "W2129345644",
+        "W2129373235",
+        "W2129538610",
+        "W2129989063",
+        "W2131213453",
+        "W2131957554",
+        "W2134607298",
+        "W2136657631",
+        "W2136739561",
+        "W2138082499",
+        "W2138996357",
+        "W2140186016",
+        "W2140406017",
+        "W2145725739",
+        "W2147111138",
+        "W2147474535",
+        "W2147863060",
+        "W2150205787",
+        "W2150459713",
+        "W2151497344",
+        "W2152385153",
+        "W2152422924",
+        "W2153120956",
+        "W2153290572",
+        "W2154103107",
+        "W2155713747",
+        "W2156846644",
+        "W2157525519",
+        "W2159544539",
+        "W2161793142",
+        "W2164097614",
+        "W2167195305",
+        "W2167409491",
+        "W2169495003",
+        "W2170493758",
+        "W2215213087",
+        "W2252381086",
+        "W2273247282",
+        "W2274320370",
+        "W2287391516",
+        "W2313563931",
+        "W2319951792",
+        "W2329103711",
+        "W2999915437",
+        "W3014259602",
+        "W3023117367",
+        "W3121492802",
+        "W3121507183",
+        "W3125057276",
+        "W3130407686",
+        "W3134404678",
+        "W3148758544",
+        "W3208103526",
+        "W3208984173",
+        "W3210249788",
+        "W3215218368",
+        "W4240405168",
+        "W4244325035",
+        "W4245566519",
+        "W4246440837",
+        "W4246687178",
+        "W4250130736",
+        "W4250650570",
+        "W4252769527",
+        "W4252814335",
+        "W4255039611",
+        "W4300170376",
+        "W4388133480",
+        "W4388401376",
+        "W6891686400",
+        "W6910359265",
+        "W6966434244",
+        "W6995852023",
+        "W6998913954",
+        "W7000377120",
+        "W7061583714",
+        "W7132304348",
+        "W7214576179"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2766328892"
+      ],
+      "search_rank": 35,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Refines punctuated equilibrium theory to explain tobacco control policy change, but focuses on Ireland, France, and Italy rather than the U.S.",
+      "cocitation": null,
+      "coupling": 0.044878491419411214,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4893,
+        "internal": 0.4669,
+        "issr": 0.577,
+        "cocitation": 0.5
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 40,
+        "internal": 39,
+        "issr": 27,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W2886064944",
+      "title": "A Comparative Test of the Punctuated Equilibrium Theory: Policy Punctuations in Tobacco Control",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Matia Vannoni"
+      ],
+      "venue": "Journal of Comparative Policy Analysis: Research and Practice",
+      "venue_type": "journal",
+      "citations": 13,
+      "doi": "https://doi.org/10.1080/13876988.2018.1492675",
+      "abstract": "Tobacco control plays a central role in the development of the punctuated equilibrium theory. The proponents of the theory posit that this policy, like many others, develops through punctuations, namely the combination of periods of policy inertia, due to negative feedback effects, and drastic policy change, due to positive feedback effects. Yet little has been done to empirically test this claim. By relying on a unique dataset of policy changes in tobacco taxation and regulation across multiple countries over the last decades, the article tests the punctuation hypothesis in tobacco control. Findings show that tobacco control evolves through long periods of policy inertia, followed by short periods of drastic change, namely punctuations, thus providing further support for the punctuated equilibrium theory. This article presents the first large-N test of the punctuated equilibrium theory on tobacco control.",
+      "references": [
+        "W637424324",
+        "W1964648684",
+        "W2017133100",
+        "W2055838694",
+        "W2063450219",
+        "W2067516463",
+        "W2076047010",
+        "W2085721224",
+        "W2104300977",
+        "W2108360848",
+        "W2111658633",
+        "W2115411156",
+        "W2115425330",
+        "W2122103679",
+        "W2154103107",
+        "W2164097614",
+        "W2170493758",
+        "W2236445747",
+        "W2313563931",
+        "W2479820470",
+        "W2496891474",
+        "W2999915437"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2886064944"
+      ],
+      "search_rank": 13,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Empirically tests punctuated equilibrium theory on tobacco control policy punctuations, but across multiple countries with no U.S. focus.",
+      "cocitation": 0.00922266139657444,
+      "coupling": 0.06415353694932899,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5522,
+        "internal": 0.5536,
+        "issr": 0.6145,
+        "cocitation": 0.4947
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 25,
+        "internal": 21,
+        "issr": 23,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W3167136423",
+      "title": "Punctuated equilibrium theory and foreign policy",
+      "year": 2019,
+      "type": "book-chapter",
+      "authors": [
+        "Jeroen K. Joly",
+        "Friederike Richter"
+      ],
+      "venue": "Manchester University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 21,
+      "doi": "https://doi.org/10.7765/9781526140708.00010",
+      "abstract": "Chapter 3, by Jeroen Joly and Friederike Richter, discusses punctuated equilibrium theory (PET). This theory, which was first proposed by Baumgartner and Jones, explains how the same institutional set-up, usually preventing new policy issues from gaining political attention, is also responsible for the occasional outbursts of attention that cause disproportionately large policy shifts. PET has been successfully applied to a wide range of public policies and has increasingly generated cross-sectional and cross-national analyses, which aim at understanding and comparing the causes of stability and change in different political systems. However, the focus of these studies has mostly been on domestic policies, with only very little attention for PET in FPA. The aim of this chapter is to show that PET is not only relevant in the realm of domestic politics, but also useful for studying and understanding foreign policy-making. To illustrate this claim, this chapter looks at yearly changes in attention to foreign policy issues and examining the relationship between changes in foreign aid allocations and the size of aid administrations.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3167136423"
+      ],
+      "search_rank": 32,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies punctuated equilibrium theory to stability and change, but in the realm of foreign policy analysis rather than American public policy.",
+      "cocitation": 0.008275691699604744,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5668,
+        "internal": 0.6043,
+        "issr": 0.5328,
+        "cocitation": 0.4918
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 22,
+        "internal": 17,
+        "issr": 33,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W2997031222",
+      "title": "Systemic Dynamics of Policy Change: Overcoming Some Blind Spots of Punctuated Equilibrium Theory",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Xavier Fern\u00e1ndez\u2010i\u2010Mar\u00edn",
+        "Steffen Hurka",
+        "Christoph Knill",
+        "Yves Steinebach"
+      ],
+      "venue": "Policy Studies Journal",
+      "venue_type": "journal",
+      "citations": 73,
+      "doi": "https://doi.org/10.1111/psj.12379",
+      "abstract": "In this article, we analyze dynamics of policy change from the perspective of Punctuated Equilibrium Theory (PET). In particular, we investigate how economic crises impact on patterns of policy change in policy areas that vary in terms of their proximity to economic matters: social, environmental, and morality policy. We make two contributions. First, we show that economic crises lead to more incrementalist patterns of policy change in crisis\u2010remote policy subsystems and make policy punctuations in these areas less likely. However, if such punctuations do occur, they tend to be particularly extreme. Second, we argue that the empirical implications of PET are best tested by separately analyzing variance as an indicator for incrementalism and degrees of freedom as an indicator for punctuations. The empirical analysis builds on two data sets capturing policy output changes in 13 European countries over a period of 34 years (1980\u20132013).",
+      "references": [
+        "W1480787200",
+        "W1508105874",
+        "W1591320350",
+        "W1804471600",
+        "W1907654032",
+        "W1966994480",
+        "W1991345382",
+        "W2004374810",
+        "W2008429742",
+        "W2020141305",
+        "W2022352419",
+        "W2058305429",
+        "W2072268369",
+        "W2072961597",
+        "W2092274884",
+        "W2102156544",
+        "W2113278016",
+        "W2115425330",
+        "W2117714718",
+        "W2119816148",
+        "W2130753825",
+        "W2135880658",
+        "W2138523440",
+        "W2140980517",
+        "W2141223599",
+        "W2147203520",
+        "W2167547004",
+        "W2169495003",
+        "W2171753429",
+        "W2311412400",
+        "W2329369303",
+        "W2470915258",
+        "W2505799177",
+        "W2557163480",
+        "W2603040685",
+        "W2782423685",
+        "W2784300956",
+        "W2885858080",
+        "W2897490793",
+        "W2905537643",
+        "W2934901190",
+        "W2940588870",
+        "W2999915437",
+        "W4237353928",
+        "W4241831707",
+        "W4250202767"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2997031222"
+      ],
+      "search_rank": 2,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies PET to patterns of policy change and stability, but the empirical analysis covers 13 European countries rather than the U.S.",
+      "cocitation": 0.04564608452076483,
+      "coupling": 0.028341519351291557,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4891,
+        "internal": 0.4874,
+        "issr": 0.4778,
+        "cocitation": 0.4874
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 41,
+        "internal": 36,
+        "issr": 40,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W2475803467",
+      "title": "Agenda setting and public policy",
+      "year": 1986,
+      "type": "book-chapter",
+      "authors": [
+        "B. Guy Peters"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-1-349-18388-3_3",
+      "abstract": "",
+      "references": [
+        "W2003934805",
+        "W2074621047",
+        "W2082522126",
+        "W2095550075",
+        "W2128302888",
+        "W2131740028",
+        "W2131862483",
+        "W2488816813",
+        "W7037789726"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2475803467"
+      ],
+      "search_rank": 31,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates a work on agenda setting in public policy, but with no abstract there is no evidence of a U.S. focus or explicit treatment of change.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.4277,
+        "internal": 0.4277,
+        "issr": 0.4443,
+        "cocitation": 0.4608
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 49,
+        "internal": 43,
+        "issr": 44,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W4391472702",
+      "title": "Bridging Disciplinary Divides: Exploring the Synergy of Punctuated Equilibrium Theory and Artificial Neural Networks in Policy Change Analysis",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "\u0141ukasz Wordliczek"
+      ],
+      "venue": "Barometr Regionalny Analizy i Prognozy",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.56583/br.2191",
+      "abstract": "This article explores the conceptual and theoretical intersections between Punctuated Equilibrium Theory (PET) and artificial neural networks (NNs) within the context of policy change analysis. Despite some similarities between PET and NNs, limited systematic research has been conducted to bridge the gap between political science and computer science. The paper addresses this conceptual gap by presenting a theory-oriented, explorative examination, focusing on the commonalities in their principles, such as information processing, dynamic modeling, and adaptation. The study contributes to methodology- and theory-oriented research on policy agendas by extending PET through the incorporation of NNs. The article employs a conceptual lens to establish parallels between PET and NNs, emphasizing their shared features in dealing with complex, dynamic, and adaptive systems. The exploration of anomalies and outliers in policy time-series data serves as a case study to illustrate the potential synergy between political science and STEM sciences (science, technology, engineering, and mathematics). The paper concludes by proposing avenues for future research that can further integrate these allegedly separate disciplines and enhance our understanding of policy dynamics.",
+      "references": [
+        "W80011902",
+        "W1492924807",
+        "W1565331040",
+        "W1569512666",
+        "W1590418096",
+        "W1590752826",
+        "W1679913846",
+        "W1802477924",
+        "W1876967670",
+        "W1893601015",
+        "W1906424212",
+        "W1957462940",
+        "W1966147156",
+        "W1968114659",
+        "W1978239142",
+        "W1980462675",
+        "W1988177629",
+        "W1995341919",
+        "W2003478879",
+        "W2009144907",
+        "W2013298331",
+        "W2013746897",
+        "W2016161382",
+        "W2020212489",
+        "W2026493302",
+        "W2036534399",
+        "W2045064676",
+        "W2049058890",
+        "W2063450219",
+        "W2077628819",
+        "W2085721224",
+        "W2093606067",
+        "W2095102353",
+        "W2097627964",
+        "W2101549186",
+        "W2103692957",
+        "W2104300977",
+        "W2105642232",
+        "W2111160323",
+        "W2114500511",
+        "W2114824760",
+        "W2115385361",
+        "W2115627867",
+        "W2122646361",
+        "W2134477971",
+        "W2136369688",
+        "W2137130182",
+        "W2140186016",
+        "W2142047467",
+        "W2148962857",
+        "W2149768508",
+        "W2154766867",
+        "W2161392352",
+        "W2162788513",
+        "W2179962688",
+        "W2197482964",
+        "W2249382963",
+        "W2262511290",
+        "W2282861635",
+        "W2312194337",
+        "W2313563931",
+        "W2318323076",
+        "W2327142471",
+        "W2334004739",
+        "W2337344967",
+        "W2343332355",
+        "W2407689222",
+        "W2487770199",
+        "W2532189199",
+        "W2591090211",
+        "W2604294245",
+        "W2606520693",
+        "W2612904959",
+        "W2617259906",
+        "W2772042864",
+        "W2787894218",
+        "W2889547134",
+        "W2891503716",
+        "W2906498146",
+        "W2909301190",
+        "W2911334593",
+        "W2942334036",
+        "W2947330499",
+        "W2962843949",
+        "W2970605651",
+        "W2995140724",
+        "W3121373249",
+        "W4206210655",
+        "W4213228184",
+        "W4235091326",
+        "W4237763594",
+        "W4241492760",
+        "W4254182148",
+        "W4254398858",
+        "W6907513345",
+        "W7095885330",
+        "W7096736006"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4391472702"
+      ],
+      "search_rank": 40,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        2
+      ],
+      "excluded": false,
+      "why": "Conceptually extends punctuated equilibrium theory for policy change analysis, but is a methodological exploration with no American policy focus.",
+      "cocitation": null,
+      "coupling": 0.04018243631806158,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.4277,
+        "internal": 0.4277,
+        "issr": 0.528,
+        "cocitation": 0.4608
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 50,
+        "internal": 44,
+        "issr": 34,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W1978439132",
+      "title": "Punctuated Equilibrium and Agenda\u2010Setting: Bringing Parties Back in: Policy Change after the Dutroux Crisis in Belgium",
+      "year": 2008,
+      "type": "article",
+      "authors": [
+        "Stefaan Walgrave",
+        "Fr\u00e9d\u00e9ric Varone"
+      ],
+      "venue": "Governance",
+      "venue_type": "journal",
+      "citations": 138,
+      "doi": "https://doi.org/10.1111/j.1468-0491.2008.00404.x",
+      "abstract": "The article analyzes how focusing events affect the public and political agenda and translate into policy change. Empirically, the study focuses on the policy changes initiated by paedophile Marc Dutroux's arrest in 1996 in Belgium. Theoretically, the article tests whether Baumgartner and Jones's (1993 ) U.S. punctuated equilibrium approach applies to a most different system case, Belgium being a consociational democracy and a partitocracy. Their approach turns out to be useful to explain this \u201ccritical case\u201d: Policy change happens when \u201cpolicy images\u201d and \u201cpolicy venues\u201d shift. Yet, the Dutroux case shows also that political parties, as key actors in the Belgian policy process, should be integrated more explicitly in the punctuated equilibrium theory. Finally, the article argues that the quantitative analysis of longitudinal data sets on several agendas should be supplemented with qualitative case study evidence (e.g., interviews with key decision makers) to unravel the complex case of issue attention and policy change.",
+      "references": [
+        "W4371184",
+        "W1502798522",
+        "W1529175147",
+        "W1760438345",
+        "W1969634122",
+        "W1969969811",
+        "W1979357479",
+        "W1985225063",
+        "W2037927976",
+        "W2067516463",
+        "W2075990025",
+        "W2098588068",
+        "W2115385361",
+        "W2115425330",
+        "W2130753825",
+        "W2174253539",
+        "W2309460494",
+        "W2313563931",
+        "W2760081580",
+        "W3093315176",
+        "W3123064110",
+        "W3182511407",
+        "W4246440837",
+        "W7036758464"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W1978439132"
+      ],
+      "search_rank": 22,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Uses punctuated equilibrium and agenda-setting to explain policy change after a focusing event, but the empirical focus is Belgium, not the United States.",
+      "cocitation": 0.036636344261024564,
+      "coupling": 0.034588098785009284,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.5095,
+        "internal": 0.4367,
+        "issr": 0.4772,
+        "cocitation": 0.4603
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 34,
+        "internal": 41,
+        "issr": 41,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W2748131324",
+      "title": "Stability and change in international policy-making: A punctuated equilibrium approach",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Magnus Lundgren",
+        "Theresa Squatrito",
+        "Jonas Tallberg"
+      ],
+      "venue": "The Review of International Organizations",
+      "venue_type": "journal",
+      "citations": 86,
+      "doi": "https://doi.org/10.1007/s11558-017-9288-x",
+      "abstract": "International organizations (IOs) have developed into important policy venues beyond the state. Yet our understanding of the broader dynamics of IO policy-making is limited. This article offers the first comparative analysis of macro patterns in IO policy-making. Theoretically, we draw on punctuated equilibrium theory to develop hypotheses about stability and change in the orientation of IO policy agendas. Empirically, we examine novel data on the policy output of five general-purpose IOs between 1980 and 2015, combining statistical analysis and comparative case illustrations. The analysis yields two central results. First, the policy agendas of all five IOs display patterns of punctuated equilibria, with longer periods of stability interrupted by shorter periods of dramatic change. Second, the level of institutional friction in decision-making contributes to variation in punctuations across IOs and within IOs over time. The results suggest four broader implications: (1) punctuated equilibrium theory applies to a broader empirical domain than previously thought; (2) patterns of change in IOs are more complex than conventionally expected; (3) institutional friction matters for IOs\u2019 responsiveness to societal demands and problem pressures; and (4) deeper integration of punctuated equilibrium theory into the study of IOs can pave the way for a promising IR research agenda.",
+      "references": [
+        "W29225128",
+        "W137491760",
+        "W199576637",
+        "W251332965",
+        "W657817036",
+        "W1485050602",
+        "W1537646239",
+        "W1591027356",
+        "W1601473121",
+        "W1605186412",
+        "W1973660800",
+        "W1975223449",
+        "W1991521070",
+        "W2003329052",
+        "W2016364797",
+        "W2030117532",
+        "W2054414938",
+        "W2057531035",
+        "W2062962096",
+        "W2063104451",
+        "W2070056300",
+        "W2073840519",
+        "W2079548763",
+        "W2085567903",
+        "W2085721224",
+        "W2100666645",
+        "W2104300977",
+        "W2108935876",
+        "W2115385361",
+        "W2122183165",
+        "W2123883623",
+        "W2125494775",
+        "W2130268952",
+        "W2130753825",
+        "W2135880658",
+        "W2139680069",
+        "W2147273065",
+        "W2151446311",
+        "W2155340768",
+        "W2160065271",
+        "W2165114755",
+        "W2169495003",
+        "W2184416789",
+        "W2219773472",
+        "W2303088115",
+        "W2318323076",
+        "W2326939140",
+        "W2329147620",
+        "W2484571996",
+        "W2560640157",
+        "W2600060172",
+        "W2727559871",
+        "W2999915437",
+        "W3123023377",
+        "W4233397644",
+        "W4235063088",
+        "W4235295784",
+        "W4235429871",
+        "W4246440837",
+        "W4255078290",
+        "W4298077580",
+        "W4298283054",
+        "W7005290121",
+        "W7033912032"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2748131324"
+      ],
+      "search_rank": 24,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Uses punctuated equilibrium to analyze stability and change in policy agendas, but the setting is international organizations rather than U.S. politics.",
+      "cocitation": 0.025105595597922963,
+      "coupling": 0.027012541883058787,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4943,
+        "internal": 0.5514,
+        "issr": 0.4441,
+        "cocitation": 0.4256
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 38,
+        "internal": 22,
+        "issr": 45,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W2922425105",
+      "title": "Punctuating the equilibrium: A lens to understand energy and environmental policy changes",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Gilbert Michaud"
+      ],
+      "venue": "International Journal of Energy Research",
+      "venue_type": "journal",
+      "citations": 18,
+      "doi": "https://doi.org/10.1002/er.4464",
+      "abstract": "Governments around the globe enact various energy and environmental policies focused on electricity production and consumption, conservation, waste management, water and air pollution, and many others. The public policy approaches to address such issues often lean toward a status quo that favors more powerful actors who sometimes attempt to stifle innovation. This paper reviews the \u201cPunctuated Equilibrium Theory\u201d framework and how it illuminates novel policy changes in an energy and environment context.",
+      "references": [
+        "W2009671704",
+        "W2067204298",
+        "W2147071131",
+        "W2285346205",
+        "W6995852023"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2922425105"
+      ],
+      "search_rank": 27,
+      "relevance": 0.556,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Reviews punctuated equilibrium as a lens on energy and environmental policy change, but globally rather than with a U.S. policy focus.",
+      "cocitation": 0.011642156862745098,
+      "coupling": 0.008247860988423224,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.4844,
+        "internal": 0.3892,
+        "issr": 0.4239,
+        "cocitation": 0.4242
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 42,
+        "internal": 47,
+        "issr": 46,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W2937487392",
+      "title": "Reconciling Incrementalism with Policy Change. The Punctuated Equilibrium Theory in Political Science",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Tomasz Czapiewski"
+      ],
+      "venue": "Athenaeum Polskie Studia Politologiczne",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.15804/athena.2015.48.03",
+      "abstract": "The aim of this article is to explain current definition and application of punctuated equilibrium theory, which is as influential as any conceptual framework concerning policy process in political science, stimulating thought and research over the last two decades. Baumgartner and Jones borrowed the concept from studies of the evolution of species, but \u2013 as author shows \u2013 without operationalized definition, and turned it into a metaphor that can have mostly pedagogical use. Author explains how punctuated equilibrium is useful for analyzing policy change in political systems other than the United States, but in the European political systems, political parties and their preferences must be taken into account. It is also presented how punctuated equilibrium is in fact a much-improved version of the incrementalism theory, rather than an application of biological insights to politics. Author differentiate successful application of the punctuated equilibrium in the description of the policy process from the explanation of Baumgartner and Jones about how those identified patterns in modern democracies were caused.",
+      "references": [
+        "W610590659",
+        "W637424324",
+        "W1590752826",
+        "W1978439132",
+        "W1979844660",
+        "W2003478879",
+        "W2006374758",
+        "W2017133100",
+        "W2037927976",
+        "W2059001971",
+        "W2062962096",
+        "W2093016541",
+        "W2115385361",
+        "W2161392352",
+        "W2162788513",
+        "W2291421162",
+        "W2479820470",
+        "W2999915437",
+        "W3213591101",
+        "W4205767591"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2937487392"
+      ],
+      "search_rank": 4,
+      "relevance": 0.556,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Discusses PET and policy change but centers on applying the framework to European political systems rather than American public policy.",
+      "cocitation": null,
+      "coupling": 0.02801706628113872,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.434,
+        "internal": 0.3892,
+        "issr": 0.4642,
+        "cocitation": 0.4223
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 48,
+        "internal": 46,
+        "issr": 42,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W2059001971",
+      "title": "Charles Lindblom is alive and well and living in punctuated equilibrium land",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Michael P. Howlett",
+        "Andrea Riccardo Migone"
+      ],
+      "venue": "Policy and Society",
+      "venue_type": "journal",
+      "citations": 126,
+      "doi": "https://doi.org/10.1016/j.polsoc.2010.12.006",
+      "abstract": "Incrementalism enjoyed an almost uninterrupted 40 year run as the dominant model of policy change from the publication of Lindblom and Dahl's first mention of the subject in 1953. In the mid-1990s, however, the elements of a new orthodoxy of policy dynamics began to appear in the form of various models of \u2018punctuated equilibrium\u2019, most notably in the works of Peter Hall, Frank Baumgartner and Bryan Jones. It is important to note, that the new orthodoxy did not replace the old, but rather supplemented it through the addition of notions of \u2018atypical\u2019 or \u2018paradigmatic\u2019 change to the pattern of marginal or incremental change put forward by Lindblom and his colleagues in the 1950s and 1960s. Contemporary models thus owe a great debt to incrementalism, attempting to incorporate its strengths while overcoming its weaknesses. This article discusses this evolution in theories of policy dynamics and the research agenda currently found in this area of policy studies.",
+      "references": [
+        "W4371184",
+        "W91655458",
+        "W786128751",
+        "W1722286686",
+        "W1854335913",
+        "W1966773450",
+        "W1970551484",
+        "W1973960749",
+        "W1976029633",
+        "W1976448884",
+        "W1982008313",
+        "W1982507860",
+        "W1983160854",
+        "W2003934805",
+        "W2008429742",
+        "W2014081840",
+        "W2017133100",
+        "W2023403348",
+        "W2024924220",
+        "W2046425367",
+        "W2059180202",
+        "W2063450219",
+        "W2065323885",
+        "W2067516463",
+        "W2084936346",
+        "W2092110435",
+        "W2108090653",
+        "W2108589161",
+        "W2115385361",
+        "W2117592571",
+        "W2117832909",
+        "W2124758747",
+        "W2127102140",
+        "W2134477971",
+        "W2135477589",
+        "W2149768508",
+        "W2154103107",
+        "W2157525519",
+        "W2169495003",
+        "W2170493758",
+        "W2313563931",
+        "W2320476998",
+        "W2326846772",
+        "W3134404678",
+        "W4237028713",
+        "W4238820699",
+        "W4240581586",
+        "W4241955701",
+        "W4244816441",
+        "W6995852023",
+        "W7073615893"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2059001971"
+      ],
+      "search_rank": 29,
+      "relevance": 0.556,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Theorizes policy change dynamics through incrementalism and punctuated equilibrium, but is a general theory piece without an American policy focus.",
+      "cocitation": 0.011000763941940413,
+      "coupling": 0.053663291660096306,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.5458,
+        "internal": 0.5906,
+        "issr": 0.5176,
+        "cocitation": 0.4223
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 27,
+        "internal": 19,
+        "issr": 36,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W4296448345",
+      "title": "The calm before the storm: A punctuated equilibrium theory of international politics",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Jeroen K. Joly",
+        "Friederike Richter"
+      ],
+      "venue": "Policy Studies Journal",
+      "venue_type": "journal",
+      "citations": 20,
+      "doi": "https://doi.org/10.1111/psj.12478",
+      "abstract": "Research has shown that policymaking in numerous domestic policies, across a multitude of polities, systematically produces a pattern of change that matches Punctuated Equilibrium Theory (PET), characterized by many incremental and occasional dramatic changes. The field of International Relations (IR), however, has paid surprisingly little attention to PET, even though the same pattern of change is also found in international politics. This study attempts to fill this gap and explains stability and change in international politics based on PET. Specifically, we detail the dynamics behind this pattern of behavior, both at the domestic and the international level, as well as their interplay. The empirical section shows that different indicators of international politics, including troop deployments, foreign aid and international trade, follow a leptokurtic pattern of change, which characterizes Punctuated Equilibrium, and whereby changes in countries' behavior are generally incremental, representing periods of relative stability, and punctuated by large changes that dramatically overthrow existing policies. Moreover, our results indicate that policy outputs where greater friction is at play are more punctuated than those policies that cannot as easily or directly be managed. This study urges future research to further explore the dynamics of stability and change at the aggregate, international level.",
+      "references": [
+        "W1488184033",
+        "W1517091189",
+        "W1585451904",
+        "W1963912826",
+        "W1964362936",
+        "W1986006623",
+        "W1992516418",
+        "W1998470205",
+        "W2003478879",
+        "W2017668550",
+        "W2026069470",
+        "W2035285702",
+        "W2037927976",
+        "W2041253715",
+        "W2053901113",
+        "W2070056300",
+        "W2078893439",
+        "W2087313224",
+        "W2096740318",
+        "W2102916105",
+        "W2104300977",
+        "W2115385361",
+        "W2115411156",
+        "W2115425330",
+        "W2123566957",
+        "W2132656124",
+        "W2134114273",
+        "W2138921950",
+        "W2140917618",
+        "W2154766867",
+        "W2156093797",
+        "W2160065271",
+        "W2164304100",
+        "W2169495003",
+        "W2294367735",
+        "W2318323076",
+        "W2329147620",
+        "W2748131324",
+        "W2917584881",
+        "W2955532081",
+        "W2999915437",
+        "W3044311493",
+        "W3122965367",
+        "W3167136423",
+        "W4221085563",
+        "W4233817373",
+        "W4249259056",
+        "W4252411929",
+        "W4255632272",
+        "W6989080590"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4296448345"
+      ],
+      "search_rank": 50,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies punctuated equilibrium to stability and change in international politics, not American public policy.",
+      "cocitation": 0.018023909168410446,
+      "coupling": 0.04871669965649612,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4484,
+        "internal": 0.4367,
+        "issr": 0.4787,
+        "cocitation": 0.4043
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 47,
+        "internal": 42,
+        "issr": 39,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W4379796007",
+      "title": "Punctuating \u201cHappiness\u201d: Punctuated equilibrium theory and the agenda\u2010setting of the Gross National Happiness (GNH) policy in Bhutan",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Lhawang Ugyel",
+        "Michael S. Givel",
+        "Chophel Dendup"
+      ],
+      "venue": "Review of Policy Research",
+      "venue_type": "journal",
+      "citations": 36,
+      "doi": "https://doi.org/10.1111/ropr.12559",
+      "abstract": "Gross National Happiness (GNH), a concept first introduced by Bhutan, has gained immense traction as an alternate development paradigm to GDP toward achieving wholesome global progress. In this paper, we investigate the origins of the policy of GNH, through the theoretical lens of the punctuated equilibrium theory (PET), and when and how GNH came to the national agenda. By focusing on the year 2008, that is, when Bhutan's Government transitioned from an absolute monarchy to a democratic constitutional monarchy, this paper analyses the key events that serve as policy windows and the policy entrepreneurs responsible for agenda\u2010setting the policy of GNH. We argue there is a major change, such as, the government changing its form from monarchy to democracy, it is a definitive benchmark as to what punctuation means. In addition to providing a definitive meaning of \u201cpunctuation\u201d in public policy, we also identify and discuss the key methodological issues in relation PET and offer explanations through Bhutan's policy of GNH to determine policy punctuation and measuring policy change.",
+      "references": [
+        "W1019873410",
+        "W1516397087",
+        "W1590420319",
+        "W1654757967",
+        "W1754874868",
+        "W1965908263",
+        "W1966994480",
+        "W2014781793",
+        "W2019305179",
+        "W2137143903",
+        "W2140904828",
+        "W2141302616",
+        "W2146619620",
+        "W2169495003",
+        "W2479820470",
+        "W2492305921",
+        "W2501786082",
+        "W2521778749",
+        "W2589294021",
+        "W2622170793",
+        "W2800748344",
+        "W2888092908",
+        "W2900131891",
+        "W2955532081",
+        "W2970605651",
+        "W3089307313",
+        "W3121373249",
+        "W3124162452",
+        "W3139767593",
+        "W3168399188",
+        "W3186729462",
+        "W3196525339",
+        "W3203931103"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4379796007"
+      ],
+      "search_rank": 23,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies punctuated equilibrium and agenda-setting to policy change, but in Bhutan's GNH policy rather than American public policy.",
+      "cocitation": 0.012899131984809735,
+      "coupling": 0.012060378831418845,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4667,
+        "internal": 0.35,
+        "issr": 0.3946,
+        "cocitation": 0.3888
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 45,
+        "internal": 51,
+        "issr": 51,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W2386538754",
+      "title": "The Punctuated Equilibrium of Policy Chang:On the Introduction and Enlightenment of Punctuated Equilibrium Model",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Tao Yang"
+      ],
+      "venue": "Journal of Hefei University",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Research of policy change based on logical empiricism only emphasizes the incremental policy change,but ignores the punctuated one. Punctuated Equilibrium Model based on Kuhn's Paradigm effectively explains the phenomenon of occasionally dramatic changes in the long-term policy stability,and provides a new framework for the explanation of the changes. This article introduces the Model's theory basis and its interpretation process,and then proposes its enlightenment on research of policy change in our country.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2386538754"
+      ],
+      "search_rank": 14,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Introduces the punctuated equilibrium model of policy change but applies it to the author's own country (China) rather than American politics.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.42,
+        "cocitation": 0.3831
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 53,
+        "internal": 48,
+        "issr": 47,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W3123943197",
+      "title": "Policy change a the punctuated equilibrium theory : A longitudinal study of clean air policy-change in Sweden during 2011-2019",
+      "year": 2020,
+      "type": "dissertation",
+      "authors": [
+        "Gustaf Borelius"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "Policy change & the punctuated equilibrium theory : A longitudinal study of clean air policy-change in Sweden during 2011-2019",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3123943197"
+      ],
+      "search_rank": 28,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Longitudinal punctuated equilibrium study of policy change, but in Swedish clean air policy rather than American policy.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.42,
+        "cocitation": 0.3831
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 54,
+        "internal": 53,
+        "issr": 48,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W4391097875",
+      "title": "Teaching punctuated equilibrium theory",
+      "year": 2024,
+      "type": "book-chapter",
+      "authors": [
+        "JoBeth S. Shafran"
+      ],
+      "venue": "Edward Elgar Publishing eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4337/9781800378117.00018",
+      "abstract": "One approach to teaching punctuated equilibrium theory (PET) is to break the subject into four distinct parts: (1) micro-foundations of decision-making, (2) applications of those micro-foundations to organizational theory, (3) organizational behavior within the political system, and (4) policy outputs and applied research. When introducing PET, it\u2019s best to start with the micro-foundations of decision-making: bounded rationality as opposed to rational choice or incrementalism. Having students read about and experience (through active learning exercises) human cognitive limitations allows for a greater understanding of organizational design and information processing. With that knowledge, students can apply human cognitive limits to organizational theory and design and then to organizational behavior in political systems. By building from micro-foundations of decision-making to the organizational behavior of political institutions, the transition to the full theory of punctuated equilibrium in policymaking is an easy one. PET, ultimately, is a theory of political organizations and institutions disproportionately processing information. This disproportionate information processing, born out of innate human cognitive limitations, leads to long periods of policy stasis interrupted by brief periods of large, abrupt changes. The Comparative Agendas Project\u2019s datasets and Trends Tool (comparativeagendas.net) can be used to help even the most inexperienced student track policy outputs and trends over time and across institutions both within a specific country and in a comparative setting. Undergraduate students can use the Trends Tool to visualize punctuated changes in a policy area of their choice and apply the newly acquired knowledge of decision-making and PET to explain said changes. Graduate students can build on existing datasets to answer interesting questions and expand the existing knowledgebase of PET. Students exposed to PET in this way then have both a robust theoretical understanding of policy change as well as an opportunity to apply that knowledge in the research setting.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4391097875"
+      ],
+      "search_rank": 46,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "A pedagogical piece on teaching punctuated equilibrium theory rather than a study of American policy change.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.42,
+        "cocitation": 0.3831
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 55,
+        "internal": 54,
+        "issr": 49,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W3186729462",
+      "title": "Why We Should Use the Gini Coefficient to Assess Punctuated Equilibrium Theory",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Constantin Kaplaner",
+        "Yves Steinebach"
+      ],
+      "venue": "Political Analysis",
+      "venue_type": "journal",
+      "citations": 18,
+      "doi": "https://doi.org/10.1017/pan.2021.25",
+      "abstract": "Punctuated Equilibrium Theory posits that policy-making is generally characterized by long periods of stability that are interrupted by short periods of fundamental policy change. The literature converged on the measure of kurtosis and L-kurtosis to assess these change patterns. In this letter, we critically discuss these measures and propose the Gini coefficient as a (1) comparable, but (2) more intuitive, and (3) more precise measure of \u201cpunctuated\u201d change patterns.",
+      "references": [
+        "W587635713",
+        "W1481794564",
+        "W1632356912",
+        "W1802477924",
+        "W1966994480",
+        "W2083482646",
+        "W2154766867",
+        "W2169495003",
+        "W2793821810",
+        "W2970151597",
+        "W2997031222",
+        "W2999915437",
+        "W4398925610"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3186729462"
+      ],
+      "search_rank": 43,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        2
+      ],
+      "excluded": false,
+      "why": "A methodological piece on measuring punctuated equilibrium patterns with no evident focus on American policy.",
+      "cocitation": 0.015882934201348523,
+      "coupling": 0.031922796540561876,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.406,
+        "internal": 0.4482,
+        "issr": 0.4012,
+        "cocitation": 0.3586
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 51,
+        "internal": 40,
+        "issr": 50,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W1964320904",
+      "title": "Agenda-setting and climate change",
+      "year": 2009,
+      "type": "article",
+      "authors": [
+        "Sarah B. Pralle"
+      ],
+      "venue": "Environmental Politics",
+      "venue_type": "journal",
+      "citations": 356,
+      "doi": "https://doi.org/10.1080/09644010903157115",
+      "abstract": "An agenda-setting perspective can help us understand current climate policy politics by identifying factors that will help the climate change issue rise and stay high on public and governmental agendas. Keeping climate change at the forefront of government decision agendas will be critical in the coming years because climate change is a long-term problem and governments are unlikely to \u2018solve\u2019 the climate crisis with one policy enacted at one point in time. Kingdon's multiple streams model of agenda-setting is used here to explore strategies for keeping the issue of climate change on agendas and moving it up the list of policy priorities.",
+      "references": [
+        "W1963912826",
+        "W2006016241",
+        "W2030117532",
+        "W2075990025",
+        "W2079952929",
+        "W2172238155",
+        "W2937929255",
+        "W2999915437",
+        "W3016928438",
+        "W3170999623",
+        "W4206999515",
+        "W4380740341",
+        "W4386010567",
+        "W6995852023",
+        "W7056533176"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1964320904"
+      ],
+      "search_rank": 18,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Applies agenda-setting theory to climate policy but with no clear U.S. focus and no punctuated equilibrium component.",
+      "cocitation": 0.0,
+      "coupling": 0.015071255736883787,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.54,
+        "internal": 0.35,
+        "issr": 0.3814,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 32,
+        "internal": 49,
+        "issr": 53,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W4391377429",
+      "title": "Rethinking change in Japan's security policy: punctuated equilibrium theory and Japan's response to the Russian invasion of Ukraine",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Paul O\u2019Shea",
+        "Sebastian Maslow"
+      ],
+      "venue": "Policy Studies",
+      "venue_type": "journal",
+      "citations": 41,
+      "doi": "https://doi.org/10.1080/01442872.2024.2309218",
+      "abstract": "Change in Japanese foreign and security policy has long been characterized as \u201cincremental\u201d. However, Japan\u2019s response to Russia\u2019s 2022 invasion of Ukraine provides an opportunity to reconsider this paradigm. In the aftermath of the 2014 annexation of Crimea, then-Prime Minister Abe Shinz\u014d chose not to put Crimea on the agenda, prioritizing instead relations with Russia. However, Prime Minister Kishida Fumio responded to the 2022 invasion by increasing ties with NATO, promising to double Japan\u2019s military spending, and acquiring capabilities that were once considered off-limits, including cruise missiles. This dramatic policy shift is analyzed using punctuated equilibrium theory (PET). We find that the 2022 invasion became a focusing event, shifting public and elite opinion in unison. Where Crimea was played down, Ukraine was clearly linked to Asia, to a possible invasion of Taiwan, and as a threat to the entire liberal international order under which Japan had prospered. We argue that overall change in Japan\u2019s policy has not been continuous, rather, focusing events, such as Iraq\u2019s invasion of Kuwait, 9/11, and the 2012 \u201cnational security crisis\u201d have precipitated fundamental change. Thus, we conclude that PET provides a better understanding of policy change than incrementalism.",
+      "references": [
+        "W654360903",
+        "W1489275415",
+        "W1560426604",
+        "W2005414815",
+        "W2008185331",
+        "W2014343924",
+        "W2027135086",
+        "W2043571623",
+        "W2059001971",
+        "W2115226179",
+        "W2231239573",
+        "W2302240356",
+        "W2313563931",
+        "W2315199326",
+        "W2343332355",
+        "W2504834612",
+        "W2511567675",
+        "W2526565872",
+        "W2556547273",
+        "W2744567824",
+        "W2792671403",
+        "W2797876731",
+        "W2802006224",
+        "W2809105445",
+        "W2809228681",
+        "W2809500776",
+        "W2809804430",
+        "W2884744708",
+        "W2901649747",
+        "W2918846313",
+        "W3000269391",
+        "W3037307129",
+        "W3037601468",
+        "W3095391063",
+        "W3132512055",
+        "W3167136423",
+        "W3173719615",
+        "W3203552522",
+        "W4205239867",
+        "W4210827012",
+        "W4229374143",
+        "W4243724706",
+        "W4251085556",
+        "W4253851032",
+        "W4255555793",
+        "W4293237565",
+        "W4296448345",
+        "W4313451987",
+        "W4366430693",
+        "W4366768908",
+        "W4379012334",
+        "W4391625276",
+        "W4394608514",
+        "W4394631805",
+        "W7020215641"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4391377429",
+        "W4404253368"
+      ],
+      "search_rank": 21,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Applies punctuated equilibrium theory to dramatic policy change, but the case is Japan's security policy rather than American public policy.",
+      "cocitation": 0.0,
+      "coupling": 0.016535832447612493,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4708,
+        "internal": 0.35,
+        "issr": 0.3845,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 43,
+        "internal": 50,
+        "issr": 52,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W2565391803",
+      "title": "Agenda-setting policy: strategies and agenda denial mechanisms",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Ana Cl\u00e1udia Niedhardt Capella"
+      ],
+      "venue": "Organiza\u00e7\u00f5es & Sociedade",
+      "venue_type": "journal",
+      "citations": 76,
+      "doi": "https://doi.org/10.1590/1984-9230713",
+      "abstract": "This paper focuses on an aspect overlooked in literature on policy formulation: agenda denial, the political process by which issues are kept from policymakers\u2019 consideration and deliberation. The theoretical study of agenda-setting has been successful in pointing out the reasons why some issues achieve meaningful consideration by political institutions. However, there are several issues that fail to gain serious consideration for a variety of reasons, including specific tools and strategies that opponents employ in order to deny the access of an issue to the agenda. The power to keep an issue off the agenda is exercised through non- recognition or denial of the problem, discrediting the issue itself or the group directly related to it, the co-optation of leaders or the group\u2019s symbols, postponement and formal denial, among other mechanisms. This study aims to explore these actions, seeking to contribute to research on public policy and further study on setting governmental agendas.",
+      "references": [
+        "W615960309",
+        "W1965349186",
+        "W1979357479",
+        "W2089007788",
+        "W2118405540",
+        "W2130753825",
+        "W2138099467",
+        "W2140623837",
+        "W2999915437",
+        "W3165823152",
+        "W6999525202",
+        "W7058678129",
+        "W7239127486"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2565391803"
+      ],
+      "search_rank": 26,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Theoretical agenda-setting study of agenda denial mechanisms with no U.S. focus and only indirect attention to policy change.",
+      "cocitation": 0.0,
+      "coupling": 0.011074019362313114,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4904,
+        "internal": 0.35,
+        "issr": 0.3731,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 39,
+        "internal": 52,
+        "issr": 54,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W2775210413",
+      "title": "Punctuated equilibrium theory",
+      "year": 2017,
+      "type": "book-chapter",
+      "authors": [
+        "Daniela Beyer",
+        "Christian Breunig",
+        "Marco Radojevic"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 5,
+      "doi": "https://doi.org/10.4324/9781315682723-6",
+      "abstract": "This chapter provides an overview of the theory and methods of Punctuated Equilibrium Theory (PET) while drawing examples from European policy-making. It focuses on how organizational and institutional features lead to punctuations in policy-making. The chapter highlights how focusing events, policy ideas, and institutional venues interact and produce periods of stability interspersed with sudden policy changes over time. It introduces recent methodological advances and illustrates how PET relates to the comparative study of policy agendas. PET brings together an underlying individual decision-making and a marco-level policy-process model. As a macro-level process model punctuated equilibrium combines two phases: policy incrementalism and large-scale change. PET scholars mostly rely on Kingdon's idea about how exogenous and endogenous shocks open up \"windows of opportunity.\" PET is a complex theoretical construct. The spontaneity of the proposed processes and their interactive nature make it difficult to construct appropriate research designs and evaluates PET.",
+      "references": [
+        "W187213251",
+        "W610057229",
+        "W808825979",
+        "W1888023387",
+        "W1963912826",
+        "W1977192667",
+        "W1991345382",
+        "W2017133100",
+        "W2085721224",
+        "W2104300977",
+        "W2110855363",
+        "W2115385361",
+        "W2115425330",
+        "W2130753825",
+        "W2132566558",
+        "W2140186016",
+        "W2142553039",
+        "W2154766867",
+        "W2160065271",
+        "W2169495003",
+        "W2197482964",
+        "W2255862174",
+        "W2279753967",
+        "W2313563931",
+        "W2319951792",
+        "W2368455159",
+        "W2503236319",
+        "W2607107269",
+        "W3135630760",
+        "W4213228184",
+        "W4252769527"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2775210413"
+      ],
+      "search_rank": 1,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        2
+      ],
+      "excluded": false,
+      "why": "Thorough overview of punctuated equilibrium theory and policy change dynamics, but it draws its examples from European rather than American policy-making.",
+      "cocitation": 0.0012254901960784314,
+      "coupling": 0.06794951570707743,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3687,
+        "internal": 0.3108,
+        "issr": 0.4543,
+        "cocitation": 0.3145
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 52,
+        "internal": 55,
+        "issr": 43,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W2802335900",
+      "title": "Setting the agenda on agenda setting: definitions, concepts, and controversies",
+      "year": 2016,
+      "type": "book-chapter",
+      "authors": [
+        "Nikolaos Zahariadis"
+      ],
+      "venue": "Edward Elgar Publishing eBooks",
+      "venue_type": "ebook platform",
+      "citations": 101,
+      "doi": "https://doi.org/10.4337/9781784715922.00007",
+      "abstract": "11. Setting the agenda on agenda setting: definitions, concepts, and controversies",
+      "references": [
+        "W610057229",
+        "W1552466412",
+        "W1986006623",
+        "W2003934805",
+        "W2037927976",
+        "W2089007788",
+        "W2097354459",
+        "W2118405540",
+        "W2138099467",
+        "W2140623837",
+        "W2141223599",
+        "W2150957645",
+        "W2478434958",
+        "W4234064322",
+        "W4394885998",
+        "W7013719570"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2802335900"
+      ],
+      "search_rank": 30,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Conceptual review of agenda-setting definitions and controversies with no U.S. focus and little direct examination of policy change.",
+      "cocitation": 0.0,
+      "coupling": 0.004610694459770734,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.4603,
+        "internal": 0.3975,
+        "issr": 0.3204,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 46,
+        "internal": 45,
+        "issr": 55,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W7160109463",
+      "title": "The ethics of agenda setting",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Zsolt Kapelner"
+      ],
+      "venue": "Synthese",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1007/s11229-026-05586-x",
+      "abstract": "Agenda setting is the process through which certain issues emerge as objects of collective attention in public discourse and policymaking. How the agenda is set is extremely important. Attention to a given issue is a precondition for political action; an issue can only be addressed either by the public or by policymakers if it is on the agenda. This raises the normative question of how the agenda should be set. Political philosophers have not yet extensively engaged with this question. Although vast empirical scholarship exists on how the agenda is set, the corresponding normative question of how the agenda should be set, remains largely unaddressed. In this paper I outline a theory of good agenda setting. I argue that good agenda setting, on the one hand, is organized so as to ensure the egalitarian distribution of agenda influence in society, and, on the other hand, it produces agendas which promote certain instrumental as well as non-instrumental values.",
+      "references": [
+        "W563086794",
+        "W1497427780",
+        "W1539774528",
+        "W1893974355",
+        "W1966138051",
+        "W1986078414",
+        "W2003110454",
+        "W2017099368",
+        "W2037927976",
+        "W2047372998",
+        "W2118405540",
+        "W2138099467",
+        "W2150957645",
+        "W2158121273",
+        "W2625513658",
+        "W2802335900",
+        "W2955532081",
+        "W2994691721",
+        "W2999915437",
+        "W3045214499",
+        "W3165823152",
+        "W3167602380",
+        "W3194804281",
+        "W4211101227",
+        "W4214730060",
+        "W4236255975",
+        "W4236690168",
+        "W4237440226",
+        "W4237778887",
+        "W4242055900",
+        "W4243263908",
+        "W4244936094",
+        "W4246236780",
+        "W4252316183",
+        "W4281639681",
+        "W4311691025",
+        "W4318067509",
+        "W4366403463",
+        "W4377022013",
+        "W4381429966",
+        "W4386021473",
+        "W4386121135",
+        "W4389450612",
+        "W4396615752",
+        "W7083313639"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7160109463"
+      ],
+      "search_rank": 38,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A normative philosophical treatment of how agendas should be set, not an application of agenda setting theory to American policy change.",
+      "cocitation": null,
+      "coupling": 0.006626183289069721,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.1778,
+        "internal": 0.1554,
+        "issr": 0.1858,
+        "cocitation": 0.1885
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 56,
+        "internal": 56,
+        "issr": 56,
+        "cocitation": 56
+      }
+    }
+  ],
+  "removed": []
+}

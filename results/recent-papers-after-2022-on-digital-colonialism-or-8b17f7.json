@@ -1,0 +1,3893 @@
+{
+  "request": "recent papers after 2022 on digital colonialism or data extraction in Africa, excluding social media privacy essays",
+  "plan": {
+    "topic": "Digital colonialism and data extraction in Africa.",
+    "queries": [
+      "digital colonialism Africa",
+      "data extraction African economies",
+      "digital extractivism data governance Africa"
+    ],
+    "titles": [
+      {
+        "title": "Digital colonialism: US empire and the new imperialism in the Global South",
+        "author": "Kwet"
+      },
+      {
+        "title": "The Costs of Connection: How Data Is Colonizing Human Life and Appropriating It for Capitalism",
+        "author": "Couldry"
+      },
+      {
+        "title": "Data colonialism: Rethinking big data's relation to contemporary capitalism",
+        "author": "Couldry"
+      }
+    ],
+    "exclude": [
+      "social media privacy essays"
+    ],
+    "criteria": [
+      "Concerns digital colonialism or data extraction",
+      "Focuses on Africa or African contexts",
+      "Analyzes power, exploitation, or economic dynamics of data practices"
+    ],
+    "year_from": 2023,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "Digital Colonialism and the Role of Local Intermediaries: Examining Big Tech\u2019s Impact on Data Sovereignty and Human Rights in Africa",
+      "AI and Digital Colonialism in Africa: Artificial Intelligence, as Currently Built and Governed, Is Extractive by Default",
+      "Artificial intelligence, digital colonialism, and the implications for Africa\u2019s future development",
+      "Digital Colonialism and the Reproduction of Hegemony in Africa: A Postcolonial Approach",
+      "Undersea cables in Africa: The new frontiers of digital colonialism",
+      "Labouring and Smiling: Re-Imagining Digital Colonialism in Africa, Silicon Valley Big Techs, and the Politics of Prosumer Capitalism in Nigeria",
+      "Centering Africans in the Digital Scramble for Africa",
+      "Effect of Artificial Intelligence on Telecommunications and the Digital Economy in Africa: Platform Monopoly, Data Sovereignty Crisis, and Digital Industrial Policy Solutions",
+      "Who Controls the Algorithm? Data Sovereignty, Digital Extractivism, and AI Governance Gaps in Africa",
+      "Surveillance in South Africa: From Skin Branding to Digital Colonialism"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W4405011376",
+      "title": "Artificial intelligence, digital colonialism, and the implications for Africa\u2019s future development",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Aishat Oyenike Salami"
+      ],
+      "venue": "Data & Policy",
+      "venue_type": "journal",
+      "citations": 101,
+      "doi": "https://doi.org/10.1017/dap.2024.75",
+      "abstract": "In the mid to late 19th century, much of Africa was under colonial rule, with the colonisers exercising power over the labour and territory of Africa. However, as much as Africa has predominantly gained independence from traditional colonial rule, another form of colonial rule still dominates the African landscape. This similitude of these different forms of colonialism is found in the power dominance exhibited by Western technological corporations, just like the traditional colonialists. In this digital age, digital colonialism manifests in Africa through the control and ownership of critical digital infrastructure by foreign entities, leading to unequal data flow and asymmetrical power dynamics. This usually occurs under the guise of foreign corporations providing technological assistance to the continent. By drawing references from the African continent, this article examines the manifestations of digital colonialism and the factors that aid its occurrence on the continent. It further explores the manifestations of digital colonialism in technologies such as Artificial Intelligence (AI) while analysing the occurrence of data exploitation on the continent and the need for African ownership in cultivating the digital future of the African continent. The paper also recognises the benefits linked to the use of AI and makes a cautious approach toward the deployment of AI tools in Africa. It then concludes by recommending the implementation of laws, regulations, and policies that guarantee the inclusiveness, transparency, and ethical values of new technologies, with strategies toward achieving a decolonised digital future on the African continent.",
+      "references": [
+        "W2298562067",
+        "W2777088297",
+        "W2788481061",
+        "W2895649879",
+        "W2949678053",
+        "W2953522645",
+        "W2972463624",
+        "W3041968715",
+        "W3047579825",
+        "W3081532640",
+        "W3084632158",
+        "W3089774109",
+        "W4221040597",
+        "W4244736247",
+        "W4313444849",
+        "W4381893805",
+        "W4413614403",
+        "W7084040659",
+        "W7203762144"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4405011376"
+      ],
+      "search_rank": 4,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines digital colonialism, data exploitation, and asymmetrical power dynamics of AI and foreign tech corporations in Africa.",
+      "cocitation": 0.1,
+      "coupling": 0.10753009140610481,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.9864,
+        "internal": 1.0,
+        "issr": 0.9568,
+        "cocitation": 1.0
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W4416377757",
+      "title": "Digital Colonialism and the Role of Local Intermediaries: Examining Big Tech\u2019s Impact on Data Sovereignty and Human Rights in Africa",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Jake Okechukwu Effoduh"
+      ],
+      "venue": "Business and Human Rights Journal",
+      "venue_type": "journal",
+      "citations": 34,
+      "doi": "https://doi.org/10.1017/bhj.2025.10021",
+      "abstract": "This article explores digital colonialism in Africa, focusing on how Big Tech and local intermediaries perpetuate data exploitation, infrastructure dependency and algorithmic bias. Applying a Third World Approaches to International Law (TWAIL) lens, it draws parallels between historical colonialism and the modern digital economy, highlighting persistent power imbalances in data control and tech sovereignty. Multinational firms from the Global North extract and monetise African data with little benefit to local communities, reinforcing dependency. Local actors (governments, tech elites and influencers) often enable this through policy gaps and cultural alignment with Western platforms. The article examines the impact on data sovereignty, human rights and economic autonomy, including risks of surveillance and silencing local voices. It calls for policy reforms, investment in African tech ecosystems, digital literacy and robust regional regulation. Ultimately, it advocates for digital justice and self-governance to reclaim Africa\u2019s digital future.",
+      "references": [
+        "W2100249411",
+        "W2949382116",
+        "W2999311288",
+        "W3133980122",
+        "W4210561442",
+        "W4382137393",
+        "W4392122422",
+        "W4393216547",
+        "W4402941155",
+        "W4405011376",
+        "W6892528993"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4416377757"
+      ],
+      "search_rank": 1,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines digital colonialism, data exploitation, and power imbalances driven by Big Tech and local intermediaries in Africa.",
+      "cocitation": 0.06639957264957265,
+      "coupling": 0.007896322827985573,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.9202,
+        "internal": 0.8161,
+        "issr": 0.8074,
+        "cocitation": 0.8992
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 3,
+        "internal": 3,
+        "issr": 7,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W4394806401",
+      "title": "Undersea cables in Africa: The new frontiers of digital colonialism",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Esther Mwema",
+        "Abeba Birhane"
+      ],
+      "venue": "First Monday",
+      "venue_type": "journal",
+      "citations": 87,
+      "doi": "https://doi.org/10.5210/fm.v29i4.13637",
+      "abstract": "The Internet has become the backbone of the social fabric. The United Nations Human Rights Council declared access to the Internet a fundamental human right over a decade ago. Yet, Africa remains the region with the widest Digital Divide where most of the population is either sparsely connected or has no access to the Internet. This has in turn created a race amongst Western big tech corporations scrambling to \u201cbridge the Digital Divide\u201d. Although the Internet is often portrayed as something that resides in the \u201ccloud\u201d, it heavily depends on physical infrastructure, including undersea cables. In this paper, we examine how current undersea cable projects and Internet infrastructure, owned, controlled, and managed by private Western big tech corporation, often using the \u201cbridging the Digital Divide\u201d rhetoric, not only replicates colonial logic but also follows the same infrastructural path laid during the trans-Atlantic slave trade era. Despite its significant impact on the continent\u2019s digital infrastructure, we find publicly available information is scarce and undersea cable projects are carried out with no oversight and little transparency. We review historical evolution of the Internet, and detail and track the development of undersea cables in Africa, and illustrate its tight connection with colonial legacies. We provide an in-depth analysis of two current major undersea cable undertakings across the continent: Google\u2019s Equiano and Meta\u2019s 2Africa. Using Google and Meta\u2019s undersea cables as case studies, we illustrate how these projects follow colonial logic, create a new cost model that keep African nations under perpetual debt, and serve as infrastructure for mass data harvesting while bringing little benefit to the Global South. We conclude with actionable recommendations for and demands from big tech corporations, regulatory bodies, and governments across the African continent.",
+      "references": [
+        "W610825177",
+        "W802153552",
+        "W1829290804",
+        "W1977214969",
+        "W2011895851",
+        "W2082279638",
+        "W2090177212",
+        "W2112340721",
+        "W2113670700",
+        "W2115719090",
+        "W2278146442",
+        "W2301706161",
+        "W2394392941",
+        "W2420193046",
+        "W2460863982",
+        "W2501465429",
+        "W2946739672",
+        "W2949964873",
+        "W2970313154",
+        "W2972463624",
+        "W2995907103",
+        "W3020580484",
+        "W3041968715",
+        "W3047579825",
+        "W3119746452",
+        "W3154916686",
+        "W3155318726",
+        "W4206909792",
+        "W4206918518",
+        "W4226265796",
+        "W4232620660",
+        "W4240916370",
+        "W4367842212",
+        "W4383472595",
+        "W4400424255",
+        "W7010558762",
+        "W7133191268"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4394806401"
+      ],
+      "search_rank": 11,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly analyzes digital colonialism in Africa via Western big tech ownership of undersea cables, with explicit power and colonial-legacy analysis.",
+      "cocitation": 0.05929487179487179,
+      "coupling": 0.05424914094930127,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.9773,
+        "internal": 0.9695,
+        "issr": 0.8428,
+        "cocitation": 0.8779
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 2,
+        "internal": 2,
+        "issr": 3,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W7223463249",
+      "title": "AI and Digital Colonialism in Africa: Artificial Intelligence, as Currently Built and Governed, Is Extractive by Default",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Getty Musiiwa"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.23609897",
+      "abstract": "This African Position Paper examines how artificial intelligence reproduces structural asymmetries between Africa and the centres of digital power, and sets out what institutions should do about it. It tests a claim now common in public debate: that AI is inherently an instrument of digital colonialism. The evidence does not support that strong claim. It does support the paper's central argument: AI, as currently built and governed, is extractive by default. Without deliberate intervention, the systems that gather training data, employ data workers, host computation and deploy autonomous agents move value and interpretive authority away from African communities. The evidence includes: an original calculation from Common Crawl's October 2026 archive, which shows thirty detectable African languages together making up 0.053% of web pages, against 42.6% for English; Africa's share of global data-centre capacity, which is under 1%; documented pay and conditions in outsourced AI data work in Kenya. The paper also documents Africa's response, which it calls the \"awareness record\". This includes the Malabo Convention, the AU Data Policy Framework, the AU Continental AI Strategy, the Kigali Declaration, Kenyan court rulings against Meta, the African Content Moderators Union, and open African-language models such as InkubaLM. Its conclusion is that the gap is no longer awareness but enforcement, capacity and ownership. It compares African approaches with those of Latin America, India, China, Russia, France and the EU, Germany and the Nordic open-source tradition. It analyses agentic knowledge production and model collapse as emerging risks. It also reports a reflexive audit in which an AI research agent served as both research instrument and object of study. The paper proposes the Extraction Stack, a five-layer framework covering language, labour, data, infrastructure and agents. It closes with policy recommendations addressed to the African Union, member states, universities and archives, funders, AI developers and communities, and includes an institutional self-audit checklist. Keywords : Artificial Intelligence; digital colonialism; data colonialism; algorithmic colonialism; AI governance; Africa; data sovereignty; extractive by default; African languages; low-resource languages; data labour; content moderation; AI agents; model collapse; open-source software; African Union Continental AI Strategy; Malabo Convention; Global South",
+      "references": [
+        "W2889315866",
+        "W2895649879",
+        "W2921266705",
+        "W3041968715",
+        "W3047579825",
+        "W3048186973",
+        "W3092614733",
+        "W3137010024",
+        "W4234049206",
+        "W4299739339",
+        "W4380687112",
+        "W4385062599",
+        "W4400949264",
+        "W4402952891",
+        "W4411467913",
+        "W6954923893"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7223463249"
+      ],
+      "search_rank": 2,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "African position paper analyzing AI as extractive by default, with concrete evidence of data, compute, and labor value extraction from Africa.",
+      "cocitation": null,
+      "coupling": 0.08397979083708275,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.8208,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 14,
+        "internal": 7,
+        "issr": 5,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W7225297125",
+      "title": "ALGORITHMIC EXTRACTION Data Colonialism, Compute Hegemony, and the Political Economy of Artificial Intelligence in Africa",
+      "year": 2026,
+      "type": "book",
+      "authors": [
+        "Mohamed Kamal Arafa El-Rakhawi"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.23969961",
+      "abstract": "This monograph presents a rigorous, actionable framework for African digital sovereignty, arguing that the AI economy replicates historical extractive colonialism through data and compute hegemony. Africa supplies raw behavioral data and invisible cognitive labor while remaining dependent on foreign infrastructure. Rejecting naive national data localization, the work proposes a hardened policy architecture: (1) Federated Data Sovereignty allowing regional flow with value retention; (2) African Data Trusts empowered by a Collective Data Bargaining Act to impose fines on non-compliant tech giants; (3) Independent Civilian Oversight to prevent internal authoritarianism; (4) A Chips-for-Minerals Sovereign Swap leveraging critical mineral exports for guaranteed compute quotas; and (5) Sovereign AI Talent Bonds to reverse brain drain. This blueprint transforms Africa from a passive data mine into a sovereign digital power, ensuring algorithmic liberation serves local communities rather than distant monopolies.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7225297125"
+      ],
+      "search_rank": 3,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Monograph on data colonialism and the political economy of AI extraction in Africa, with detailed sovereignty policy proposals.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7732,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 15,
+        "internal": 8,
+        "issr": 10,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W7168159519",
+      "title": "ALGORITHMIC EXTRACTION: DATA COLONIALISM AND THE POLITICAL ECONOMY OF AI IN AFRICA",
+      "year": 2026,
+      "type": "book",
+      "authors": [
+        "M El-Rakhawi"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.21331398",
+      "abstract": "ALGORITHMIC EXTRACTION: DATA COLONIALISM AND THE POLITICAL ECONOMY OF AI IN AFRICA",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7168159519"
+      ],
+      "search_rank": 6,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Title (no abstract) explicitly covers data colonialism and the political economy of AI in Africa; appears to be a duplicate of paper 3.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7732,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 16,
+        "internal": 9,
+        "issr": 11,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W7214944591",
+      "title": "Digital Colonialism and the Reproduction of Hegemony in Africa: A Postcolonial Approach",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Asma Hemaidia",
+        "Khadidja Bouamer"
+      ],
+      "venue": "Journal of Political Science: Bulletin of Yerevan University",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.46991/jops/2026.5.14.200",
+      "abstract": "This article presents a critical analysis of contemporary manifestations of digital colonialism in Africa, focusing on how global technology powers reproduce traditional patterns of domination through modern digital infrastructures and platforms. Drawing on a postcolonial analytical framework, the authors examine how data extraction, technological dependency, and regulatory asymmetries reinforce new forms of digital hegemony across the continent. The study argues that Africa\u2019s digital vulnerability stems from structural inequalities and external control over data, networks, and governance models. Through an analysis of various national and pan-African initiatives, the article explores both the successes and limitations of current efforts to achieve digital sovereignty. Finally, it proposes a comprehensive set of counter-strategies\u2014including technological innovation, policy harmonization, and epistemic decolonization\u2014that could enable African nations to reclaim their agency and build an autonomous digital future. This research contributes to the critical discourse on power, technology, and postcoloniality in the digital age within the African context.",
+      "references": [
+        "W2895649879",
+        "W2972463624",
+        "W3019156753",
+        "W3092328037",
+        "W3193487258",
+        "W3198155465",
+        "W4308853359",
+        "W4381893805",
+        "W4383472675",
+        "W4386867404",
+        "W4394725014",
+        "W4394806401",
+        "W4404847749",
+        "W4405011376",
+        "W4408147385",
+        "W4413355171",
+        "W7130503959",
+        "W7202166598"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7214944591"
+      ],
+      "search_rank": 7,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Postcolonial analysis of digital colonialism, data extraction, and the reproduction of digital hegemony across Africa.",
+      "cocitation": null,
+      "coupling": 0.07207810170793683,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.809,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 17,
+        "internal": 10,
+        "issr": 6,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W7133220016",
+      "title": "Digital Colonialism and Data Sovereignty in Africa",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Jake Okechukwu Effoduh"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4324/9781003683636-8",
+      "abstract": "Contemporary technological paradigms have fundamentally transformed global information economies, with artificial intelligence and algorithmic systems revolutionising healthcare, education, finance, and governance. Yet this revolution has also generated a new mode of colonial exploitation: multinational technology corporations, principally from the United States and China, systematically extract African data resources while providing scant reciprocal value to the communities that produce them. Conceptualised as digital colonialism, this dynamic re-enacts historical patterns of resource plunder and economic subordination through sophisticated technological infrastructures. Anchoring its analysis in Third World Approaches to International Law (TWAIL), this article interrogates how big tech practices contravene fundamental human-rights norms, impede African data sovereignty, and frustrate the region\u2019s progress toward SDG 9 (resilient, locally governed digital infrastructure) and SDG 10 (reducing inequalities in digital access and value capture). A qualitative review of legal instruments, policy texts, and scholarly literature reveals pervasive privacy violations, unequal value flows, and deepening economic dependency. The article closes with actionable recommendations of strengthened regulatory frameworks, investment in indigenous technological capability, and SDG-aligned multi-stakeholder governance to decolonise Africa\u2019s digital landscape and reorient data economies toward inclusive, rights-respecting development.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7133220016"
+      ],
+      "search_rank": 8,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "TWAIL analysis of digital colonialism, systematic data extraction, and deepening economic dependency in Africa.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7732,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 18,
+        "internal": 11,
+        "issr": 12,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W7225173220",
+      "title": "Africa and Artificial Intelligence: From the Prospects of Digital Transformation to the Risks of Neo-Colonialism",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Doaa Abd El Naby Hamed"
+      ],
+      "venue": "Qir\u0101\u02be\u0101t Afr\u012bq\u012byah",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.64665/qirat.2026.2206807",
+      "abstract": "This study seeks to analyze the growing role of artificial intelligence (AI) and digital transformation in the African continent, not only from the perspective of the opportunities they provide for development and innovation, but also through a critical lens that highlights the risks of contemporary digital colonialism. While AI constitutes a strategic tool for economic growth and sustainable development by improving healthcare, education, and financial services, as well as enhancing digital infrastructure it simultaneously raises significant challenges related to digital sovereignty, the widening technological gap, and the dominance of multinational corporations over Africa\u2019s data and digital resources. Accordingly, the study is structured around three main axes: the first addresses AI and digital transformation in Africa in terms of the opportunities and challenges facing the continent in implementing digital change; the second examines AI as a tool of contemporary digital colonialism through the dominance of major Western technology companies; and the third explores the risks of digital transformation for Africa and the African strategies needed to confront these challenges",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7225173220"
+      ],
+      "search_rank": 18,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Analyzes AI-driven digital colonialism in Africa, including corporate dominance over African data and risks to digital sovereignty.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7732,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 19,
+        "internal": 12,
+        "issr": 13,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W7219883205",
+      "title": "Centering Africans in the Digital Scramble for Africa",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Wayne Chinganga"
+      ],
+      "venue": "GRACE: Global Review of AI Community Ethics",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": null,
+      "abstract": "Once again, western superpowers are scrambling to conquer Africa\u2019s resources. Unlike in previous centuries, however, the resource is data. In their zeal to improve the accuracy of machine learning and AI algorithms, western Big Tech giants have resorted to expanding their reach to the dataset-rich African continent, where inadequate or non-existent data protection laws fail to protect local populations. Many African nations find themselves unprepared for the onslaught because there are so many infrastructural issues that they have had little ability to prepare for this new form of colonization. Until now, data issues were considered \u201csoft\u201d or western problems of less immediate concern. In fact, the Africans were not wrong in their focus. Infrastructure and education are indeed the main concerns, but simultaneously western tech companies are conducting a new digital colonialism bringing in algorithmic technologies, which cause more harm than the supposed benefits they claim. Some African expatriates like Dr. Timnit Gebru, Dr. Abeba Birhane, Dr. Rediet Abebe, and others offer trenchant analyses of the current situation of digital colonization. This paper adopts their criticisms to argue that African nations must protect themselves against colonization and instead choose informed, publicly debated African-generated initiatives that advance African education and digital infrastructure. I call for a strategy that centers Africa: One that educates Africans in their schools as well as all public institutions, so that when tech colonizers come supposedly philanthropic benefits, Africans are prepared to negotiate their interests and shape their own digital communities as they wish.",
+      "references": [
+        "W2899060631",
+        "W2972463624",
+        "W3013122861",
+        "W3020580484",
+        "W3045389454",
+        "W4226112058"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7219883205"
+      ],
+      "search_rank": 19,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines the data scramble for Africa as digital colonialism, analyzing Big Tech power, data extraction, and weak African data protection.",
+      "cocitation": null,
+      "coupling": 0.03601275967399021,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.768,
+        "internal": 0.7,
+        "issr": 0.7732,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 7,
+        "internal": 13,
+        "issr": 14,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W7225089623",
+      "title": "Effect of Artificial Intelligence on Telecommunications and the Digital Economy in Africa: Platform Monopoly, Data Sovereignty Crisis, and Digital Industrial Policy Solutions",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Emmanuel Usulor Nwogboji",
+        "Umar Atolagbe",
+        "Paul Idowu Bamigbola",
+        "Ogah Sunday Ogbo",
+        "Igwe Emmanuel Sunday",
+        "Emmanuel Simon Audu"
+      ],
+      "venue": "IIAR Journal of Artificial Intelligence and Emerging Technologies",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.68854/wh5ms119",
+      "abstract": "This study examines how artificial intelligence is transforming telecommunications and the digital economy in Africa, paying close attention to the risks of platform dominance, the growing concerns around data sovereignty, and the policy choices needed to strengthen Africa\u2019s digital independence. It adopts a mixed-methods approach, drawing on documentary analysis, comparative regulatory review, and secondary data from GSMA, the International Telecommunication Union, the African Development Bank, and national regulators in Nigeria, Kenya, South Africa, Ghana, and Egypt. Guided by Platform Regulatory Theory and Digital Colonialism Theory, the study identifies six key areas of disruption. These include the growing dominance of foreign platforms in AI-driven services such as search, social media, and cloud infrastructure; the widespread extraction of African data with limited local control; and the increasing pressure faced by domestic digital firms competing with global platforms. The study also highlights how algorithmic systems are shaping public discourse without adequate accountability, alongside rising dependence on foreign digital infrastructure and the continued exclusion of low-income populations due to access and affordability challenges. The findings show that foreign platforms control between 76% and 98% of major digital sectors, while regulatory capacity across the selected countries remains weak. The study describes this as an \u201cAfrican AI digital sovereignty deficit,\u201d where key digital systems are externally controlled. To address this, it proposes a practical policy framework focused on strengthening regulation, investing in local infrastructure, supporting digital enterprises, and improving coordination at the continental level.",
+      "references": [
+        "W1852317517",
+        "W2895649879",
+        "W3041968715",
+        "W3092858700"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7225089623"
+      ],
+      "search_rank": 21,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Explicitly uses digital colonialism theory to analyze foreign platform dominance and data extraction across five African economies with strong power and economic analysis.",
+      "cocitation": null,
+      "coupling": 0.09371340548516044,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.8305,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 20,
+        "internal": 14,
+        "issr": 4,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W7147027999",
+      "title": "Who Controls the Algorithm? Data Sovereignty, Digital Extractivism, and AI Governance Gaps in Africa",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Samuel Okediji",
+        "Gansuvun Oyinkansola"
+      ],
+      "venue": "Research Square",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.21203/rs.3.rs-9997871/v1",
+      "abstract": "Africa's rapid AI adoption is occurring within a governance vacuum. Foundational data rights protections, including informed consent, algorithmic accountability, and enforcement infrastructure, remain critically underdeveloped across the continent's most digitally advanced economies, exposing hundreds of millions of citizens to unchecked data extraction and algorithmic harm. This paper examines the structural and institutional determinants of AI governance failure in four of Africa's leading digital economies, Nigeria, Kenya, Rwanda, and South Africa, and proposes five concrete policy instruments designed to address empirically identified gaps. The paper employs a comparative policy analysis framework, synthesising secondary data from peer-reviewed research, institutional reports, and legislative records. The Africa AI Governance Readiness Index (AAGRI), an original six-dimension evaluative instrument, is introduced as an original contribution, scoring each country across six weighted governance dimensions to generate a structured basis for cross-country comparison. Analysis is conducted through four intersecting theoretical lenses: the political economy of digital extractivism, post-colonial technology governance theory, legal transplantation and policy diffusion theory, and institutional capacity theory as applied to regulatory systems in developing economies. All four countries demonstrate significant misalignment between legislative ambition and enforcement capacity. South Africa's composite AAGRI score (61.7%) represents the continent's strongest governance position yet still falls short of functional adequacy. Nigeria (31.7%), Kenya (40.8%), and Rwanda (43.3%) each present distinct failure profiles that require targeted, context-sensitive intervention rather than uniform policy prescription. The paper engages counterarguments on the benefits of foreign AI investment and the risks of data localization and reports sensitivity analysis across three alternative AAGRI weighting scenarios that confirm ordinal ranking stability.",
+      "references": [
+        "W1966943669",
+        "W2032956676",
+        "W2139896179",
+        "W2590124083",
+        "W2791170418",
+        "W2895649879",
+        "W2902634493",
+        "W2945268660",
+        "W2953522645",
+        "W3132771424",
+        "W3157299005",
+        "W4234049206",
+        "W4244736247",
+        "W4283159893",
+        "W4283454602",
+        "W4313444841",
+        "W4319298252",
+        "W4401439374",
+        "W4402061647",
+        "W4403549187",
+        "W7027678458",
+        "W7133137569"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7147027999"
+      ],
+      "search_rank": 27,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly analyzes digital extractivism, unchecked data extraction, and governance power failures across four leading African digital economies.",
+      "cocitation": null,
+      "coupling": 0.0510110002595976,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7881,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 21,
+        "internal": 15,
+        "issr": 9,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W7167626768",
+      "title": "Digital Colonialism and Algorithmic Power: Data Sovereignty and AI Governance in the Global South",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Victor C. Onuchukwu",
+        "Oghomwen Rita Ohiro"
+      ],
+      "venue": "AI Law Politics",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.5709/alp-02.01.2026-03",
+      "abstract": "Africa's integration into the global artificial intelligence ecosystem has intensified concerns about digital colonialism. The continent increasingly supplies data, labour and digital markets for AI systems while exercising limited control over the infrastructures, standards and rules that govern them. This article argues that the resulting dependency is reproduced through four mechanisms: data extraction and value capture, infrastructural dependency, asymmetric rule-making and algorithmic power. It examines African legal and policy responses, including data protection laws, the Malabo Convention, the AfCFTA Digital Trade Protocol and the African Continental AI Strategy, against influential external frameworks such as the OECD AI Principles and the EU AI Act. India and Brazil are used as bounded comparative cases to test whether stronger state capacity or rights-based legal frameworks overcome algorithmic dependency. The article concludes that they do not eliminate dependency but reconfigure it. It therefore proposes the Algorithmic Dependency and Data Sovereignty Model (ADDSM) as a diagnostic tool for sequencing governance, infrastructure, economic and enforcement reforms.",
+      "references": [
+        "W2561035403",
+        "W2766503288",
+        "W2785470741",
+        "W2788481061",
+        "W2800015347",
+        "W2895649879",
+        "W2912442864",
+        "W2972463624",
+        "W2981869278",
+        "W2981899549",
+        "W3041968715",
+        "W3047579825",
+        "W3124662721",
+        "W3125203539",
+        "W3174220540",
+        "W4210561442",
+        "W4232032576",
+        "W4234049206",
+        "W4318768867",
+        "W4399518864",
+        "W4400303336",
+        "W4401687702",
+        "W4402282110",
+        "W4403680690",
+        "W4405011376",
+        "W4405525335",
+        "W4407256507",
+        "W4408462960",
+        "W4410789643",
+        "W4411550449",
+        "W4411733070",
+        "W4413062562",
+        "W4416377757",
+        "W7078167248",
+        "W7125478117"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7167626768"
+      ],
+      "search_rank": 33,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly analyzes digital colonialism, data extraction, value capture, and algorithmic power centered on Africa, including legal and policy responses.",
+      "cocitation": null,
+      "coupling": 0.11151585676982576,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.768,
+        "internal": 0.7,
+        "issr": 0.8482,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 8,
+        "internal": 16,
+        "issr": 2,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W7212164882",
+      "title": "The Effects of Digital Colonialism on a Culture of Peace in Africa: Decolonisation across Artificial Intelligence",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Mohammed Iqbal Jahed",
+        "Eric Blanco Niyitunga",
+        "Naomi Mwelu Kilungu"
+      ],
+      "venue": "African Journal of Peace and Conflict Studies",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.31920/2634-3665/2026/v15n1a5",
+      "abstract": "This study assessed the effects of digital colonialism on a culture of peace in Africa. The study focussed on the role of decolonising the artificial intelligence technology to enable peace technology in Africa to promote a culture of peace that leads to sustainable peace and sustainability. The study found that colonial continuity in Africa in the era of digitalisation promotes digital colonialism, which is a hindrance to peace and security. The study found that artificial intelligence upholds neo-imperial power dynamics, disguised under the guise of innovation, development, and progress. It was found that the emergence of artificial intelligence framed as technological progress is a perpetuation of exploitative practices that are deeply rooted in colonial continuity. The unregulated proliferation of foreign-owned artificial intelligence infrastructures reflects historical trends of indirect colonial domination and intensifies unequal power dynamics thus hindering a culture of peace. The study found that the use of artificial intelligence with these unequal power dynamics promotes dependency and prevents technology advancement in Africa. The study suggests decolonialising artificial intelligence would be a crucial step towards achieving a culture of peace when peace practitioners use digital technology in their peacebuilding activity efforts. Decolonisation needs to interrogate institutional cultures, infrastructures, and algorithmic systems while simultaneously cultivating new epistemic frameworks that foreground dignity and collective justice of data use and governance. The study adopted a qualitative methodology with document analysis technique to collect and analyse data.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7212164882"
+      ],
+      "search_rank": 44,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly studies digital colonialism in Africa, analyzing neo-imperial power dynamics, exploitation, and dependency through foreign-owned AI infrastructure.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7732,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 22,
+        "internal": 17,
+        "issr": 15,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W4393222408",
+      "title": "Africa and Digital Coloniality",
+      "year": 2024,
+      "type": "book-chapter",
+      "authors": [
+        "Toks Dele Oyedemi"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 1,
+      "doi": "https://doi.org/10.4324/9781003352907-3",
+      "abstract": "Aided by globalization, free-market capitalism and global trade treaties, liberalization of telecommunications sector has been touted as a market ideology that has positively transformed global communications. But, beyond the exaltation of neoliberal free-market regime in communication, scholarly analysis of global communications demands both the industry-market appraisal and critical analysis of global communication corporations. In this chapter, I offer a critical conceptual analysis of the imperialist nature of Western digital technology corporations in Africa. The African communication landscape is dominated by foreign, mostly American communication corporations. It has become an attractive technology market and essential to the imperialist network of digital tech corporations. Drawing on postcolonialism and the understanding of coloniality as an on-going process of economic and cultural domination, I examine the place of Africa in global digital capitalism. Supported with empirical evidences of data from the digital market structure and analysis of global communication corporations in Africa, I propose a model of digital coloniality. This model identifies the pattern of exploitation, colonization of communication spaces and the spatial expansion of technology corporations to present a picture of digital coloniality in Africa. From this, I recommend a decolonial thinking about technology in Africa.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4393222408"
+      ],
+      "search_rank": 47,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly analyzes digital coloniality in Africa, with empirical evidence of exploitation and domination by Western tech corporations in African markets.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7429,
+        "internal": 0.7,
+        "issr": 0.7732,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 12,
+        "internal": 18,
+        "issr": 16,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W7211946995",
+      "title": "From Data Colonialism to Inclusive Artificial Intelligence: Governing Digital Transformation in Sub\u2010Saharan African Food Systems",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Kevin Okoth Ouko",
+        "Cherine Lando Yugi",
+        "Robert John O Ogola"
+      ],
+      "venue": "Food and Energy Security",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1002/fes3.70317",
+      "abstract": "Artificial intelligence (AI) is increasingly promoted as a transformative technology for improving agricultural productivity, climate resilience, and food security in Sub Saharan Africa (SSA). However, growing evidence suggests that the governance of AI often reproduces existing inequalities by concentrating control over agricultural data, decision making, and economic value among external actors. This paper examines AI governance in SSA food systems through the interconnected lenses of data power, equity, and digital transformation. Agricultural AI systems rely on data generated through farming activities, management practices, production records, remote sensing, Internet of Things devices, drones, satellites, and other digital technologies. Although these datasets originate from farmers and their production environments, rights over data access, ownership, processing, reuse, and commercialization are frequently exercised by platform providers, technology firms, and development organizations, raising fundamental questions regarding data sovereignty, participation, and benefit sharing. The study draws on a semi systematic literature review with narrative synthesis of 92 interdisciplinary studies published between 2015 and 2025. Guided by a political economy perspective integrating theories of data colonialism and platform capitalism, the analysis develops a governance framework based on three analytical dimensions: data control, participation, and value distribution. These dimensions are used to conceptualize a governance continuum ranging from extractive to inclusive AI systems, providing a comparative framework for analysing governance trajectories across SSA. Evidence from Kenya, Rwanda, Nigeria, Ethiopia, Tanzania, Uganda, and South Africa shows that contemporary AI deployments are predominantly characterized by centralized data control, limited farmer participation, and unequal value capture, although important institutional variation exists across countries. The review also identifies emerging alternatives, including participatory design, farmer data cooperatives, and locally embedded innovation ecosystems, which demonstrate pathways toward more inclusive AI governance but remain fragmented and insufficiently institutionalized. The findings highlight persistent policy gaps in agricultural data sovereignty, sector specific regulation, and institutional capacity, and argue that the transformative potential of AI will depend less on technological innovation than on governance arrangements that redistribute power, strengthen local agency, and ensure equitable sharing of the benefits generated through AI enabled food systems. This study contributes to a transferable governance continuum that advances comparative analysis of AI governance and offers a practical framework for designing more inclusive digital agriculture policies in Sub Saharan Africa and comparable developing regions.",
+      "references": [
+        "W570136161",
+        "W608504492",
+        "W1979290264",
+        "W2099330597",
+        "W2109305774",
+        "W2111628838",
+        "W2113373290",
+        "W2212352435",
+        "W2475266777",
+        "W2535354139",
+        "W2535782926",
+        "W2587466508",
+        "W2750168540",
+        "W2777145000",
+        "W2783368934",
+        "W2890444564",
+        "W2895649879",
+        "W2910917352",
+        "W2911463972",
+        "W2937077028",
+        "W2964523010",
+        "W2968256400",
+        "W2990272218",
+        "W3041968715",
+        "W3118615836",
+        "W3125633690",
+        "W3132771424",
+        "W3160663351",
+        "W4233654598",
+        "W4234049206",
+        "W4239073642",
+        "W4281627544",
+        "W4296670226",
+        "W4377965201",
+        "W4387350898",
+        "W4387879487",
+        "W4388018251",
+        "W4395466652",
+        "W4400544989",
+        "W4405011376",
+        "W4406481167",
+        "W4406736192",
+        "W4408464354",
+        "W4411091570",
+        "W4411202679",
+        "W4415265123",
+        "W4415668399",
+        "W7035799281",
+        "W7070827070",
+        "W7080179892",
+        "W7112465330",
+        "W7118726303",
+        "W7138838341",
+        "W7197202620"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7211946995"
+      ],
+      "search_rank": 53,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines data colonialism in Sub-Saharan African food systems with political economy analysis of data control, sovereignty, and value distribution.",
+      "cocitation": null,
+      "coupling": 0.058514153036094196,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.768,
+        "internal": 0.7,
+        "issr": 0.7955,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 9,
+        "internal": 19,
+        "issr": 8,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W4395668509",
+      "title": "Labouring and Smiling: Re-Imagining Digital Colonialism in Africa, Silicon Valley Big Techs, and the Politics of Prosumer Capitalism in Nigeria",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Paul A. Obi"
+      ],
+      "venue": "tripleC: Communication, Capitalism & Critique. Open Access Journal for a Global Sustainable Information Society",
+      "venue_type": "journal",
+      "citations": 10,
+      "doi": "https://doi.org/10.31269/triplec.v22i1.1451",
+      "abstract": "Does Africa suffer from the paucity of epistemic inquiry on digital capitalism, mostly, spearheaded by social media platforms within the confines of the global digital economy? The growing corpus of literature points to digital colonialism and prosumer capitalism as critical components in understanding the global digital economy. Yet, postcolonial Africa lags in the negotiation of power within the political economy dynamics of digital capitalism. Thus, in an age of big data, platformisation and extraction of human life, is there a reincarnation and excavation of colonialism of old in the form of digital prosumer capitalism in the continent? Using Nigeria as a geo-economic prism, the paper reimagines digital colonialism from a critical perspective. It seeks to discharge the underlying appropriation of economic power through digital colonialism; and show how prosumer capitalism grounds its practices in Nigeria, thereby, recentring the debate on digital economic inequalities given the global digital capitalism paradigm.",
+      "references": [
+        "W178437142",
+        "W306838764",
+        "W626672886",
+        "W1501447279",
+        "W1516538308",
+        "W1525376275",
+        "W1536327903",
+        "W1555302700",
+        "W1658250465",
+        "W1737318492",
+        "W1779680771",
+        "W1909501071",
+        "W1982532031",
+        "W2023431316",
+        "W2048897614",
+        "W2071169721",
+        "W2126117920",
+        "W2128069376",
+        "W2129938850",
+        "W2155302921",
+        "W2155924984",
+        "W2173222745",
+        "W2499506329",
+        "W2535782926",
+        "W2546892035",
+        "W2613776364",
+        "W2759280257",
+        "W2795073569",
+        "W2889315866",
+        "W2894726823",
+        "W2895649879",
+        "W2901055046",
+        "W2905418163",
+        "W2909183821",
+        "W2916721815",
+        "W2922262996",
+        "W2946739672",
+        "W2954321710",
+        "W2974729385",
+        "W2996758687",
+        "W3010163799",
+        "W3012364135",
+        "W3034743947",
+        "W3081288631",
+        "W3128975234",
+        "W3163833236",
+        "W3170842254",
+        "W3188941149",
+        "W3216660935",
+        "W4200408395",
+        "W4206268032",
+        "W4206612308",
+        "W4213438226",
+        "W4225390270",
+        "W4229827872",
+        "W4234049206",
+        "W4240354488",
+        "W4240916370",
+        "W4250486704",
+        "W4282972866",
+        "W4293101356",
+        "W4294577588",
+        "W4313705405",
+        "W4382560445",
+        "W4390585617",
+        "W4391671991",
+        "W4413506609",
+        "W4414178685",
+        "W6945230501",
+        "W6996451793",
+        "W6997005367",
+        "W7019794787",
+        "W7020963803",
+        "W7024103744",
+        "W7030052017",
+        "W7101443153"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4395668509"
+      ],
+      "search_rank": 14,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Reimagines digital colonialism and prosumer capitalism in Nigeria, analyzing appropriation of economic power and digital inequality rather than privacy.",
+      "cocitation": 0.020405982905982906,
+      "coupling": 0.03258330100592509,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8485,
+        "internal": 0.8161,
+        "issr": 0.763,
+        "cocitation": 0.7612
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 5,
+        "internal": 4,
+        "issr": 17,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W7160329007",
+      "title": "Zambian tech imaginaries and alternatives to personal data extractivism",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Christopher W. Chagnon"
+      ],
+      "venue": "Third World Quarterly",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1080/01436597.2026.2661232",
+      "abstract": "The meteoric rise of big tech companies in the twenty-first century has seen the rapid expansion and infiltration of \u2018smart\u2019 devices into lives and societies worldwide, facilitating mass harvesting of personal data. The operations of these companies, their modalities of personal data harvesting, and the damage caused can be seen as \u2018data extractivism\u2019. Just as other forms of extractivism lead to resistance and alternatives, the same can be said of data extractivism. However, unlike other forms of extractivism, data extractivism is less visible: there are no mines to protest at, there are no trucks to blockade. As such, alternative approaches to and imaginaries of ICT arise more frequently than explicit resistance. This article aims to highlight imaginaries and active alternatives to data-extractive practices in the Zambian context. Zambia is an interesting case as it is a diverse country and has seen rapid expansion of ICT as well as new laws to govern ICT in recent years. This article is based upon interviews and surveys conducted with 70 Zambian stakeholders in the technology sector, civil society, and government over 12 months of fieldwork conducted between 2022 and 2024.",
+      "references": [
+        "W606552434",
+        "W2112162669",
+        "W2486712600",
+        "W2530497518",
+        "W2910220809",
+        "W2921266705",
+        "W2935719450",
+        "W3135194113",
+        "W3162419715",
+        "W4200427510",
+        "W4214524071",
+        "W4234049206",
+        "W4238866704",
+        "W4249259012",
+        "W4361252934",
+        "W4380631940",
+        "W4389622793",
+        "W4391578807",
+        "W4391671991",
+        "W4400783269",
+        "W7024053422",
+        "W7211974640"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7160329007"
+      ],
+      "search_rank": 57,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Fieldwork-based study of data extractivism and alternatives in Zambia, clearly meeting the data extraction and Africa criteria.",
+      "cocitation": null,
+      "coupling": 0.023336185139840936,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.7037,
+        "internal": 0.6608,
+        "issr": 0.7214,
+        "cocitation": 0.7356
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 13,
+        "internal": 20,
+        "issr": 19,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W3092328037",
+      "title": "Digital neo-colonialism: The Chinese model of internet sovereignty in Africa",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Willem Hendrik Gravett"
+      ],
+      "venue": "African Human Rights Law Journal",
+      "venue_type": "journal",
+      "citations": 101,
+      "doi": "https://doi.org/10.17159/1996-2096/2020/v20n1a5",
+      "abstract": "China is making a sustained effort to become a 'cyber superpower'. An integral part of this effort is the propagation by Beijing of the notion of 'internet sovereignty' - China's supreme right to govern the internet within its borders and keep it under rigid control. Chinese companies work closely with Chinese state authorities to export technology to Africa in order to extend China's influence and promote its cyberspace governance model. This contribution argues that the rapid expansion across Africa of Chinese technology companies and their products warrants vigilance. If African governments fail to advance their own values and interests - including freedom of expression, free enterprise and the rule of law - with equal boldness, the 'China model' of digital governance by default might very well become the 'Africa model'.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3092328037"
+      ],
+      "search_rank": 25,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Clearly addresses digital neo-colonialism and Chinese power over African technology, but centers on internet governance models and values rather than data extraction economics.",
+      "cocitation": 0.052179487179487186,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.831,
+        "internal": 0.7285,
+        "issr": 0.6586,
+        "cocitation": 0.7011
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 6,
+        "internal": 6,
+        "issr": 22,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W4321485571",
+      "title": "Surveillance in South Africa: From Skin Branding to Digital Colonialism",
+      "year": 2023,
+      "type": "book-chapter",
+      "authors": [
+        "Michael Kwet"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 18,
+      "doi": "https://doi.org/10.1017/9781108241304.006",
+      "abstract": "South Africa\u2019s long legacy of racism and colonial exploitation continues to echo throughout post-apartheid society. For centuries, European conquerors marshaled surveillance as a means to control the black population. This began with the requirements for passes to track and control the movements, settlements, and labor of Africans. Over time, surveillance technologies evolved alongside complex shifts in power, culture, and the political economy. This Chapter explores the evolution of surveillance regimes in South Africa. The first surveillance system in South Africa used paper passes to police slave movements and enforce labor contracts. To make the system more robust, various white authorities marked the skin of workers and livestock with symbols registered in paper databases. At the beginning of the twentieth century, fingerprinting was introduced in some areas to simplify and improve the passes. Under apartheid, the National Party aimed to streamline a national, all-seeing surveillance system. They imported computers to impose a regime of fixed race classification and keep detailed records about the African population. The legal apparatus of race-based surveillance was finally abolished during the transition to democracy. However, today a regime of Big Data, artificial intelligence, and centralized cloud computing has ushered in a new era of mass surveillance in South Africa. South Africa\u2019s surveillance regimes were always devised in collaboration with foreign colonizers, imperialists, intellectuals, and profit-seeking capitalists. In each era, the United States increased its participation. During the period of settler conquest, the US had a modest presence in Southern Africa. With the onset of the minerals revolution, US power expanded, and American capitalists and engineers with business interests in the mines pushed for an improved pass system to police African workers. Under apartheid, US corporations supplied the computer technology essential to apartheid governance and business enterprise. Finally, during the latter years of post-apartheid, Silicon Valley corporations, together with US surveillance agencies, began imposing surveillance capitalism on South African society. A new form of domination, digital colonialism, has emerged, vesting the United States with unprecedented control over South African affairs. To counter the force of digital colonialism, a new movement may emerge to push to redesign the digital ecosystem as a socialist commons based on open technology, socialist legal solutions, bottom-up democracy, and Internet decentralization.",
+      "references": [
+        "W353566979",
+        "W1511654854",
+        "W1542915826",
+        "W2228287538",
+        "W2896943175",
+        "W3007888796",
+        "W3088703430",
+        "W4206833010",
+        "W4229974277",
+        "W4236884409",
+        "W4237438446"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4321485571"
+      ],
+      "search_rank": 29,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Traces South African surveillance from colonial passes to Big Data as digital colonialism, analyzing colonial power, exploitation, and foreign collaboration in data practices.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8823,
+        "internal": 0.8161,
+        "issr": 0.7,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 4,
+        "internal": 5,
+        "issr": 20,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W7221550527",
+      "title": "Universities as Engines of AI Sovereignty: Confronting Dependency and Digital Colonialism in the Global South",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Akintayo AKINRINSOLA",
+        "Omowonuola Okunnu",
+        "Ololade Periola"
+      ],
+      "venue": "African Journal of Humanities and Contemporary Education Research",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.62154/ajhcer.2026.023.01019",
+      "abstract": "Artificial intelligence is reshaping governance and economic systems worldwide, yet many countries in the Global South remain dependent on technologies, infrastructures, and governance models produced elsewhere. This dependency reflects deeper patterns of digital colonialism, including data extraction, reliance on foreign cloud systems, and limited capacity to shape AI on local terms. Grounded in African empirical evidence with broader application across the Global South, this paper argues that universities are critical but overlooked institutions in efforts to strengthen AI sovereignty. While governments, firms, and civil society face persistent capability gaps, universities hold mandates that position them to build research capacity, cultivate technical and governance expertise, and coordinate innovation ecosystems. Drawing on political economy and higher education scholarship, the paper develops the Capability\u2013Alignment\u2013Impact (CAI) Framework to explain how universities can contribute to autonomous AI development through three pathways: strengthening foundational knowledge; improving coordination across government, industry, and civil society; and translating expertise into societal impact. The paper concludes by outlining practical implications for policymakers, development agencies, and university leaders seeking to support sovereign AI ecosystems in the Global South.",
+      "references": [
+        "W2095197847",
+        "W2160449301",
+        "W2488716232",
+        "W3041968715",
+        "W3122763283",
+        "W3132771424",
+        "W3194325165",
+        "W3207937903",
+        "W4313445099",
+        "W4319601691",
+        "W4386000372",
+        "W4393228430",
+        "W4400608787",
+        "W4405011376",
+        "W4408464354",
+        "W4409331958",
+        "W6976739144",
+        "W7001936484",
+        "W7043759878",
+        "W7125194980",
+        "W7154571935",
+        "W7160857241",
+        "W7169785306",
+        "W7220072442"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7221550527"
+      ],
+      "search_rank": 40,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Grounded in African evidence and addressing digital colonialism, data extraction, and dependency, but its main focus is universities' role in AI sovereignty.",
+      "cocitation": null,
+      "coupling": 0.04021557257516763,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.5831,
+        "internal": 0.5831,
+        "issr": 0.6605,
+        "cocitation": 0.6579
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 31,
+        "internal": 22,
+        "issr": 21,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W7128619825",
+      "title": "Navigating digital colonialism: Sovereignty models and development paths in the Global South",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Yang Liu",
+        "Wenlong Song"
+      ],
+      "venue": "Social Sciences & Humanities Open",
+      "venue_type": "journal",
+      "citations": 26,
+      "doi": "https://doi.org/10.1016/j.ssaho.2026.102546",
+      "abstract": "This study examines how Global South countries confront the pressures of digital colonialism while seeking digital sovereignty and sustainable development. Digital colonialism is understood as an external force that limits national autonomy through technological dependence, regulatory dominance, and data extraction. Against this backdrop, the paper develops a framework of four sovereignty models\u2014Independent, Cooperative, Dependent, and Custodial\u2014based on comparative case studies of South Africa, Thailand, Nigeria, and Laos. These models are applied through a cross-regional comparative analysis to clarify how sovereignty configurations differ across countries. The analysis shows that sovereignty is not a binary condition but a spectrum shaped by both external constraints and internal strategies, which in turn determine whether digital industries generate endogenous growth or remain tied to colonial dependencies. By linking African and Asian experiences, the paper offers a comparative perspective on how different trajectories of digital industrialization emerge in the Global South and highlights pathways such as regional collaboration and domestic innovation for resisting digital colonialism.",
+      "references": [
+        "W178437142",
+        "W1419681733",
+        "W1495886451",
+        "W1550039286",
+        "W1848622201",
+        "W1968609162",
+        "W1993284314",
+        "W1999607968",
+        "W2125231097",
+        "W2131379390",
+        "W2136039427",
+        "W2149527441",
+        "W2324681260",
+        "W2378065168",
+        "W2793352903",
+        "W2888942592",
+        "W2895649879",
+        "W2946739672",
+        "W2959603697",
+        "W2968117381",
+        "W3033306266",
+        "W3036605694",
+        "W3048807588",
+        "W3123238933",
+        "W3160220540",
+        "W3187169700",
+        "W3195977714",
+        "W3197207142",
+        "W4226347367",
+        "W4232069328",
+        "W4237134611",
+        "W4237441170",
+        "W4244113980",
+        "W4285392406",
+        "W4321485571",
+        "W4386028604",
+        "W4386988489",
+        "W4399136882",
+        "W4402036272",
+        "W4402071669",
+        "W4403463302",
+        "W4403509928",
+        "W4404378437",
+        "W4405370417",
+        "W4405416735",
+        "W7113358884",
+        "W7139214935",
+        "W7225209124"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7128619825"
+      ],
+      "search_rank": 37,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Analyzes digital colonialism, data extraction, and sovereignty economics, but Africa (South Africa, Nigeria) is only part of a broader Global South comparison.",
+      "cocitation": 0.029487179487179483,
+      "coupling": 0.029051759017302243,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.7487,
+        "internal": 0.5446,
+        "issr": 0.6177,
+        "cocitation": 0.6331
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 10,
+        "internal": 32,
+        "issr": 30,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W7225579348",
+      "title": "Data Colonialism: The Ubuntu Philosophy as an African Regulation of Digital Data and Infrastructure",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Faith Kelechi Ekwe",
+        "Tabu Lochupar Baroch Kumoi"
+      ],
+      "venue": "Afrocentric Legal Review",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.68928/alr-2026-2-1-03",
+      "abstract": "Africa\u2019s digital transformation process currently operates under data colonialism because international powers extract user behavior data while they maintain control over essential internet facilities, which include submarine cables and data centers. The study demonstrates how Western regulatory systems, which support individual rights and require individual consent, fail to work with African community-based social systems, while they disregard social damage which occurs between relationships. The study investigates Ubuntu philosophy, which serves as a strong African-based system for governing digital data and infrastructure. The research uses doctrinal methodology based on the PRISMA framework to examine legal resources from different fields and philosophical literature. Ubuntu provides a transformative framework which enables \"relational accountability\" and \"communal flourishing\" by transforming data into a shared public resource that exists outside of commercial value. The study concludes that digital sovereignty belongs to African institutions, which must establish digital control through the integration of traditional values into their technical and policy frameworks. The establishment of Community Ethics Review Councils will help ensure that digital infrastructures meet common welfare needs while protecting people's control over their own lives.",
+      "references": [
+        "W2763307565",
+        "W3037477401",
+        "W4309694690",
+        "W4320728745",
+        "W4389410308",
+        "W4389669926",
+        "W4392189557",
+        "W4399562327",
+        "W4400196228",
+        "W4400281686",
+        "W4403312834",
+        "W4413957539",
+        "W4416936376",
+        "W6965125732",
+        "W7009038185",
+        "W7091373757",
+        "W7116772178",
+        "W7117958675",
+        "W7119522276",
+        "W7126376547",
+        "W7133791675",
+        "W7140100154",
+        "W7151609422",
+        "W7154938441",
+        "W7202273897",
+        "W7220259613"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7225579348"
+      ],
+      "search_rank": 5,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Frames data colonialism and foreign extraction in Africa but centers on proposing an Ubuntu-based regulatory framework rather than analyzing extraction dynamics.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5875,
+        "internal": 0.5446,
+        "issr": 0.582,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 28,
+        "internal": 24,
+        "issr": 33,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W7204964494",
+      "title": "Digital Colonialism in Africa: International Law, Acquired Rights, and the Legal Continuity of Extraction",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Masa Awartani"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.2139/ssrn.7415579",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7204964494"
+      ],
+      "search_rank": 9,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates digital colonialism and legal continuity of extraction in Africa, but the missing abstract limits evidence of economic-dynamics analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6178,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 35,
+        "internal": 25,
+        "issr": 25,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W7211972085",
+      "title": "299Chapter 15 Datafication and Postcolonial Discontinuities: Analyzing the Sociodigital Exploitation of Africa",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Chinasa T. Okolo"
+      ],
+      "venue": "De Gruyter eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1515/9783111373096-016",
+      "abstract": "",
+      "references": [
+        "W92341908",
+        "W1574475636",
+        "W2005812800",
+        "W2061229715",
+        "W2074206971",
+        "W2099474262",
+        "W2104107043",
+        "W2108598243",
+        "W2212352435",
+        "W2269502766",
+        "W2285234879",
+        "W2298562067",
+        "W2488680642",
+        "W2520738650",
+        "W2793605579",
+        "W2889315866",
+        "W2890173064",
+        "W2896833840",
+        "W2904137191",
+        "W2916057687",
+        "W2921266705",
+        "W2954321710",
+        "W2996217676",
+        "W3006449686",
+        "W3018136418",
+        "W3041733490",
+        "W3087360850",
+        "W3095450768",
+        "W3116009816",
+        "W3128123757",
+        "W3131912335",
+        "W3154916686",
+        "W3211003618",
+        "W4205191555",
+        "W4205664318",
+        "W4205780361",
+        "W4206788131",
+        "W4210648252",
+        "W4212948295",
+        "W4213025122",
+        "W4214663128",
+        "W4220883946",
+        "W4232141214",
+        "W4243603901",
+        "W4252148582",
+        "W4285298135",
+        "W4288057695",
+        "W4296666609",
+        "W4327854212",
+        "W4361246717",
+        "W4381663566",
+        "W4396832266",
+        "W6907398350"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7211972085"
+      ],
+      "search_rank": 15,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates datafication and sociodigital exploitation of Africa, but the missing abstract limits verification of data-practice analysis.",
+      "cocitation": null,
+      "coupling": 0.01542875687495272,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5973,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 36,
+        "internal": 26,
+        "issr": 32,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W7118003547",
+      "title": "Digital Colonisation in Africa: Continuities of Colonial Exploitation Through Knowledge Production",
+      "year": 2025,
+      "type": "book-chapter",
+      "authors": [
+        "Shilpi Pandey",
+        "Stefaan Smis"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 1,
+      "doi": "https://doi.org/10.1007/978-3-032-03261-4_19",
+      "abstract": "",
+      "references": [
+        "W1519180945",
+        "W2004249974",
+        "W2020103262",
+        "W2040484355",
+        "W2065853501",
+        "W2067414636",
+        "W2080180485",
+        "W2090256289",
+        "W2092651552",
+        "W2100663188",
+        "W2298562067",
+        "W2481457761",
+        "W2550925836",
+        "W2597165954",
+        "W2762898896",
+        "W2895649879",
+        "W2972463624",
+        "W2999490220",
+        "W3047579825",
+        "W3170673819",
+        "W4214528631",
+        "W4250264309",
+        "W4285062824",
+        "W4312100839",
+        "W4323027956",
+        "W4381051774",
+        "W4392706310",
+        "W4394806401",
+        "W4396777313",
+        "W6981195316"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7118003547"
+      ],
+      "search_rank": 17,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Title addresses digital colonisation and colonial exploitation in Africa, though no abstract confirms a focus on data practices specifically.",
+      "cocitation": null,
+      "coupling": 0.06736484584167345,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5875,
+        "internal": 0.5446,
+        "issr": 0.6489,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 29,
+        "internal": 27,
+        "issr": 23,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W7165679234",
+      "title": "5: \u201cData Is the New Oil\u201d: The Silicon Savanna and Data Colonialism in East Africa",
+      "year": 2024,
+      "type": "book-chapter",
+      "authors": [],
+      "venue": "The New Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1515/9781620978672-008",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7165679234"
+      ],
+      "search_rank": 20,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Title clearly matches data colonialism in East Africa with economic framing, but no abstract verifies the analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6178,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 37,
+        "internal": 28,
+        "issr": 26,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W7203745767",
+      "title": "Digital Colonialism, AI, and the Cross-Border Migration of African Knowledge: Rethinking Intellectual Property Justice in the Global South",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Mutoniwase Mbaya Aroobe"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.2139/ssrn.7312218",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7203745767"
+      ],
+      "search_rank": 24,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates digital colonialism and cross-border extraction of African knowledge with intellectual property justice concerns, but the missing abstract limits confirmation of its analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6178,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 38,
+        "internal": 29,
+        "issr": 27,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W7139262298",
+      "title": "Digital kolonialisme p\u00e5 det afrikanske kontinent",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Vincent F. Hendricks"
+      ],
+      "venue": "Research at the University of Copenhagen (University of Copenhagen)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "De tidlige kolonialister kom sejlende til \u201cden nye verden\u201d. De udvidede deres imperier ved at bygge jernbaner, g\u00e5rde og etablere infrastruktur. Nutidens kolonialister er digitale; de bygger datacentre, l\u00e6gger fiberoptik og implementerer kommunikationsinfrastruktur, som sociale medier, for at l\u00e6gge beslag p\u00e5 befolkningers opm\u00e6rksomhed, h\u00f8ste deres data og oms\u00e6tte disse i profilering, adf\u00e6rds\u00e6ndring, penge og politisk indflydelse. Dette truer spirende demokratier p\u00e5 det afrikanske kontinent, som oplever veritable eksplosioner af fingerede nyheder og misinformation online med sekterisk vold, identitetspolitiske konflikter og demokratisk uro til f\u00f8lge.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7139262298"
+      ],
+      "search_rank": 28,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Explicitly frames digital colonialism and data harvesting in Africa with monetization and political influence, but reads as a brief commentary describing rather than deeply analyzing these dynamics.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6178,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 39,
+        "internal": 30,
+        "issr": 28,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W7116768876",
+      "title": "Digital colonialism and AI: A Critical Analysis",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Neeharika Singh"
+      ],
+      "venue": "Journal of Humanities and Education Development",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.22161/jhed.7.4.18",
+      "abstract": "Digital colonialism describes the contemporary geopolitical and economic dynamics in which powerful nations and multinational corporations deploy digital infrastructure, platforms, and data\u2011harvesting tools to extend influence over less technologically advanced societies (Quayson, 2021). Artificial intelligence (AI) amplifies these dynamics by providing sophisticated mechanisms for data collection, surveillance, and automated decision-making that can reinforce unequal power structures (Gillespie, 2022). This paper synthesises recent scholarship to examine how AI is both a driver and a tool of digital colonialism. Drawing on case studies from Africa, Southeast Asia, and Latin America, the literature review highlights patterns of data extraction, platform dominance, and algorithmic bias. The discussion evaluates the ethical, legal, and policy implications of AI\u2011enabled digital colonialism, proposing a framework for equitable digital governance. The conclusion summarises key findings and outlines avenues for future research, emphasising the need for inclusive design, transparent governance, and international cooperation to counteract colonial digital practices. Digital colonialism needs to be overcome through the embrace of decolonial AI that embraces inclusivity, transparency, and justice. Scientists, technologists, policymakers should work together to make sure that AI is used by various communities in favour of cultural, linguistic, and epistemic plurality. Technology can only build a fairer and even more democratic digital future by thoughtfully addressing the colonial aspects AI.",
+      "references": [
+        "W2788481061",
+        "W2889315866",
+        "W2895649879",
+        "W3041968715",
+        "W3210943118"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7116768876"
+      ],
+      "search_rank": 34,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Clearly addresses digital colonialism and data extraction with power analysis, but Africa is only one of three regional case study areas.",
+      "cocitation": null,
+      "coupling": 0.15099589623757856,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.6443,
+        "internal": 0.5446,
+        "issr": 0.732,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 24,
+        "internal": 31,
+        "issr": 18,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W7134116715",
+      "title": "Algorithm Colonialism and Design Ethics: Decolonizing UI/UX for African Users",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Egbuchulam Peterdamian Chibueze",
+        "Fan Wei"
+      ],
+      "venue": "International Journal Of Scientific Advances",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.51542/ijscia.v7i1.16",
+      "abstract": "This research explores the manifestation of algorithmic colonialism through the lens of UI/UX design for African users. As digital technologies penetrate the continent, the colonial power relationships are being perpetuated, albeit in a different form, through data-driven systems that are favoring the West in terms of values, aesthetics, and design logics, and are displacing local languages, identities, and cultural practices most of the time. To examine how these issues are unfolding, the research employed qualitative methodology, which included not only an extensive literature review but also studies of African digital projects such as M-Pesa and AfriDesign. The results of this research point to the presence of three major characteristics of algorithmic colonialism. They are as follows: First, algorithmic bias, which serves to intertwine the exclusion of underrepresented groups with the platforms; second, cultural invisibility, which leads to the neglect of African communicative norms and aesthetics; and lastly, the extraction of data without giving anything back, which is a continuation of the old ways of resource exploitation. To bring the issue of these negativities to an end, the research suggests using the Decolonial Design Framework, which revolves around African knowledge systems and social values and puts the limelight on cultural engagement, participatory design, language support, and data sovereignty. Case study analysis shows that while initiatives like M-Pesa are an example of the good that comes with culture-based design, they also create problems in terms of data ownership and the extent to which corporate multinationals have control over it. On a theoretical level, the research has a say in digital colonialism issues and, in particular, it provides a fresh and clear outline of the algorithmic colonialism concept as a design-centered phenomenon, thereby making the link between the critical and the design theory. On the practical side, the research results can be turned into specific advice that may be of help to the political leaders, the technologists, and the designers in terms of ways of creating digital systems that are inclusive, just, and culturally resonant. By playing both critic and practitioner, this research shows how partners from different sectors need to team up in order to rid digital design of colonial vestiges and to build innovation landscapes in Africa that are reflective of local knowledge and cultural diversity.",
+      "references": [
+        "W2804559548",
+        "W2912695940",
+        "W2942330111",
+        "W2954805635",
+        "W2968332156",
+        "W2981451251",
+        "W3006625314",
+        "W3024809131",
+        "W3036229059",
+        "W3041968715",
+        "W3043102082",
+        "W3044279723",
+        "W3159320255",
+        "W3162610733",
+        "W3170933632",
+        "W3185961758",
+        "W3201556080",
+        "W3211609113",
+        "W4213110619",
+        "W4248481358",
+        "W4251988498",
+        "W4319315183",
+        "W4386767619",
+        "W4391069191",
+        "W4391345681",
+        "W4392406519",
+        "W4392770972",
+        "W7009262563",
+        "W7064406023"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7134116715"
+      ],
+      "search_rank": 39,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines algorithmic colonialism and uncompensated data extraction for African users, though centered on UI/UX design ethics rather than economic dynamics.",
+      "cocitation": null,
+      "coupling": 0.021434316949515947,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6033,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 40,
+        "internal": 33,
+        "issr": 31,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W7233799293",
+      "title": "QUEM ARQUIVA \u00c1FRICA? COLONIALIDADE E MEM\u00d3RIA DIGITAL",
+      "year": 2026,
+      "type": "conference-paper",
+      "authors": [
+        "Greg\u00f3rio Bembua Kambundo Tchitutumia",
+        "T\u00e2nia Regina da Rocha Unglaub"
+      ],
+      "venue": "Enancib",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.59289/qe0vw779",
+      "abstract": "This study analyzes how information coloniality manifests itself in contemporary processes of preservation and digital circulation of African memory. It assumes that the expansion of digital environments increases possibilities for recording, preservation, and access, while it may also reproduce historical inequalities related to the representation, visibility, and legitimization of African knowledge. The objective is to analyze these manifestations by considering asymmetries in representation, infrastructure, and informational control. This qualitative, exploratory, and analytical-interpretative study was conducted through bibliographic research based on a structured search and selection strategy, complemented by documentary analysis. The bibliographic corpus was constructed through a search of the Scopus database covering the period from 2019 to 2026. After filtering, deduplication, and eligibility procedures, ten articles were submitted to Content Analysis. The results revealed four interdependent dimensions: epistemological invisibilization and hierarchization; coloniality in archives, metadata, and digital representations; dependence on external infrastructures, platforms, and technologies; and informational sovereignty and African participation. The study concludes that digitally preserving African memory requires community participation, critical revision of representation practices, and greater decision-making capacity over collections, data, and information infrastructures.",
+      "references": [
+        "W2895649879",
+        "W3022578286",
+        "W4210561442",
+        "W4283322975",
+        "W4394806401",
+        "W4408627331",
+        "W4411626321",
+        "W7009038185",
+        "W7138906104",
+        "W7162780620"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7233799293",
+        "W7233538662"
+      ],
+      "search_rank": 52,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Analyzes coloniality, power asymmetries, and infrastructure dependence in digital preservation of African memory, though focused on archives and representation rather than data extraction.",
+      "cocitation": null,
+      "coupling": 0.06578297056999996,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6474,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 41,
+        "internal": 34,
+        "issr": 24,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W7172221434",
+      "title": "The Invisible Dependency: How Spectrum Management Infrastructure Perpetuates Digital Colonialism in Sub-Saharan Africa",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Perry Jones"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": "https://doi.org/10.2139/ssrn.7138219",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7172221434"
+      ],
+      "search_rank": 55,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Title clearly indicates digital colonialism and Sub-Saharan African focus via spectrum infrastructure dependency, but no abstract confirms the depth of power analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5875,
+        "internal": 0.5446,
+        "issr": 0.6178,
+        "cocitation": 0.6194
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 30,
+        "internal": 35,
+        "issr": 29,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W7236652243",
+      "title": "The aesthetic of futurity: digital sovereignty and dependency in Africa",
+      "year": 2026,
+      "type": "editorial",
+      "authors": [
+        "Bulelani Jili"
+      ],
+      "venue": "Big Data & Society",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1177/20539517261500663",
+      "abstract": "This article interrogates the emergent discourse of digital sovereignty in Africa through the lens of postcolonial governance. Thinking ethnographically, it treats digital sovereignty not as a stable attribute but as a contingent and processual formation\u2014one that emerges through the ongoing negotiation between colonial residues and contemporary digital entanglements. It contends that contemporary invocations of digital sovereignty reproduce a Western genealogy of the concept\u2014grounded in Enlightenment notions of autonomy and control\u2014while overlooking the historical and structural conditions that shape its meaning and delimit its performance in Africa. The pursuit of digital sovereignty through technological ownership may therefore, paradoxically, deepen rather than resolve the continent's entanglement in global infrastructures of dependency. To account for this paradox, the article conceptualizes digital sovereignty as a techno-cultural performance, enacted through bureaucratic instruments, infrastructures, and discourses that render power visible while concealing its asymmetries.",
+      "references": [
+        "W2050710925",
+        "W3126411730",
+        "W4237134611",
+        "W4291313349",
+        "W7149267612"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7236652243"
+      ],
+      "search_rank": 22,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines digital sovereignty, colonial residues, and dependency in Africa with attention to power asymmetries, but data extraction and colonialism are treated conceptually rather than as concrete practices.",
+      "cocitation": null,
+      "coupling": 0.02581988897471611,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5685,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 43,
+        "internal": 38,
+        "issr": 37,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W7147668344",
+      "title": "Digital Neocolonialism in Africa",
+      "year": 2026,
+      "type": "book-review",
+      "authors": [
+        "Lyubov Ivanova",
+        "Zenebe Tafesse Kinfu"
+      ],
+      "venue": "Uchenie zapiski Instituta Afriki RAN",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.31132/2412-5717-2026-74-1-185-188",
+      "abstract": "Review of the book: Akpan U.S. (Ed.). (2024). De-neocolonizing Africa. Harnessing the Digital Frontier. Cham: Palgrave Macmillan. https://doi.org/10.1007/978-3-031-66304-8",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7147668344"
+      ],
+      "search_rank": 32,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "A book review on digital neocolonialism in Africa that matches the topic, but as a review it offers limited original analysis of data practices.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5786,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 44,
+        "internal": 39,
+        "issr": 34,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W4414963330",
+      "title": "Data As Power:, The Mechanics Of Digital Colonialism",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "\u0627\u0644\u0623\u062e\u0636\u0631 \u0625\u064a\u062f\u0631\u0648\u062c"
+      ],
+      "venue": "\u0645\u062c\u0644\u0629 \u062f\u0631\u0627\u0633\u0627\u062a \u0648\u0623\u0628\u062d\u0627\u062b",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.35157/0578-017-003-025",
+      "abstract": "This article aims the exploration of the concept of digital colonialism, associated with the prorogation classical imperialism where ancient colonialist and powerful nations. This new form of colonialism resides in the exploitation of data from less developed countries, known as Third World countries. It, also, examines how major tech companies extract personal information without the clear consent of the networks and digital platforms, reinforcing political and ideological alienation, cultural domination and economic inequalities. The article highlights the implications of surveillance capitalism, which allows these entities to manipulate user behavior and public opinion. Furthermore, it discusses the resulting economic dependency and censorship faced by countries in the Global South. Ultimately, the piece calls for advocacy for digital sovereignty and equitable access to technology as essential steps toward resisting digital colonialism which dominating all the peoples as a part of surveillance capitalism.",
+      "references": [
+        "W2116339082",
+        "W2211955697",
+        "W2626588954",
+        "W2796783114",
+        "W2921266705",
+        "W3114418780",
+        "W4405096876",
+        "W7096797509"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4414963330"
+      ],
+      "search_rank": 45,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Clearly about digital colonialism and data exploitation with strong analysis of power and economic dependency, but focuses on the Global South/Third World generally rather than Africa specifically.",
+      "cocitation": null,
+      "coupling": 0.008838834764831844,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5516,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 45,
+        "internal": 41,
+        "issr": 40,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W7217879766",
+      "title": "Decolonizing the Digital Mind: Ng\u0169g\u0129 wa Thiong'o\u2019s Linguistic Theory and the Age of Digital Colonialism",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Vinayak Pathak"
+      ],
+      "venue": "The SPL Journal of Literary Hermeneutics: A Biannual International Journal of Independent Critical Thinking",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Aim: This paper argues that Ng\u0169g\u0129 wa Thiong'o\u2019s linguistic theory, especially his concept of the \u201ccultural bomb\u201d offers a crucial analytic for diagnosing contemporary digital colonialism. It applies Ng\u0169g\u0129\u2019s decolonial vision, originally formulated for print culture, to the digital realm, demonstrating its continued relevance. Methodology and approaches: This study adopts a hybrid, interdisciplinary methods, synthesizing postcolonial literary analysis with digital-studies scholarship. It examines how global technological infrastructures reproduce colonial power dynamics and impose Western epistemes via data extraction and technical design. Outcome: The study shows that the \u201cspiritual subjugation\u201d Ng\u0169g\u0129 described has been re-engineered through algorithms and data flows. The \u201ccultural bomb\u201d now operates via linguistic marginalization (for example, many AI assistants lack support for African languages) and algorithmic bias, reinforcing colonial-era messages that render indigenous cultures non-intelligible. Conclusion and Suggestions: The study concludes that \u201cdecolonizing the digital mind\u201d is an ongoing struggle for cultural sovereignty and self-definition. It argues that the technologies used for control can also be sites of decolonial praxis, digital language activism and cultural production thus, that Ng\u0169g\u0129\u2019s message remains a vital guide for the digital age.",
+      "references": [
+        "W1508021771",
+        "W4408464354",
+        "W4408830002",
+        "W7110605938"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7217879766"
+      ],
+      "search_rank": 50,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Applies digital colonialism and data extraction analysis via Ng\u0169g\u0129's theory with African language examples, but centers cultural/linguistic domination rather than African data economies.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5428,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 46,
+        "internal": 42,
+        "issr": 42,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W4415548253",
+      "title": "Philanthropic digital colonialism and complexities of mobile learning in Sub-Saharan Africa: A systematic mapping study",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Mirriam Banda",
+        "Pempho Chinkondenji"
+      ],
+      "venue": "Research in Comparative and International Education",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1177/17454999251391583",
+      "abstract": "The widespread ownership of mobile phones and tablets, and the availability of internet access across many parts of Sub-Saharan Africa have made mobile learning a viable option for enhancing students\u2019 experiences. While several systematic literature reviews have been conducted on the region\u2019s pre-tertiary mobile learning research landscape, there have been only a few systematic mapping studies. Using revised systematic mapping study guidelines, this study examines the trends in pre-tertiary mobile learning research in Sub-Saharan Africa, incorporating forty primary studies to contribute to knowledge on mobile learning in the region. With funders and technological companies significantly dominating mobile learning interventions, it raises important questions about who controls the focus of research studies, including publication outlets, topics of study, and geographical focus. Findings emphasize a steady stream of research, primarily donor-funded, which indicates significant external involvement and a focus on technology acceptance and user engagement.",
+      "references": [
+        "W4214443",
+        "W140285439",
+        "W1972203867",
+        "W1988378479",
+        "W1999798506",
+        "W2017874820",
+        "W2040151357",
+        "W2051729393",
+        "W2072368719",
+        "W2072668705",
+        "W2081966310",
+        "W2119797485",
+        "W2154626591",
+        "W2164963119",
+        "W2270890374",
+        "W2298562067",
+        "W2363799590",
+        "W2410926025",
+        "W2478895980",
+        "W2483983160",
+        "W2595727194",
+        "W2607235488",
+        "W2615644063",
+        "W2743627052",
+        "W2792283976",
+        "W2892388218",
+        "W2894994039",
+        "W2942257072",
+        "W2949382116",
+        "W2954321710",
+        "W2972463624",
+        "W3016306176",
+        "W3043393337",
+        "W3088290557",
+        "W3101641071",
+        "W3102454677",
+        "W3103778105",
+        "W3159296989",
+        "W3165874907",
+        "W4246101112",
+        "W4295007509",
+        "W4313493637",
+        "W4396732440",
+        "W4408338947",
+        "W4411152050",
+        "W7053314978",
+        "W7113706689"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4415548253"
+      ],
+      "search_rank": 51,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Frames mobile learning research in Sub-Saharan Africa through philanthropic digital colonialism and funder dominance, but centers on the research landscape rather than data extraction itself.",
+      "cocitation": null,
+      "coupling": 0.02455491584013623,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5734,
+        "internal": 0.5054,
+        "issr": 0.5672,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 32,
+        "internal": 43,
+        "issr": 38,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W7221558680",
+      "title": "The coloniality of surveillance: Digital technologies and state power in Zimbabwe",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Gorden Moyo",
+        "Kirk Helliker"
+      ],
+      "venue": "Journal of Asian and African Studies",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1177/00219096261493415",
+      "abstract": "Digital surveillance scholarship in Africa has paid limited attention to the historical processes shaping state power in post-independence contexts. This paper develops the concept of the coloniality of surveillance to address this gap in Zimbabwe. Drawing on Afro-decolonial theory and documentary analysis, it traces how digital surveillance reworks colonial practices of monitoring, classification and political control. The paper argues that digital technologies expand state capacities while reshaping political knowledge, administrative authority and democratic citizenship. The coloniality of surveillance thereby provides a historically grounded framework for understanding digital governance and post-independence state power in Africa.",
+      "references": [
+        "W614263752",
+        "W1977214969",
+        "W2016361117",
+        "W2023691099",
+        "W2069096636",
+        "W2121646712",
+        "W2554518248",
+        "W2750840995",
+        "W2804512930",
+        "W2921915040",
+        "W3000429274",
+        "W3004872980",
+        "W3012049801",
+        "W3049632819",
+        "W3092328037",
+        "W3095776924",
+        "W3133363262",
+        "W3157777786",
+        "W3192096373",
+        "W3205687327",
+        "W4210347964",
+        "W4210643156",
+        "W4211094855",
+        "W4251221392",
+        "W4283327297",
+        "W4313340712",
+        "W4318981556",
+        "W4321482724",
+        "W4390547794",
+        "W4390779020",
+        "W4393000260",
+        "W4393074251",
+        "W4399499778",
+        "W4399625674",
+        "W4403343598",
+        "W4404667989",
+        "W4406711083",
+        "W4408498068",
+        "W4409873167",
+        "W4413041618",
+        "W4416544446",
+        "W4416544458",
+        "W4416544461",
+        "W7165888897",
+        "W7200744906"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7221558680"
+      ],
+      "search_rank": 54,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Develops coloniality of surveillance in Zimbabwe, analyzing digital state power, but centers on state monitoring and political control rather than data extraction or economic dynamics.",
+      "cocitation": null,
+      "coupling": 0.00653319831161799,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5493,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 47,
+        "internal": 44,
+        "issr": 41,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W7170085737",
+      "title": "Beyond Extraction: An Architectural Blueprint for Sovereign Digital Infrastructure in Sub-Saharan Africa",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Robin Vabolis",
+        "R. Verity Vabolis"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.21495986",
+      "abstract": "Summary Beyond Extraction: An Architectural Blueprint for Sovereign Digital Infrastructure in Sub-Saharan Africa is a technical commentary and policy brief prepared by the Hitherto Center for the Advancement of Technological Trust (H-CATT, SCIO) in response to the International Monetary Fund (IMF) 2026 Departmental Paper, Unlocking the Potential: AI in Sub-Saharan Africa. While the IMF paper outlines a stark contrast between a 0.2% \"current-conditions\" productivity baseline and a 2.1% \"high-adoption\" scenario reliant on foreign venture capital, public-private partnerships (PPPs), and corporate \"anchor tenants,\" this paper rejects the premise that Sub-Saharan Africa must choose between economic stagnation and surrendering sovereign infrastructure to multinational technology cartels. Moving away from soft governance (\"finger-wagging\") and administrative policy promises, H-CATT provides an operational blueprint grounded in **Architectural Enforcement**: embedding sovereignty, privacy, and clinical/domain integrity directly into the code and hardware defaults of Digital Public Infrastructure (DPI). Key Themes & Architectural Remediations Grassroots Intelligence over Western Desktop Models: Critique of standard task-based macroeconomic models (e.g., Acemoglu framework) that treat informal and rural sectors as zero-impact zones. Proposes Partitioned / Moded Intelligence (*Ar\u00eate Techne*) delivered over low-bandwidth voice, USSD, and SMS channels to serve as a \"state capacity filler\" in health, education, and agronomy. Resisting Energy Extractivism: Rebuttal to the IMF\u2019s \"corporate anchor tenant\" model that diverts sovereign renewable energy (geothermal, hydro, solar) to power foreign cloud servers while local communities remain unconnected. Proposes **decentralized, solar-powered Nexus Mesh networks** operating asynchronously offline. Debt-Free Infrastructure via Sovereign Data Trusts: An alternative to multilateral debt, foreign aid, and vendor-financed PPPs. Demonstrates how nations can monetize their scarce, renewable language and cultural speech corpora through sovereign **Educational Data Trusts**, creating a closed-loop, self-replenishing financial engine. The Six Gateways of Defensive Procurement: Introduces six non-negotiable architectural gates for public-sector technology procurement, including Stateless-by-Design protocols (the Bauta Valve) for zero PII persistence, an absolute prohibition of biometrics on minors, complete white-labeling/agnosticism, open/auditable code, local processing, and mandatory pre-deployment training. Sovereign Governance & Subsidiarity: Advocates for Technical Literacy Minimums (TLM) for regulators, Neutral Party Liaisons, Multi-Objective Decision Analysis (MODA), and federated horizontal reciprocity across neighboring Global South regions. Institutional Statement & Open Access Commitment This paper is published by H-CATT (SCIO), the uncompromised non-profit arm of Hitherto AI. Reference implementations and technical architectures mentioned throughout this document are cited strictly as proof-of-concept that \"building better is possible,\" not as commercial suggestions. All frameworks, specifications, and reference models contained within this publication are placed in the public domain. H-CATT offers non-remunerated technical consultation to sovereign governments, public institutions, and multilateral bodies seeking to build digital infrastructure rooted in self-determination, trust, and zero extraction. Keywords: AI Governance, Digital Public Infrastructure, Digital Sovereignty, Global South, Sub-Saharan Africa, IMF Critique, Architectural Enforcement, Data Trusts, Stateless-by-Design, Nexus Mesh, Anti-Extractivism, H-CATT.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7170085737"
+      ],
+      "search_rank": 59,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Policy blueprint opposing extraction and foreign tech control over Sub-Saharan African digital infrastructure, but prescriptive rather than analytical of data practices.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5786,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 48,
+        "internal": 45,
+        "issr": 35,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W4386867404",
+      "title": "Postcolonial Differentials in Algorithmic Bias: Challenging Digital Neo-Colonialism in Africa",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Sunita Menon"
+      ],
+      "venue": "SCRIPTed: A Journal of Law, Technology & Society",
+      "venue_type": "journal",
+      "citations": 24,
+      "doi": "https://doi.org/10.2218/scrip.20.2.2023.8980",
+      "abstract": "As digital technologies become the dominant driver of the global economy, Africa finds itself once again faced with the prospect of developmental stagnation. In an increasingly technological age, parallels to the colonial era can be made, particularly in reference to the detrimental impact on the African economy and the continent\u2019s developmental trajectory. AI, which drives these technologies, is informed by algorithms. The biases inherent in these algorithms lead to digital discrimination. This discrimination has resulted in a new form of colonialism, referred to as digital neocolonialism, which denotes the exclusionary barrier that has been created by algorithms. This work challenges algorithmic bias through the application of postcolonial theory, which calls for a dismantling of colonial imposition by reimagining and reframing the concept of the \u2018other\u2019. The gaps in current AI systems, and the power imbalances created, are interrogated through an analysis of bias and its impact. Through a postcolonial lens, a call is made for more inclusive AI systems, and datasets that challenges the assumed neutrality of algorithms.",
+      "references": [
+        "W2890555866"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4386867404"
+      ],
+      "search_rank": 30,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Frames algorithmic bias as digital neo-colonialism in Africa with postcolonial analysis of power imbalances, though data extraction economics is secondary.",
+      "cocitation": 0.008290598290598292,
+      "coupling": 0.017462042625086098,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.7439,
+        "internal": 0.6607,
+        "issr": 0.5744,
+        "cocitation": 0.5695
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 11,
+        "internal": 21,
+        "issr": 36,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W7125194980",
+      "title": "Algorithmic dependence and digital colonialism: a conceptual framework for artificial intelligence in education and knowledge systems of the Global South",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Samar A. Ahmed"
+      ],
+      "venue": "Frontiers in Education",
+      "venue_type": "journal",
+      "citations": 39,
+      "doi": "https://doi.org/10.3389/feduc.2026.1720563",
+      "abstract": "AI's integration into education has accelerated across all regions, driven by ambitions of efficiency, personalization, and expanded access. International organizations such as UNESCO (2021) and the OECD (2023) increasingly frame AI as a mechanism for educational equity and knowledge democratization. However, these narratives often obscure a parallel development: the consolidation of AI infrastructures-including training data, model architectures, analytics platforms, and academic publishing systems-within a small number of Global North corporations and states (Crawford, 2021). This concentration produces dependencies that extend beyond technical adoption into the epistemic foundations of education. Across the Global South, universities and education systems increasingly rely on proprietary AI-enabled platforms such as Turnitin for plagiarism detection, Elsevier's Scopus for research analytics, and Google or Microsoft cloud ecosystems for teaching and learning. These systems are developed within specific epistemic, linguistic, and regulatory contexts, embedding assumptions about originality, relevance, quality, and authority. For example, Scopus indexing practices privilege English-language journals and Global North publication venues, systematically marginalizing regional scholarship (Sangwa et al., 2025). In this way, AI-mediated infrastructures shape not only how education is delivered, but also which forms of knowledge are rendered visible, legitimate, and valuable. This paper adopts a conceptual-analytical approach rather than an empirical research design. Its aim is not to measure the effects of AI adoption, but to systematize existing critical scholarship into an integrated framework capable of explaining how algorithmic dependence emerges and persists within education systems of the Global South. Building on critical studies of digital colonialism and AI governance, the paper proposes a conceptual framework of AI-driven digital colonialism structured around four interrelated dimensions: data colonialism, infrastructure dependence, epistemic colonialism, and governance colonialism. It addresses two guiding questions:(1) How does AI reinforce digital colonialism in Global South education systems? (2) What conceptual dimensions are required to analyze algorithmic dependence in education? Digital colonialism has been defined as the domination of global digital ecosystems by a limited number of corporations and states that control software platforms, data infrastructures, and information flows (Kwet, 2019). Extending this analysis, Couldry and Mejias (2019) introduce the concept of data colonialism, framing large-scale data extraction as a continuation of historical colonial logics of appropriation. Rather than land or labor, data colonialism treats human activity itself as a raw material for accumulation. Within education, data colonialism manifests through learning management systems, analytics dashboards, biometric proctoring technologies, and AI-driven assessment tools that convert pedagogical activity into extractable and monetizable data. Empirical studies demonstrate that education systems across Africa and Latin America rely disproportionately on U.S.-or China-based digital infrastructures, resulting in limited local control over educational data (Nyamnjoh and Fombad, 2023;Hassan, 2022). While this literature establishes data extraction as a structural condition of contemporary digital systems, it rarely theorizes its specific implications for educational sovereignty or institutional autonomy.AI applications-ranging from adaptive tutoring systems to predictive analytics and automated assessment-have become central to education reform agendas worldwide (Holmes et al., 2021;Williamson and Eynon, 2020). Much of the AI-in-education literature emphasizes innovation, scalability, and efficiency gains. However, critical scholarship highlights uneven distribution of benefits, contextual misalignment, and governance asymmetries, particularly in the Global South. Studies from Latin America document heavy reliance on imported AI tools and Englishlanguage datasets, limiting meaningful localization and cultural relevance (Cobo, 2022). In Southeast Asia, national AI strategies prioritize economic competitiveness while paying limited attention to data sovereignty or epistemic implications (ASEAN, 2024). These findings suggest that AI adoption often proceeds without parallel investments in infrastructural autonomy, epistemic diversity, or locally grounded governance, thereby reinforcing dependency rather than fostering capacitybuilding. The concept of epistemic injustice (Fricker, 2007) and Santos's (2014) notion of epistemicide provide a theoretical foundation for analyzing how dominant knowledge systems marginalize alternative epistemologies. Recent scholarship extends these ideas to algorithmic systems, demonstrating how AI reproduces visibility hierarchies embedded in its training data and design assumptions (Noble, 2018;Crawford, 2021). Empirical research in India and Brazil shows that AI-based translation, grading, and recommendation systems systematically underperform when applied to regional languages, culturally situated discourse, and non-Western rhetorical traditions (Sharma and Balaji, 2023;Oliveira and Cruz, 2024). Although this body of work clearly documents epistemic harm, it remains fragmented across disciplines and is seldom integrated into analyses of AI in formal education systems. Taken together, the literature reveals three persistent limitations. First, critical studies of digital and data colonialism rarely focus explicitly on education as a distinct institutional domain. Second, AI-in-education research often neglects colonial power relations and questions of sovereignty. Third, analyses of epistemic injustice are insufficiently connected to technological infrastructure and governance arrangements. This paper addresses these gaps by synthesizing insights from digital colonialism, AI-in-education, and epistemic justice literatures into a single conceptual framework that explains how AI-driven systems simultaneously reproduce data extraction, infrastructural dependence, epistemic marginalization, and governance asymmetry within Global South education systems. The conceptual framework is inductively derived from recurring patterns identified across the reviewed literature. Each dimension reflects a distinct mechanism repeatedly documented in empirical and theoretical studies, rather than an abstract or speculative categorization. Educational data-including learning analytics, behavioral logs, biometric proctoring data, and research performance metrics-are routinely extracted by global vendors headquartered in the Global North. For example, South African universities using U.S.based online proctoring software have raised concerns regarding the storage and processing of biometric data outside national jurisdictions (Mutimukwe et al., 2025). Such practices exemplify what Couldry and Mejias (2019) describe as \"data relations of production,\" in which local users function primarily as sources of value for external actors. Dependence on proprietary AI ecosystems creates technological lock-in and constrains institutional autonomy. Universities across Latin America increasingly rely on Microsoft Azure and Google Cloud to host AI-enhanced learning environments, often in the absence of viable local alternatives (Cobo, 2022). This dependence inflates long-term costs, limits data localization, and reduces bargaining power. In response, the African Union's Digital Transformation Strategy (2024) explicitly identifies AI sovereignty as a strategic objective to reduce reliance on foreign infrastructure.AI systems trained primarily on Western corpora encode cultural and linguistic biases into curriculum design, assessment practices, and knowledge recommendation. Automated essay scoring systems undervalue non-Western rhetorical traditions, while algorithmic recommendation engines disproportionately surface Western journals and authors. Studies examining Indonesia's AI curriculum alignment reveal a persistent mismatch between imported AI content and indigenous pedagogical philosophies (Raharjo and Rohmad, 2025). These processes sustain epistemic hierarchies in which Western knowledge systems define global academic norms (Santos, 2014). Governance colonialism occurs when ethical, legal, and policy frameworks governing AI are imported wholesale without contextual adaptation. Many Global South countries adopt OECD or EU \"trustworthy AI\" principles despite distinct cultural, educational, and regulatory environments (OECD.AI, 2023). Although UNESCO's Beijing Consensus (2019) advocates cultural sensitivity, implementation often defaults to Northern templates. Emerging initiatives such as Africa's AI for Development Network and Latin America's AI Observatory (OECD.AI, 2024) indicate early efforts to articulate regionally grounded governance perspectives. These four dimensions are mutually reinforcing rather than discrete. Data extraction feeds infrastructure dependence; infrastructure dependence amplifies epistemic effects; and governance importation stabilizes the overall system of algorithmic control. The framework thus responds directly to calls in the literature for integrative models capable of explaining AI's systemic educational impacts rather than isolated technological applications. Drawing on documented cases and empirical findings from the reviewed literature, the framework reveals four recurring consequences. Epistemic dependency emerges as AI tools privilege Northern knowledge bases and discourse norms (Selwyn, 2019). Innovation lock-in results from deep integration with hyperscale cloud platforms, restricting experimentation and local development (Cobo, 2022;Kwet, 2019). Educational inequality widens as Global North institutions develop customized AI systems while Global South institutions rely on generic tools with limited localization (Sharma and Balaji, 2023). Finally, policy displacement occurs when imported governance frameworks misalign with local pedagogical values, as observed in parts of Southeast Asia and Africa (ASEAN, 2024;AU, 2024). Open-source AI initiatives such as BLOOM (BigScience, 2022) and AfricaNLP (Hassan, 2022) demonstrate the potential for multilingual and culturally inclusive AI development. Regional collaborations among the African Union, ASEAN, and MERCOSUR foster South-South cooperation and shared infrastructure development (OECD.AI, 2024). Indigenous data governance frameworks, including Kenya's Data Protection Act and Brazil's LGPD, support local control over educational data. Together, these strategies suggest that sovereignty-oriented approaches require coordinated action across data, infrastructure, epistemology, and governance.AI need not reproduce colonial dependencies. When governed through open, contextsensitive, and epistemically plural frameworks, AI can support rather than undermine educational autonomy. The framework advanced here offers a basis for evaluating whether AI deployments move education systems toward sovereignty or deeper dependency.AI's integration into education promises innovation but risks reinforcing structural inequities. This paper has developed and justified a conceptual framework-data colonialism, infrastructure dependence, epistemic colonialism, and governance colonialism-derived from critical scholarship to analyze algorithmic dependence in Global South education systems. By making explicit the mechanisms through which AI reproduces colonial relations, the framework provides an analytical tool for future empirical research, comparative analysis, and policy design. Counter-strategies are emerging, yet their effectiveness depends on whether education systems move beyond adoption toward sovereignty-oriented governance.",
+      "references": [
+        "W2895649879",
+        "W2999490220",
+        "W3008087766",
+        "W3046530224",
+        "W3133255051",
+        "W4252633962",
+        "W4285392406",
+        "W4308760226",
+        "W4367048490",
+        "W4412042469",
+        "W4413103620",
+        "W4415174606"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7125194980"
+      ],
+      "search_rank": 56,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Strongly engages digital colonialism and algorithmic dependence, but addresses the Global South broadly with no specific African focus.",
+      "cocitation": 0.03363247863247863,
+      "coupling": 0.05009443726550202,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.6954,
+        "internal": 0.583,
+        "issr": 0.5671,
+        "cocitation": 0.5678
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 23,
+        "internal": 23,
+        "issr": 39,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W4403442760",
+      "title": "De-neocolonizing Africa: Harnessing the Digital Frontier",
+      "year": 2024,
+      "type": "book",
+      "authors": [
+        "Unwana Samuel Akpan"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 3,
+      "doi": "https://doi.org/10.1007/978-3-031-66304-8",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4403442760"
+      ],
+      "search_rank": 48,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Title indicates de-neocolonizing Africa in the digital era, but with no abstract there is no evidence it analyzes data practices or extraction dynamics.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5528,
+        "internal": 0.4669,
+        "issr": 0.5401,
+        "cocitation": 0.5417
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 34,
+        "internal": 46,
+        "issr": 43,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W4386965705",
+      "title": "Authoritarian Alliances and the Politicking of Data in Africa",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Beverley Townsend",
+        "Arthur Ernest Gwagwa"
+      ],
+      "venue": "Journal of Online Trust and Safety",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.54501/jots.v2i1.111",
+      "abstract": "This research note explores the need for further research into increasing accounts of the unregulated acquisition, use, and control of personal data by foreign states in collaboration with certain African states. Limited local research on the acquisition of large-scale digital data by African authoritarian governments, with the backing of certain foreign actors, has meant that African civil society has insufficiently confronted the human rights implications. Yet these practices are not new and are a continuation of authoritarian influence into the digital era.",
+      "references": [
+        "W2321404258",
+        "W2793387249",
+        "W2799844154",
+        "W2890522785",
+        "W3208318584",
+        "W3211186353",
+        "W4254715066",
+        "W4360591558",
+        "W4368232770",
+        "W4386840947",
+        "W7215085715"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4386965705"
+      ],
+      "search_rank": 41,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines unregulated acquisition and control of personal data by foreign and African authoritarian states, touching on power dynamics, but framed as human rights/politicking rather than digital colonialism or economic extraction.",
+      "cocitation": 0.005128205128205128,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6164,
+        "internal": 0.5054,
+        "issr": 0.5131,
+        "cocitation": 0.5208
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 26,
+        "internal": 40,
+        "issr": 44,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W7125516188",
+      "title": "Digital Colonialism (Comparative study Between India and Africa) 2",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Tanmay Agarwal"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.13140/rg.2.2.33573.97766",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7125516188"
+      ],
+      "search_rank": 12,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Title indicates digital colonialism but Africa is only half of a comparative study and no abstract evidences power or economic analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.4232,
+        "cocitation": 0.4248
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 51,
+        "internal": 48,
+        "issr": 49,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W7128490891",
+      "title": "Digital Colonialism (Comparative study between India and Africa)",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Tanmay Agarwal"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.2139/ssrn.6071926",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7128490891"
+      ],
+      "search_rank": 13,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Duplicate comparative study with Africa as only partial focus and no abstract to verify analytical depth.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.4232,
+        "cocitation": 0.4248
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 52,
+        "internal": 49,
+        "issr": 50,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W7202242423",
+      "title": "Shaping Data Governance and Advancing Digital Inclusion in Africa: Pathways for Sustainable Development",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Dominic Dominic"
+      ],
+      "venue": "Heartbeat Journal of Library and Information Science",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.61955/ulvbms",
+      "abstract": "This paper critically examines the evolving landscape of data governance in Africa, with particular emphasis on its intersection with digital inclusion and sustainable development. Drawing on policy frameworks, institutional practices, and expanded case evidence particularly from Nigeria where the study interrogates structural challenges such as policy fragmentation, infrastructural deficits, limited human capacity, and trust deficits, while also addressing critical power dynamics including data",
+      "references": [
+        "W6981195316"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7202242423"
+      ],
+      "search_rank": 31,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Focuses on data governance and digital inclusion policy in Africa with some attention to power dynamics, but is not centered on digital colonialism or data extraction.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.3874,
+        "cocitation": 0.4248
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 53,
+        "internal": 51,
+        "issr": 55,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W4412970834",
+      "title": "Harnessing data for development: defining a new strategy for Africa in the digital economy",
+      "year": 2025,
+      "type": "book-chapter",
+      "authors": [
+        "Padmashree Gehl Sampath"
+      ],
+      "venue": "Edward Elgar Publishing eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4337/9781803922362.00008",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4412970834"
+      ],
+      "search_rank": 36,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "No abstract; the title indicates a data and digital economy strategy for Africa but no explicit digital colonialism or data extraction focus.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.4232,
+        "cocitation": 0.4248
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 54,
+        "internal": 52,
+        "issr": 51,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W7202186064",
+      "title": "Digital Colonialism",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Michael Kwet"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-3-032-18958-5_31",
+      "abstract": "O ver the past two decades, digital technology has seeped into every corner of society, altering the dynamics of human affairs, from social life and education to policing and military warfare. At the center of the digital revolution, the U.S. dominates in a unipolar fashion through the process of digital colonialism. The United States owns and controls the means of computation and knowledge, providing it with the capacity to exercise political, economic, and social control over the vast majority of the world\u2019s population. Such a development comes at an unfortunate time, as the environmental limits to material resource use put pressure on the global community to reduce the amount of material throughput and redistribute wealth and power between and within countries. This puts pressure on society to decolonize the digital ecosystem through the process of digital degrowth.",
+      "references": [
+        "W644940498",
+        "W2002682820",
+        "W2006713007",
+        "W2112938287",
+        "W2895649879",
+        "W2972463624",
+        "W3083280272",
+        "W3084424386",
+        "W3088703430",
+        "W3094611309",
+        "W3133702157",
+        "W3162181342",
+        "W3177460674",
+        "W4205375037",
+        "W4206612308",
+        "W4206833010",
+        "W4223520720",
+        "W4246813677",
+        "W4284992343",
+        "W4400086859",
+        "W4401532113",
+        "W4408913690",
+        "W4409694140",
+        "W4409881442"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7202186064"
+      ],
+      "search_rank": 46,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Core digital colonialism work analyzing U.S. political and economic control, but global in scope with no Africa focus.",
+      "cocitation": null,
+      "coupling": 0.06733080665884321,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.4543,
+        "cocitation": 0.4248
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 55,
+        "internal": 53,
+        "issr": 46,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W7135498019",
+      "title": "Data colonialism now: harms and consequences",
+      "year": 2023,
+      "type": "book-chapter",
+      "authors": [
+        "G. Pereira",
+        "Nick Couldry"
+      ],
+      "venue": "UvA-DARE (University of Amsterdam)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "Data colonialism is the latest stage of colonialism: instead of land, it grabs human life in the form of data. This data extraction is radically different in scale and depth from data extraction in the past. We get drawn into this data extraction in banal ways on platforms and on our devices, but this is only part of a much larger change in how business relates to human life through extraction. This can't be fixed by reforming a few rogue cases, because this is a new landgrab on a truly colonial scale, affecting many sectors: even education, agriculture and health, the fundamental sectors for ensuring the quality of human life, are now dominated by tech corporations that use them to extra data on an industrial scale.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7135498019"
+      ],
+      "search_rank": 58,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Theoretical work on data colonialism and corporate extraction with strong power analysis, but no African focus whatsoever.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.3929,
+        "internal": 0.35,
+        "issr": 0.4232,
+        "cocitation": 0.4248
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 50,
+        "internal": 54,
+        "issr": 52,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W4408464354",
+      "title": "An intellectual history of digital colonialism",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Toussaint Nothias"
+      ],
+      "venue": "Journal of Communication",
+      "venue_type": "journal",
+      "citations": 126,
+      "doi": "https://doi.org/10.1093/joc/jqaf003",
+      "abstract": "In recent years, the scholarly critique of tech power as a form of digital colonialism has gained prominence. Scholars from various disciplines\u2014including communication, law, computer science, anthropology, and sociology\u2014have turned to this idea (or related ones such as tech colonialism, data colonialism, and algorithmic colonization) to conceptualize the harmful impact of digital technologies globally. This article reviews significant historical precedents to the current critique of digital colonialism and further shows how digital rights activists from the Global South have been actively developing and popularizing these ideas over the last decade. I argue that these two phenomena help explain why scholars from varied disciplines developed adjacent frameworks simultaneously and at this specific historical juncture. The article also proposes a typology of digital colonialism around six core features. Overall, this article encourages historicizing current debates about tech power and emphasizes the instrumental role of nonscholarly communities in knowledge production.",
+      "references": [
+        "W185990049",
+        "W1968505989",
+        "W1971091175",
+        "W1991550610",
+        "W2012665259",
+        "W2070247381",
+        "W2108350459",
+        "W2171207729",
+        "W2176268068",
+        "W2329678878",
+        "W2543469572",
+        "W2572299433",
+        "W2757900953",
+        "W2766562078",
+        "W2800444629",
+        "W2889315866",
+        "W2895649879",
+        "W2898201781",
+        "W2913707464",
+        "W2921266705",
+        "W2935719450",
+        "W2946739672",
+        "W2954321710",
+        "W2956969047",
+        "W2972463624",
+        "W2999490220",
+        "W3020580484",
+        "W3034727673",
+        "W3041968715",
+        "W3047579825",
+        "W3049440777",
+        "W3106051311",
+        "W3114567463",
+        "W3121782824",
+        "W3163919637",
+        "W3165866431",
+        "W3166195042",
+        "W3184854811",
+        "W3197306890",
+        "W3199216661",
+        "W3199982945",
+        "W3208631485",
+        "W3211882033",
+        "W3214122062",
+        "W3215226710",
+        "W3216577334",
+        "W4200610919",
+        "W4206612308",
+        "W4211176385",
+        "W4214909164",
+        "W4230994520",
+        "W4233957217",
+        "W4237039052",
+        "W4243798169",
+        "W4244736247",
+        "W4285062824",
+        "W4297237074",
+        "W4317905289",
+        "W4361246717",
+        "W4361948950",
+        "W4386259117",
+        "W4394806401",
+        "W6910475201",
+        "W6990251211"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4408464354"
+      ],
+      "search_rank": 35,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "An intellectual history of the digital colonialism concept with a Global South scope, lacking African focus or analysis of data practices.",
+      "cocitation": 0.03324786324786325,
+      "coupling": 0.08937009940389265,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.6108,
+        "internal": 0.5429,
+        "issr": 0.4495,
+        "cocitation": 0.4105
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 27,
+        "internal": 36,
+        "issr": 47,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W4412073219",
+      "title": "The Origins of Digital Colonialism",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "\u00d6zg\u00fcr YILMAZ"
+      ],
+      "venue": "\u0130mgelem",
+      "venue_type": "journal",
+      "citations": 18,
+      "doi": "https://doi.org/10.53791/imgelem.1636282",
+      "abstract": "This article explores the historical and structural foundations of digital colonialism by examining how contemporary digital infrastructures, dominated by powerful multinational corporations and nation-states, replicate and extend traditional colonial hierarchies. Drawing on perspectives from political science and communication studies, the study conceptualizes digital colonialism as a multidimensional phenomenon encompassing economic, technological, epistemic, and cultural domination. It argues that digital platforms function as tools of extractive capitalism, enabling the appropriation of data, algorithmic governance, and monopolization of digital infrastructures. The article highlights how this digital hegemony disproportionately affects the Global South, reinforcing dependencies and limiting technological sovereignty. Utilizing the ethnography of written texts as a methodological framework, the study contextualizes digital colonial practices within broader histories of imperialism and capitalist expansion. While mapping the ideological and structural mechanisms of digital colonialism, the article also investigates possible resistance strategies, including digital sovereignty, open-source alternatives, and transnational cooperation. Ultimately, the article advocates for a critical rethinking of global digital governance structures to promote justice, autonomy, and equity in the digital age.",
+      "references": [
+        "W1612611858",
+        "W2889315866",
+        "W2895649879",
+        "W2913707464",
+        "W2913788858",
+        "W2949382116",
+        "W2972463624",
+        "W3093398485",
+        "W3163919637",
+        "W4285062824",
+        "W4285590630",
+        "W4296779878",
+        "W4313391669",
+        "W4387804624",
+        "W4387804846",
+        "W4395668509",
+        "W6983697409"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4412073219"
+      ],
+      "search_rank": 16,
+      "relevance": 0.556,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Strong analysis of digital colonialism and extractive capitalism but focuses on the Global South broadly rather than African contexts.",
+      "cocitation": 0.0,
+      "coupling": 0.0866330949641029,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.5715,
+        "internal": 0.3892,
+        "issr": 0.4753,
+        "cocitation": 0.3892
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 33,
+        "internal": 47,
+        "issr": 45,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W4402111915",
+      "title": "Oscillating between Racism, Colonialism, and Digital Colonialism: towards Theorizing Digi-Africanism",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Banla Samuel Fonyuy"
+      ],
+      "venue": "International Journal of Humanities Social Sciences and Education",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.20431/2349-0381.1105008",
+      "abstract": "",
+      "references": [
+        "W2089231194",
+        "W2286401649",
+        "W2570562936",
+        "W2895649879",
+        "W2972463624",
+        "W4240602855",
+        "W6999783343"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4402111915"
+      ],
+      "search_rank": 10,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Title suggests theorizing digital colonialism in relation to Africa, but no abstract and no clear evidence of data extraction or economic analysis.",
+      "cocitation": null,
+      "coupling": 0.09773600059227032,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3967,
+        "internal": 0.3108,
+        "issr": 0.4453,
+        "cocitation": 0.3856
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 49,
+        "internal": 55,
+        "issr": 48,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W4394633096",
+      "title": "Coloniality Forces Within the Cold War and Neocolonialism: A Hindrance to Africa's Contributions to Digital Technology",
+      "year": 2024,
+      "type": "book-chapter",
+      "authors": [
+        "Eric Blanco Niyitunga"
+      ],
+      "venue": "Advances in knowledge acquisition, transfer and management book series",
+      "venue_type": "book series",
+      "citations": 0,
+      "doi": "https://doi.org/10.4018/978-1-6684-7851-6.ch005",
+      "abstract": "The troubling question that one needs to answer is whether the African continent's supply of raw materials, which depends on the functionality and advancement of digital technology, is not a significant contribution to the wave of digital technology the global world faces today. If that is reality, how is it that Africa's contributions to digital technology are not recognized, and who will make the world recognize them? This is a troubling question that needs to be answered. The aim of this chapter is to examine coloniality forces within the Cold War and Neocolonialism events and expose factors emerging from them that have hindered Africa's contributions to the digital technology.",
+      "references": [
+        "W5851894",
+        "W335132229",
+        "W570522694",
+        "W623754009",
+        "W1488973119",
+        "W1518844662",
+        "W1533369859",
+        "W1570069597",
+        "W1584038003",
+        "W1868623071",
+        "W1969863185",
+        "W1977214969",
+        "W1995370210",
+        "W2026328911",
+        "W2029271203",
+        "W2030105479",
+        "W2041436136",
+        "W2095338143",
+        "W2099589108",
+        "W2117963689",
+        "W2121646712",
+        "W2147111138",
+        "W2151689267",
+        "W2207198207",
+        "W2247199430",
+        "W2290252416",
+        "W2491218725",
+        "W2578553959",
+        "W2597165954",
+        "W2599559014",
+        "W2740021720",
+        "W2747548525",
+        "W2792186167",
+        "W2884240286",
+        "W2974648286",
+        "W3035625732",
+        "W3124166904",
+        "W3203227876",
+        "W4247909445",
+        "W4252633962",
+        "W4253891728",
+        "W4256573707",
+        "W4299739339",
+        "W4300170376",
+        "W4399118459",
+        "W6988094692",
+        "W7045198986"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4394633096"
+      ],
+      "search_rank": 42,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Focuses on Africa and coloniality/neocolonialism hindering digital technology contributions, but does not specifically address digital colonialism, data extraction, or data practices.",
+      "cocitation": null,
+      "coupling": 0.006044630476003206,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3108,
+        "internal": 0.3108,
+        "issr": 0.3542,
+        "cocitation": 0.3856
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 56,
+        "internal": 56,
+        "issr": 56,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W4361246717",
+      "title": "More than Extraction: Rethinking Data's Colonial Political Economy",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Catriona Gray"
+      ],
+      "venue": "International Political Sociology",
+      "venue_type": "journal",
+      "citations": 84,
+      "doi": "https://doi.org/10.1093/ips/olad007",
+      "abstract": "This article offers a novel conceptual framework to enable empirical investigation and analysis of the different ways in which contemporary data practices are entangled with colonialism. Departing from recent theorizations of the politics and political economy of data and data-driven technologies, including the theory of so-called data colonialism, I argue for a historicized and differentiated account of the colonial processes of dispossession at stake in datafication and the proliferation of data-dependent technologies. By undertaking a broad engagement with decolonial thinking, I demonstrate the need to move beyond an examination of how everyday life is datafied to be extracted like a natural resource. I show that such analogies are inapt and occlude colonial relations reproduced through datafication. Our understanding of these processes would find a firmer footing not in historical analogy, but in our colonial present. I propose that the modality of data's power lies not in the extraction of value as such, but in the interaction of orders of knowledge with orders of value. This reordering both acts as a motor of further colonial epistemic violence and creates the conditions for a new apparatus of racialized dispossession. Giving examples from migration governance, I set out its targets, objects, and operations.",
+      "references": [
+        "W46302826",
+        "W57902211",
+        "W178437142",
+        "W565479539",
+        "W826210559",
+        "W1522730867",
+        "W1527062398",
+        "W1535244151",
+        "W1584675582",
+        "W1867806556",
+        "W2041436136",
+        "W2047444021",
+        "W2051747673",
+        "W2057822073",
+        "W2070247381",
+        "W2095330420",
+        "W2104963004",
+        "W2133531461",
+        "W2222421717",
+        "W2288376631",
+        "W2298562067",
+        "W2332904369",
+        "W2336171935",
+        "W2434950551",
+        "W2461184404",
+        "W2462256240",
+        "W2474972129",
+        "W2528171058",
+        "W2554262882",
+        "W2562793958",
+        "W2596546088",
+        "W2734958388",
+        "W2761784120",
+        "W2777288681",
+        "W2777670113",
+        "W2782187476",
+        "W2790841493",
+        "W2791781884",
+        "W2804474924",
+        "W2883866907",
+        "W2889315866",
+        "W2895649879",
+        "W2904137191",
+        "W2910917352",
+        "W2912858382",
+        "W2921266705",
+        "W2925139534",
+        "W2935719450",
+        "W2938375826",
+        "W2946084067",
+        "W2948863724",
+        "W2949964873",
+        "W2954321710",
+        "W2969580338",
+        "W2990694874",
+        "W2994871909",
+        "W3005286286",
+        "W3011114193",
+        "W3020580484",
+        "W3042557844",
+        "W3085117000",
+        "W3093668839",
+        "W3151888636",
+        "W3156349801",
+        "W3162894761",
+        "W3169473207",
+        "W4229905570",
+        "W4231736063",
+        "W4236039514",
+        "W4238034212",
+        "W4247353848",
+        "W4247496600",
+        "W6996295658",
+        "W7024103744",
+        "W7058246141",
+        "W7064587612"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4361246717"
+      ],
+      "search_rank": 23,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Offers a strong theoretical rethinking of data colonialism and dispossession, but its examples come from migration governance with no African focus.",
+      "cocitation": 0.004145299145299146,
+      "coupling": 0.0408671277036344,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.6251,
+        "internal": 0.5339,
+        "issr": 0.3968,
+        "cocitation": 0.3624
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 25,
+        "internal": 37,
+        "issr": 54,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W7135399987",
+      "title": "Preventing AI extractivism: the case for braiding indigenous data justice with ABS for stronger AI data governance",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Maria Schulz",
+        "Jordan Loewen-Col\u00f3n"
+      ],
+      "venue": "AI & Society",
+      "venue_type": "journal",
+      "citations": 20,
+      "doi": "https://doi.org/10.1007/s00146-026-02931-z",
+      "abstract": "Artificial-intelligence systems are rapidly reproducing colonial extractivism by harvesting Indigenous linguistic, biometric, geospatial, and ecological data without consent, compensation, or accountability. Biotechnology offers a blueprint for curbing such practices: the Convention on Biological Diversity and its Nagoya Protocol obligate users of genetic resources to obtain Prior Informed Consent, negotiate Mutually Agreed Terms, and share benefits fairly. No comparable framework restrains the digital appropriation that underpins many AI products. Consequently, corporations and states monetize Indigenous knowledge systems under the banners of \u201copen data\u201d and \u201cscientific neutrality,\u201d eroding rights affirmed in the United Nations Declaration on the Rights of Indigenous Peoples (UNDRIP). In response to this rising risk of AI extractivism, we make the case for a binding, sui generis ABS protocol for AI data governance. First, through a series of case studies we demonstrate that AI extraction mirrors the colonial and biopiracy controversies that originally triggered Access\u2011and\u2011Benefit\u2011Sharing (ABS) rules in biotechnology. Second, we translate those rules into a digital register by braiding two Indigenous data\u2011governance frameworks\u2014OCAP \u00ae (Ownership, Control, Access, Possession) and the CARE Principles (Collective Benefit, Authority to Control, Responsibility, Ethics)\u2014inside the ABS triad of consent, terms, and benefit\u2011sharing. The resulting model grounds technical safeguards in relational accountability and Indigenous legal orders. Such an instrument would compel transparent negotiations with Indigenous rights\u2011holders, assign enforceable authority over data across the AI lifecycle, and require equitable redistribution of the economic value generated by models trained on Indigenous data. Embedding ABS principles into AI governance offers a decolonial pathway that centers Indigenous epistemologies, promotes ethical foresight, and transforms AI from a vehicle of digital colonialism into a space for algorithmic justice.",
+      "references": [
+        "W1598186478",
+        "W1972533335",
+        "W1982084274",
+        "W2028301228",
+        "W2073674729",
+        "W2182933069",
+        "W2298623662",
+        "W2626588954",
+        "W2787075213",
+        "W2995572750",
+        "W3014488411",
+        "W3023937621",
+        "W3041968715",
+        "W3047579825",
+        "W3096612675",
+        "W3097085767",
+        "W3133056092",
+        "W3201862282",
+        "W4214588172",
+        "W4234049206",
+        "W4281615125",
+        "W4286266880",
+        "W4310330806",
+        "W4311000453",
+        "W4312775523",
+        "W4313444841",
+        "W4383197335",
+        "W4392249698",
+        "W4400350826",
+        "W4404518260",
+        "W4410468078",
+        "W6988191783",
+        "W7126448667"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7135399987"
+      ],
+      "search_rank": 26,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Strongly engages colonial AI extractivism and exploitation, but focuses on Indigenous data justice frameworks (OCAP, CARE, UNDRIP) rather than African contexts.",
+      "cocitation": 0.0,
+      "coupling": 0.048827575707712394,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.5385,
+        "internal": 0.35,
+        "issr": 0.3985,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 42,
+        "internal": 50,
+        "issr": 53,
+        "cocitation": 56
+      }
+    },
+    {
+      "id": "W7210282484",
+      "title": "ATLAS XXII ATLAS OF AFRICA: Extraction, Infrastructure, Debt, and the Struggle for Domestic Value Retention",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Signal Rupture"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.22543853",
+      "abstract": "ATLAS XXII \u2014 ATLAS OF AFRICA Extraction, Infrastructure, Debt, and the Struggle for Domestic Value Retention Description ATLAS XXII \u2014 ATLAS OF AFRICA evaluates a bounded and falsifiable proposition: many African economies provide the most direct test of the Developmental Lock\u2011In Hypothesis, but the continent cannot be treated as a single case. Sector, country, ownership, conflict, geography, and institutional variation are analytically decisive. The manuscript does not treat countries as essences, does not equate commodity dependence or foreign participation with extraction, and does not infer constraint from specialization alone. Instead, it specifies the causal, temporal, and distributional conditions under which external pressure, low domestic retention, uncompensated labour and ecological burdens, weakened substitution, and constrained agency can reproduce asymmetric dependence. The manuscript formalizes the SR developmental pathway using five core variables: domestically retained and broadly usable value (R); unremediated labour, ecological, fiscal, and institutional burdens (B); substitution and recovery capacity (S); dependence on external markets, finance, technology, or infrastructure (D); and executable bargaining and policy agency (A). These variables are linked to renewed externalization (X) through an explicit dynamic representation. ATLAS XXII establishes exclusion rules against overclaiming, defines rival mechanisms for each hypothesis, and sets evidence grades (E0\u2013E6) that govern permissible inference. Measurement architecture is fully specified. The manuscript uses OECD TiVA to distinguish gross trade from value\u2011added origin; UNIDO industrial statistics to track productive structure; UNCTAD indicators to identify commodity dependence and diversification constraints; and World Bank data to measure structural change. Variables include commodity dependence and export concentration, local content and supplier depth, debt\u2011linked infrastructure terms, ownership and profit allocation, energy and logistics access, and labour, community, and ecological incidence. Every variable must carry source provenance, definition, unit, coverage, transformation code, uncertainty, and missingness rules. The empirical design compares Nigeria, South Africa, and a stratified set of mineral, agricultural, energy, and diversified economies, with country evidence overriding continental generalization. ATLAS XXII is time\u2011bounded, mechanism\u2011driven, and explicitly revisable. It is designed for public\u2011interest analysis, resilience evaluation, and restoration\u2011oriented policy assessment. How It Contributes 1. Cross\u2011country causal architectureATLAS XXII converts SR\u2019s country\u2011level diagnostics into a comparable, mechanism\u2011based analytical system for Africa. It supplies explicit variables, dynamic functions, rival explanations, falsification gates, and evidence grades, enabling SR to move from narrative diagnostics to reproducible comparative science. This establishes the methodological backbone for regional and planetary inference. 2. Formalization of the Developmental Lock\u2011In Hypothesis in extractive and infrastructure\u2011dependent contextsThe manuscript provides a dynamic, testable representation of developmental lock\u2011in where extraction, infrastructure dependency, debt arrangements, and external ownership interact. It specifies required temporal order, mediation, and rival mechanisms, preventing deterministic or moralized interpretations. Lock\u2011in becomes a conditional, falsifiable sequence rather than a label or structural destiny. 3. Distributional, ecological, and community integrationATLAS XXII embeds labour capture, ecological depletion, community burden, and subnational inequality directly into causal evaluation. Rising domestic value added or infrastructure expansion cannot establish restoration unless wages, tax capacity, ecological remediation, community outcomes, and local capability improve. This prevents misclassification of extraction\u2011led growth as structural recovery and ensures that capability formation, burden remediation, and fair retention remain central. 4. Measurement and reproducibility protocolThe manuscript establishes SR\u2019s measurement hygiene: source provenance, transformation code, uncertainty, sensitivity checks, explicit coverage windows, and non\u2011interchangeability of indicators. It defines reproducibility rules\u2014data manifests, code publication, preregistration, holdout cases, and correction visibility\u2014ensuring that SR claims remain transparent, auditable, and scientifically durable. 5. Restoration architectureATLAS XXII defines restoration as regional processing and power markets, contract and ownership transparency, local supplier and engineering ecosystems, and revenue, community, and ecological accountability. It provides policy evaluation gates that prevent superficial upgrading narratives and ensure interventions are assessed on capability formation, burden remediation, and real refusal capacity. This anchors SR\u2019s ethical purpose: increasing societies\u2019 ability to retain gains, govern essential systems, absorb shocks fairly, and choose their developmental path.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7210282484"
+      ],
+      "search_rank": 43,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Analyzes resource extraction, debt, and asymmetric dependence in Africa, but concerns commodity economies rather than digital colonialism or data extraction.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.3455,
+        "cocitation": 0.3471
+      },
+      "ranks": {
+        "relevance": 57,
+        "citations": 57,
+        "internal": 57,
+        "issr": 57,
+        "cocitation": 57
+      }
+    },
+    {
+      "id": "W7225726970",
+      "title": "Digital Colonialism and the Global Distribution of AI Harm",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Thorsten Rudroff"
+      ],
+      "venue": "Sustainable development goals series",
+      "venue_type": "book series",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-3-032-44735-7_9",
+      "abstract": "",
+      "references": [
+        "W2887066107",
+        "W2902634493",
+        "W2962059918",
+        "W3134595736",
+        "W4402533807"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7225726970"
+      ],
+      "search_rank": 49,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Concerns digital colonialism and AI harm, but framed as a global distribution analysis with no evidence of African focus and no abstract to confirm data practice analysis.",
+      "cocitation": null,
+      "coupling": 0.009534625892455923,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.3192,
+        "cocitation": 0.3471
+      },
+      "ranks": {
+        "relevance": 58,
+        "citations": 58,
+        "internal": 58,
+        "issr": 58,
+        "cocitation": 58
+      }
+    },
+    {
+      "id": "W7250272427",
+      "title": "Fiscal Extraction, Founder Demographics, and Innovation in African Economies: A Structural Analysis of Premature Taxation, Imitative Entrepreneurship, and Industrial Growth",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Heman Ondieki"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.25065126",
+      "abstract": "",
+      "references": [
+        "W2022921956",
+        "W3123282572",
+        "W3149371260",
+        "W4298413470"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7250272427"
+      ],
+      "search_rank": 38,
+      "relevance": 0.167,
+      "overall": 0,
+      "scores": [
+        0,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns fiscal/tax extraction and entrepreneurship in African economies, not digital colonialism or data extraction.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.167,
+        "citations": 0.1169,
+        "internal": 0.1169,
+        "issr": 0.1543,
+        "cocitation": 0.1917
+      },
+      "ranks": {
+        "relevance": 59,
+        "citations": 59,
+        "internal": 59,
+        "issr": 59,
+        "cocitation": 59
+      }
+    }
+  ],
+  "removed": []
+}

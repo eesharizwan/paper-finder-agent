@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Finder</title>
+<style>
+:root{--paper:#f7f9fc;--sheet:#fff;--ink:#14233c;--soft:#566479;--line:#cfd8e4;--up:#00695c;--upbg:#dcf0ec;--focus:#2457c5;
+--serif:Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans)}
+main{max-width:860px;margin:0 auto;padding:40px 24px 96px}
+h1{font:600 34px/1.15 var(--serif);margin:0 0 20px;letter-spacing:-.01em}
+h2{font:600 20px/1.3 var(--serif);margin:0}
+button,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+textarea{display:block;width:100%;min-height:104px;padding:14px 16px;font:19px/1.45 var(--serif);background:var(--sheet);border:1.5px solid var(--ink);border-radius:4px;resize:vertical}
+.act{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:14px}
+#go{background:var(--ink);color:#fff;border:0;border-radius:4px;padding:11px 22px;font-weight:600;cursor:pointer}
+#go:disabled{opacity:.55;cursor:default}
+.eg{color:var(--soft);font-size:15px}
+.eg button{background:none;border:0;padding:4px 0;margin-left:10px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#state{margin-top:28px;min-height:24px}
+#bar{height:4px;background:var(--line);margin-top:10px;overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .5s}
+.error{border-left:4px solid #b3261e;padding:4px 14px}
+#read{margin:36px 0 0;padding:18px 0;border-top:1.5px solid var(--ink)}
+#read dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 20px;margin:12px 0 0;font-size:15px}
+#read dt{color:var(--soft)}#read dd{margin:0}#read ul{margin:0;padding-left:18px}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;border-top:1.5px solid var(--ink);padding-top:18px}
+.pick{display:flex;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
+.pick button{border:0;background:var(--sheet);padding:8px 16px;font-size:15px;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--ink);color:#fff}
+.pick button:focus-visible{outline-offset:-4px}
+.note{color:var(--soft);font-size:15px;margin:8px 0 0;max-width:68ch}
+ol{list-style:none;margin:12px 0 0;padding:0}
+#list>li{display:grid;grid-template-columns:56px 1fr;padding:18px 0;border-bottom:1px solid var(--line);background:var(--paper)}
+.n{font:600 28px/1.1 var(--serif);font-variant-numeric:tabular-nums}
+#list a{font:600 19px/1.3 var(--serif);color:var(--ink);text-decoration-color:var(--line);text-underline-offset:3px;overflow-wrap:anywhere}
+#list a:hover{text-decoration-color:currentColor}
+.by{color:var(--soft);font-size:15px;margin-top:3px}
+.why{margin-top:7px;max-width:72ch}
+.facts{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px;font-size:15px;color:var(--soft)}
+.move{color:var(--up);background:var(--upbg);padding:0 8px;border-radius:3px;font-weight:600}
+#more{margin-top:20px;background:none;border:1.5px solid var(--ink);border-radius:4px;padding:9px 18px;cursor:pointer}
+details{margin-top:28px;font-size:15px}summary{cursor:pointer;font-weight:600}details li{margin-top:8px}
+[hidden]{display:none!important}
+@media(max-width:560px){main{padding:28px 16px 64px}h1{font-size:28px}#list>li{grid-template-columns:40px 1fr}.n{font-size:22px}#read dl{grid-template-columns:1fr;gap:2px}#read dd{margin-bottom:8px}.eg button{display:block;margin:0;text-align:left}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Describe the papers you want to find</h1>
+<form id="form">
+  <textarea id="request" aria-label="Your request" maxlength="2000" placeholder="For example: papers after 2020 on how LSM trees balance read and write costs"></textarea>
+  <div class="act"><button id="go">Find papers</button>
+  <span class="eg">Try<button type="button">LSM tree Bloom filter merge policy read write amplification</button></span></div>
+</form>
+<div id="state" role="status" aria-live="polite"></div>
+<div id="bar" hidden><i></i></div>
+<div id="out" hidden>
+  <section id="read"><h2>How your request was read</h2><dl></dl></section>
+  <section>
+    <div class="top"><h2 id="count"></h2>
+      <div class="pick" role="group" aria-label="Rank papers by">
+        <button data-by="cocitation" aria-pressed="true">With citation links</button>
+        <button data-by="relevance" aria-pressed="false">Relevance only</button></div></div>
+    <p class="note" id="note"></p>
+    <ol id="list"></ol>
+    <button id="more">Show 10 more</button>
+    <details id="trusted"><summary>Papers used to check citation links</summary><ul></ul></details>
+    <details id="removed"><summary></summary><ul></ul></details>
+  </section>
+</div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+let data=null,by="cocitation",shown=10;
+// Titles and abstracts come from outside sources, so they are only ever added as plain text.
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const say=(text,bad)=>{$("#state").textContent=text;$("#state").className=bad?"error":""};
+const bar=n=>{$("#bar").hidden=n==null;$("#bar i").style.width=(n||0)+"%"};
+const plural=(n,w)=>n.toLocaleString()+" "+w+(n===1?"":"s");
+
+function stage(text){
+  const m=text.match(/scored (\d+) of (\d+)/);
+  if(m)return["Reading and scoring papers: "+m[1]+" of "+m[2],20+65*m[1]/Math.max(1,m[2])];
+  if(/^Searching/.test(text))return["Searching for papers",10];
+  if(/^Scoring/.test(text))return["Reading and scoring papers",20];
+  if(/^Checking/.test(text))return["Checking which papers are cited together",90];
+  return[text,4];
+}
+async function call(url,options){
+  let r;try{r=await fetch(url,options)}catch{throw Error("The page lost contact with the agent. Check that web.py is still running in the Terminal.")}
+  const j=await r.json();if(!r.ok)throw Error(j.error||"The search failed.");return j;
+}
+async function find(){
+  const request=$("#request").value.trim();
+  if(!request){say("Describe the papers you want first.",true);$("#request").focus();return}
+  $("#go").disabled=true;$("#out").hidden=true;say("Reading your request");bar(4);
+  try{
+    const{id}=await call("/api/search",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({request})});
+    for(;;){
+      await new Promise(r=>setTimeout(r,1000));
+      const job=await call("/api/search/"+id);
+      if(job.error)throw Error(job.error);
+      if(job.result){data=job.result;break}
+      const[text,n]=stage(job.stage);if($("#state").textContent!==text)say(text);bar(n);
+    }
+    say("");by="cocitation";shown=10;show();
+  }catch(e){say(e.message,true)}
+  bar(null);$("#go").disabled=false;
+}
+function row(p){
+  const li=el("li");li.dataset.id=p.id;li.append(el("div","n",p.ranks[by]));
+  const d=el("div"),a=el("a",null,p.title);
+  if(/^https:\/\//.test(p.link)){a.href=p.link;a.target="_blank";a.rel="noopener noreferrer"}
+  d.append(a);
+  const who=p.authors.slice(0,3).join(", ")+(p.authors.length>3?" and others":"");
+  d.append(el("div","by",[who,p.venue,p.year].filter(Boolean).join(", ")));
+  if(p.why)d.append(el("div","why",p.why));
+  const f=el("div","facts"),gain=p.ranks.relevance-p.ranks.cocitation;
+  f.append(el("span",null,"Relevance "+Math.round(p.relevance*100)+"%"),el("span",null,plural(p.citations,"citation")));
+  if(by==="cocitation"&&gain>0)f.append(el("span","move","Up "+plural(gain,"place")+" from citation links"));
+  if(by==="cocitation"&&p.linked==null)f.append(el("span",null,"Too few citations to check links"));
+  d.append(f);li.append(d);return li;
+}
+function draw(){
+  const list=$("#list"),old=new Map([...list.children].map(e=>[e.dataset.id,e.getBoundingClientRect().top]));
+  const papers=[...data.papers].sort((a,b)=>a.ranks[by]-b.ranks[by]).slice(0,shown);
+  list.replaceChildren(...papers.map(row));
+  $("#more").hidden=shown>=data.papers.length;
+  $("#note").textContent=by==="cocitation"?"Papers rise when later work cites them together with the most relevant results.":"Papers are ordered only by how well their text matches your request.";
+  document.querySelectorAll("[data-by]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.by===by));
+  if(old.size&&!matchMedia("(prefers-reduced-motion: reduce)").matches)for(const e of list.children){
+    const from=old.has(e.dataset.id)?old.get(e.dataset.id)-e.getBoundingClientRect().top:0;
+    if(from)e.animate([{transform:`translateY(${from}px)`},{transform:"none"}],{duration:600,easing:"cubic-bezier(.2,.7,.2,1)"});
+  }
+}
+function show(){
+  const dl=$("#read dl");dl.replaceChildren();
+  const add=(name,value)=>{if(!value||!value.length)return;const dd=el("dd");
+    if(Array.isArray(value)){const ul=el("ul");value.forEach(v=>ul.append(el("li",null,v)));dd.append(ul)}else dd.textContent=value;
+    dl.append(el("dt",null,name),dd)};
+  add("Topic",data.topic);add("A good match",data.criteria);
+  const a=data.year_from,b=data.year_to;add("Published",a&&b?a+" to "+b:a?a+" or later":b?b+" or earlier":"");
+  add("Type",data.journal_only?"Journal articles only":"");add("Leave out",data.exclude.join(", "));
+  $("#count").textContent=data.papers.length?plural(data.papers.length,"paper")+" found":"No papers found. Try describing the topic more broadly.";
+  document.querySelector(".pick").hidden=$("#note").hidden=!data.papers.length;
+  const fill=(id,items)=>{$(id).hidden=!items.length;$(id).open=false;$(id+" ul").replaceChildren(...items.map(t=>el("li",null,t)))};
+  fill("#trusted",data.trusted);
+  fill("#removed",data.removed.map(p=>p.title+(p.why?": "+p.why:"")));
+  $("#removed summary").textContent=plural(data.removed.length,"paper")+" left out because of your request";
+  $("#list").replaceChildren();$("#out").hidden=false;draw();
+}
+$("#form").addEventListener("submit",e=>{e.preventDefault();find()});
+$("#request").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!$("#go").disabled)find()}});
+$(".eg button").addEventListener("click",e=>{$("#request").value=e.target.textContent;$("#request").focus()});
+document.querySelectorAll("[data-by]").forEach(b=>b.addEventListener("click",()=>{if(by!==b.dataset.by){by=b.dataset.by;draw()}}));
+$("#more").addEventListener("click",()=>{shown+=10;draw()});
+</script>
+</body>
+</html>

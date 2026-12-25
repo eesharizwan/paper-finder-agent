@@ -1,0 +1,3837 @@
+{
+  "request": "The foundational book or text arguing that former colonial powers retain economic and political control over newly independent African states through foreign aid and multinational corporations",
+  "plan": {
+    "topic": "The neocolonialism thesis that former colonial powers retain economic and political control over newly independent African states through foreign aid and multinational corporations.",
+    "queries": [
+      "neocolonialism Africa foreign aid corporations",
+      "Nkrumah neo-colonialism last stage imperialism",
+      "economic dependency newly independent African states"
+    ],
+    "titles": [
+      {
+        "title": "Neo-Colonialism: The Last Stage of Imperialism",
+        "author": "Nkrumah"
+      },
+      {
+        "title": "How Europe Underdeveloped Africa",
+        "author": "Rodney"
+      },
+      {
+        "title": "Neo-Colonialism in West Africa",
+        "author": "Amin"
+      }
+    ],
+    "exclude": [],
+    "criteria": [
+      "Argues that former colonial powers retain control over newly independent African states",
+      "Attributes this control to economic mechanisms such as foreign aid and multinational corporations",
+      "Concerns Africa in the post-independence period"
+    ],
+    "year_from": null,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "Neo-Colonialism: The Last Stage of Imperialism",
+      "Le n\u00e9o-colonialisme : dernier stade de l'imp\u00e9rialisme",
+      "Langan Mark: Neo-Colonialism and the Poverty of 'Development' in Africa, Palgrave Macmillan, 2017",
+      "Colonialism, Neo\u2010",
+      "Foreign aid in the post-colonial Africa: Means for building democracy or ensuring Western domination?",
+      "Neo-colonialism, Nkrumah and Africa-Europe ties",
+      "The Effects of Neocolonialism on Africa\u2019s Development",
+      "A Review of \"Neo-colonialism the last stage of imperialism\"",
+      "Neo-colonialism and Africa\u2019s Development: A Critical Review",
+      "Africa's Backwardness: The Danger Of Abusive Reference To Neo-colonialism"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W3125059977",
+      "title": "Neo-Colonialism: The Last Stage of Imperialism",
+      "year": 1967,
+      "type": "article",
+      "authors": [
+        "Kwame Nkrumah"
+      ],
+      "venue": "Science & Society",
+      "venue_type": "journal",
+      "citations": 337,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "title"
+      ],
+      "ids": [
+        "W3125059977",
+        "W1995370210"
+      ],
+      "search_rank": 11,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Nkrumah's foundational text arguing that nominally independent African states are controlled from outside through economic mechanisms including foreign aid and foreign investment/multinationals.",
+      "cocitation": 0.02222222222222222,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 1.0,
+        "internal": 1.0,
+        "issr": 0.85,
+        "cocitation": 1.0
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W3102020294",
+      "title": "Neo-colonialism and Africa\u2019s Development: A Critical Review",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Cyprian Uchenna Udegbunam"
+      ],
+      "venue": "Public Policy and Administration Research",
+      "venue_type": "journal",
+      "citations": 34,
+      "doi": "https://doi.org/10.7176/ppar/10-10-08",
+      "abstract": "This research work accessed Nkrumah\u2019s thought on neo-colonialism and Africa\u2019s development. The broad objective of the study is to develop a framework for the complete liberation of Africa from the negative impacts of neo-colonial powers in the socio-economic and political spheres of the region. This study is set to provide answers to such questions like: How has neo-colonialism impacted on Africa\u2019s development? How can African continent be liberated from neo-colonial influences in order to achieve its economic and political independence? The study adopted the secondary source of data collection in answering the above questions. The dependency theory was adopted as its framework of analysis. The study found amongst others that: African continent are still under the shackles of neo-colonialism because in most cases, the major political economy and socio-cultural ideas, belief, norms, values, practices, structures and institutions introduced by the respective colonial imperialist powers were not dismantled after their independence. The study concluded that, for Africa to overcome the problems of neo-colonialism and its instruments, in order to gain complete economic and political independence, they should fight and struggle against the external forces which have a vested interest in keeping them underdeveloped. This study therefore, recommended amongst others that, all the ideas, belief, norms, values, practices, structures and institutions introduced by the respective colonial imperialist powers in Africa before independence, should be dismantled since the colonial days is over in Africa.",
+      "references": [
+        "W586577553",
+        "W2310360835",
+        "W2806812083",
+        "W2953872603",
+        "W6990662722"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W3102020294"
+      ],
+      "search_rank": 2,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues Africa remains under neo-colonial control after independence, but attributes it broadly to inherited colonial structures and external forces rather than specifically to foreign aid and multinational corporations.",
+      "cocitation": 0.018565782044042915,
+      "coupling": 0.005233952441844398,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.7278,
+        "internal": 0.5446,
+        "issr": 0.687,
+        "cocitation": 0.7952
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 8,
+        "internal": 12,
+        "issr": 6,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W4385457957",
+      "title": "Foreign aid in the post-colonial Africa: Means for building democracy or ensuring Western domination?",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Getachew Fentahun"
+      ],
+      "venue": "Cogent Social Sciences",
+      "venue_type": "journal",
+      "citations": 71,
+      "doi": "https://doi.org/10.1080/23311886.2023.2241257",
+      "abstract": "Even though colonialism ended in the 1960s because of changes in the global political economy, imperialists\u2019 influence and exploitation have been persisting in the post-colonial period. Securing flag independence without economic autonomy, Africa has been keen-jerked by lack of finance, capital, and technical know-how which forced it to rely on Western donors and its former colonial masters for development and democracy assistance. Accordingly, Africa has received sizable industrialization, poverty reduction, good governance and democracy, and MDGs aid packages since its independence. However, despite the huge foreign aid it has been receiving, Africa has achieved neither sustainable economic development nor consolidated democracy. This paper is thus intended to appraise whether foreign aid is the means for democracy or tool of domination in the post-colonial Africa. Claiming that the foreign aid Africa has been receiving is systematic aid with repressive political conditionalities designed to instill liberal values in an illiberal continent that celebrates social wholeness, this article concluded that foreign aid becomes a neocolonial instrument of Western politico-economic and ideological domination that trades off the continent\u2019s sovereignty for aid and loan.",
+      "references": [
+        "W40714288",
+        "W42021368",
+        "W168823228",
+        "W1479679374",
+        "W1486076281",
+        "W1516245650",
+        "W1533369859",
+        "W1564881527",
+        "W1588679243",
+        "W1601034838",
+        "W1747756980",
+        "W1777166387",
+        "W1963561973",
+        "W1970275528",
+        "W1975599504",
+        "W1981253700",
+        "W1987739128",
+        "W1989511459",
+        "W1996121603",
+        "W2005413040",
+        "W2008749442",
+        "W2009701196",
+        "W2011218684",
+        "W2011715611",
+        "W2016767358",
+        "W2016994812",
+        "W2022825945",
+        "W2046861294",
+        "W2063193783",
+        "W2066408070",
+        "W2083434723",
+        "W2084089330",
+        "W2097144049",
+        "W2107648652",
+        "W2109715072",
+        "W2134513034",
+        "W2135548561",
+        "W2137992940",
+        "W2151844027",
+        "W2159240055",
+        "W2162915734",
+        "W2167155027",
+        "W2168803666",
+        "W2235896461",
+        "W2307433480",
+        "W2401885523",
+        "W2501211174",
+        "W2548571884",
+        "W2568276399",
+        "W2770733723",
+        "W2803354958",
+        "W2830063892",
+        "W2891996052",
+        "W2902562038",
+        "W2924376309",
+        "W2965940622",
+        "W3001557359",
+        "W3121780191",
+        "W3122296048",
+        "W3125957469",
+        "W4211028204",
+        "W4231862775",
+        "W4233810798",
+        "W4238411454",
+        "W4242131869",
+        "W4244873839",
+        "W4245581049",
+        "W4300925275",
+        "W6908708249",
+        "W7049168454",
+        "W7070385349"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4385457957"
+      ],
+      "search_rank": 12,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Fully matches the argument (Western/former-colonial domination of post-independence Africa via foreign aid) but is a 2023 analysis, not the foundational text.",
+      "cocitation": 0.015458937198067632,
+      "coupling": 0.008786490411173459,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.8034,
+        "internal": 0.5831,
+        "issr": 0.7162,
+        "cocitation": 0.7918
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 3,
+        "internal": 9,
+        "issr": 3,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W2597165954",
+      "title": "The Untold History of Neocolonialism in Africa (1960-2011)",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Md Shafiqur Rahaman",
+        "Md. Rawshan Yeazdani",
+        "Rashed Mahmud"
+      ],
+      "venue": "History Research",
+      "venue_type": "journal",
+      "citations": 55,
+      "doi": "https://doi.org/10.11648/j.history.20170501.12",
+      "abstract": "After the Second World War, the imperialist trends of the eighteenth and nineteenth century began to decline. Through collective struggles, the Africans achieved independence from the whites. But though they attained freedom, they could not imagine the fact that it was just a treacherous exchange of power between the out-going masters and few of their faithful heirs. In the colonial period, the European rulers propagated that as the Africans had no culture and history of their own, it was their holy duty to civilize the native Africans. Thus, they regarded themselves superior to Africans whose culture they considered inferior, uncivilized, and savage. In the name of spreading civilization, they dominated, oppressed, tyrannized and persecuted the native Africans not only economically and politically, but also culturally. When the Europeans left, the Africans got political freedom, but the foul practice of imperialism did not end. It appeared in a new form namely neocolonialism which the scholars had branded as the worst form of imperialism. This camouflaged imperialist practice is turning Africa into a museum of acute poverty, hunger, corruption and famine. The paper aims at elucidating the effects of neocolonialism in Africa from four major perspectives\u2013 economic, political, cultural and literary.",
+      "references": [
+        "W1525027490",
+        "W1576274274",
+        "W1993221240",
+        "W2151689267",
+        "W4256573707"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2597165954"
+      ],
+      "search_rank": 50,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues neocolonialism sustained foreign domination after African independence, matching the argument, but is a 2017 article rather than the foundational text and does not focus specifically on aid and MNCs.",
+      "cocitation": 0.01757586214107953,
+      "coupling": 0.01098901098901099,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.752,
+        "internal": 0.6738,
+        "issr": 0.6992,
+        "cocitation": 0.7819
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 7,
+        "internal": 5,
+        "issr": 5,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W4386574435",
+      "title": "The Effects of Neocolonialism on Africa\u2019s Development",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Obikwelu Ifeanyi John",
+        "G\u00e9rard-Marie Messina",
+        "Andy Chukwuemeka Odumegwu"
+      ],
+      "venue": "PanAfrican Journal of Governance and Development (PJGD)",
+      "venue_type": "journal",
+      "citations": 45,
+      "doi": "https://doi.org/10.46404/panjogov.v4i2.4846",
+      "abstract": "This article examines the effects of neocolonialism on Africa\u2019s development and explores potential strategies to counter its negative impact. The legacy of colonialism has cast a long shadow over the continent, with neocolonial practices posing significant obstacles to sustained socio-economic growth and self-determination. This study aims to extensively understand neocolonialism\u2019s multifaceted impacts on Africa\u2019s economic growth and development by employing a qualitative approach and analyzing secondary data sources. The analysis highlights the intricate dynamics of neocolonial control in Africa, including economic dominance, political interference, cultural subjugation, and power imbalances. Moreover, it sheds light on the role of foreign aid and trade, multinational corporations, and international financial institutions in perpetuating neocolonial practices. These means and mechanisms enable the former colonial powers to exert indirect influence over Africa\u2019s economic and political landscape, impeding genuine progress. Findings reveal that Africa\u2019s nominal and flag independence following decolonization has not translated into genuine autonomy and self-sufficiency. Instead, the continent continues to face economic dependence, corruption, and stunted development due to neocolonial exploitation. The exploitation of Africa\u2019s vast natural and human resources, unequal trade relationships, and support for authoritarian regimes have all contributed to the continent\u2019s ongoing struggles. To address these challenges, the article proposes tentative strategies and solutions. These include promoting fair trade practices, empowering African nations to regain control over their resources and economies, promoting regional integration and cooperation, strengthening governance and institutions, and fostering a more equitable global economic order. Africa can achieve genuine economic growth, social progress, and self-determination by countering neocolonial practices and fostering sustainable development. Acknowledging the complex web of neocolonial dynamics is crucial for formulating effective strategies and policies to dismantle neocolonial structures and promote sustainable development.",
+      "references": [
+        "W271101116",
+        "W300386134",
+        "W1483640040",
+        "W1570069597",
+        "W1967197726",
+        "W1995370210",
+        "W2026894234",
+        "W2027852500",
+        "W2070616477",
+        "W2108047798",
+        "W2147103676",
+        "W2286401649",
+        "W2320031870",
+        "W2555319932",
+        "W2564021529",
+        "W2568276399",
+        "W2597165954",
+        "W2619636211",
+        "W2750533214",
+        "W2763141668",
+        "W3055334394",
+        "W3157558506",
+        "W4200507220",
+        "W4205257951",
+        "W4236507855",
+        "W4255507629",
+        "W4293538885",
+        "W4300069243",
+        "W4300106171",
+        "W4302559365",
+        "W6960075234"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4386574435"
+      ],
+      "search_rank": 28,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Makes exactly the requested argument (former colonial powers controlling post-independence Africa via foreign aid and multinational corporations) but is a 2023 article, not the foundational text.",
+      "cocitation": 0.01414141414141414,
+      "coupling": 0.04588591363605923,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.7803,
+        "internal": 0.7123,
+        "issr": 0.8286,
+        "cocitation": 0.774
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 6,
+        "internal": 2,
+        "issr": 2,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W639131761",
+      "title": "Le n\u00e9o-colonialisme : dernier stade de l'imp\u00e9rialisme",
+      "year": 1973,
+      "type": "book",
+      "authors": [
+        "Kwame Nkrumah"
+      ],
+      "venue": "Pr\u00e9sence africaine eBooks",
+      "venue_type": "ebook platform",
+      "citations": 35,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W639131761"
+      ],
+      "search_rank": 57,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "This is Nkrumah's foundational Neo-Colonialism: The Last Stage of Imperialism (French edition), which argues former colonial powers retain control over newly independent African states via foreign aid and multinational corporations.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8846,
+        "internal": 0.7,
+        "issr": 0.7,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 2,
+        "internal": 3,
+        "issr": 4,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W4405451583",
+      "title": "Neocolonial Realities of Western Aid in Africa during 21st Century",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Rwemalika Mireille",
+        "Twagirimana Bindi Bienvenue Alain",
+        "Samuel Adejare Animashaun"
+      ],
+      "venue": "Asian Journal of Education and Social Studies",
+      "venue_type": "journal",
+      "citations": 7,
+      "doi": "https://doi.org/10.9734/ajess/2024/v50i121697",
+      "abstract": "This article explores the neocolonial dynamics of Western aid to Africa in the 21st century, analyzing its historical origins, contemporary mechanisms, and socio-economic impacts. Despite the formal end of colonial rule, African nations remain entrenched in dependency systems that mirror colonial exploitation. Structural adjustment programs compelled by international financial institutions have exacerbated economic subjugation, undermined sovereignty, and facilitated resource extraction to benefit Western corporations. Western aid often imposes cultural norms and values, weakening indigenous knowledge systems and traditions. Through detailed analyses and case studies of nations such as Congo, Angola, Mozambique, Sudan, and Nigeria, the study identifies recurring patterns of elite capture and systemic corruption that divert aid benefits away from the broader population. In Congo, for instance, resource exploitation has driven persistent conflict and poverty. Angola and Mozambique have faced similar dynamics, with foreign interference fueling civil unrest and resource-driven inequalities. In Sudan, neocolonial pressures have exacerbated internal conflicts and hindered political stability. Nigeria, despite its vast oil wealth, illustrates the paradox of resource abundance coexisting with widespread poverty and infrastructure decay, highlighting the structural deficiencies imposed by neocolonial frameworks. Findings reveal that Western aid mechanisms perpetuate underdevelopment, stifling sustainable growth and local agency while maintaining a dependency cycle. The article decolonized approach to aid, centered on equitable partnerships, African-led development strategies, and transformative practices that prioritize local needs and self-reliance. By addressing these systemic challenges, Africa progress toward sovereignty, inclusivity, and sustainable development beyond the shadow of neocolonialism.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4405451583"
+      ],
+      "search_rank": 22,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Argues Western aid and corporations perpetuate colonial-style dependency in Africa, matching the mechanisms, but focuses on 21st-century dynamics rather than the foundational text or newly independent states.",
+      "cocitation": 0.009771629336846728,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6125,
+        "internal": 0.5054,
+        "issr": 0.5714,
+        "cocitation": 0.6373
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 16,
+        "internal": 22,
+        "issr": 14,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W4402713594",
+      "title": "French colonialism and neocolonialism in Africa: A comprehensive analysis",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Chanda Chansa Thelma",
+        "Edwin Vinandi Phiri",
+        "Zohaib Hassan Sain",
+        "Mwila Mwenda Gilbert",
+        "Yusuf Olayinka Shogbesan",
+        "Daniel Monta Mulenga"
+      ],
+      "venue": "World Journal of Advanced Research and Reviews",
+      "venue_type": "journal",
+      "citations": 11,
+      "doi": "https://doi.org/10.30574/wjarr.2024.23.3.2832",
+      "abstract": "The study examined how French colonialism has shaped political, economic, and social structures across the continent, focusing on the exploitation of resources, suppression of indigenous governance, and cultural imposition. It further delves into neocolonialism, where former colonies, despite gaining independence, remain economically dependent and politically influenced by France through mechanisms such as economic aid, military interventions, and Francophone networks. The study was qualitative in nature and the research design was descriptive as well as analytical which aimed to describe and analyze the historical and contemporary impacts of French colonialism and neocolonialism. The study was conducted within four selected universities under social sciences departments specifically. Purposive sampling was used to select participants who understand the historical impact of French colonialism and how it continues to influence African nations under neocolonial structures. The study consisted 100 respondents; University Lecturers, Students and selected members from Civil Society Organizations. The data collection process involved documentary review, literature review and conducting individual interviews on the participants. The collected was analyzed using themes and content analysis from the objectives of the study. The findings revealed that French colonialism imposed direct rule, extracting natural resources and exploiting labor, while reshaping social and political structures to align with French interests. Additionally, even after the formal end of colonialism in the mid-20th century, neocolonialism emerged, with France maintaining influence through economic dependencies, political alliances, and military interventions. This neocolonial dynamic has continued to shape the trajectory of African nations, as they navigate sovereignty within a globalized economy still influenced by their colonial past. The study therefore recommended for African nations to prioritize economic self-sufficiency and diversify their trade relationships to reduce dependence on France.",
+      "references": [
+        "W42021368",
+        "W2028760543",
+        "W2147103676",
+        "W2258753807",
+        "W2266683483",
+        "W2527206982",
+        "W2912314865",
+        "W2978189969",
+        "W3091406548",
+        "W4380207127",
+        "W4381434004",
+        "W4386800807",
+        "W4389304076",
+        "W4391578083",
+        "W4392890603",
+        "W4394693114",
+        "W6892420338",
+        "W6892524995",
+        "W6892826097",
+        "W6892925202",
+        "W6893039199",
+        "W7020518350",
+        "W7030397161",
+        "W7223656710"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4402713594"
+      ],
+      "search_rank": 15,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines French neocolonial control of independent African states via economic aid and other mechanisms, but is a recent study, not the foundational text.",
+      "cocitation": 0.004629629629629629,
+      "coupling": 0.00869812255870197,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.6726,
+        "internal": 0.5446,
+        "issr": 0.6043,
+        "cocitation": 0.6071
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 12,
+        "internal": 16,
+        "issr": 9,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W4385588669",
+      "title": "Langan Mark: Neo-Colonialism and the Poverty of 'Development' in Africa, Palgrave Macmillan, 2017",
+      "year": 2023,
+      "type": "book-review",
+      "authors": [
+        "Stibor Griffin"
+      ],
+      "venue": "Journal of Regional Security",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.5937/jrs18-44312",
+      "abstract": "In Neo-Colonialism and the Poverty of 'Development' in Africa , Mark Langan successfully reintroduces the concept of neo-colonialism, coined by Kwame Nkrumah in Africa Must Unite ( 1963 ) and Neo-Colonialism: The Last Stage of Imperialism ( 1965 ), to the contemporary discussion of African development. Neo-colonialism has fallen out of favor amongst academics and policy-makers because it places the developed and developing world against each other. Neo-patrimonialism has come to dominate the academic literature on African development because it shifts the focus away from global power asymmetry towards domestic problems of \"big man\" politics and clientelism. Langan uses the framework of neo-colonialism to show the shortcomings of the neo-patrimonial school, and he shows how to apply the framework, through primarily a qualitative approach, to the contemporary politics of African development. Langan separates this book into eight chapters, each incorporating the ideas of neocolonialism into different aspects of African development. Chapter One acts as an introduction to the concepts and key thinkers. Figures such as Kwame Nkrumah and Walter Rodney are discussed for their contribution to the study of neo-colonialism; conversely, Jean-Francois Bayart and Diane Cammack are discussed for their contributions to the neopatrimonial school \u2013 what Langan views as the obverse to neo-colonial thought. Chapters Two and Three focus on the strategic nature and role of foreign aid and investments in maintaining neo-colonial relations. Aid and investment programs place conditionality for the expressed purpose of achieving favorable business or political conditions in African states for primarily Western agents. The role of BRIC countries and the EU in neo-colonial projects is the focus of chapters four and five. The sixth chapter emphasizes the increasing nature of the securitization of development and the neo-colonial relationships that arise from it, while chapter seven describes the neo-colonial underpinnings of the United Nations Sustainable Development Goals. Finally, the eighth chapter concludes the book with a discussion on agency and sovereignty. Langan stresses the pivotal role African civil society groups can play in combating neo-colonial relations, as well as the potential of the African Union to become an institutional force to move Africa beyond global power imbalances. The main topic in Neo-Colonialism and the Poverty of 'Development' in Africa is how \"development\" in Africa in the last 60 years had been hindered by the actions of foreign actors. Langan's work counter the popular academic view of \"big men\" being the sole reason for underdevelopment, instead he highlights the processes that powerful states use to maintain the systems of neo-colonialism and underdevelopment. One of the processes states use to maintain these systems is through bilateral aid; these schemes allow for foreign states to, essentially, buy access to resources and keep \"big men\" in power. Foreign aid in Africa acts as a lubricant for allowing foreign access to land, water, minerals, and labor. Langan's discussion of BRIC countries shows the active role states like China play in the perpetuation of global power structures. Neo-colonialism, historically, has been thought to only apply to the actions of Western states, but the increasing role of China in Africa \u2013 through The Belt and Road Initiative \u2013 proves otherwise. A great strength of Neo-Colonialism and the Poverty of 'Development' in Africa is its ability to incorporate real-world examples of neo-colonialism in action to justify the importance of a neo-colonial framework in understanding African development \u2013 or underdevelopment. Neo-colonialism seeks to explain how and why foreign agents \u2013 states or multinational corporations \u2013 come to create political dominance over sovereign African states. In addition to aid, foreign agents are able to gain dominance by co-opting the elites within states, which is in line with the conclusions of neo-patrimonial scholars. However, the elites do not act with full agency, they are, instead, working with or at the behest of these agents. Langan conducts a content analysis using reports from international organizations and governments and combines it with prior research to provide evidence of the utility of the neo-colonial framework. Langan uncovers the direct links between policy changes in African states and foreign actors, concluding that foreign actors exploit this asymmetry for their own gain and limit the agency of African states. Neo-Colonialism and the Poverty of 'Development' in Africa substantiates neo-colonial theory with evidence that is often omitted from the discussion of African development in neo-patrimonial literature. In Chapter Two, the author compares Nkrumah's discussion of mining in 1965 to the modern oil industry in Ghana. Due to the extractive nature of the mining and oil industries, the profits and resources from these industries went to neo-colonial powers. The prospect of economic diversification in African states, like Ghana, has been limited due to the continued significance of these extractive industries being the focus of capital investments rather than investing in smaller sectors of the economy. Neo-patrimonial research would focus on the role of the African governments' corrupt practices, while ignoring the active role of neo-colonial structures. Additionally, Langan discusses and highlights the institutions which are perpetuating neo-colonial projects from the Communaut\u00e9 Financi\u00e8re Africaine (CFA) system set up by France in its decolonization of Africa, to the World Bank. Langan explains how food insecurity, limited access to clean water, and inequality are effects of the perpetuation of neo-colonialism. Many scholars and policy-makers in the West have highlighted that certain geo-economic strategies employed by China resemble neo-colonialism \u2013 this is referred to by Langan as the \"China threat\" discourse. Chinese officials often counter this discourse by citing the fact that there is \"South-South'' solidarity, or \"Bandung spirit, \" between China and African states. However, this is misleading, China \u2013 as well as other BRIC countries \u2013 is often simply acting in their best financial interests in Africa. Similar to Western states, China and other BRIC countries use power asymmetries to apply political pressures and aid conditionality to achieve greater material gains for themselves at the expense of development and people in Africa. Langan's point, by bringing up China and other emerging powers, is that neo-colonial practices do not have to be exclusive to Western powers \u2013 despite historical precedence for this notion. The relationship between neo-colonialism and regional security is two-fold. First, neocolonial ties \u2013 through both military interventions and donor aid \u2013 can often isolate certain ethnic minority groups by providing for one group but not another or by displacing groups from their land for the purpose of development. In Mali, this isolation \"widened the chasm\" between the minority Tuareg communities and the authorities, which resulted in violent clashes and later an insurrection (p. 170). Second, neo-colonialism, as argued by Langan, has led to an overall decrease in job opportunities and quality of life. For these reasons, many people have chosen to take dangerous journeys to Europe, seeking out greater opportunities. However, the neo-colonial powers have funded \"security states\" in Africa to limit the free movement of people, restrict civil liberties, and in some cases, detain migrants. This funding of \"security states\" has led to the proliferation of weapons across the region, causing instability due to the arms falling to militias and rebel groups. We see in the African context that the lack of development has kept states weak and the creation of \"security states\" has not solved this. The outcome, according to the research of Young ( 2013 ), is that weak states with higher levels of repression are more likely to generate conflict. In the Washington Consensus and post-Washington Consensus world, there have been few, if any, challenges presented against the Neo-liberal way of thinking. Langan's book is a call for the reintroduction and a re-evaluation of neo-colonialism, which challenges the orthodox way of thinking and exposes shortcomings of the neo-patrimonial view of African development. Neo-Colonialism and the Poverty of 'Development' in Africa by Mark Langan is worth reading for those interested in development and African studies. It provides valuable insight into understanding how and why certain problems of development in Africa not only remain but are a feature of the international system. The book uses qualitative methods and draws on sources from politicians, policy-makers, and scholars to help make sense of the present-day African development.",
+      "references": [
+        "W1973949349",
+        "W2150392156"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4385588669"
+      ],
+      "search_rank": 1,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Review of Langan's book that applies Nkrumah's neo-colonialism framework, including chapters on foreign aid and investment, to post-independence African development, but it is not the foundational text itself.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.5831,
+        "internal": 0.5831,
+        "issr": 0.5831,
+        "cocitation": 0.5831
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 17,
+        "internal": 7,
+        "issr": 10,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W4237275884",
+      "title": "Colonialism, Neo\u2010",
+      "year": 2012,
+      "type": "reference-entry",
+      "authors": [
+        "Bill Ashcroft"
+      ],
+      "venue": "Wiley eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1002/9780470670590.wbeog081",
+      "abstract": "This term was coined by Kwame Nkrumah, the first President of Ghana, and a leading exponent of pan\u2010Africanism, in his Neo\u2010Colonialism: The Last Stage of Imperialism (1965). This title, which echoed Lenin's definition of imperialism as the last stage of capitalism, suggested that, although countries like Ghana had achieved political independence, the ex\u2010colonial powers and the newly emerging superpowers such as the United States continued to play a decisive role in their cultures and economies through new instruments of indirect control such as international monetary bodies, particularly the IMF and World Bank, through the power of multinational corporations and cartels which artificially fixed prices in world markets, and through a variety of other educational and cultural nongovernmental organizations (NGOs). In fact, Nkrumah argued that neo\u2010colonialism was more insidious and more difficult to detect and resist than the direct control exercised by classic colonialism.",
+      "references": [
+        "W612321946",
+        "W615024585",
+        "W1536423127",
+        "W1537276405",
+        "W1548809303",
+        "W4234842427",
+        "W4254524419",
+        "W7020797082",
+        "W7030707593"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4237275884"
+      ],
+      "search_rank": 4,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Encyclopedia entry accurately summarizing Nkrumah's foundational argument that ex-colonial powers control newly independent African states via multinational corporations and monetary bodies, but it is a reference entry rather than the foundational text.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.5831,
+        "internal": 0.5831,
+        "issr": 0.5831,
+        "cocitation": 0.5831
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 18,
+        "internal": 8,
+        "issr": 11,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W3020460247",
+      "title": "Neo-colonialism, Nkrumah and Africa-Europe ties",
+      "year": 2020,
+      "type": "book-chapter",
+      "authors": [
+        "Mark Langan"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 10,
+      "doi": "https://doi.org/10.4324/9780429020193-6",
+      "abstract": "This chapter examines the claims made by Kwame Nkrumah and his diagnosis of the strategies and functioning of neo-colonial forms of relations between African polities and external powers. This focuses upon his concerns surrounding role of aid monies and foreign investment in subverting genuine empirical sovereignty. Nkrumah thus viewed neo-colonialism as a two-way relationship between elites in London, Brussels and Washington (and beyond) and their counterparts in certain African capital cities in the era of decolonization and Cold War power politicking. Importantly, diagnosis of neo-colonialism \u2013 in keeping with an African socialist critique of decolonization processes \u2013 also found expression in the works of Nkrumah\u2019s contemporaries \u2013 notably Julius Nyerere and Sekou Tour\u00e9. Finally, the chapter provides a reiteration of the key claims of Nkrumah regarding operation of neo-colonial forms of North-South relations. It also reflects on Nkrumah\u2019s discussion of the potential solutions to problem of neo-colonialism, namely contemporary possibilities for pan-African strategies aimed at overcoming neo-colonial influence and relationships.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3020460247"
+      ],
+      "search_rank": 21,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines Nkrumah's foundational neo-colonialism thesis (aid monies and foreign investment subverting newly independent African states' sovereignty), but is a secondary 2020 analysis rather than the text itself.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.7066,
+        "internal": 0.5831,
+        "issr": 0.5831,
+        "cocitation": 0.5831
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 10,
+        "internal": 10,
+        "issr": 12,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W3014965082",
+      "title": "A Review of \"Neo-colonialism the last stage of imperialism\"",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Kevin Leaven"
+      ],
+      "venue": "JMU Scholoraly Commons (James Madison University)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W2119729553",
+        "W2897295632",
+        "W2978888285",
+        "W6998908169"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3014965082"
+      ],
+      "search_rank": 56,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "A review of Nkrumah's foundational text, so it conveys his argument about aid and corporate control of post-independence Africa, but it is a review rather than the work itself.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.5831,
+        "internal": 0.5831,
+        "issr": 0.5831,
+        "cocitation": 0.5831
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 19,
+        "internal": 11,
+        "issr": 13,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W2930555456",
+      "title": "France \u00e0 fric: the CFA zone in Africa and neocolonialism",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Ian Taylor"
+      ],
+      "venue": "Third World Quarterly",
+      "venue_type": "journal",
+      "citations": 140,
+      "doi": "https://doi.org/10.1080/01436597.2019.1585183",
+      "abstract": "Over 50 years after 1960\u2019s \u2018Year of Africa\u2019, most of Francophone Africa continues to be embedded in a set of associations that fit very well with Kwame Nkrumah\u2019s description of neocolonialism, where postcolonial states are de jure independent but in reality constrained through their economic systems so that policy is directed from outside. This article scrutinises the functioning of the Communaut\u00e9 Financi\u00e8re Africaine (CFA), considering the role the currency has in persistent underdevelopment in most of Francophone Africa. In doing so, the article identifies the CFA as the most blatant example of functioning neocolonialism in Africa today and a critical device that promotes dependency in large parts of the continent. Mainstream analyses of the technical aspects of the CFA have generally focused on the exchange rate and other related matters. However, while important, the real importance of the CFA franc should not be seen as purely economic, but also political.",
+      "references": [
+        "W2862356",
+        "W123392506",
+        "W241995020",
+        "W584876403",
+        "W604688726",
+        "W619729142",
+        "W812531588",
+        "W1496670930",
+        "W1500633219",
+        "W1517670442",
+        "W1519045416",
+        "W1529706827",
+        "W1913365658",
+        "W1977848287",
+        "W1985419244",
+        "W1985448116",
+        "W2009148473",
+        "W2009563858",
+        "W2011309532",
+        "W2030045378",
+        "W2032976461",
+        "W2043500598",
+        "W2047397471",
+        "W2048675167",
+        "W2052354790",
+        "W2066191636",
+        "W2073845040",
+        "W2077266150",
+        "W2085265351",
+        "W2091629200",
+        "W2094083264",
+        "W2096676947",
+        "W2105393517",
+        "W2116326882",
+        "W2141192278",
+        "W2142328493",
+        "W2145591084",
+        "W2154593120",
+        "W2155346737",
+        "W2167786065",
+        "W2168313859",
+        "W2203570352",
+        "W2283688274",
+        "W2287057649",
+        "W2302185208",
+        "W2318127935",
+        "W2320206251",
+        "W2412626960",
+        "W2477467416",
+        "W2547048305",
+        "W2586580407",
+        "W2597201484",
+        "W2763141668",
+        "W2764837169",
+        "W2766924096",
+        "W2783030042",
+        "W2787942988",
+        "W2903048449",
+        "W2917589451",
+        "W3114596919",
+        "W3124407229",
+        "W3125916628",
+        "W3216364784",
+        "W4229496215",
+        "W4233137127",
+        "W4245582463",
+        "W4246103950",
+        "W4250715433",
+        "W4301041755",
+        "W4302065430",
+        "W4399960714",
+        "W6947470145",
+        "W7027367262",
+        "W7047149576",
+        "W7055141062",
+        "W7061685006"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2930555456"
+      ],
+      "search_rank": 13,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues France retains neocolonial control over post-independence Francophone Africa, but attributes it to the CFA franc currency system rather than aid or multinational corporations.",
+      "cocitation": 0.0025252525252525255,
+      "coupling": 0.014530407378734215,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.7996,
+        "internal": 0.6738,
+        "issr": 0.6091,
+        "cocitation": 0.5787
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 4,
+        "internal": 4,
+        "issr": 8,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W3080569677",
+      "title": "Africa's Backwardness: The Danger Of Abusive Reference To Neo-colonialism",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Wafaa Taleb"
+      ],
+      "venue": "The Journal of Studies in Language, Culture and Society",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Neo-colonialism can be said to be a new form of colonial exploitation and control of the new independent states of Africa, as well as other African states with fragile economies. Multinational corporations, such as petroleum and mining companies, are responsible for much of the neo-colonial influence in African countries in the early twenty-first century. Investment by multinational corporations enriches few in underdeveloped countries and causes humanitarian, environmental and ecological damage to their populations. These countries remain reservoirs of cheap labor and raw materials, while restricting access to advanced production techniques to develop their own economies. This paper reviewed the concept of Neo-Colonialism in Africa with a view to discuss the perpetuation of western interest and the subjugation of Africa long after the independence of African States from European powers. However, this paper also attempted to answer the following questions: is the current poverty of African countries the result of neo-colonialism? Would the abusive or erroneous reference to neo-colonialist intentions have the counterproductive effect of masking endogenous dysfunctions and hampering the capacity for action of Africa and Africans? It is time for African leaders to make the right choice between money and Africa.",
+      "references": [
+        "W2026894234",
+        "W2763141668"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W3080569677"
+      ],
+      "search_rank": 6,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Discusses continued Western control of newly independent African states via multinational corporations, though it also questions overuse of the neo-colonialism label.",
+      "cocitation": null,
+      "coupling": 0.04233337566673017,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.683,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 22,
+        "internal": 13,
+        "issr": 7,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W7113547301",
+      "title": "Neocolonialism and the Exploitation of Africa's Resources by Global Powers",
+      "year": 2025,
+      "type": "dissertation",
+      "authors": [
+        "Hatvala, Salli"
+      ],
+      "venue": "Theseus (Ammattikorkeakoulujen)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Multinational corporations, trade imbalances and strategic partnerships maintain neocolonial structures and poverty in Africa. The deliberate underdeveloping of the continent, despite aid and loans, has maintained Africa\u2019s dependence on external actors. These systems that are marketed as being for development, often prioritize foreign investment over local development. Despite gaining independence, African nations have not been able to build self-sustaining economies. This thesis examines how these mechanisms have sustained underdevelopment by maintaining Africa\u2019s reliance on primary exports and imported manufactured goods. BRICS\u2019 involvement, especially China\u2019s investments and trade partnerships, is often framed as an equal alternative to the West\u2019s conditional aid. While BRICS provides African governments a greater negotiation space and international visibility, economic dependence continues in a different form. Comparing Western and BRICS influence demonstrates that even if their methods differ from each other, the outcomes often resemble one another in maintaining unequal power relations.",
+      "references": [
+        "W127142615",
+        "W403442568",
+        "W2002961660",
+        "W2129324139",
+        "W2925669526",
+        "W4281701075",
+        "W4281789664",
+        "W6888869672"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7113547301"
+      ],
+      "search_rank": 7,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines how multinational corporations, aid and loans sustain post-independence Africa's dependence, but focuses on global powers broadly, including BRICS, rather than former colonial powers specifically.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5446,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 23,
+        "internal": 14,
+        "issr": 15,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W7220306000",
+      "title": "NEOCOLONIALISM AND THE WEAKENING OF AFRICAN DEMOCRACY",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Nnamdi Kingsley Akani",
+        "Chairman Ihua-Maduenyi"
+      ],
+      "venue": "Journal of Jurisprudence, International Law and Contemporary Legal Issues",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "The legacy of colonialism gave rise to neocolonialism, which continues to disproportionately affect developing countries. Neocolonialism is simply a different form of colonialism. It is the former colonial powers that maintain control over former colonies. This article adopted doctrinal research methodology to examine the concept of neocolonialism, weakening, Africa, and democracy. Also discussed neocolonial factors, their negative and positive effects on African democracy, and how to strengthen democratic governance in Africa and found that neocolonialism has positive and negative effects on African democracy. Firstly, the neocolonial powers backed by foreign aid have supported undemocratic and authoritarian regimes characterised by corruption, undemocratic rule, weak institutions, inadequate infrastructure, and economic exploitation, all of which contribute to Africa's inequality and poverty. The poor have limited opportunities to actively participate in their countries' political processes because people who cannot meet their basic needs are less likely to do so. All of this reduces participation in civil society and democratic institutions in many African countries. Though not limited to, but significantly, neocolonialism has numerous negative effects on the democratic process, including the undermining of democratic institutions and processes, which continue to weaken democracy in Africa. Africa's democracy is weakened, making it vulnerable to external influence and exploitation. For example, multinational corporations frequently wield significant power and influence to advance their interests at the expense of their host countries, such as Africa. In contrast, neocolonialism through foreign aid and investment has contributed to improving infrastructure and education in some African countries. It also spread Western democratic ideals, which led to a high demand for democracy in Africa. This is reflected in the growing number of democratic elections and increased participation from civil society organisations. Furthermore, it helps to resolve conflicts and promotes stability in some African countries. Consequently, this article recommended promoting domestic industries and limiting foreign investment to reduce the influence of multinational corporations in African countries; encouraging economic diversification by investing in manufacturing, agriculture, and other sectors; providing education and training to develop a workforce with the required skills; strengthening judicial independence and the rule of law to combat corruption and increase accountability; and promoting press freedom and free expression to ensure government accountability and transparency; promote cooperation and development by deepening regional integration.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7220306000"
+      ],
+      "search_rank": 9,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Explicitly argues former colonial powers maintain control over former colonies and cites foreign aid, but centers on weakening African democracy rather than the foundational economic-control thesis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5446,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 24,
+        "internal": 15,
+        "issr": 16,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W4392695895",
+      "title": "Neo-colonialism",
+      "year": 2024,
+      "type": "reference-entry",
+      "authors": [
+        "Michael Keaney"
+      ],
+      "venue": "Edward Elgar Publishing eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4337/9781800375918.ch116",
+      "abstract": "Jean-Paul Sartre is credited with coining the term \u201cneo-colonialism\u201d in his preface to Frantz Fanon\u2019s The Wretched of the Earth (1961), where he dismissed the idea that former colonial powers could change their ways. However, in his Neocolonialism: The Last Stage of Imperialism (1965), it was Kwame Nkrumah, who as President of Ghana made the most significant contribution to developing a formal theory of neo-colonialism. Nkrumah defined neo-colonialism as the external control of a formally independent state\u2019s public policies and economic system through public debt, foreign aid, foreign direct investment, and trade agreements.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4392695895"
+      ],
+      "search_rank": 17,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Commentary explicating Nkrumah's theory of external control via public debt, foreign aid and FDI, but not the foundational text itself and the Africa focus is only implicit.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5446,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 25,
+        "internal": 17,
+        "issr": 17,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W1576527084",
+      "title": "Neo-Colonialism in West Africa",
+      "year": 1976,
+      "type": "article",
+      "authors": [
+        "Richard E. Stryker",
+        "Samir Amin"
+      ],
+      "venue": "Canadian Journal of African Studies / Revue canadienne des \u00e9tudes africaines",
+      "venue_type": "journal",
+      "citations": 29,
+      "doi": "https://doi.org/10.2307/483933",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W1576527084"
+      ],
+      "search_rank": 43,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Amin's study of post-independence neocolonial domination in West Africa closely matches the theme, but is regional and not the foundational text described.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.7198,
+        "internal": 0.5446,
+        "issr": 0.5446,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 9,
+        "internal": 18,
+        "issr": 18,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W2760168855",
+      "title": "Neocolonialism construction and solutions",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Stephanie Parenti"
+      ],
+      "venue": "STARS (University of Central Florida)",
+      "venue_type": "repository",
+      "citations": 4,
+      "doi": null,
+      "abstract": "Many nation-states have their potential for growth hindered by the involvement of developed nations. These low-income nation-states are primarily located on the continent of Africa. There are three parts to this phenomenon of neocolonialism which is the process of continuing involvement of developed nations in developing nations that creates a negative growth in those nations. The research I've conducted is in three parts. The first consists of analyzing the social construction of neocolonialism, how the phenomenon occurs, and where it stems from. The second part is to show how this involvement is damaging to the developing nations. I will use examples such as the multinational corporation profit recycling, the life of foreign aid, and unwise economic deals. As it turns out the phenomena brings on the hindrance of developing in the low-income nation. The last part of my research is to come up with an economic improvement plan. For instance, rather than country A trading money (or some monetary value) for a resource in country B, \"A\" would build a school, hospital, or infrastructure in \"B\" to improve the conditions in the low-income nation. It is hypothesized that will leave room for growth in both nations without creating harmful economic repercussions because money would be taken out of the equation.",
+      "references": [
+        "W1524947512",
+        "W1977497316",
+        "W1982305170",
+        "W2026916662",
+        "W2028760543",
+        "W2109683008",
+        "W4319591410"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2760168855"
+      ],
+      "search_rank": 54,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues developed nations hinder primarily African states through multinational corporations, foreign aid, and economic deals, matching the theme but not the foundational text itself.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.6275,
+        "internal": 0.5446,
+        "issr": 0.5446,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 14,
+        "internal": 19,
+        "issr": 19,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W4405301927",
+      "title": "Who Owns Africa? Neocolonialism, Investment, and the New Scramble",
+      "year": 2024,
+      "type": "book-review",
+      "authors": [
+        "Ebenezer Kwesi Bosomprah"
+      ],
+      "venue": "Contemporary Journal of African Studies",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.4314/contjas.v11i2.6",
+      "abstract": "Review of Bekeh Utietiang Ukelina (ed.) Who Owns Africa? Neocolonialism, Investment, and the New Scramble for Africa",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4405301927"
+      ],
+      "search_rank": 8,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Review of a volume on neocolonialism and foreign investment in Africa; the title suggests relevance but the bare review provides little evidence on specific mechanisms.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5054,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 28,
+        "internal": 20,
+        "issr": 22,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W4411851914",
+      "title": "Neocolonialism in a Sheep Skin: Foreign Aid and Development in Africa: Whose Interests?",
+      "year": 2025,
+      "type": "book-chapter",
+      "authors": [
+        "Victor H. Mlambo",
+        "Xolani Thusi",
+        "Nkosingiphile Mkhize"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-3-031-73695-7_13",
+      "abstract": "",
+      "references": [
+        "W175595396",
+        "W1525120586",
+        "W1544052087",
+        "W1587856168",
+        "W1601009005",
+        "W1740383701",
+        "W1984807660",
+        "W1999925566",
+        "W2037192789",
+        "W2089738599",
+        "W2103300353",
+        "W2113759176",
+        "W2119994844",
+        "W2121096702",
+        "W2152722707",
+        "W2163759859",
+        "W2215076713",
+        "W2293159526",
+        "W2548083692",
+        "W2555875943",
+        "W2761771920",
+        "W2804549986",
+        "W2806812083",
+        "W2907894869",
+        "W2993548584",
+        "W3008066673",
+        "W4200337100",
+        "W4234052687",
+        "W4247974262"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4411851914"
+      ],
+      "search_rank": 18,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Title indicates foreign aid as a neocolonial instrument in Africa, but there is no abstract and it is not the foundational text.",
+      "cocitation": null,
+      "coupling": 0.01186363997910571,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5442,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 29,
+        "internal": 21,
+        "issr": 20,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W3175649288",
+      "title": "The struggle against Neo-Colonialism: The Impact of Kwame Nkrumah\u2019s Political Thoughts\u0627\u0644\u0643\u0641\u0627\u062d \u0636\u062f \u0627\u0644\u0627\u0633\u062a\u0639\u0645\u0627\u0631 \u0627\u0644\u062c\u062f\u064a\u062f: \u062a\u0623\u062b\u064a\u0631 \u0623\u0641\u0643\u0627\u0631 \u0643\u0648\u0627\u0645\u064a \u0646\u0643\u0631\u0648\u0645\u0627 \u0627\u0644\u0633\u064a\u0627\u0633\u064a\u0629",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Zohra Geryville"
+      ],
+      "venue": "Revue d'Histoire M\u00e9diterran\u00e9enne",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "In the immediate aftermath of the Second World War, the colonial trends of the eighteenth and nineteenth Century began to decline, and the Africans achieved their freedom. Though the African states achieved independence in politics, they remained dependent on their colonial masters, both economically and socio-culturally. Hence, colonialism as the main agency of imperialism appeared again but with a new face called neo-colonialism. To combat this dangerous phenomenon in the African continent, Nkrumah delved into several solutions. He referred to the African unity and the non-alignment as two prerequisite policies to eradicate the neo-colonial system. The present work attempts to examine in details these anti-imperialist policies, but prior to this, it is important to discuss the spread of neo-colonialism in Africa. Key words: Kwame Nkrumah; neo-colonialism; African unity; non-alignment",
+      "references": [
+        "W1520047624",
+        "W2104178262"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3175649288"
+      ],
+      "search_rank": 32,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Explicitly argues that politically independent African states remained dependent on their colonial masters and studies Nkrumah's neo-colonialism ideas, but is a 2021 analysis of his thought rather than the foundational text and does not specify aid or multinational corporations.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5054,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 30,
+        "internal": 23,
+        "issr": 23,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W7223521087",
+      "title": "\u041d\u0435\u043e\u043a\u043e\u043b\u043e\u043d\u0438\u0430\u043b\u0438\u0437\u043c \u0432 \u0441\u0442\u0440\u0430\u043d\u0430\u0445 \u0410\u0444\u0440\u0438\u043a\u0438 \u043a \u042e\u0433\u0443 \u043e\u0442 \u0421\u0430\u0445\u0430\u0440\u044b: \u0441\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u044b\u0439 \u043a\u043e\u043d\u0442\u0435\u043a\u0441\u0442",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "\u041f\u0430\u043d\u0446\u0435\u0440\u0435\u0432 \u041a\u043e\u043d\u0441\u0442\u0430\u043d\u0442\u0438\u043d \u0410\u0440\u0441\u0435\u043d\u044c\u0435\u0432\u0438\u0447",
+        "\u041b\u0438\u0441\u0435\u043d\u043a\u043e\u0432\u0430 \u0410\u043b\u0435\u043d\u0430 \u0414\u0435\u043d\u0438\u0441\u043e\u0432\u043d\u0430"
+      ],
+      "venue": "Vestnik of Saint Petersburg University Asian and African Studies",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "After the countries of sub-Saharan Africa became independent states, they faced the task of integrating into the contemporary international relations as equal actors. In order to solve this task African countries have initiated the process of full industrialization of their economy. But without the solid financial and technological base those countries have fallen into the dependence on external aid, which has become an extremely effective tool through which Western countries have tried to preserve their positions in the region. In this regard, these authors deliver the analyses of the structure of dependence of sub-Saharan African countries and identify the key streams of the contemporary neocolonial policy of Western states. Based on the analysis that has been undertaken in the article the authors highlight following forms of neocolonialism: financial, debt, linguistic, ideological, cultural, informational, technological, intellectual, energetic and climatic ones. The authors come to the conclusion that the process of decolonization of Africa has not been fully completed. Russia is against any form of neo-colonialism and offers mutually beneficial trade and economic cooperation to African countries without any preconditions. This approach favorably distinguishes the African stream of Russia\u2019s foreign policy from the once of Western countries that has always made the possibility of providing aid for the needs of the development dependent on the implementation of concrete political or economic reforms by this or that state. That\u2019s why many African countries are convinced that cooperation with Russia will finally put an end to the dominance of the countries of the collective West in Africa.",
+      "references": [
+        "W1175730128",
+        "W2602930549",
+        "W3124471779",
+        "W4367331466",
+        "W4399780034",
+        "W4408165968",
+        "W4408295631",
+        "W7008583923"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7223521087"
+      ],
+      "search_rank": 36,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues that Western powers preserve control over post-independence sub-Saharan African states through aid dependence and financial mechanisms, matching the criteria well but not being the foundational text.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5054,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 31,
+        "internal": 24,
+        "issr": 24,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W2104616630",
+      "title": "The Nature of Class Domination in Africa",
+      "year": 1979,
+      "type": "article",
+      "authors": [
+        "Richard L. Sklar"
+      ],
+      "venue": "The Journal of Modern African Studies",
+      "venue_type": "journal",
+      "citations": 266,
+      "doi": "https://doi.org/10.1017/s0022278x00007448",
+      "abstract": "Inthe newly developing countries, major aspects of economic organisation are subject to foreign control. The citizens and governments of such countries learn to live with the effects of pervasive economic dependence upon the industrial powers. Foreign governments and businessmen often determine the rate and scope of local capital investment, the development and use of economic resources, the composition and direction of external trade.",
+      "references": [
+        "W365693352",
+        "W583562217",
+        "W587704047",
+        "W1890262770",
+        "W2011142602",
+        "W2069609372",
+        "W2143064323",
+        "W4233222894",
+        "W4241003547",
+        "W4400326612"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2104616630"
+      ],
+      "search_rank": 47,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues foreign governments and businessmen dominate economies of newly independent African states, but is an article on class domination, not the foundational text.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.7933,
+        "internal": 0.6346,
+        "issr": 0.5054,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 5,
+        "internal": 6,
+        "issr": 25,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W2971375214",
+      "title": "Towards a Political Economy of Monetary Dependency: The Case of the CFA Franc in West Africa",
+      "year": 2019,
+      "type": "preprint",
+      "authors": [
+        "Kai Koddenbrock",
+        "Ndongo Samba Sylla"
+      ],
+      "venue": "RePEc: Research Papers in Economics",
+      "venue_type": "repository",
+      "citations": 79,
+      "doi": null,
+      "abstract": "Koddenbrock K, Sylla NS. Towards a Political Economy of Monetary Dependency The Case of the CFA Franc in West Africa. maxpo discussion paper. 2019;(2).",
+      "references": [
+        "W403290462",
+        "W596936896",
+        "W604385011",
+        "W604688726",
+        "W657516498",
+        "W1490995146",
+        "W1552713973",
+        "W1556136392",
+        "W1598602411",
+        "W1679501566",
+        "W1765100696",
+        "W1968338429",
+        "W1975597180",
+        "W1983613086",
+        "W1986981362",
+        "W1993971948",
+        "W2009148473",
+        "W2034316328",
+        "W2039296671",
+        "W2055957274",
+        "W2061853290",
+        "W2068561018",
+        "W2070510129",
+        "W2071744653",
+        "W2076484169",
+        "W2160658538",
+        "W2164196847",
+        "W2175280063",
+        "W2226970604",
+        "W2345469460",
+        "W2405804170",
+        "W2480764771",
+        "W2482725604",
+        "W2483363140",
+        "W2493705403",
+        "W2512986968",
+        "W2608072511",
+        "W2613195480",
+        "W2652812245",
+        "W2754791653",
+        "W2762797073",
+        "W2779202741",
+        "W2780864343",
+        "W2801367943",
+        "W2885988766",
+        "W2888116370",
+        "W2892223864",
+        "W2895194859",
+        "W2895704532",
+        "W2910657254",
+        "W2924697800",
+        "W2930555456",
+        "W2943554158",
+        "W2944126473",
+        "W2955935838",
+        "W3083363484",
+        "W3124361627",
+        "W3124912261",
+        "W3125916628",
+        "W3151720905",
+        "W4233769737",
+        "W4242589823",
+        "W4242891628",
+        "W4248434384",
+        "W4300624328",
+        "W4307492535",
+        "W4376462549",
+        "W7019038286",
+        "W7036373353",
+        "W7038976392",
+        "W7048772286",
+        "W7096990623",
+        "W7099933874"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2971375214"
+      ],
+      "search_rank": 24,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Analyzes monetary dependency of post-independence West African states tied to the former colonial power via the CFA franc, an economic mechanism other than foreign aid and multinational corporations.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.6927,
+        "internal": 0.4669,
+        "issr": 0.4669,
+        "cocitation": 0.4669
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 11,
+        "internal": 25,
+        "issr": 26,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W4246066143",
+      "title": "How Europe Underdeveloped Africa",
+      "year": 1997,
+      "type": "article",
+      "authors": [
+        "Gail M. Gerhart",
+        "Walter Rodney"
+      ],
+      "venue": "Foreign Affairs",
+      "venue_type": "journal",
+      "citations": 83,
+      "doi": "https://doi.org/10.2307/20048265",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W4246066143"
+      ],
+      "search_rank": 42,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Rodney's foundational work on European exploitation of Africa, but it centers on historical colonial underdevelopment rather than post-independence control through foreign aid and multinational corporations.",
+      "cocitation": 0.0015873015873015875,
+      "coupling": null,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.656,
+        "internal": 0.4277,
+        "issr": 0.4384,
+        "cocitation": 0.4491
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 13,
+        "internal": 28,
+        "issr": 27,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W2761357090",
+      "title": "Neo-Colonialism and Donor Interventions: Western Aid Mechanisms",
+      "year": 2017,
+      "type": "book-chapter",
+      "authors": [
+        "Mark Langan"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 26,
+      "doi": "https://doi.org/10.1007/978-3-319-58571-0_3",
+      "abstract": "",
+      "references": [
+        "W65003280",
+        "W305413021",
+        "W1487638546",
+        "W1536423127",
+        "W1787914575",
+        "W1941815813",
+        "W1999793801",
+        "W2035145957",
+        "W2050234924",
+        "W2053150179",
+        "W2081362941",
+        "W2082765108",
+        "W2099357244",
+        "W2135716895",
+        "W2163759859",
+        "W2186480037",
+        "W2257474418",
+        "W2295042390",
+        "W4233713729",
+        "W7028795926"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2761357090"
+      ],
+      "search_rank": 55,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        2,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Addresses neo-colonialism through Western aid mechanisms, but the title provides no evidence it concerns Africa specifically.",
+      "cocitation": 0.007154882154882154,
+      "coupling": 0.010647942749999,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.5198,
+        "internal": 0.35,
+        "issr": 0.4331,
+        "cocitation": 0.4466
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 27,
+        "internal": 34,
+        "issr": 28,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W2574747033",
+      "title": "Mechanisms of Neo-Colonialism: Current French and British Influence in Cameroon and Ghana",
+      "year": 2012,
+      "type": "preprint",
+      "authors": [
+        "Diana Haag"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "venue_type": "repository",
+      "citations": 41,
+      "doi": "https://doi.org/10.2139/ssrn.2033138",
+      "abstract": "",
+      "references": [
+        "W43962334",
+        "W196178477",
+        "W403290462",
+        "W591821084",
+        "W627092044",
+        "W2024093538",
+        "W2026894234",
+        "W2030497739",
+        "W2043500598",
+        "W2057188826",
+        "W2072522752",
+        "W2098673226",
+        "W2137420002",
+        "W2296877472",
+        "W2797632355",
+        "W3125059977",
+        "W3143229402",
+        "W4235387846",
+        "W4250715433",
+        "W4253094356",
+        "W4254456866",
+        "W7028321460"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2574747033"
+      ],
+      "search_rank": 30,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates a study of French and British neo-colonial influence over former African colonies, but with no abstract the role of aid and multinational corporations is unconfirmed.",
+      "cocitation": 0.0,
+      "coupling": 0.027006807334608,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.6203,
+        "internal": 0.4277,
+        "issr": 0.516,
+        "cocitation": 0.4277
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 15,
+        "internal": 27,
+        "issr": 21,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W4399634220",
+      "title": "Who Owns Africa? Neocolonialism, Investment, and the New Scramble",
+      "year": 2024,
+      "type": "book-review",
+      "authors": [
+        "Lisa Ann Richey"
+      ],
+      "venue": "Canadian Journal of African Studies / Revue canadienne des \u00e9tudes africaines",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1080/00083968.2024.2355742",
+      "abstract": "Book review of: Who Owns Africa? Neocolonialism, Investment, and the New Scramble edited by Bekeh Utietiang Ukelina, Leuven, Leuven University Press, 2022, 280 pp.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4399634220"
+      ],
+      "search_rank": 41,
+      "relevance": 0.556,
+      "overall": 1,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Review of a recent edited volume on neocolonialism and investment in Africa; thematically relevant but a book review, not the foundational text on post-independence control via aid and MNCs.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.3892,
+        "internal": 0.3892,
+        "issr": 0.3892,
+        "cocitation": 0.3892
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 42,
+        "internal": 30,
+        "issr": 30,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W2077631357",
+      "title": "Aid 'dependency': a critique",
+      "year": 1999,
+      "type": "article",
+      "authors": [
+        "Paul Collier"
+      ],
+      "venue": "Journal of African Economies",
+      "venue_type": "journal",
+      "citations": 123,
+      "doi": "https://doi.org/10.1093/jae/8.4.528",
+      "abstract": "",
+      "references": [
+        "W2135520770"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2077631357"
+      ],
+      "search_rank": 49,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        0,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Critiques the aid dependency concept rather than arguing that former colonial powers retain control through aid.",
+      "cocitation": 0.011111111111111112,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.4814,
+        "internal": 0.2331,
+        "issr": 0.3081,
+        "cocitation": 0.3831
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 32,
+        "internal": 51,
+        "issr": 41,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W4401396697",
+      "title": "From empire to aid: Analysing persistence of colonial legacies in foreign aid to Africa",
+      "year": 2024,
+      "type": "report",
+      "authors": [
+        "Swetha Ramachandran"
+      ],
+      "venue": "WIDER Working Paper Series",
+      "venue_type": "journal",
+      "citations": 6,
+      "doi": "https://doi.org/10.35188/unu-wider/2024/509-7",
+      "abstract": "For decades now, Western development agencies and donors have been castigated for their colonial biases in providing aid to Africa. It is well established that donors provide considerably more foreign aid to their former colonies relative to other countries in the region. However, what happens over time to the influence of the former-colonizer-turned-donor within the aid recipient countries? Does their influence become stronger over time due to early and significant contributions, or does it decline with the emergence of other contemporary donors? Additionally, do these colonial legacies evolve differently depending on who the former colonial power was? Using a statistical analysis of the OECD Creditor Reporting System database, I show that the persistence of colonial legacies in aid, measured through donor concentration, is declining over time across all aid recipient countries. However, the pace of decline varies: former French African colonies, while more concentrated at any given time, see this concentration decrease faster compared with former British African colonies. These trends are influenced by the growing number of donors, France\u2019s morphing Fran\u00e7afrique policy, and the ongoing influence of former colonizers through military and trade avenues. By drawing on interdisciplinary approaches, this research attempts to empirically measure persistence of colonial legacies across Africa and help inform policy strategies for reforming aid practices by understanding the broader trends.",
+      "references": [
+        "W1527644833",
+        "W1967274431",
+        "W1975802798",
+        "W1982378711",
+        "W1988105912",
+        "W1990568206",
+        "W1993577489",
+        "W1994371014",
+        "W2000327028",
+        "W2001544398",
+        "W2003991773",
+        "W2014288754",
+        "W2097915355",
+        "W2116119911",
+        "W2131406357",
+        "W2140484704",
+        "W2141548455",
+        "W2148748533",
+        "W2313591413",
+        "W2313728240",
+        "W2314534250",
+        "W2326975720",
+        "W2751639926",
+        "W2926030750",
+        "W3025370498",
+        "W3028508925",
+        "W3040137619",
+        "W3121841334",
+        "W3123248704",
+        "W3132115599",
+        "W3201104821",
+        "W3207555989",
+        "W4206831509",
+        "W4214767608",
+        "W4220789294",
+        "W4283704349",
+        "W4382407657",
+        "W4387303030",
+        "W7000469855",
+        "W7113724053"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4401396697",
+        "W4417023737"
+      ],
+      "search_rank": 29,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        1,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Empirically measures former-colonizer aid concentration in Africa and finds it declining over time, rather than arguing sustained neo-colonial control.",
+      "cocitation": 0.005050505050505051,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.4111,
+        "internal": 0.3108,
+        "issr": 0.3449,
+        "cocitation": 0.379
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 37,
+        "internal": 37,
+        "issr": 34,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W7125598998",
+      "title": "Satirizing the African State: Neocolonialism and Utopian Vision in Kevinblak\u2019s Comedic Skit",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Wisdom C. NWOGA"
+      ],
+      "venue": "\u0623\u0637\u0631\u0627\u0633",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.70091/atras/vol07no01.18",
+      "abstract": "Despite the euphoria that followed independence, many African nations have remained trapped in systems that extend colonial patterns of control, where resource extraction and exploitation thrive amidst underdevelopment and political manipulation. Popular culture, particularly digital comedic skits, has become a subtle yet purposeful form of socially conscious art that gives expression to public discontent. This study examines a satirical skit by Nigerian comedian Kelvin Chinedu Arua (Kevinblak), which depicts a metaphorical account of foreign resource exploitation in Africa and political interference. The study employs a qualitative approach to analyze selected dialogue, symbolism, and performance. It employs postcolonial and widespread culture criticism to examine how the skit critiques neocolonial economics and the strategic installation of pliant leadership. Findings show that satire in popular skits of Kevinblak and others like it represent a digital-age oracle where comedy becomes a medium of telling brutal truths about Africa's present and whispering possibilities for its future. These performances gesture toward a utopian vision, where justice, autonomy, and dignity replace cycles of exploitation and silence. The study concludes that short-form digital comedy, when grounded in social realities, holds potential as a critical archive of the African experience. Therefore, future research should consider audience reception or pursue comparative analysis across digital African comedic traditions.",
+      "references": [
+        "W595774826",
+        "W1715237059",
+        "W2109065653",
+        "W2333265467",
+        "W2798583829",
+        "W4231349368",
+        "W4253906806",
+        "W4300796162",
+        "W4386574435",
+        "W4396772094",
+        "W4397002029",
+        "W4409477116",
+        "W4411882563",
+        "W4412838032",
+        "W6912372093",
+        "W7055920558"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7125598998"
+      ],
+      "search_rank": 19,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Mainly an analysis of a satirical comedy skit about neocolonial exploitation, not an argument about control via foreign aid and multinational corporations.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.35,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 46,
+        "internal": 32,
+        "issr": 33,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W4400689190",
+      "title": "The Self-Deception Trap: Exploring the Economic Dimensions of Charity Dependency within Africa-Europe Relations",
+      "year": 2024,
+      "type": "book",
+      "authors": [
+        "Carlos Lopes"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 30,
+      "doi": "https://doi.org/10.1007/978-3-031-57591-4",
+      "abstract": "This open access book acknowledges the relations between Africa and Europe and how Africa has become a peripheral player in the world economy.",
+      "references": [
+        "W53715661",
+        "W101439089",
+        "W612031940",
+        "W864949057",
+        "W1479927384",
+        "W1485138083",
+        "W1541906781",
+        "W1636929052",
+        "W1962427308",
+        "W1987447841",
+        "W1993804085",
+        "W2010030742",
+        "W2011713219",
+        "W2025757215",
+        "W2031181207",
+        "W2039896557",
+        "W2086570512",
+        "W2100585702",
+        "W2101345083",
+        "W2109649784",
+        "W2110621615",
+        "W2118329114",
+        "W2120106358",
+        "W2128069376",
+        "W2133854286",
+        "W2141394518",
+        "W2145193926",
+        "W2155951279",
+        "W2307433480",
+        "W2328907165",
+        "W2336243502",
+        "W2526253117",
+        "W2617568769",
+        "W2731656115",
+        "W2891986833",
+        "W2906306046",
+        "W2937321970",
+        "W2947864889",
+        "W2997612061",
+        "W2999243065",
+        "W3121532354",
+        "W3124580317",
+        "W3164203826",
+        "W3189552810",
+        "W3214053578",
+        "W4231074755",
+        "W4231589684",
+        "W4233268152",
+        "W4233471514",
+        "W4239723661",
+        "W4251166788",
+        "W4251487064",
+        "W4256394311",
+        "W4312338749",
+        "W6944076531",
+        "W6989591790",
+        "W6993007876",
+        "W7018091332",
+        "W7025134231",
+        "W7038241861",
+        "W7203746135"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4400689190"
+      ],
+      "search_rank": 46,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        1,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Recent book on charity/aid dependency in Africa-Europe relations that touches the theme but is not the foundational text.",
+      "cocitation": 0.0,
+      "coupling": 0.0021707402953818514,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.5269,
+        "internal": 0.35,
+        "issr": 0.3571,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 26,
+        "internal": 33,
+        "issr": 32,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W1574116516",
+      "title": "The Impact of Colonialism on African Economic Development",
+      "year": 1996,
+      "type": "article",
+      "authors": [
+        "Joshua Dwayne Settles"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 110,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1574116516"
+      ],
+      "search_rank": 44,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Focuses on the historical impact of colonialism on African economic development, not on continued control of newly independent states via aid and MNCs.",
+      "cocitation": 0.00883367839889579,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.4372,
+        "internal": 0.1946,
+        "issr": 0.2542,
+        "cocitation": 0.3139
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 34,
+        "internal": 53,
+        "issr": 49,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W2762642968",
+      "title": "Neo-Colonialism and Nkrumah: Recovering a Critical Concept",
+      "year": 2017,
+      "type": "book-chapter",
+      "authors": [
+        "Mark Langan"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 8,
+      "doi": "https://doi.org/10.1007/978-3-319-58571-0_1",
+      "abstract": "",
+      "references": [
+        "W170849096",
+        "W240610355",
+        "W416238589",
+        "W1498524028",
+        "W1536423127",
+        "W1690338490",
+        "W1793218411",
+        "W1972908739",
+        "W1973949349",
+        "W1982771773",
+        "W1989030349",
+        "W1996654995",
+        "W2002317893",
+        "W2004461206",
+        "W2024460106",
+        "W2030714869",
+        "W2050555618",
+        "W2076476909",
+        "W2102293920",
+        "W2107477498",
+        "W2110839786",
+        "W2144131426",
+        "W2148399313",
+        "W2153902394",
+        "W2163759859",
+        "W2946860494",
+        "W2992866373",
+        "W3125059977",
+        "W4256048240",
+        "W4399118459"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2762642968"
+      ],
+      "search_rank": 3,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "No abstract; the title indicates it recovers Nkrumah's neo-colonialism concept but provides no evidence on specific economic mechanisms or African scope.",
+      "cocitation": 0.0,
+      "coupling": 0.02713678668837129,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.424,
+        "internal": 0.44,
+        "issr": 0.3995,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 36,
+        "internal": 26,
+        "issr": 29,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W2762853220",
+      "title": "Security, Development, and Neo-Colonialism",
+      "year": 2017,
+      "type": "book-chapter",
+      "authors": [
+        "Mark Langan"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 4,
+      "doi": "https://doi.org/10.1007/978-3-319-58571-0_6",
+      "abstract": "",
+      "references": [
+        "W1958400345",
+        "W1964722630",
+        "W1973949349",
+        "W1981442137",
+        "W1982434143",
+        "W1983613086",
+        "W1987580589",
+        "W1987848728",
+        "W1991338545",
+        "W1993328527",
+        "W1995077670",
+        "W2009563858",
+        "W2029214995",
+        "W2061759380",
+        "W2068863447",
+        "W2076951572",
+        "W2121388924",
+        "W2138635617",
+        "W2288169507",
+        "W2313728240",
+        "W3125059977",
+        "W4236686367"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2762853220"
+      ],
+      "search_rank": 5,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "No abstract; the title suggests a neo-colonial analysis of security and development but offers no evidence on Africa focus or mechanisms like aid and multinational corporations.",
+      "cocitation": null,
+      "coupling": 0.0215365246126974,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3937,
+        "internal": 0.3108,
+        "issr": 0.3812,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 38,
+        "internal": 35,
+        "issr": 31,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W2492959696",
+      "title": "Prognosis: Contradictions and Coalitions",
+      "year": 1985,
+      "type": "book-chapter",
+      "authors": [
+        "Timothy M. Shaw"
+      ],
+      "venue": "Palgrave Macmillan UK eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-1-349-17747-9_3",
+      "abstract": "\u2018The essence of neocolonialism is that the state which is subject to it is, in theory, independent and has all the outward trappings of international sovereignty. In reality its economic system and thus its political policy is directed from outside\u2019\u2014Kwame Nkrumah, Neo-Colonialism: The Last Stage of Imperialism (London: Heinemann, 1968) p. ix.",
+      "references": [
+        "W2064291058",
+        "W2074064191",
+        "W2104616630",
+        "W2141744533",
+        "W2143064323",
+        "W2796358173",
+        "W4414176956"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2492959696"
+      ],
+      "search_rank": 10,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Opens with Nkrumah's foundational neo-colonialism definition, but the abstract (a quote only) gives no evidence the chapter itself argues the thesis via aid and multinational corporations.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3108,
+        "internal": 0.3108,
+        "issr": 0.3108,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 48,
+        "internal": 36,
+        "issr": 35,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W4239759780",
+      "title": "Neo\u2010colonialism",
+      "year": 2016,
+      "type": "reference-entry",
+      "authors": [
+        "Levi A. Nwachuku"
+      ],
+      "venue": "Wiley eBooks",
+      "venue_type": "ebook platform",
+      "citations": 3,
+      "doi": "https://doi.org/10.1002/9781118455074.wbeoe237",
+      "abstract": "Neo\u2010colonialism was born on the praxis of colonialism. In its operation it is, in a sense, a replacement word for imperialism. It has become a term that is used to describe the post relationship of imperial powers to their former colonies. Following the end of World War II, colonial powers began to re\u2010assess the political and economic rationale for continuing to keep their colonies. In 1945, George Padmore of Trinidad with W. E. B. DuBois of the United States organized the Fifth Pan\u2010African Congress in Manchester, Britain. Some African future political independence advocates were in attendance. They include Hastings Banda from Malawi, Jomo Kenyatta of Kenya and Kwame Nkrumah of Ghana (Gold Coast). They became the presidents of their independent nations. The conferees at the congress called upon the colonial powers to grant their colonies political independence. The irony of the Imperial Powers fighting a war of liberation in Europe but keeping their colonial empire un\u2010liberated fueled the colonies' desire to end colonialism. But soon after they realized that their former masters still had a hegemonic relationship with them, in spite of their being independent. In 1965, Kwame Nkrumah, who became Ghana's first president, coined the word neo\u2010colonialism to describe the influence of the former imperial nations on the ex\u2010colonies in the areas of economy, language, culture, and political philosophy. It is not entirely accurate to assign neo\u2010colonial practice to only those European nations who hegemonize many parts of the world and built empires as their national policy. In the contemporary context, powerful nations which did not necessarily own empires participate in neo\u2010colonial practice in non\u2010developed nations. Business, corporations, and military complexes have collectively influenced the dynamics of institutions in the underdeveloped world. Excluding the influence of China in the economy of African colonies, one could rightly describe neo\u2010colonialism as a form of \u201cWesternization\u201d of the underdeveloped world.",
+      "references": [
+        "W2021158987",
+        "W7023959547"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4239759780"
+      ],
+      "search_rank": 34,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "A general overview of the neo-colonialism concept noting former masters' hegemony over ex-colonies in economy and culture, but not the foundational text and without focus on aid or multinational corporations.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3822,
+        "internal": 0.3108,
+        "issr": 0.3108,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 43,
+        "internal": 38,
+        "issr": 36,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W7215563669",
+      "title": "Neo-colonialism as viewed in Ngugi wa Thiong\u2019o\u2019s Devil on the cross",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Chantal Niyindeba Karumuhinzi"
+      ],
+      "venue": "Annales de l'UNIGOM",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": null,
+      "abstract": "Abstract The present work aims at operationalizing the concept of Neo-colonialism in order to enable an approximate measurement of its existence in a fictional society. The work discloses the newly discovered system of exploitation, currently applied upon black natives under their unawareness. The system consists of initiating the elites of the society, i.e. the ruling class, to exploit illegally their citizens for the welfare of imperialists and their local watchdogs. In order to reach our goal, a conceptual framework covering criteria of economic, political and cultural influence of the former colonial powers on the ex-colonies is established and applied to a case study-Fictional Kenya. R\u00e9sum\u00e9 Ce travail vise \u00e0 explorer scientifiquement les possibilit\u00e9s de fonctionnement du concept \u2018Neocolonialism\u2019 en vue de permettre une \u00e9valuation approximative de son existence dans une soci\u00e9t\u00e9 imaginaire. Cet article d\u00e9c\u00e8le l\u2019actuel syst\u00e8me d\u2019exploitation ill\u00e9gal des n\u00e8gres et leurs ressources par les imp\u00e9rialistes et leurs marionnettes sous l\u2019inconscience de ces derniers. Ce syst\u00e8me consiste \u00e0 initier les \u00e9lites africaines, c\u2019est-\u00e0-dire, la classe bourgeoise africaine \u00e0 exploiter ill\u00e9galement le prol\u00e9tariat pour le bien-\u00eatre des imp\u00e9rialistes et leurs marionnettes africains. En vue d\u2019atteindre notre objectif, nous nous sommes d\u00e9cid\u00e9 de mener une \u00e9tude approfondie sur l\u2019influence \u00e9conomique, politique, culturelle et sociale des pays m\u00e9tropoles sur leurs ex-colonies. De ce fait, nous avons pr\u00e9f\u00e9r\u00e9 appliquer ces crit\u00e8res sur le Kenya imaginaire.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7215563669"
+      ],
+      "search_rank": 39,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "A literary analysis operationalizing neo-colonialism as former colonial powers' economic and political influence in fictional post-independence Kenya, not the foundational text.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3937,
+        "internal": 0.3108,
+        "issr": 0.3108,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 39,
+        "internal": 39,
+        "issr": 37,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W1990658985",
+      "title": "The politics of transformation : Nigeria, OPEC and the multinational corporations.",
+      "year": 1984,
+      "type": "article",
+      "authors": [
+        "Chinedum Isaac Igweonwu"
+      ],
+      "venue": "ScholarWorks@UMassAmherst (University of Massachusetts Amherst)",
+      "venue_type": "repository",
+      "citations": 2,
+      "doi": "https://doi.org/10.7275/11296",
+      "abstract": "We will as a matter of conceptual clarity and distinction shy away from the more general and often ambiguous treatment of 'systems theory' prevalent in the social sciences. Some of these treatments can be readily identified. For example, Gabriel Almond's definition of systems as that system of interaction which performs the functions of integration and adaptation, or David Easton's 'authoritative allocation of values for a society' or Karl Deutsch's 'ability to respond effectively to demands' or on a more general level 'requisite functions' or 'systems maintenance' and 'input-out' analysis.^For the purposes of this study, definitions such as these suffer one common conceptual defect: they are mechanistically conceived, and having been borrowed from the 'hard' sciences such as engineering and biological sciences are hurriedly translated into social scientific tools of analysis with little success. We argue instead that society cannot be conceived or understood simply in mechanistic terms or as a machine with predictable patterns of behavior, but as an organic entity: fluid, dynamic, unpredictable and composed of system of human relationships and system of wants which could only be satisfied within the context of production and production relations. This view represents our definition of systems analysis where society is organically viewed as a 'system.'We do believe nevertheless, that social scientists can and should make use of accepted hypothesis and models developed in the behavioral and engineering sciences as long as this is done to enhance understanding. Closely related to the theoretical insights of systems analysis, we draw periodically from dependency and Marxist literature to",
+      "references": [
+        "W1904097946",
+        "W1971809973",
+        "W1972928882",
+        "W1992808969",
+        "W2019025561",
+        "W2080273015",
+        "W2115811326",
+        "W2129972386",
+        "W2132317738",
+        "W2329817516",
+        "W2796095657"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1990658985"
+      ],
+      "search_rank": 48,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        1,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Country-specific study of Nigeria, OPEC, and MNCs; touches on foreign corporate influence but not the foundational continental argument about neocolonial control.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3674,
+        "internal": 0.3108,
+        "issr": 0.3108,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 45,
+        "internal": 40,
+        "issr": 38,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W7117566480",
+      "title": "Which is the Lesser of Two Evils, Colonialism or Neocolonialism, in Africa?",
+      "year": 2025,
+      "type": "preprint",
+      "authors": [
+        "Joseph Mithi",
+        "Douglas John Chikhowe Banda"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.2139/ssrn.5985498",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7117566480"
+      ],
+      "search_rank": 51,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates a comparison of colonialism and neocolonialism in Africa, but with no abstract there is no evidence it focuses on foreign aid and multinational corporations as mechanisms of control.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3108,
+        "internal": 0.3108,
+        "issr": 0.3108,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 49,
+        "internal": 41,
+        "issr": 39,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W2136611640",
+      "title": "Economic dependency in black Africa: an analysis of competing theories",
+      "year": 1978,
+      "type": "article",
+      "authors": [
+        "Patrick J. McGowan",
+        "Dale L. Smith"
+      ],
+      "venue": "International Organization",
+      "venue_type": "journal",
+      "citations": 96,
+      "doi": "https://doi.org/10.1017/s0020818300003908",
+      "abstract": "Current attempts to understand and remedy the underdevelopment and peripheral international roles of Third World states derive from three competing paradigms: conventional social science, Marxism, and dependency theory. Each paradigm claims to explain past history and to make relevant policy recommendations for Third World leaders. Yet, none of these approaches has so far been formulated as complex, well specified, causal models. One can build theory relevant to data by specifying competing three-variable models relating economic dependency to economic performance and development potential. An empirical evaluation can then be made of the dependency theory proposition that economic dependency inhibits positive economic performance (growth and development). Partial correlation and regression analyses of economic data from thirty tropical African states in the middle and late 1960s provide little support for two dependency-based models and evidence in favor of conventional and Marxist models. These findings have implications for theory, further research, and policy.",
+      "references": [
+        "W199461963",
+        "W256019955",
+        "W332220049",
+        "W572766627",
+        "W572958840",
+        "W626779158",
+        "W658763274",
+        "W1493658489",
+        "W1559729912",
+        "W1976133788",
+        "W1991823959",
+        "W1995925137",
+        "W1996665093",
+        "W1997752947",
+        "W2000685515",
+        "W2003439306",
+        "W2024509488",
+        "W2036114172",
+        "W2040057718",
+        "W2045270536",
+        "W2046377051",
+        "W2048260321",
+        "W2066330615",
+        "W2067130340",
+        "W2091170994",
+        "W2094934183",
+        "W2114277506",
+        "W2133162827",
+        "W2140681301",
+        "W2143903458",
+        "W2150981557",
+        "W2168501290",
+        "W2223114319",
+        "W2243318061",
+        "W2267506028",
+        "W2313364187",
+        "W2320945683",
+        "W2333242630",
+        "W2334850994",
+        "W2482029022",
+        "W2782621708",
+        "W2783354824",
+        "W2801973085",
+        "W2893299576",
+        "W3044254482",
+        "W3151128261",
+        "W4206016401",
+        "W4230816403",
+        "W4231516532",
+        "W4231992040",
+        "W4234987034",
+        "W4237210626",
+        "W4242863195",
+        "W4249273057",
+        "W4414174514",
+        "W4414178274",
+        "W6989419301"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2136611640"
+      ],
+      "search_rank": 53,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Empirically tests dependency theory on post-independence African states but does not argue that former colonial powers retain control via aid and corporations.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.5465,
+        "internal": 0.3108,
+        "issr": 0.3108,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 20,
+        "internal": 42,
+        "issr": 40,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W4230863262",
+      "title": "Neocolonialism",
+      "year": 2019,
+      "type": "reference-entry",
+      "authors": [
+        "Michael John Watts"
+      ],
+      "venue": "Elsevier eBooks",
+      "venue_type": "ebook platform",
+      "citations": 9,
+      "doi": "https://doi.org/10.1016/b978-0-08-102295-5.10844-3",
+      "abstract": "",
+      "references": [
+        "W2051378361",
+        "W2144850601",
+        "W2739687853",
+        "W4320800888"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4230863262",
+        "W4236205706"
+      ],
+      "search_rank": 16,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "General overview of the neocolonialism concept with no abstract evidence of the specific aid/MNC argument about post-independence Africa.",
+      "cocitation": 0.0015873015873015875,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3909,
+        "internal": 0.2723,
+        "issr": 0.283,
+        "cocitation": 0.2937
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 40,
+        "internal": 43,
+        "issr": 42,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W3037071291",
+      "title": "Kwame Nkrumah\u2019s Political Economy of Africa",
+      "year": 2020,
+      "type": "book-chapter",
+      "authors": [
+        "Jasper Abembia Ayelazuno",
+        "Lord C. Mawuko-Yevugah"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 9,
+      "doi": "https://doi.org/10.1007/978-3-030-38922-2_9",
+      "abstract": "",
+      "references": [
+        "W587647764",
+        "W588844616",
+        "W619753123",
+        "W638050917",
+        "W1489901752",
+        "W1517954449",
+        "W1524947512",
+        "W1550847717",
+        "W1561097038",
+        "W1574973133",
+        "W1963529251",
+        "W2006371093",
+        "W2021604859",
+        "W2081807287",
+        "W2083875546",
+        "W2094847234",
+        "W2105307404",
+        "W2279041467",
+        "W2296684071",
+        "W2323035505",
+        "W2397543965",
+        "W2999503909",
+        "W3151554672",
+        "W4230944794",
+        "W4238711332",
+        "W4244162972",
+        "W4299929291",
+        "W4300237047",
+        "W4414174207",
+        "W4414174475",
+        "W6987600334",
+        "W7001971445",
+        "W7018772909",
+        "W7037963137",
+        "W7074022493"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3037071291"
+      ],
+      "search_rank": 23,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "No abstract; the title indicates a study of Nkrumah's political economy of Africa, which may cover his neo-colonialism critique, but the specific claims cannot be confirmed.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3909,
+        "internal": 0.2723,
+        "issr": 0.2723,
+        "cocitation": 0.2723
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 41,
+        "internal": 44,
+        "issr": 43,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W3206243974",
+      "title": "Globalisation and Consolidation of Dependency and Underdevelopment in Africa",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Babayo Sule",
+        "Muhammad Aminu Yahaya",
+        "Rashid Ating",
+        "Sani Rabiu"
+      ],
+      "venue": "Journal of Social and Political Sciences",
+      "venue_type": "journal",
+      "citations": 7,
+      "doi": "https://doi.org/10.31014/aior.1991.02.02.79",
+      "abstract": "Globalisation is a process which transformed the world into a single political economy. Africa is one of the continents that is sharply affected by globalisation. This paper examined the impacts of globalisation in consolidating Africa's economic and political dependency and underdevelopment. The problem is globalisation comes up with many opportunities, especially for developing countries, but, Africa failed to utilize the opportunities. The paper is a conceptual paper which used secondary sources of data for analysis and interpretations. The work discovered that Africa found itself more caged in a circle of dependency and underdevelopment despite all the trade negotiations, open opportunities, and technological transfer. Thus, the paper suggested that Africa cannot exist in isolation especially in this wave of globalisation, but there is a need for an internal restructuring to accommodate diversities and complexities of external forces and balance them with internal advantages for local industrialisation, genuine regional integration, and intensive trade development.",
+      "references": [
+        "W611126510",
+        "W1515444089",
+        "W2104518466",
+        "W2134076062",
+        "W2591784226",
+        "W2736224525",
+        "W2787524745",
+        "W4414174207",
+        "W6995853043",
+        "W7055920558"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3206243974"
+      ],
+      "search_rank": 25,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Attributes Africa's dependency and underdevelopment to globalization and external forces generally, not specifically to former colonial powers using foreign aid and multinational corporations.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3794,
+        "internal": 0.2723,
+        "issr": 0.2723,
+        "cocitation": 0.2723
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 44,
+        "internal": 45,
+        "issr": 44,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W2127852002",
+      "title": "Transnational Corporations and Economic Development",
+      "year": 1981,
+      "type": "article",
+      "authors": [
+        "Colin H. Kirkpatrick",
+        "Frederick I. Nixson"
+      ],
+      "venue": "The Journal of Modern African Studies",
+      "venue_type": "journal",
+      "citations": 19,
+      "doi": "https://doi.org/10.1017/s0022278x00014932",
+      "abstract": "In1965 Kwame Nkrumah published a book which was to exert a powerful influence on thinking about economic development.1His thesis was that colonialism had been replaced by neo-colonialism, \u2018the last stage of imperialism\u2019, the essence of which was that \u2018the State which is subject to it is, in theory, independent and has all the outward trappings of international sovereignty. In reality its economic system and thus its political policy is directed from outside\u2019.2He went on to argue that \u2018giant financial interests\u2019 exercised control over nominally independent states,3with the result that foreign control was used for \u2018the exploitation rather than for the development of the less developed parts of the world\u2019.4",
+      "references": [
+        "W283191648",
+        "W403442568",
+        "W563081791",
+        "W622425447",
+        "W1514290358",
+        "W1514850889",
+        "W1519637001",
+        "W1555765775",
+        "W1598549868",
+        "W1971652438",
+        "W1981650450",
+        "W2000661078",
+        "W2002323965",
+        "W2016725175",
+        "W2025942265",
+        "W2027875117",
+        "W2035071228",
+        "W2061550839",
+        "W2063373634",
+        "W2079735617",
+        "W2086992970",
+        "W2090013507",
+        "W2094934183",
+        "W2110397972",
+        "W2126688570",
+        "W2147035982",
+        "W2162521201",
+        "W2742051525",
+        "W3159339155",
+        "W4234987034",
+        "W4300624328",
+        "W4300932919",
+        "W7206660341"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2127852002"
+      ],
+      "search_rank": 26,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Engages Nkrumah's neo-colonialism thesis and centers on transnational corporations, but is a general development economics analysis without a clear focus on African states in the post-independence period.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.4266,
+        "internal": 0.2723,
+        "issr": 0.2723,
+        "cocitation": 0.2723
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 35,
+        "internal": 46,
+        "issr": 45,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W36605604",
+      "title": "Foreign aid and neocolonialism: the policies, procedures and politics influencing foreign aid dependent organizations in Haiti and the Commonwealth Caribbean",
+      "year": 2008,
+      "type": "dissertation",
+      "authors": [
+        "Margaret Huff-Rousselle"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W36605604"
+      ],
+      "search_rank": 27,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Matches the foreign-aid-as-neocolonial-control argument but concerns Haiti and the Commonwealth Caribbean rather than African states.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.2723,
+        "cocitation": 0.2723
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 50,
+        "internal": 47,
+        "issr": 46,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W2503195176",
+      "title": "Conclusion: neocolonialism and the future of the discipline",
+      "year": 2009,
+      "type": "book-chapter",
+      "authors": [
+        "Jane Hiddleston"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4324/9781315711669-8",
+      "abstract": "This conclusion presents an overview of key concepts covered in the preceding chapters of this book. This book has attempted to demonstrate that postcolonialism is a set of at times overlapping and at times distinct strategies aimed at undermining colonialism, as well as wider forms of imperialist subjugation. Postcolonial philosophy is a complex intermingling of political and ethical thinking, and theorists such as Spivak, Mudimbe and Mbembe show how an understanding of both empirical and discursive structures of oppression is necessary for the establishment of a critique. It is nevertheless significant for my current purposes that in the wake of independence neocolonialism was conceived by Nkrumah as the ongoing dominance of foreign economic power over African regeneration. Moreover, Mbembe's study of economics in the postcolony suggests that this foreign influence still wields power today. An exoticism complicit with neocolonialism occurs precisely through the misinformed and careless treatment of literary texts.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2503195176"
+      ],
+      "search_rank": 40,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "A book conclusion on postcolonial theory that only briefly notes Nkrumah's conception of neocolonialism as ongoing foreign economic dominance over post-independence Africa.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.2723,
+        "cocitation": 0.2723
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 51,
+        "internal": 48,
+        "issr": 47,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W2110839786",
+      "title": "The Logic of African Neopatrimonialism: What Role for Donors?",
+      "year": 2007,
+      "type": "article",
+      "authors": [
+        "Diana Cammack"
+      ],
+      "venue": "Development Policy Review",
+      "venue_type": "journal",
+      "citations": 203,
+      "doi": "https://doi.org/10.1111/j.1467-7679.2007.00387.x",
+      "abstract": "Today a number of sub\u2010Saharan African countries display the outward signs of modern, democratic states. International aid agencies often treat them as though power and decision\u2010making reside within government institutions and that they function as designed. When they do not they are labelled dysfunctional though their action is actually quite logical when viewed through a \u2018neopatrimonial lens\u2019. This article outlines a number of neopatrimonial practices observed in Africa in the past two decades and attempts to explain the \u2018logic\u2019 that underpins them. It provides several recommendations about the way donors should assist states where deeply rooted anti\u2010democratic and non\u2010developmental behaviour dominates.",
+      "references": [
+        "W44325354",
+        "W155670022",
+        "W583168761",
+        "W607759037",
+        "W608768223",
+        "W1949295048",
+        "W2089632644",
+        "W2145185408",
+        "W2344355223",
+        "W4248075631",
+        "W7018554035"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2110839786"
+      ],
+      "search_rank": 45,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        0,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines domestic neopatrimonial politics and how donors should respond, not former colonial powers retaining control through aid and MNCs.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.5463,
+        "internal": 0.4015,
+        "issr": 0.2723,
+        "cocitation": 0.2723
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 21,
+        "internal": 29,
+        "issr": 48,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W3023378051",
+      "title": "Late Neo-colonialism: Monopoly Capitalism in Permanent Crisis",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Paris Yeros",
+        "Praveen Jha"
+      ],
+      "venue": "Agrarian South: Journal of Political Economy: A triannual Journal of Agrarian South Network and CARES",
+      "venue_type": "journal",
+      "citations": 65,
+      "doi": "https://doi.org/10.1177/2277976020917238",
+      "abstract": "This article celebrates the lifelong contribution of Samir Amin by advancing the analysis of the long crisis of monopoly capitalism. It takes issue with reductionist and ahistorical theories of crisis to grasp the nature of the present as a terminal systemic crisis, which has played out in the long transition from colonialism to neo-colonial rule. Kwame Nkrumah had foretold of the destructive nature of this transition for both North and South, and he had astutely seen in it \u2018the last stage of imperialism\u2019. Late neo-colonialism represents the stalemate of this transition. Its elements include, on the one hand, the collapse of the Bandung movement and the Soviet system, and on the other, the permanent crisis of monopoly capitalism. The neoliberal assault on the peoples of the South, in particular, has not brought resolution to the profitability crisis. The concentration of capital persists today hand in hand with the escalation of primitive accumulation and war, while national sovereignty continues to fray in the peripheries, where a series of countries succumb to a new semi-colonial situation, whereas others fall prey to fascism. The crisis of monopoly capitalism will only be overcome when genuine solidarity takes root among the North and South and the socialist transition takes hold\u2014as Amin so fervently defended.",
+      "references": [
+        "W178698580",
+        "W1542915826",
+        "W1887663686",
+        "W2048921893",
+        "W2068434807",
+        "W2109038348",
+        "W2162766308",
+        "W2282946000",
+        "W2553051156",
+        "W2556380148",
+        "W2556460406",
+        "W2562604254",
+        "W2783288753",
+        "W2889604483",
+        "W2890143999",
+        "W2955063186",
+        "W2968848457",
+        "W3013836861",
+        "W3124675821",
+        "W4237841357",
+        "W4250080445",
+        "W4414174675"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3023378051"
+      ],
+      "search_rank": 14,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Broad political-economy essay on monopoly capitalism and global crisis that only tangentially touches African neocolonialism and aid/MNC mechanisms.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.4489,
+        "internal": 0.3623,
+        "issr": 0.2331,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 33,
+        "internal": 31,
+        "issr": 50,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W4411497376",
+      "title": "Global Partnerships and Neocolonialism",
+      "year": 2025,
+      "type": "book",
+      "authors": [
+        "Aram Ziai",
+        "Praveen Jha",
+        "Jule L\u00fcmmen"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-3-031-87005-7",
+      "abstract": "This open access book points at some of the problematic aspects of international partnerships that continue to be shaped by colonialism",
+      "references": [
+        "W12715665",
+        "W90496169",
+        "W240810204",
+        "W580100389",
+        "W586957072",
+        "W596447740",
+        "W630000960",
+        "W633098620",
+        "W645017139",
+        "W649295911",
+        "W654477269",
+        "W1480151104",
+        "W1502222170",
+        "W1505163459",
+        "W1511180857",
+        "W1531468172",
+        "W1552713973",
+        "W1555942496",
+        "W1559819419",
+        "W1568742305",
+        "W1579045750",
+        "W1593852104",
+        "W1606413753",
+        "W1765100696",
+        "W1794995385",
+        "W1820654390",
+        "W1901187252",
+        "W1965176085",
+        "W1970108750",
+        "W1975969804",
+        "W1986162876",
+        "W1990918847",
+        "W1993386525",
+        "W1997335858",
+        "W1999616977",
+        "W2001977129",
+        "W2004440843",
+        "W2005393006",
+        "W2010332222",
+        "W2016667332",
+        "W2017118529",
+        "W2020017497",
+        "W2024260210",
+        "W2032590812",
+        "W2040057718",
+        "W2053641134",
+        "W2062675355",
+        "W2074242041",
+        "W2075208597",
+        "W2078427030",
+        "W2079657887",
+        "W2081825296",
+        "W2085167417",
+        "W2086363931",
+        "W2088732382",
+        "W2092184199",
+        "W2103806975",
+        "W2114497837",
+        "W2116260624",
+        "W2116749577",
+        "W2119899369",
+        "W2121502211",
+        "W2123396698",
+        "W2124854098",
+        "W2125304946",
+        "W2132515851",
+        "W2138646382",
+        "W2141326114",
+        "W2141369928",
+        "W2144816931",
+        "W2148171577",
+        "W2163350727",
+        "W2175842108",
+        "W2183711557",
+        "W2230609641",
+        "W2235980648",
+        "W2243348587",
+        "W2255854142",
+        "W2257273047",
+        "W2271030786",
+        "W2272454045",
+        "W2274736359",
+        "W2275057152",
+        "W2296613277",
+        "W2338229199",
+        "W2343543036",
+        "W2343886471",
+        "W2347186028",
+        "W2413527853",
+        "W2476032594",
+        "W2494666885",
+        "W2500193736",
+        "W2501479792",
+        "W2520918403",
+        "W2529505331",
+        "W2562296359",
+        "W2577264813",
+        "W2579181391",
+        "W2580308403",
+        "W2583209197",
+        "W2594947981",
+        "W2602621831",
+        "W2609233834",
+        "W2609923983",
+        "W2737124674",
+        "W2762642968",
+        "W2782438405",
+        "W2789820573",
+        "W2794311051",
+        "W2796586803",
+        "W2801099808",
+        "W2819208435",
+        "W2824045359",
+        "W2885383811",
+        "W2885669590",
+        "W2887254372",
+        "W2891791490",
+        "W2893250259",
+        "W2905785027",
+        "W2910684549",
+        "W2914275642",
+        "W2924697800",
+        "W2938717168",
+        "W2939415329",
+        "W2943767127",
+        "W2945475727",
+        "W2948471640",
+        "W2951263730",
+        "W2953016148",
+        "W2969386043",
+        "W2980236514",
+        "W2984822020",
+        "W2993338983",
+        "W2999444952",
+        "W3000200991",
+        "W3023378051",
+        "W3024591610",
+        "W3047613870",
+        "W3053830317",
+        "W3071408025",
+        "W3083442998",
+        "W3091406548",
+        "W3093496818",
+        "W3104155050",
+        "W3116393791",
+        "W3132707325",
+        "W3134864891",
+        "W3136180543",
+        "W3139100609",
+        "W3164204953",
+        "W3189501520",
+        "W3189919334",
+        "W3200098140",
+        "W3203313653",
+        "W3206949683",
+        "W3208513928",
+        "W4206263277",
+        "W4206670820",
+        "W4206975483",
+        "W4212881828",
+        "W4212933235",
+        "W4220810610",
+        "W4229372507",
+        "W4231349368",
+        "W4231801153",
+        "W4233254689",
+        "W4237356746",
+        "W4240027244",
+        "W4248481358",
+        "W4249212606",
+        "W4251799872",
+        "W4284961452",
+        "W4284968750",
+        "W4309258349",
+        "W4312627479",
+        "W4322628526",
+        "W4327555739",
+        "W4365815128",
+        "W4378469279",
+        "W4380208232",
+        "W4382721332",
+        "W4385301395",
+        "W4385301396",
+        "W4385301399",
+        "W4385706468",
+        "W4386065480",
+        "W4386335067",
+        "W4387488578",
+        "W4387696477",
+        "W4387707729",
+        "W4387721231",
+        "W4389412650",
+        "W4390736441",
+        "W4390737841",
+        "W4391858400",
+        "W4392787351",
+        "W4392836375",
+        "W4394620825",
+        "W4394620917",
+        "W4401091536",
+        "W4402887933",
+        "W4405854840",
+        "W4407707396",
+        "W4407807619",
+        "W4413669742",
+        "W6906314452",
+        "W6906469884",
+        "W6907329900",
+        "W6940957983",
+        "W6979929818",
+        "W6980962312",
+        "W6991463765",
+        "W6995460415",
+        "W6996898012",
+        "W6998954747",
+        "W7009353351",
+        "W7018444883",
+        "W7044124890",
+        "W7052184335",
+        "W7053514614",
+        "W7056291590",
+        "W7058130005",
+        "W7067432509",
+        "W7073531825",
+        "W7073580200",
+        "W7076958130",
+        "W7095641976",
+        "W7096797509",
+        "W7098954771",
+        "W7112971261"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4411497376"
+      ],
+      "search_rank": 20,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Broad book on colonial-shaped global partnerships, lacking the specific argument about former colonial powers controlling African states via aid and MNCs.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2331,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 52,
+        "internal": 49,
+        "issr": 51,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W3034651231",
+      "title": "\u201cNeocolonialism\u201d Revisited: An Empirical Enquiry into the Term\u2019s Theoretical Substance Today",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Ulrike v. Hirschhausen",
+        "Jonas Kreienbaum"
+      ],
+      "venue": "Comparativ",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.26014/j.comp.2019.03.04",
+      "abstract": "Der Begriff des \u201eNeokolonialismus\u201c geht davon aus, dass auch nach der formalen Unabh\u00e4ngigkeit ehemaliger Kolonien von den europ\u00e4ischen Empires weiterhin eine \u00f6konomische Abh\u00e4ngigkeit der Staaten von den Metropolen und Institutionen des Westens fortbesteht. In den 1960er und 1970er Jahren hat sich der Begriff zu einer zentralen Analysekategorie antikolonialen Denkens entwickelt und wird im Zeichen der gegenw\u00e4rtigen Globalisierung heute erneut als Erkl\u00e4rungsfaktor verwandt. Der vorliegende Aufsatz testet den analytischen Gehalt des Terminus, indem er ihn an zwei konkreten historischen Beispielen u\u0308berpru\u0308ft. Es handelt sich um die \u00f6konomischen Interventionen des Britischen Empire im indischen Bengal zwischen 1870 und 1930 und das Eingreifen internationaler Finanzinstitutionen im zentralafrikanischen Sambia im Rahmen sogenannter Strukturanpassungsprogramme in den sp\u00e4ten 1970er und 1980er Jahren. Trotz gewisser Kontinuit\u00e4ten in den ungleichen Wirtschaftsbeziehungen u\u0308ber die politische Dekolonisation hinaus, so argumentiert der Aufsatz anhand der beiden F\u00e4lle, ist das Konzept des \u201eNeokolonialismus\u201c als analytisches Werkzeug wenig hilfreich. Es vernachl\u00e4ssigt die Agency lokaler Akteure, u\u0308bersteigert die Macht der imperialen bzw. neokolonialen Metropole und ist blind fu\u0308r die tats\u00e4chliche Wandlungsf\u00e4higkeit internationaler Wirtschaftsbeziehungen. Der Aufsatz pl\u00e4diert stattdessen fu\u0308r den Begriff des \u201eglobalen Kapitalismus\u201c, der die ambivalenten Motive und Folgen \u00f6konomischer Interventionen besser erfassen kann, ohne existierende Machtungleichgewichte zu verschleiern.",
+      "references": [
+        "W213929719",
+        "W2001311203",
+        "W2255900410",
+        "W2775042756",
+        "W7010096147"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W3034651231"
+      ],
+      "search_rank": 35,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "An empirical critique that tests the neocolonialism concept against British Bengal and IMF structural adjustment in Zambia, questioning rather than advancing the foundational argument.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.316,
+        "internal": 0.2331,
+        "issr": 0.2331,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 47,
+        "internal": 50,
+        "issr": 52,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W7204259788",
+      "title": "Neo-Colonial Imperialism: The Trend And The Plight Of African States",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Festus Chibuike Onuegbu"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.22103929",
+      "abstract": "",
+      "references": [
+        "W576140282",
+        "W2255285392",
+        "W2334850994",
+        "W2974648286",
+        "W3167628834",
+        "W7005142594"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7204259788"
+      ],
+      "search_rank": 37,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "The title suggests neo-colonial imperialism affecting African states, but with no abstract there is no evidence of the specific control argument or economic mechanisms.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.1946,
+        "internal": 0.1946,
+        "issr": 0.1946,
+        "cocitation": 0.1946
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 53,
+        "internal": 52,
+        "issr": 53,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W4237729023",
+      "title": "BOOK REVIEWS",
+      "year": 1967,
+      "type": "book-review",
+      "authors": [
+        "Keisuke Tanimoto",
+        "Hiroichi Yamaguchi",
+        "Katsuhiro \u014dta"
+      ],
+      "venue": "The Developing Economies",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1111/j.1746-1049.1967.tb01120.x",
+      "abstract": "Book Reviews in This Article: Kwame Nkrumah, Neo\u2010colonialism: The Last Stage of Imperialism. George Rosen, Democracy and Economic Change in India. Donald M. Lowe, The Function of \u201cChina\u201d in Marx, Lenin, and Mao.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4237729023"
+      ],
+      "search_rank": 31,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        0,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "A 1967 book review notice that lists Nkrumah's Neo-colonialism among other reviews, pointing to the foundational work but not being the text itself or presenting its argument.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.1911,
+        "internal": 0.1554,
+        "issr": 0.1554,
+        "cocitation": 0.1554
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 54,
+        "internal": 54,
+        "issr": 54,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W3210241741",
+      "title": "Structural Characteristics of Africa and Its Place in the International Arena",
+      "year": 2021,
+      "type": "preprint",
+      "authors": [
+        "Halima Ibrahim Mohamed"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.2139/ssrn.3841362",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3210241741"
+      ],
+      "search_rank": 38,
+      "relevance": 0.056,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "A general study of Africa's structural characteristics and international position with no evidence of the neo-colonial control argument or its mechanisms.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.056,
+        "citations": 0.0392,
+        "internal": 0.0392,
+        "issr": 0.0392,
+        "cocitation": 0.0392
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 56,
+        "internal": 55,
+        "issr": 55,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W2488601132",
+      "title": "CHAPTER 17. Moscow, East Berlin and the \u201cHawks of Hadramawt\u201d: Nation-Building or Neo-Colonialism in Southern Yemen?",
+      "year": 2015,
+      "type": "book-chapter",
+      "authors": [
+        "Miriam M. M\u00fcller"
+      ],
+      "venue": "transcript Verlag eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.14361/9783839432259-019",
+      "abstract": "CHAPTER 17. Moscow, East Berlin and the \"Hawks of Hadramawt\": 1 Nation-Building or Neo-Colonialism in Southern Yemen?\" The essence of neo-colonialism is that the State which is subject to it is, in theory, independent and has all the outward trappings of international sovereignty. In reality its economic system and thus its political policy is directed from the outside.[\u2026] The result of neo-colonialism is that foreign capital is used for the exploitation rather than for the development of the less developed parts of the world.\" 2 kwAme NkrumAh, 1965 hOW TO E XPLORE ThE \"LIMITS OF FOREIGN POLICY\"Based on Kwame Nkrumah's monograph \"Neo-Colonialism: The Last Stage of Imperialism,\" the notion of \"neo-colonialism\" 3 has been used to describe the perpetuation of relations of dependence between post-colonial states and their former colonizers, as well as external powers that replaced the former colonizer.4 And while according to Nkrumah, \"neo-colonialism\" is considered to be an immediate consequence of colonialism and imperialism, recent research based on discourse analysis 5 expanded the meaning of the term. Here, the concept has also been applied in studies concerned with newly emerging relations of dominance between external powers and formerly colonized states, as well as newly forming or reforming states in the sense of state-and nation-building, such as Iraq or 1 | Title changed for spelling consistency. Alfree, The Hawks of Hadramaut, 1967.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2488601132"
+      ],
+      "search_rank": 33,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Applies the neo-colonialism concept to Soviet and East German nation-building in Southern Yemen, not to former colonial powers controlling post-independence African states.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 57,
+        "internal": 56,
+        "issr": 56,
+        "cocitation": 56
+      }
+    },
+    {
+      "id": "W1576751051",
+      "title": "Newly Independent and Separating States' Succession to Treaties: Considerations on the Hybrid Dependency of the Republics of the Former Soviet Union",
+      "year": 1994,
+      "type": "article",
+      "authors": [
+        "Andrew M. Beato"
+      ],
+      "venue": "American University international law review",
+      "venue_type": "journal",
+      "citations": 17,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1576751051"
+      ],
+      "search_rank": 52,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns treaty succession and dependency of former Soviet republics, not African states or former colonial powers.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1489,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 57,
+        "citations": 55,
+        "internal": 57,
+        "issr": 57,
+        "cocitation": 57
+      }
+    }
+  ],
+  "removed": []
+}

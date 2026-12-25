@@ -1,0 +1,4381 @@
+{
+  "request": "central papers on decoupled cloud storage compute data warehouse not MapReduce",
+  "plan": {
+    "topic": "Decoupled storage and compute architecture in cloud data warehouses.",
+    "queries": [
+      "decoupled storage compute data warehouse",
+      "disaggregated shared-data analytical database architecture",
+      "elastic query processing object storage"
+    ],
+    "titles": [
+      {
+        "title": "The Snowflake Elastic Data Warehouse",
+        "author": "Dageville"
+      },
+      {
+        "title": "Dremel: Interactive Analysis of Web-Scale Datasets",
+        "author": "Melnik"
+      },
+      {
+        "title": "Presto: SQL on Everything",
+        "author": "Traverso"
+      }
+    ],
+    "exclude": [
+      "MapReduce"
+    ],
+    "criteria": [
+      "Pertains to cloud data warehouse or analytical database systems.",
+      "Involves decoupling or disaggregating storage from compute.",
+      "Addresses architecture, elasticity, or query processing of such systems."
+    ],
+    "year_from": null,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "Towards Elastic Data Warehousing by Decoupling Data Management and Computation",
+      "Scalable Cloud Data Warehousing: Architectural Trends, Challenges, and Future Directions",
+      "Bringing Cloud-Native Storage to SAP IQ",
+      "DuoSQL: towards elastic data warehousing via separated data management and processing",
+      "AutoSLO: Practical Latency SLOs on Cloud Data Warehouses -- Extended Version",
+      "Native Cloud Object Storage in Db2 Warehouse: Implementing a Fast and Cost-Efficient Cloud Storage Architecture",
+      "Data Lakehouse Architecture: Bridging the Gap Between Data Lakes and Data Warehouses",
+      "Modern Data Platform Evolution: From Legacy Warehouses to Cloud-Native Ecosystems",
+      "ByteHouse: ByteDance's Cloud-Native Data Warehouse for Real-Time Multimodal Data Analytics",
+      "The Snowflake Elastic Data Warehouse"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W2430301697",
+      "title": "The Snowflake Elastic Data Warehouse",
+      "year": 2016,
+      "type": "conference-paper",
+      "authors": [
+        "Beno\u00eet Dageville",
+        "Thierry Cruanes",
+        "Marcin \u017bukowski",
+        "Vadim Antonov",
+        "Artin Avanes",
+        "Jon Bock",
+        "Jonathan Claybaugh",
+        "Daniel Engovatov",
+        "Martin Hentschel",
+        "Jiansheng Huang",
+        "Allison W. Lee",
+        "Ashish Motivala",
+        "Abdul Q. Munir",
+        "Steven Pelley",
+        "Peter Povinec",
+        "Greg Rahn",
+        "Spyridon Triantafyllis",
+        "Philipp Unterbrunner"
+      ],
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "venue_type": "conference",
+      "citations": 579,
+      "doi": "https://doi.org/10.1145/2882903.2903741",
+      "abstract": "We live in the golden age of distributed computing. Public cloud platforms now offer virtually unlimited compute and storage resources on demand. At the same time, the Software-as-a-Service (SaaS) model brings enterprise-class systems to users who previously could not afford such systems due to their cost and complexity. Alas, traditional data warehousing systems are struggling to fit into this new environment. For one thing, they have been designed for fixed resources and are thus unable to leverage the cloud's elasticity. For another thing, their dependence on complex ETL pipelines and physical tuning is at odds with the flexibility and freshness requirements of the cloud's new types of semi-structured data and rapidly evolving workloads. We decided a fundamental redesign was in order. Our mission was to build an enterprise-ready data warehousing solution for the cloud. The result is the Snowflake Elastic Data Warehouse, or \"Snowflake\" for short. Snowflake is a multi-tenant, transactional, secure, highly scalable and elastic system with full SQL support and built-in extensions for semi-structured and schema-less data. The system is offered as a pay-as-you-go service in the Amazon cloud. Users upload their data to the cloud and can immediately manage and query it using familiar tools and interfaces. Implementation began in late 2012 and Snowflake has been generally available since June 2015. Today, Snowflake is used in production by a growing number of small and large organizations alike. The system runs several million queries per day over multiple petabytes of data.",
+      "references": [
+        "W135863099",
+        "W1494049834",
+        "W1585029481",
+        "W1605782097",
+        "W1873909800",
+        "W1967091776",
+        "W1981988185",
+        "W1987358714",
+        "W2005112390",
+        "W2020765652",
+        "W2029467255",
+        "W2074935284",
+        "W2091765165",
+        "W2098445298",
+        "W2106771621",
+        "W2114303224",
+        "W2119738171",
+        "W2124851765",
+        "W2130642985",
+        "W2139445852",
+        "W2146183750",
+        "W2159726625",
+        "W2265297126",
+        "W2621530037"
+      ],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2430301697"
+      ],
+      "search_rank": 46,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "The seminal elastic cloud data warehouse with shared storage decoupled from independent compute nodes, central to the request.",
+      "cocitation": 0.044444444444444446,
+      "coupling": 0.03210638813128791,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.9785,
+        "internal": 1.0,
+        "issr": 0.887,
+        "cocitation": 1.0
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W3009152278",
+      "title": "Building An Elastic Query Engine on Disaggregated Storage",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Midhul Vuppalapati",
+        "Justin Miron",
+        "Rachit Agarwal",
+        "Dan Truong",
+        "Ashish Motivala",
+        "Thierry Cruanes"
+      ],
+      "venue": "Networked Systems Design and Implementation",
+      "venue_type": "conference",
+      "citations": 175,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W1579147384",
+        "W1589020577",
+        "W1967091776",
+        "W2006761638",
+        "W2072764742",
+        "W2074935284",
+        "W2093941454",
+        "W2121542813",
+        "W2129542763",
+        "W2130642985",
+        "W2149877754",
+        "W2168595508",
+        "W2577489668",
+        "W2604701668",
+        "W2756779857",
+        "W2813776146",
+        "W2899160556",
+        "W4229957475"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3009152278"
+      ],
+      "search_rank": 53,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly presents an elastic analytical query engine built on disaggregated storage, exactly the requested topic.",
+      "cocitation": 0.009523809523809525,
+      "coupling": 0.028754850139447573,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.9263,
+        "internal": 0.9156,
+        "issr": 0.7653,
+        "cocitation": 0.7643
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 2,
+        "internal": 2,
+        "issr": 10,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W2970432078",
+      "title": "Choosing a cloud DBMS: architectures and tradeoffs",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Junjay Tan",
+        "Thanaa M. Ghanem",
+        "Matthew Perron",
+        "Xiangyao Yu",
+        "Michael R Stonebraker",
+        "David J. DeWitt",
+        "Marco Serafini",
+        "Ashraf Aboulnaga",
+        "Tim Kraska"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 70,
+      "doi": "https://doi.org/10.14778/3352063.3352133",
+      "abstract": "As analytic (OLAP) applications move to the cloud, DBMSs have shifted from employing a pure shared-nothing design with locally attached storage to a hybrid design that combines the use of shared-storage (e.g., AWS S3) with the use of shared-nothing query execution mechanisms. This paper sheds light on the resulting tradeoffs, which have not been properly identified in previous work. To this end, it evaluates the TPC-H benchmark across a variety of DBMS offerings running in a cloud environment (AWS) on fast 10Gb+ networks, specifically database-as-a-service offerings (Redshift, Athena), query engines (Presto, Hive), and a traditional cloud agnostic OLAP database (Vertica). While these comparisons cannot be apples-to-apples in all cases due to cloud configuration restrictions, we nonetheless identify patterns and design choices that are advantageous. These include prioritizing low-cost object stores like S3 for data storage, using system agnostic yet still performant columnar formats like ORC that allow easy switching to other systems for different workloads, and making features that benefit subsequent runs like query precompilation and caching remote data to faster storage optional rather than required because they disadvantage ad hoc queries.",
+      "references": [
+        "W1964078557",
+        "W1967091776",
+        "W1985229168",
+        "W1987659801",
+        "W2006296837",
+        "W2028383826",
+        "W2052739751",
+        "W2070511907",
+        "W2091765165",
+        "W2106771621",
+        "W2110086534",
+        "W2125364593",
+        "W2132497824",
+        "W2281494333",
+        "W2295252432",
+        "W2430301697",
+        "W2612759782",
+        "W2766579252",
+        "W2799170327",
+        "W2949762319"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2970432078"
+      ],
+      "search_rank": 49,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Empirical study of cloud OLAP architectures contrasting shared object storage (S3) with shared-nothing compute, directly analyzing decoupling tradeoffs.",
+      "cocitation": 0.02619047619047619,
+      "coupling": 0.09480992349742437,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.7697,
+        "internal": 0.7367,
+        "issr": 0.7807,
+        "cocitation": 0.7599
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 7,
+        "internal": 4,
+        "issr": 6,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W4386128195",
+      "title": "Exploiting Cloud Object Storage for High-Performance Analytics",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Dominik Durner",
+        "Viktor Leis",
+        "Thomas Neumann"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 83,
+      "doi": "https://doi.org/10.14778/3611479.3611486",
+      "abstract": "Elasticity of compute and storage is crucial for analytical cloud database systems. All cloud vendors provide disaggregated object stores, which can be used as storage backend for analytical query engines. Until recently, local storage was unavoidable to process large tables efficiently due to the bandwidth limitations of the network infrastructure in public clouds. However, the gap between remote network and local NVMe bandwidth is closing, making cloud storage more attractive. This paper presents a blueprint for performing efficient analytics directly on cloud object stores. We derive cost- and performance-optimal retrieval configurations for cloud object stores with the first in-depth study of this foundational service in the context of analytical query processing. For achieving high retrieval performance, we present AnyBlob, a novel download manager for query engines that optimizes throughput while minimizing CPU usage. We discuss the integration of high-performance data retrieval in query engines and demonstrate it by incorporating AnyBlob in our database system Umbra. Our experiments show that even without caching, Umbra with integrated AnyBlob achieves similar performance to state-of-the-art cloud data warehouses that cache data on local SSDs while improving resource elasticity.",
+      "references": [
+        "W1746258828",
+        "W1982063824",
+        "W1993892970",
+        "W2018995228",
+        "W2033790833",
+        "W2074935284",
+        "W2091765165",
+        "W2099035968",
+        "W2171707251",
+        "W2430301697",
+        "W2439390339",
+        "W2542459869",
+        "W2574582689",
+        "W2584041701",
+        "W2606393112",
+        "W2612759782",
+        "W2759431143",
+        "W2799170327",
+        "W2894398417",
+        "W2899160556",
+        "W2943698992",
+        "W2945856970",
+        "W2949762319",
+        "W2970432078",
+        "W2970918514",
+        "W2971076479",
+        "W3009152278",
+        "W3013316555",
+        "W3013816586",
+        "W3029471531",
+        "W3031868945",
+        "W3085477028",
+        "W3085940077",
+        "W3086179797",
+        "W3170081062",
+        "W3170874851",
+        "W3173319858",
+        "W3173937074",
+        "W3175452687",
+        "W3177116918",
+        "W3192056702",
+        "W3197232753",
+        "W3198682658",
+        "W3202572187",
+        "W4281718197",
+        "W4281926585",
+        "W4282561327",
+        "W4282585030",
+        "W4289534054",
+        "W4290991136",
+        "W4313152108",
+        "W4313192640",
+        "W4313222113",
+        "W4380433184"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4386128195"
+      ],
+      "search_rank": 54,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Blueprint for high-performance analytical query processing directly on disaggregated cloud object stores, meeting all criteria.",
+      "cocitation": 0.005952380952380952,
+      "coupling": 0.08764880116920148,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8939,
+        "internal": 0.8217,
+        "issr": 0.8211,
+        "cocitation": 0.7402
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 3,
+        "internal": 3,
+        "issr": 2,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W3173255693",
+      "title": "Bringing Cloud-Native Storage to SAP IQ",
+      "year": 2021,
+      "type": "conference-paper",
+      "authors": [
+        "Mohammed Abouzour",
+        "G\u00fcne\u015f Alu\u00e7",
+        "Ivan T. Bowman",
+        "Xi Deng",
+        "Nandan Marathe",
+        "Sagar Ranadive",
+        "Muhammed Sharique",
+        "John Smirnios"
+      ],
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "venue_type": "conference",
+      "citations": 10,
+      "doi": "https://doi.org/10.1145/3448016.3457563",
+      "abstract": "In this paper, we describe our journey of transforming SAP IQ into a relational database management system (RDBMS) that utilizes cheap, elastically scalable object stores on the cloud. SAP IQ is a three-decade old, disk-based, columnar RDBMS that is optimized for complex online analytical processing (OLAP) workloads. Traditionally, SAP IQ has been designed to operate on shared storage devices with strong consistency guarantees (e.g., high-caliber storage area network devices). Therefore, deploying SAP IQ on the cloud, as is, would have meant utilizing storage solutions such as NetApp or AWS EFS that provide a POSIX compliant file interface and strong consistency guarantees, but at a much higher monetary cost. These costs can accumulate easily to diminish the economies of scale that one would expect on the cloud, which can be undesirable. Instead, we have enhanced the design of SAP IQ to operate on cloud object stores such as AWS S3 and Azure Blob Storage. Object stores rely on a weaker consistency model, and potentially have higher latency; however, because of these design trade-offs, they are able to offer (i) better pricing, (ii) enhanced durability, (iii) improved elasticity, and (iv) higher throughput. By enhancing SAP IQ to operate under these design trade-offs, we have unlocked many of the opportunities offered by object stores. More specifically, we have extended SAP IQ's buffer manager and transaction manager, and have introduced a new caching layer that utilizes instance storage on AWS EC2. Experiments using the TPC-H benchmark demonstrate that we can gain an order of magnitude reduction in data-at rest storage costs while improving query and load performance.",
+      "references": [
+        "W1521148341",
+        "W1967091776",
+        "W1969877208",
+        "W1982945449",
+        "W2006296837",
+        "W2044490410",
+        "W2075345089",
+        "W2095595785",
+        "W2106771621",
+        "W2117917070",
+        "W2119738171",
+        "W2153704625",
+        "W2161694911",
+        "W2430301697",
+        "W2612261081",
+        "W2612759782",
+        "W2799170327",
+        "W2918549777",
+        "W2919834265",
+        "W2925032266",
+        "W2945856970",
+        "W2949762319",
+        "W2970432078",
+        "W2970882829",
+        "W2970918514",
+        "W3009152278",
+        "W3085477028",
+        "W3198160809",
+        "W7096976119"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3173255693"
+      ],
+      "search_rank": 18,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Systems paper rearchitecting the analytical columnar DBMS SAP IQ onto elastically scalable cloud object stores, decoupling storage from compute with new caching and buffer management.",
+      "cocitation": 0.001360544217687075,
+      "coupling": 0.06972166841475531,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.805,
+        "internal": 0.7,
+        "issr": 0.7849,
+        "cocitation": 0.7092
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 5,
+        "internal": 8,
+        "issr": 5,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W7130591645",
+      "title": "Scalable Cloud Data Warehousing: Architectural Trends, Challenges, and Future Directions",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Saqib Khan"
+      ],
+      "venue": "International Journal of Computational and Experimental Science and Engineering",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.22399/ijcesen.4899",
+      "abstract": "Enterprise data platforms continue facing significant scalability constraints as information volumes grow exponentially across diverse formats. Traditional data warehousing architectures built on tightly coupled storage and compute layers fail to deliver adequate elasticity for contemporary analytical demands. Resource underutilization during off-peak periods remains substantial. Performance degradation during demand surges presents ongoing operational challenges. The Unified Elastic Governance Architecture presented in the current article addresses persistent enterprise difficulties through integrated design principles. Decoupled storage-compute configurations enable independent scaling of persistent data layers and ephemeral processing resources. Metadata-driven automation mechanisms reduce manual operational interventions across pipeline orchestration and schema management functions. Policy-based governance enforcement ensures consistent compliance postures across heterogeneous platform deployments. Workload isolation through multi-cluster configurations eliminates resource contention between concurrent user communities. Predictive scaling models anticipate demand patterns before actual workload materialization. Cross-platform policy synchronization maintains semantic equivalence despite platform-specific implementation variations. Unified audit aggregation simplifies compliance verification processes across distributed environments. The architectural framework delivers measurable improvements across query throughput, resource utilization efficiency, cost predictability, and governance consistency dimensions. Enterprise implementations benefit from coordinated optimization addressing compute elasticity, automation capabilities, and compliance requirements as interdependent concerns rather than isolated objectives.",
+      "references": [
+        "W1998109675",
+        "W2037289266",
+        "W2114296561",
+        "W2261525379",
+        "W2430301697",
+        "W2542459869",
+        "W2953728631",
+        "W3139115194"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7130591645"
+      ],
+      "search_rank": 12,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly addresses cloud data warehousing with decoupled storage-compute configurations, independent scaling, elasticity, and architectural design.",
+      "cocitation": null,
+      "coupling": 0.07259449131990475,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7481,
+        "internal": 0.7,
+        "issr": 0.7859,
+        "cocitation": 0.7046
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 9,
+        "internal": 7,
+        "issr": 4,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W4413114222",
+      "title": "DuoSQL: towards elastic data warehousing via separated data management and processing",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Weikang zhang",
+        "Zhi Liu",
+        "Tongxin Bai",
+        "Furong Zheng",
+        "Wenming Jin",
+        "Yang Wang"
+      ],
+      "venue": "The Computer Journal",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1093/comjnl/bxaf014",
+      "abstract": "Moving data warehouses (DWs) to the cloud is what today\u2019s companies consider a trend towards cost-effective data management. To fully achieve the goal, the cloud DW system is supposed to adjust its resource provisioning to adapt to changing workload requirements. However, traditional data warehousing architecture lacks the flexibility for on-demand resource control, which severely restricts cost optimization and quality of service for both cloud providers and users. To build cloud DWs, new architectures are needed. This paper explores an architecture that decouples data management and processing to enable on-demand resource control. This optimized design enhances system elasticity and adaptability. However, this separation design is not without cost, as cooperation overhead can be high if not well optimized. For proof of concept, we build a prototype system, DuoSQL, using PostgreSQL for data management and Spark for data processing. To optimize cooperation, we conduct joint parameter tuning to improve overall system performance. We validate the system with the TPC-H benchmark. Results show the decoupling approach is flexible and offers significant performance potential.",
+      "references": [
+        "W1977367431",
+        "W1994005439",
+        "W2034996255",
+        "W2044849727",
+        "W2101234009",
+        "W2106411961",
+        "W2131975293",
+        "W2135046866",
+        "W2189465200",
+        "W2199096058",
+        "W2430301697",
+        "W2613206411",
+        "W2735466508",
+        "W2788561287",
+        "W2948513753",
+        "W2957032910",
+        "W2970851599",
+        "W3007086929",
+        "W3046366145",
+        "W3085940077",
+        "W3095249487",
+        "W3121619739",
+        "W3163989200",
+        "W3174969457",
+        "W3176153696",
+        "W3197232753",
+        "W4224057314",
+        "W4226290930",
+        "W4381329183",
+        "W4386125382",
+        "W4386768622",
+        "W4386768921",
+        "W4388040916",
+        "W4391054929",
+        "W4398234519",
+        "W4399208444",
+        "W6929291444"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4413114222"
+      ],
+      "search_rank": 19,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly proposes decoupling data management from processing in cloud data warehouses for on-demand elasticity, validated with TPC-H query processing.",
+      "cocitation": null,
+      "coupling": 0.05177646633371178,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7303,
+        "internal": 0.7,
+        "issr": 0.7619,
+        "cocitation": 0.7046
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 11,
+        "internal": 9,
+        "issr": 11,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W7168256348",
+      "title": "AutoSLO: Practical Latency SLOs on Cloud Data Warehouses -- Extended Version",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Markos Markakis",
+        "Tim Kraska"
+      ],
+      "venue": "arXiv",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.48550/arxiv.2607.11770",
+      "abstract": "Modern cloud data warehouses decouple compute from storage, making it easy for organizations to access the same underlying data with multiple compute clusters. This flexibility is often used for performance isolation among diverse workloads, so that each workload meets its latency service-level objective (SLO) more reliably. For example, interactive dashboards, ad hoc analysis, and batch jobs can each run on separate clusters. However, this dedicated-cluster approach requires each compute cluster to be continuously scaled to adapt to workload evolution, with over-provisioning wasting resources and under-provisioning risking SLO violations. We present AutoSLO, a latency-SLO-aware workload management framework for multi-cluster cloud data warehouses. AutoSLO operates across three timescales through three key components. First, a periodic Policy Tuner plans proactive cluster scaling actions and tunes configuration parameters, using simulations of history-derived workload forecasts. Second, an SLO-aware reactive Autoscaler adjusts the active cluster set when recent workload behavior deviates from the forecast. Third, an online Query Router reacts to live load when placing each query, using a concurrency-aware latency predictor to avoid SLO violations. On realistic Redbench workloads, AutoSLO successfully meets latency SLOs of varying strictness, reducing cost by a mean of 26.4% compared to the per-scenario next-best baseline. Component-level evaluations show that the Query Router and Autoscaler respectively reduce SLO violation rates by a mean of 47.8% and 93.7%, relative to their corresponding alternatives. Finally, we show that the Policy Tuner can reduce the SLO violation rate by a mean of 44.6% using a single day of workload history, and that each component is efficient given its intended operating timescale.",
+      "references": [
+        "W1676168856",
+        "W1987362912",
+        "W1998934521",
+        "W2048659529",
+        "W2058224784",
+        "W2067080594",
+        "W2069512273",
+        "W2078199441",
+        "W2082867387",
+        "W2101629001",
+        "W2105417520",
+        "W2123083497",
+        "W2128931995",
+        "W2149041841",
+        "W2151449617",
+        "W2158926674",
+        "W2160121678",
+        "W2184900279",
+        "W2258038925",
+        "W2294064450",
+        "W2429298957",
+        "W2444249869",
+        "W2522505491",
+        "W2583673041",
+        "W2887790566",
+        "W2895934479",
+        "W2926143647",
+        "W3017091196",
+        "W3155705005",
+        "W3165292244",
+        "W3174969457",
+        "W4253593994",
+        "W4253824360",
+        "W4281785343",
+        "W4308426152",
+        "W4372260324",
+        "W4379382789",
+        "W4386123453",
+        "W4387321091",
+        "W4389315082",
+        "W4391045969",
+        "W4398233983",
+        "W4398234120",
+        "W4399911840",
+        "W4402041923",
+        "W4402043623",
+        "W4408867174",
+        "W4409218960",
+        "W4409963643",
+        "W4411092043",
+        "W4413980093",
+        "W4416361294",
+        "W7082968261"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7168256348"
+      ],
+      "search_rank": 22,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly targets multi-cluster decoupled cloud data warehouses, addressing elasticity, cluster scaling, and query routing for latency SLOs.",
+      "cocitation": null,
+      "coupling": 0.004529640199465549,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7075,
+        "cocitation": 0.7046
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 17,
+        "internal": 10,
+        "issr": 13,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W4398234136",
+      "title": "Native Cloud Object Storage in Db2 Warehouse: Implementing a Fast and Cost-Efficient Cloud Storage Architecture",
+      "year": 2024,
+      "type": "conference-paper",
+      "authors": [
+        "David Kalmuk",
+        "Christian Garcia-Arellano",
+        "Ronald Barber",
+        "Richard Sidle",
+        "Kostas Rakopoulos",
+        "Hamdi Roumani",
+        "William Minor",
+        "A.L. Cheung",
+        "Robert C. Hooper",
+        "Matthew Emmerton",
+        "Zach Hoggard",
+        "Scott Walkty",
+        "P Marina P\u00e9rez",
+        "Aleksandrs Santars",
+        "Michael C. Chen",
+        "Matthew Olan",
+        "Daniel C. Zilio",
+        "Imran Sayyid",
+        "Humphrey Li",
+        "Ketan Rampurkar",
+        "Krishna Ramachandran",
+        "Yiren Shen"
+      ],
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "venue_type": "conference",
+      "citations": 1,
+      "doi": "https://doi.org/10.1145/3626246.3653393",
+      "abstract": "Database systems built on traditional storage subsystems typically store their data in small blocks referred to as data pages (commonly sized in a multiple of 4KB for historical reasons). These traditional storage subsystems, for example network attached block storage, were designed for efficient random-access I/O patterns at the block level, and the block size is usually configurable by the application based on its needs. For large scale analytic databases in cloud environments, these traditional storage subsystems are not cost effective when compared to cloud object storage, and database systems that exploit them risk becoming uncompetitive. This paper describes the modernization of the storage architecture of Db2 Warehouse, a traditional full feature and high-performance database system with 3 decades of development, to exploit the new paradigm of cost-effective storage for the cloud. We discuss a solution based on the integration of LSM trees as part of the storage subsystem, that enables Db2 Warehouse to efficiently store data pages within object storage, and through the application of special techniques to minimize read and write latencies as well as all of the amplification factors (write, read, and storage), achieve not only storage cost savings, but also higher performance. Further, by retaining the traditional data page format, we are able to avoid significantly re-architecting the database kernel and thereby retain the substantial capabilities and optimizations of the existing system.",
+      "references": [
+        "W1967091776",
+        "W1967601791",
+        "W2068739275",
+        "W2075345089",
+        "W2430301697",
+        "W2584004798",
+        "W3031917602",
+        "W3086851012",
+        "W4281718197",
+        "W4281775561",
+        "W6894198904"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4398234136"
+      ],
+      "search_rank": 24,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Central paper on re-architecting Db2 Warehouse to use cloud object storage, a core decoupled-storage design for an analytical database.",
+      "cocitation": null,
+      "coupling": 0.0574806640022755,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7303,
+        "internal": 0.7,
+        "issr": 0.7685,
+        "cocitation": 0.7046
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 12,
+        "internal": 11,
+        "issr": 9,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W4415167995",
+      "title": "Data Lakehouse Architecture: Bridging the Gap Between Data Lakes and Data Warehouses",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Maya Thomas",
+        "Lavanya Gonsalez",
+        "Ribin Jacob",
+        "Tincy Mathew"
+      ],
+      "venue": "Iconic Research and Engineering Journals",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.64388/irev9i4-1711258-3166",
+      "abstract": "The exponential growth of enterprise and scientific data has challenged longstanding assumptions in data management. Traditional data warehouses deliver mature relational semantics and predictable performance, but struggle with semi-structured modalities, iterative data science, and real-time signals. Data lakes, by contrast, scale elastically on commodity object stores and support diverse data types through schema-on-read, yet historically lacked transactional guarantees, strong governance, and consistent query performance. The Data Lakehouse architecture reconciles these trade-offs by layering warehouse-like ACID transactions, versioned metadata, and query optimization over open file formats in a cloud-native design. This paper provides a deep, holistic treatment of Lakehouse principles and practice. We (i) trace the intellectual lineage from MapReduce, Dremel, and Hive to modern log-structured table formats; (ii) formalize a reference architecture encompassing storage, transaction/metadata, and processing layers with a cross-cutting governance plane; (iii) present a comparative analysis of Delta Lake, Apache Iceberg, and Apache Hudi; (iv) synthesize performance considerations for vectorized execution, small-file mitigation, and streaming upsets; (v) examine governance and interoperability patterns for multi-cloud deployments; and (vi) explore emerging directions- including vector/tensor extensions for AI, zero-ETL pipelines, semantic integration, and carbon-aware optimization. Throughout, we anchor discussion in peer-reviewed literature and production learnings, retaining resolvable DOIs for all referenced works. The result is a practitioner-ready, research-grounded blueprint for building resilient, interoperable, and AI-native data platforms.",
+      "references": [
+        "W2110086534",
+        "W2157355837",
+        "W2173213060",
+        "W2542459869",
+        "W2972702295",
+        "W3085477028",
+        "W3085940077",
+        "W3139115194",
+        "W4282585030",
+        "W4292493019",
+        "W4308547963",
+        "W4321448337",
+        "W4367032190",
+        "W4389539860",
+        "W4391046788",
+        "W4391093568",
+        "W4393183648",
+        "W4396786688",
+        "W4398234408",
+        "W4404181225",
+        "W4411403517",
+        "W4413393309"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4415167995"
+      ],
+      "search_rank": 34,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Lakehouse architecture layering warehouse capabilities over open file formats on decoupled object storage, covering architecture and query processing; MapReduce only mentioned as lineage.",
+      "cocitation": null,
+      "coupling": 0.05867068519856908,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7303,
+        "internal": 0.7,
+        "issr": 0.7699,
+        "cocitation": 0.7046
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 13,
+        "internal": 12,
+        "issr": 8,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W7129027167",
+      "title": "Modern Data Platform Evolution: From Legacy Warehouses to Cloud-Native Ecosystems",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Dipteshkumar Madhukarbhai Patel"
+      ],
+      "venue": "Journal of Information Systems Engineering & Management",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.52783/jisem.v11i2s.14356",
+      "abstract": "The transition from monolithic, infrastructure-bound data platforms to modern, cloud-native designs signals a model shift toward higher levels of scalability, flexibility, and enterprise trust. Conventional, on-premises data warehouse techniques rely on tightly coupled architectures and batch processing, often leading to operational and performance challenges. Distributed computing frameworks enabled horizontal scaling and polyglot persistence patterns but added important complexity to the ecosystem. Cloud-native architectures improved the data platform by separating storage and computing, allowing for flexible resource use and the availability of managed services to reduce operational burdens. The lakehouse architecture brings together the advantages of data lakes, like flexibility, and the benefits of data warehouses, such as ACID transactions, schema enforcement, and detailed access control, while also allowing teams to manage their own data areas in line with company rules through federated data governance. Modern architectures use new technologies like embedded AI, streaming, and metadata-driven pipeline creation to help organizations build reliable, scalable, and affordable data systems that speed up decision-making, support various advanced analytics, and align infrastructure costs with business results across the distributed enterprise.",
+      "references": [
+        "W1890643295",
+        "W1993892970",
+        "W2038412523",
+        "W2114296561",
+        "W2119400430",
+        "W2131975293",
+        "W2173213060",
+        "W2275530856",
+        "W3085477028"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7129027167"
+      ],
+      "search_rank": 36,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly discusses cloud-native data platforms separating storage and compute, with elasticity and lakehouse architecture for analytical workloads.",
+      "cocitation": null,
+      "coupling": 0.06527795114150296,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7775,
+        "cocitation": 0.7046
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 18,
+        "internal": 13,
+        "issr": 7,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W7162429289",
+      "title": "ByteHouse: ByteDance's Cloud-Native Data Warehouse for Real-Time Multimodal Data Analytics",
+      "year": 2026,
+      "type": "conference-paper",
+      "authors": [
+        "Yuxing Han",
+        "Yu Lin",
+        "Yifeng Dong",
+        "Xuanhe Zhou",
+        "Xindong Peng",
+        "Xinhui Tian",
+        "Zhiyuan You",
+        "Guo Yingzhong",
+        "Xi Chen",
+        "Weiping Qu",
+        "Tao Meng",
+        "Dayue Gao",
+        "Haoyu Wang",
+        "Liuxi WEI",
+        "Huanchen Zhang",
+        "Fan Wu"
+      ],
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "venue_type": "conference",
+      "citations": 1,
+      "doi": "https://doi.org/10.1145/3788853.3803080",
+      "abstract": "With the rapid rise of intelligent data services, modern enterprises increasingly require efficient, multimodal, and cost-effective data analytics infrastructures. However, in ByteDance's production environments, existing systems fall short due to limitations such as I/O-inefficient multimodal storage, inflexible query optimization (e.g., failing to optimize multimodal access patterns), and performance degradation caused by resource disaggregation (e.g., loss of data locality in remote storage). To address these challenges, we introduce ByteHouse (https://bytehouse.cloud), a cloud-native data warehouse designed for real-time multimodal data analytics. The storage layer integrates a unified table engine that provides a two-tier logical abstraction and physically consistent layout, SSD-backed cluster-scale cache (CrossCache) that supports shared caching across compute nodes, and virtual file system (NexusFS) that enable efficient local access on compute nodes. The compute layer supports analytical, batch, and incremental execution modes, with tailored optimizations for hybrid queries (e.g., runtime filtering over tiered vector indexes). The control layer coordinates global metadata and transactions, and features an effective optimizer enhanced by historical execution traces and AI-assisted plan selection. Evaluations on internal and standard workloads show that ByteHouse achieves significant efficiency improvement over existing systems.",
+      "references": [
+        "W135863099",
+        "W1569148339",
+        "W1791987072",
+        "W1984865079",
+        "W1993433750",
+        "W2006296837",
+        "W2017469907",
+        "W2051756193",
+        "W2074935284",
+        "W2090773975",
+        "W2122406210",
+        "W2122580360",
+        "W2136195851",
+        "W2148972377",
+        "W2164399715",
+        "W2260418050",
+        "W2430301697",
+        "W2612759782",
+        "W2745765137",
+        "W2889503624",
+        "W2890276152",
+        "W2945856970",
+        "W2951534261",
+        "W2963469388",
+        "W2970148517",
+        "W2970360209",
+        "W2971076479",
+        "W2998249308",
+        "W2999791986",
+        "W3084651990",
+        "W3085940077",
+        "W3086177986",
+        "W3086896769",
+        "W3096224600",
+        "W3097770476",
+        "W3127018844",
+        "W3137759927",
+        "W3174809957",
+        "W3197796305",
+        "W4235349368",
+        "W4289706945",
+        "W4366492480",
+        "W4375928209",
+        "W4376123230",
+        "W4376599704",
+        "W4379382789",
+        "W4381326897",
+        "W4381328941",
+        "W4386128195",
+        "W4386768921",
+        "W4387321086",
+        "W4389628091",
+        "W4398234451",
+        "W4398234487",
+        "W4398234645",
+        "W4402042577",
+        "W4402670856",
+        "W4404181190",
+        "W4404181348",
+        "W4404181362",
+        "W4409231176",
+        "W4410544010",
+        "W4411374154",
+        "W4411374464",
+        "W4411486133",
+        "W4413361040",
+        "W4414266791",
+        "W4414427925",
+        "W4414920547"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7162429289"
+      ],
+      "search_rank": 43,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Cloud-native data warehouse with disaggregated storage and compute layers, shared cross-node caching, and query optimization, directly on topic.",
+      "cocitation": null,
+      "coupling": 0.039858074797162996,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7303,
+        "internal": 0.7,
+        "issr": 0.7482,
+        "cocitation": 0.7046
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 14,
+        "internal": 14,
+        "issr": 12,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W3089289862",
+      "title": "Towards Elastic Data Warehousing by Decoupling Data Management and Computation",
+      "year": 2020,
+      "type": "conference-paper",
+      "authors": [
+        "Zhi Liu",
+        "Haowen Wu",
+        "Tongxin Bai",
+        "Yang Wang",
+        "Chengzhong Xu"
+      ],
+      "venue": "International Conference on Cloud and Big Data Computing (ICCBDC)",
+      "venue_type": "conference",
+      "citations": 5,
+      "doi": "https://doi.org/10.1145/3416921.3416935",
+      "abstract": "Moving data warehouses to the cloud is what today's companies consider a trend towards cost-effective data management. To fully achieve the economic goal, the cloud data warehouse system is supposed to be able to adjust its resource provisioning to adapt to changing workload requirements. However, traditional data warehousing architecture is not flexible enough to allow on demand resource control, which severely restrains the cloud provider as well as the users to optimize total cost and maintain desired quality of service. To build the data warehouses for the cloud, new architectures should be studied. In this paper we explore such an architecture that decouples data management and data computation to facilitate the on demand resource control. By separating the two parts, the resulting system gains more elasticity and more adaptivity. For the poof of concept, we build a prototype system, called DuoSQL, based on PostgreSQL and Spark. We validate the system using the TPC-H benchmark. The experiment results show the decoupling approach is not only flexible but also has great performance potentials.",
+      "references": [
+        "W1981420413",
+        "W2038412523",
+        "W2044849727",
+        "W2100830825",
+        "W2110086534",
+        "W2139445852",
+        "W2173213060",
+        "W2430301697",
+        "W2735466508",
+        "W4291713239"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3089289862"
+      ],
+      "search_rank": 7,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly on-topic: achieves elastic cloud data warehousing by decoupling data management from computation, with a PostgreSQL/Spark prototype validated on TPC-H.",
+      "cocitation": 0.0,
+      "coupling": 0.09667908980141163,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7784,
+        "internal": 0.7,
+        "issr": 0.8114,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 6,
+        "internal": 6,
+        "issr": 3,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W2949762319",
+      "title": "Presto: SQL on Everything",
+      "year": 2019,
+      "type": "conference-paper",
+      "authors": [
+        "Raghav Sethi",
+        "Martin Traverso",
+        "Dain Sundstrom",
+        "David Phillips",
+        "Xie Wenlei",
+        "Yutian Sun",
+        "Nezih Yegitbasi",
+        "Haozhun Jin",
+        "Eric Hwang",
+        "Nileema Shingte",
+        "Christopher Berner"
+      ],
+      "venue": "IEEE International Conference on Data Engineering (ICDE)",
+      "venue_type": "conference",
+      "citations": 283,
+      "doi": "https://doi.org/10.1109/icde.2019.00196",
+      "abstract": "Presto is an open source distributed query engine that supports much of the SQL analytics workload at Facebook. Presto is designed to be adaptive, flexible, and extensible. It supports a wide variety of use cases with diverse characteristics. These range from user-facing reporting applications with sub-second latency requirements to multi-hour ETL jobs that aggregate or join terabytes of data. Presto's Connector API allows plugins to provide a high performance I/O interface to dozens of data sources, including Hadoop data warehouses, RDBMSs, NoSQL systems, and stream processing systems. In this paper, we outline a selection of use cases that Presto supports at Facebook. We then describe its architecture and implementation, and call out features and performance optimizations that enable it to support these use cases. Finally, we present performance results that demonstrate the impact of our main design decisions.",
+      "references": [
+        "W135863099",
+        "W1605782097",
+        "W1993433750",
+        "W1993892970",
+        "W2006296837",
+        "W2014977566",
+        "W2016829627",
+        "W2038412523",
+        "W2081804145",
+        "W2094269821",
+        "W2097484305",
+        "W2101464091",
+        "W2106771621",
+        "W2123686039",
+        "W2131975293",
+        "W2139445852",
+        "W2141653733",
+        "W2141742398",
+        "W2296349066",
+        "W2394680079",
+        "W7096976119"
+      ],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2949762319"
+      ],
+      "search_rank": 48,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Distributed SQL analytics engine that separates query processing from heterogeneous storage sources, but decoupling itself is not the central theme.",
+      "cocitation": 0.025,
+      "coupling": 0.07706571389409977,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.7526,
+        "internal": 0.6837,
+        "issr": 0.6786,
+        "cocitation": 0.6741
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 8,
+        "internal": 15,
+        "issr": 16,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W7167243187",
+      "title": "Analytical Data Stores",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Sanjeev Mohan"
+      ],
+      "venue": "Wiley eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1002/9781394396696.ch3",
+      "abstract": "Analytical data stores structure data for analysts, data scientists, and business users to run business intelligence dashboards, perform exploratory analysis, and train machine learning models. This chapter examines technical options for analytical data storage: data warehouses, data lakes, and lakehouses. Data warehouses, lakes, lakehouses, and streaming systems all continue to exist, but the industry is moving away from monolithic, proprietary platforms toward modular, interoperable components. The chapter examines five architectural trends: open table formats, unbundled multiengine compute, unified data and AI platform, analytical governance, and decentralized ownership with federated access. The analytical query engine is the workhorse of any data foundation. Open compute engines have emerged to handle varied workloads requiring concurrency, scale, and cost-effective performance. Common open-standard technologies include the following: low-latency interactive queries, high-throughput batch processing, real-time analytics, and single-machine analytics. The final component in analytical foundations is efficient data interchange between compute and storage.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7167243187"
+      ],
+      "search_rank": 35,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Analytical data stores chapter covering warehouses/lakehouses, unbundled multiengine compute, and compute-storage interchange in modern architectures.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.6608,
+        "internal": 0.6608,
+        "issr": 0.7046,
+        "cocitation": 0.6654
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 21,
+        "internal": 17,
+        "issr": 14,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W3177116918",
+      "title": "PolarDB Serverless: A Cloud Native Database for Disaggregated Data Centers",
+      "year": 2021,
+      "type": "conference-paper",
+      "authors": [
+        "Wei Cao",
+        "Yingqiang Zhang",
+        "Xinjun Yang",
+        "Feifei Li",
+        "Sheng Wang",
+        "Qingda Hu",
+        "Xuntao Cheng",
+        "Zongzhi Chen",
+        "Zhenjun Liu",
+        "Jing Fang",
+        "Bo Wang",
+        "Yuhui Wang",
+        "Haiqing Sun",
+        "Ze Yang",
+        "Zhushi Cheng",
+        "Sen Chen",
+        "Jian Wu",
+        "Wei Hu",
+        "Jianwei Zhao",
+        "Yusong Gao",
+        "Songlu Cai",
+        "Yunyang Zhang",
+        "Jiawang Tong"
+      ],
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "venue_type": "conference",
+      "citations": 166,
+      "doi": "https://doi.org/10.1145/3448016.3457560",
+      "abstract": "\\beginabstract The trend in the DBMS market is to migrate to the cloud for elasticity, high availability, and lower costs. The traditional, monolithic database architecture is difficult to meet these requirements. With the development of high-speed network and new memory technologies, disaggregated data center has become a reality: it decouples various components from monolithic servers into separated resource pools (e.g., compute, memory, and storage) and connects them through a high-speed network. The next generation cloud native databases should be designed for disaggregated data centers. In this paper, we describe the novel architecture of \\name, which follows thedisaggregation design paradigm: the CPU resource on compute nodes is decoupled from remote memory pool and storage pool. Each resource pool grows or shrinks independently, providing \\revon-demand provisoning at multiple dimensions while improving reliability. We also design our system to mitigate the inherent penalty brought by resource disaggregation, and introduce optimizations such as optimistic locking and index awared prefetching. Compared to the architecture that uses local resources, \\name achieves better dynamic resource provisioning capabilities and 5.3 times faster failure recovery speed, while achieving comparable performance. \\endabstract",
+      "references": [
+        "W64675093",
+        "W1499433765",
+        "W1532546444",
+        "W1569583874",
+        "W1996952974",
+        "W1997033370",
+        "W2054644843",
+        "W2071009745",
+        "W2074881976",
+        "W2075372521",
+        "W2099580433",
+        "W2104954161",
+        "W2108179552",
+        "W2150006707",
+        "W2165663045",
+        "W2286264920",
+        "W2420834298",
+        "W2498764059",
+        "W2547860654",
+        "W2604701668",
+        "W2612759782",
+        "W2736517506",
+        "W2753147542",
+        "W2889116347",
+        "W2889230848",
+        "W2897706246",
+        "W2899396876",
+        "W2945856970",
+        "W2948051378",
+        "W2964109949",
+        "W2966185412",
+        "W2970918514",
+        "W2990264049",
+        "W3004727795",
+        "W3033725271",
+        "W3037512697",
+        "W3084495284"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3177116918"
+      ],
+      "search_rank": 50,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        1,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Cloud-native database with full resource disaggregation and elastic provisioning, but it targets transactional/serverless workloads rather than analytical data warehousing.",
+      "cocitation": 0.02142857142857143,
+      "coupling": 0.013116700129728348,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.7294,
+        "internal": 0.6837,
+        "issr": 0.5928,
+        "cocitation": 0.65
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 15,
+        "internal": 16,
+        "issr": 21,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W2074935284",
+      "title": "Dremel: interactive analysis of web-scale datasets",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "Sergey Melnik",
+        "Andrey Gubarev",
+        "Jing Jing Long",
+        "Geoffrey Romer",
+        "Shiva Shivakumar",
+        "Matt Tolton",
+        "Theo Vassilakis"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 947,
+      "doi": "https://doi.org/10.14778/1920841.1920886",
+      "abstract": "Dremel is a scalable, interactive ad-hoc query system for analysis of read-only nested data. By combining multi-level execution trees and columnar data layout, it is capable of running aggregation queries over trillion-row tables in seconds. The system scales to thousands of CPUs and petabytes of data, and has thousands of users at Google. In this paper, we describe the architecture and implementation of Dremel, and explain how it complements MapReduce-based computing. We present a novel columnar storage representation for nested records and discuss experiments on few-thousand node instances of the system.",
+      "references": [
+        "W1493893823",
+        "W1558832481",
+        "W1785933978",
+        "W1978924650",
+        "W2032866865",
+        "W2044490410",
+        "W2085601491",
+        "W2098935637",
+        "W2109221906",
+        "W2111087864",
+        "W2119400430",
+        "W2119714163",
+        "W2125775320",
+        "W2157355837",
+        "W2173213060",
+        "W2624304035",
+        "W4235095233",
+        "W4238584892",
+        "W4313016175"
+      ],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2074935284"
+      ],
+      "search_rank": 47,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Foundational web-scale analytical query system with columnar storage and detailed architecture, but storage-compute decoupling is not its focus and MapReduce is only mentioned as a complement.",
+      "cocitation": 0.017857142857142856,
+      "coupling": 0.03659160774845099,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.8054,
+        "internal": 0.7358,
+        "issr": 0.6078,
+        "cocitation": 0.6259
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 4,
+        "internal": 5,
+        "issr": 20,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W4379390657",
+      "title": "Disaggregated Database Systems",
+      "year": 2023,
+      "type": "conference-paper",
+      "authors": [
+        "Jianguo Wang",
+        "Qizhen Zhang"
+      ],
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "venue_type": "conference",
+      "citations": 45,
+      "doi": "https://doi.org/10.1145/3555041.3589403",
+      "abstract": "Disaggregated database systems achieve unprecedented excellence in elasticity and resource utilization at the cloud scale and have gained great momentum from both industry and academia recently. Such systems are developed in response to the emerging trend of disaggregated data centers where resources are physically separated and connected through fast data center networks. Database management systems have been traditionally built based on monolithic architectures, so disaggregation fundamentally challenges the designs. On the other hand, disaggregation offers benefits like independent scaling of compute, memory, and storage. Nonetheless, there is a lack of systematic investigation into new research challenges and opportunities in recent disaggregated database systems. To provide database researchers and practitioners with insights into different forms of resource disaggregation, we take a snapshot of state-of-the-art disaggregated database systems and related techniques and present an in-depth tutorial. The primary goal is to better understand the enabling techniques and characteristics of resource disaggregation and its implications for next-generation database systems. To that end, we survey recent work on storage disaggregation, which separates secondary storage devices (e.g., SSDs) from compute servers and is widely deployed in current cloud data centers, and memory disaggregation, which further splits compute and memory with Remote Direct Memory Access (RDMA) and is driving the transformation of clouds. In addition, we mention two techniques that bring novel perspectives to the above two paradigms: persistent memory and Compute Express Link (CXL). Finally, we identify several directions that shed light on the future development of disaggregated database systems.",
+      "references": [
+        "W1494049834",
+        "W1967091776",
+        "W2128912667",
+        "W2412642011",
+        "W2430301697",
+        "W2498764059",
+        "W2604701668",
+        "W2612759782",
+        "W2889116347",
+        "W2899396876",
+        "W2945856970",
+        "W2948862017",
+        "W2949070164",
+        "W2970918514",
+        "W2971076479",
+        "W3009152278",
+        "W3013491233",
+        "W3029178323",
+        "W3037512697",
+        "W3043442625",
+        "W3085940077",
+        "W3086179797",
+        "W3094923044",
+        "W3159655192",
+        "W3170081062",
+        "W3173222269",
+        "W3173937074",
+        "W3174745414",
+        "W3177116918",
+        "W3198682658",
+        "W4226245918",
+        "W4226379841",
+        "W4281718197",
+        "W4281931699",
+        "W4282006522",
+        "W4282555269",
+        "W4290990894",
+        "W4293768937",
+        "W4312274205",
+        "W4312384515",
+        "W4313152108",
+        "W4318541517",
+        "W4327930466",
+        "W4385270105"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4379390657"
+      ],
+      "search_rank": 5,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Central survey of disaggregated database systems covering storage disaggregation, elasticity, and architecture, though broader than data warehouses specifically.",
+      "cocitation": 0.008333333333333333,
+      "coupling": 0.06393040718076419,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.7122,
+        "internal": 0.5446,
+        "issr": 0.6464,
+        "cocitation": 0.6008
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 16,
+        "internal": 24,
+        "issr": 18,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W4200252095",
+      "title": "How Snowflake Compute Works",
+      "year": 2021,
+      "type": "book-chapter",
+      "authors": [
+        "Frank Bell",
+        "Raj Chirumamilla",
+        "Bhaskar B. Joshi",
+        "Bjorn Lindstrom",
+        "Ruchi Soni",
+        "Sameer Videkar"
+      ],
+      "venue": "Apress eBooks",
+      "venue_type": "ebook platform",
+      "citations": 1,
+      "doi": "https://doi.org/10.1007/978-1-4842-7316-6_10",
+      "abstract": "In this chapter, we will cover how compute works within the Snowflake Data Cloud with Snowflake\u2019s compute warehouses. As mentioned previously, the separation of compute from storage was a key architectural foundation of the Snowflake Data Cloud. When Snowflake was founded back in 2012, this was an entirely revolutionary concept. Prior to Snowflake, no database technology had ever separated storage from compute, so to this day this still gives Snowflake pay-as-you-use data processing with cost advantages. The Snowflake Data Cloud allows you to enable and control the underlying cloud provider compute resources through their warehouse construct.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4200252095"
+      ],
+      "search_rank": 9,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Explains Snowflake's compute warehouses and the foundational storage-compute separation with elastic pay-as-you-go scaling, though as a practitioner book chapter.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.6134,
+        "internal": 0.5831,
+        "issr": 0.6269,
+        "cocitation": 0.5877
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 23,
+        "internal": 19,
+        "issr": 19,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W4403488274",
+      "title": "Leveraging Snowflake for Scalable Financial Data Warehousing",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Santosh Kumar Singu"
+      ],
+      "venue": "International Journal of Computing and Engineering",
+      "venue_type": "journal",
+      "citations": 6,
+      "doi": "https://doi.org/10.47941/ijce.2296",
+      "abstract": "Purpose: The study discusses the increasing challenges faced by financial services due to fast-growing transaction, regulatory, and client data, and the need for more flexible, scalable, and affordable data management systems. It examines the potential of Snowflake, a cloud-based data warehousing platform, to address these issues through its multi-cluster shared data architecture Methodology: The paper analyzes Snowflake's architecture, focusing on its ability to decouple storage from compute, allowing organizations to scale resources as needed. Case studies of financial institutions implementing Snowflake are also examined to highlight key outcomes, benefits, and challenges. Findings: Snowflake helps financial institutions handle massive transactional and historical data for real-time analytics, better decision-making, and strong regulatory compliance. Case studies show the platform handles massive data sets efficiently and cost-effectively Recommendations: Snowflake-using financial institutions are advised on cloud-based financial data management research and strategy. For successful implementation, it addresses data transfer, regulatory compliance, cloud cost management, and user engagement issues.",
+      "references": [
+        "W3025998806",
+        "W4281476084",
+        "W4308547963",
+        "W4324070693",
+        "W4384928305",
+        "W4390285581",
+        "W4390620565",
+        "W4393157360",
+        "W4394755358",
+        "W6903854202"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4403488274"
+      ],
+      "search_rank": 13,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Analyzes Snowflake's decoupled storage-compute multi-cluster architecture for cloud data warehousing, though framed as a financial-services application study.",
+      "cocitation": 0.0,
+      "coupling": 0.006741998624632421,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.6683,
+        "internal": 0.5831,
+        "issr": 0.5909,
+        "cocitation": 0.5831
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 20,
+        "internal": 20,
+        "issr": 23,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W7167251795",
+      "title": "ARCHITECTURAL EVOLUTION OF MODERN DATA WAREHOUSING SYSTEMS",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Deepak Kumar R G",
+        "P Rooban",
+        "Pragadheeswaran K",
+        "S. R. Kalaiselvi"
+      ],
+      "venue": "Iterative International Publishers eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.58532/nbennurmdwmb1c11",
+      "abstract": "As enterprise data volumes transition from terabytes to zettabytes, the architectural foundations of data warehousing have been forced to evolve. The era of the monolithic, on-premise appliance has given way to distributed, cloud-native ecosystems. This paper provides an exhaustive analysis of the three dominant architectural frameworks in the 2024\u2013 2025 landscape: the Cloud Data Warehouse (CDW) with decoupled storage and compute, the unified Data Lakehouse, and the socio-technical Data Mesh. The underlying engineering mechanics of these systems, including metadata management, file-format optimization (Parquet, Iceberg, Delta), and query-optimization strategies are examined. Furthermore, real-time processing paradigms such as Lambda and Kappa architectures, along with emerging trends including Data Fabric and AI-driven autonomous databases, are evaluated. This study synthesizes industry whitepapers, academic literature, and technical documentation to guide data architects in designing future- proof platforms.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7167251795"
+      ],
+      "search_rank": 2,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Survey of modern data warehousing architectures including decoupled-storage-compute cloud data warehouses, though decoupling is only one of several frameworks covered.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5884,
+        "cocitation": 0.5492
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 26,
+        "internal": 22,
+        "issr": 24,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W7201860084",
+      "title": "Workload-Aware Compute Governance for Smart Cloud Data Warehouses",
+      "year": 2026,
+      "type": "conference-paper",
+      "authors": [
+        "Saqib Khan"
+      ],
+      "venue": "IEEE International Conference on Smart Cloud (SmartCloud)",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": "https://doi.org/10.1109/smartcloud69481.2026.00016",
+      "abstract": "Cloud data warehouses have become the backbone of modern enterprise analytics due to their ability to decouple storage and compute while enabling elastic scaling. However, heterogeneous workloads, including data ingestion pipelines, transformation jobs, business intelligence queries, and interactive analytics, often compete for shared compute resources, leading to unpredictable performance and inefficient resource utilization. Existing compute allocation approaches rely on static provisioning or ad-hoc scaling policies that fail to account for workload diversity. This paper presents a workload-aware compute governance framework designed to support intelligent cloud data warehouse infrastructures. The proposed architecture introduces workload classification, compute isolation strategies, governance policies, and lifecycle automation mechanisms that dynamically align compute resources with workload characteristics. Experimental evaluation demonstrates improved query performance and increased compute utilization compared with traditional shared compute models. The proposed framework illustrates how smart cloud infrastructures can deliver scalable and cost-efficient analytics platforms capable of supporting large-scale enterprise workloads.",
+      "references": [
+        "W1540873593",
+        "W2074935284",
+        "W2114296561",
+        "W2173213060",
+        "W2542459869",
+        "W2584555500",
+        "W7095885778"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7201860084"
+      ],
+      "search_rank": 4,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Compute governance framework for cloud data warehouses built on decoupled storage-compute and elastic scaling, focusing on workload-aware resource management.",
+      "cocitation": null,
+      "coupling": 0.09225782614907996,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6532,
+        "cocitation": 0.5492
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 27,
+        "internal": 23,
+        "issr": 17,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W7115177268",
+      "title": "Architectural Patterns for High-Performance Data Warehousing in the Cloud",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Sandeep Parshuram Patil"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.17926947",
+      "abstract": "Cloud based data warehousing has emerged as a foundational pillar for modern analytics platforms as organizations increasingly rely on elastic, scalable, and globally distributed infrastructure to support large scale data processing. Despite substantial progress in commercial cloud data warehouse systems, achieving consistently high performance remains challenging due to heterogeneous workloads, dynamic resource requirements, semi structured data growth, and stringent latency expectations. This paper systematically examines architectural patterns that enable high performance data warehousing in cloud environments. I analyze key design approaches, including separation of compute and storage, massively parallel processing (MPP), hybrid transactional/analytical processing (HTAP) extensions, data lakehouse convergence, multi-tier cache acceleration, and microservices driven ingestion pipelines. I further evaluate workload isolation techniques, autoscaling strategies, and cost performance optimization mechanisms across leading cloud platforms. Comparative analysis and real-world implementation examples demonstrate how these architectural patterns influence throughput, query latency, and operational efficiency. This paper highlights emerging advancements such as serverless data warehousing, adaptive query optimization, vectorized execution engines, and AI-enabled workload orchestration. The findings offer actionable guidance for architects and engineers designing next generation analytical systems, and identify future research directions to advance performance aware cloud data warehousing at scale.",
+      "references": [
+        "W2038412523",
+        "W2054075931",
+        "W2074935284",
+        "W2112486185",
+        "W2131975293",
+        "W2173213060",
+        "W2260616469",
+        "W2430301697",
+        "W2584555500",
+        "W2773466258",
+        "W2949762319",
+        "W3085477028",
+        "W3138135046"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7115177268"
+      ],
+      "search_rank": 23,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Survey of cloud data warehouse architecture that covers compute-storage separation, autoscaling, and elasticity, though decoupling is only one of many patterns.",
+      "cocitation": null,
+      "coupling": 0.13019542037180853,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.6969,
+        "cocitation": 0.5492
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 28,
+        "internal": 25,
+        "issr": 15,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W4400909549",
+      "title": "Separation Is for Better Reunion: Data Lake Storage at Huawei",
+      "year": 2024,
+      "type": "conference-paper",
+      "authors": [
+        "Xin Tang",
+        "Chengliang Chai",
+        "Dawei Zhao",
+        "Haohai Ma",
+        "Yong Zheng",
+        "Zhenyong Fan",
+        "Xin Wu",
+        "Jiaquan Zhang",
+        "Rui Zhang",
+        "Duanshun Li",
+        "Yi He",
+        "Keji Huang",
+        "Guangbin Meng",
+        "Yidong Wang",
+        "Yuefeng Zhou",
+        "Tao Tao",
+        "Lirong Jian",
+        "Jiwu Shu",
+        "Yuping Wang",
+        "Ye Yuan",
+        "Guoren Wang",
+        "Guoliang Li"
+      ],
+      "venue": "IEEE International Conference on Data Engineering (ICDE)",
+      "venue_type": "conference",
+      "citations": 4,
+      "doi": "https://doi.org/10.1109/icde60146.2024.00386",
+      "abstract": "Huawei collaborates with some Chinese large busi-ness companies to store and process exabytes of nationwide operational data in data lake storage to provide business insights. Specifically, our customers will ask to store and process massive log message data to support their real-time and decision-making applications. Thus, we need computation and storage components in the analytic platform to process and store these data cost-efficiently. To meet these user requirements, we have designed a storage system in data lake, StreamLake, which introduces a novel design to serve log message streaming and batch data processing in distributed storage, with high scalability, efficiency, reliability and low cost. Specifically, we introduce a stream (storage) object as a storage abstraction for message streaming data to achieve the storage-disaggregated architecture with high scalability and reliability. Moreover, we utilize the erasure coding and tiered storage to save the storage cost, and furthermore, the stream object can be automatically converted to a table object such that cost-effective stream and batch data processing can be achieved. For tabular data, we implement the lakehouse functionality to support ACID via the table object, with a metadata acceleration to improve the efficiency of data access between the compute and storage engines. Also, we design a LakeBrain optimizer at the storage side to optimize the query performance and resource utilization under the storage-disaggregated architecture. Finally, we have also deployed StreamLake in China Mobile, the world's largest mobile network operator to serve over 20PB production data, and the results demonstrate improvements of 30% to 4x in terms of query performance and over 37% in terms of cost saving.",
+      "references": [
+        "W1531910333",
+        "W1757796397",
+        "W1981988185",
+        "W2038412523",
+        "W2145339207",
+        "W2422562092",
+        "W2612619809",
+        "W2613206411",
+        "W2948513753",
+        "W2991530444",
+        "W3013555795",
+        "W3020084632",
+        "W3025775630",
+        "W3029535034",
+        "W3085477028",
+        "W3139827290",
+        "W3174802341",
+        "W3176434378",
+        "W3197125869",
+        "W4206064074",
+        "W4289534041",
+        "W4317641620",
+        "W4386251853",
+        "W6967227112"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4400909549"
+      ],
+      "search_rank": 27,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Explicitly storage-disaggregated data lake architecture with lakehouse query processing, though centered on data lake storage rather than a warehouse system.",
+      "cocitation": null,
+      "coupling": 0.03908390742806833,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.615,
+        "internal": 0.5446,
+        "issr": 0.5919,
+        "cocitation": 0.5492
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 22,
+        "internal": 26,
+        "issr": 22,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W4403565905",
+      "title": "Architecting a Cloud Data Platform: Bridging Storage and Compute for Enhanced Data Processing",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Venkat Kalyan Uppala"
+      ],
+      "venue": "International Journal of Science and Research (IJSR)",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.21275/sr24810090304",
+      "abstract": "Cloud computing has revolutionized the way organizations manage and process data, offering scalability, cost-efficiency, and flexibility that traditional on-premises infrastructures cannot match. This paper explores the evolution of cloud computing, highlighting its transition from basic storage solutions to advanced data processing capabilities. Key aspects such as the scalability of resources, cost advantages, and the ability to handle big data are discussed. The paper also examines the transition from on-premises to cloud-based platforms, emphasizing the benefits and challenges of integrating storage and compute functions to optimize resource utilization and performance. Through a comprehensive literature review, the paper traces the development of cloud data platforms, from early storage solutions to modern architectures that support real-time processing, machine learning, and advanced analytics. Key architectural principles such as the separation of storage and compute, elasticity, and data locality are analyzed, demonstrating their significance in enhancing cloud efficiency and performance. The paper also addresses practical strategies for implementing cloud data platforms, including the use of hybrid cloud solutions, and discusses the challenges of managing data locality and latency. The findings suggest that cloud computing, with its continuous advancements, remains a critical component for organizations seeking to leverage data-driven decision-making and innovation.",
+      "references": [
+        "W1837982953",
+        "W1876812886",
+        "W2012423440",
+        "W2045287414",
+        "W2060437593",
+        "W2114296561",
+        "W2119565742",
+        "W2119738171",
+        "W2125771852",
+        "W2149140091",
+        "W2154797012",
+        "W2189465200",
+        "W2416799949",
+        "W2626970695",
+        "W2885046255",
+        "W2905507405",
+        "W3137759927",
+        "W3214993377"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4403565905"
+      ],
+      "search_rank": 39,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Literature review of cloud data platforms explicitly analyzing separation of storage and compute, elasticity, and data locality, though broader than data warehouses.",
+      "cocitation": null,
+      "coupling": 0.03540198263840724,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5877,
+        "cocitation": 0.5492
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 29,
+        "internal": 27,
+        "issr": 25,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W7155108281",
+      "title": "Designing a Cloud-Native Data Lakehouse for Real-Time Business Intelligence",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "L. Anand"
+      ],
+      "venue": "International Journal of Engineering & Extended Technologies Research",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.15662/ijeetr.2025.0705014",
+      "abstract": "The emergence of cloud-native architectures and advanced analytics has catalyzed a paradigm shift in business intelligence (BI), enabling organizations to derive insights from vast and diverse datasets in real time. Traditional data warehouses have been limited in their ability to handle high-velocity, high-volume, and high-variety data, making them increasingly inadequate for modern decision-making requirements. Data lakehouses, a hybrid between data lakes and data warehouses, have emerged as a compelling solution, combining the scalability and flexibility of data lakes with the reliability, governance, and performance of data warehouses. This paper investigates the design and implementation of a cloud-native data lakehouse architecture to facilitate real-time BI. The study emphasizes the integration of modern cloud platforms, distributed storage systems, and advanced analytics engines to enable near-instantaneous data ingestion, transformation, and visualization. The architecture incorporates principles such as serverless computing, decoupled storage and compute, and event-driven processing, which collectively enhance scalability, fault tolerance, and cost-efficiency. A central focus of the research is on addressing common challenges associated with real-time analytics, including data consistency, schema evolution, governance, and security. Through a systematic analysis of current literature, industry case studies, and practical implementations, the study identifies best practices for optimizing performance and ensuring reliability in a cloud-native lakehouse environment. Additionally, the paper explores the integration of machine learning (ML) and artificial intelligence (AI) pipelines within the lakehouse architecture to support predictive and prescriptive analytics, enabling organizations to derive actionable insights from streaming and batch data simultaneously. The results demonstrate that a well-designed cloud-native data lakehouse not only improves query performance and operational efficiency but also provides a unified platform for diverse BI workloads, including ad hoc analytics, dashboards, reporting, and advanced ML tasks. Moreover, the architecture supports multi-tenancy, dynamic scaling, and real-time data governance, which are critical for compliance, auditability, and operational resilience. The findings underscore the importance of leveraging cloud-native features such as object storage, distributed compute engines, and orchestration frameworks to achieve both performance and cost-effectiveness. In conclusion, the research highlights that cloud-native data lakehouses represent a transformative approach to BI, enabling organizations to meet the demands of modern data-driven decision-making while maintaining flexibility, scalability, and governance standards. The study provides practical recommendations for organizations seeking to adopt or optimize cloud-native lakehouse architectures, emphasizing the importance of careful design, automation, and continuous monitoring to achieve real-time insights and competitive advantage.",
+      "references": [
+        "W2122362365"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7155108281"
+      ],
+      "search_rank": 41,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Design study of a cloud-native lakehouse for real-time BI that explicitly employs decoupled storage and compute, though it is a broad design/survey work rather than a system paper.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5469,
+        "cocitation": 0.5492
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 30,
+        "internal": 28,
+        "issr": 29,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W7171836320",
+      "title": "Serverless & Disaggregated Database Architectures: A Systematic review",
+      "year": 2026,
+      "type": "review",
+      "authors": [
+        "Khagendra Mishra",
+        "Suresh Gautam"
+      ],
+      "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.38124/ijisrt/26jul1367",
+      "abstract": "Review synthesizes research on \"Serverless and disaggregated database architectures: performance optimization, cost efficiency, scalability, historical evolution, current trends, practical applications in industries, comparison with traditional database systems\" to address the knowledge gap regarding how emerging paradigms reshape database management in cloud-native environments. The review aimed to taxonomies architectural designs, evaluate performance and cost-efficiency strategies, benchmark scalability, identify industry applications, and compare historical evolution with current trends. A systematic analysis of empirical studies, prototypes, and theoretical works published up to mid-2024 was conducted, focusing on cloud-native deployments leveraging technologies such as RDMA, persistent memory, and function orchestration. Key findings reveal that these architectures enable elastic scaling and significant cost reductions through pay-as-you-go models and resource pooling, while performance optimization benefits from AI-driven scheduling and hardware co-design; however, challenges persist in cold-start latency, orchestration complexity, and consistency management. Industry adoption spans finance, retail, and IoT, demonstrating operational gains but constrained by migration complexity and tooling maturity. The evolution from monolithic to serverless and disaggregated systems is marked by innovations in decoupled resource management and multi-cloud strategies. These findings collectively underscore the transformative potential and practical limitations of serverless and disaggregated databases, informing future research and guiding effective industrial adoption.",
+      "references": [
+        "W2970918514",
+        "W3009597483",
+        "W3029471531",
+        "W3177116918",
+        "W4288064683",
+        "W4313152108",
+        "W4394998969",
+        "W4399174623",
+        "W4400909492",
+        "W4401943808",
+        "W4402954588",
+        "W4404035001",
+        "W4411732290",
+        "W4413837958"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7171836320"
+      ],
+      "search_rank": 56,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Systematic review of serverless and disaggregated cloud database architectures covering decoupling and elasticity, though broader than analytical data warehouses.",
+      "cocitation": null,
+      "coupling": 0.00496291666985465,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5526,
+        "cocitation": 0.5492
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 31,
+        "internal": 29,
+        "issr": 28,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W2899160556",
+      "title": "Pocket: elastic ephemeral storage for serverless analytics",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Ana Klimovic",
+        "Yawen Wang",
+        "Patrick Stuedi",
+        "Animesh Trivedi",
+        "Jonas Pfefferle",
+        "Christos Kozyrakis"
+      ],
+      "venue": "Operating Systems Design and Implementation",
+      "venue_type": "conference",
+      "citations": 414,
+      "doi": null,
+      "abstract": "Serverless computing is becoming increasingly popular, enabling users to quickly launch thousands of short-lived tasks in the cloud with high elasticity and fine-grain billing. These properties make serverless computing appealing for interactive data analytics. However exchanging intermediate data between execution stages in an analytics job is a key challenge as direct communication between serverless tasks is difficult. The natural approach is to store such ephemeral data in a remote data store. However, existing storage systems are not designed to meet the demands of serverless applications in terms of elasticity, performance, and cost. We present Pocket, an elastic, distributed data store that automatically scales to provide applications with desired performance at low cost. Pocket dynamically rightsizes resources across multiple dimensions (CPU cores, network bandwidth, storage capacity) and leverages multiple storage technologies to minimize cost while ensuring applications are not bottlenecked on I/O. We show that Pocket achieves similar performance to ElastiCache Redis for serverless analytics applications while reducing cost by almost 60%.",
+      "references": [
+        "W154253821",
+        "W330091898",
+        "W1438336764",
+        "W1590860274",
+        "W1743501494",
+        "W1793325024",
+        "W1984116073",
+        "W2016333825",
+        "W2038157364",
+        "W2046183884",
+        "W2062617656",
+        "W2075233755",
+        "W2076549621",
+        "W2078659331",
+        "W2079369525",
+        "W2083647394",
+        "W2115743854",
+        "W2124288146",
+        "W2138744797",
+        "W2139068841",
+        "W2141992894",
+        "W2142886360",
+        "W2143408306",
+        "W2145457647",
+        "W2153704625",
+        "W2154446922",
+        "W2160121678",
+        "W2309679942",
+        "W2430301697",
+        "W2525833315",
+        "W2537369414",
+        "W2547226717",
+        "W2591324491",
+        "W2604168487",
+        "W2604759068",
+        "W2604856537",
+        "W2605180327",
+        "W2621239346",
+        "W2757024591",
+        "W2764100055",
+        "W2885143938",
+        "W4254943404",
+        "W4312920248"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2899160556"
+      ],
+      "search_rank": 52,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Elastic remote storage for serverless analytics involves decoupled storage and elasticity, but centers on ephemeral intermediate data rather than data warehouse query engines.",
+      "cocitation": 0.011904761904761904,
+      "coupling": 0.026913383561909178,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.7307,
+        "internal": 0.6205,
+        "issr": 0.5381,
+        "cocitation": 0.5473
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 10,
+        "internal": 18,
+        "issr": 30,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W4319586544",
+      "title": "Separating Storage and Compute with the Databricks Lakehouse Platform",
+      "year": 2022,
+      "type": "conference-paper",
+      "authors": [
+        "Deeptaanshu Kumar",
+        "Suxi Li"
+      ],
+      "venue": "IEEE International Conference on Data Science and Advanced Analytics (DSAA)",
+      "venue_type": "conference",
+      "citations": 17,
+      "doi": "https://doi.org/10.1109/dsaa54385.2022.10032386",
+      "abstract": "As a part of The Arena Group\u2019s Data & AI Team, we are architecting a new unified data platform that can handle both Data Engineering and Data Science use cases for all the company\u2019s needs. In order to accomplish this, we are working to create a scalable and cost-effective data platform that will allow us to store large volumes of historical data and process, transform, and query it with variable workloads. This means that our current Redshift data warehouse cannot serve as the backbone of our data platform, since it couples storage and compute, which forces us to pay for increased compute nodes just to store the growing amounts of historical data. As a result, we set out to explore data platforms that decoupled storage and compute, such as Snowflake and Databricks. We chose Databricks because it adequately serves our Data Engineering needs by keeping storage on AWS S3 and gives us flexibility with compute by using ad-hoc Spark clusters. It also offers us more capabilities for Data Science needs. In this paper, we will go over our proposed architecture and explain how we will take advantage of these Data Engineering and Data Science capabilities to address our initial use cases.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4319586544"
+      ],
+      "search_rank": 1,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Practitioner case study migrating from coupled Redshift to Databricks' decoupled storage-compute lakehouse architecture on S3 with elastic Spark clusters.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.6711,
+        "internal": 0.5446,
+        "issr": 0.5861,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 19,
+        "internal": 21,
+        "issr": 26,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W7118834249",
+      "title": "Zero-ETL Architectures and Serverless Data Warehousing: Automated Multi-Region Expansion Strategies for Cloud-Native Analytics",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Guanyu Ding",
+        "Shiyu Yang",
+        "Ziyang Zeng",
+        "Shuxin Zhang"
+      ],
+      "venue": "American Journal of Machine Learning",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.71465/ajml3447",
+      "abstract": "The rapid evolution of cloud-native analytics has fundamentally transformed how organizations manage and analyze data across distributed environments. Traditional extract, transform, load (ETL) pipelines have long been the backbone of data integration, yet they introduce significant latency, operational complexity, and maintenance overhead. Zero-ETL architectures represent a paradigm shift that eliminates these intermediate transformation layers by enabling direct data access and real-time synchronization between operational databases and analytical systems. Concurrently, serverless data warehousing (SDW) has emerged as a transformative approach that decouples compute from storage, provides automatic scaling, and operates on a pay-per-query pricing model. This review examines the convergence of zero-ETL architectures and SDW technologies, with particular emphasis on automated multi-region expansion strategies that enable global data dist ribution , disaster recovery, and regulatory compliance. We analyze the architectural patterns, te chnological implementations, and operational considerations that define modern cloud-native analytics platforms. The integration of zero-ETL with serverless infrastructure presents unique opportunities for reducing data movement, minimizing transformation costs, and enabling near-real-time analytics across geographically distributed deployments. This paper synthesizes recent advances in automated replication mechanisms, consistency models, query federation techniques, and cost optimization strategies that characterize contemporary multi-region data architectures.",
+      "references": [
+        "W2810563043",
+        "W2890817474",
+        "W2910235672",
+        "W2916847028",
+        "W2945990730",
+        "W2970435764",
+        "W2984401034",
+        "W2985275869",
+        "W3004608274",
+        "W3017800872",
+        "W3048086351",
+        "W3080543520",
+        "W3085790652",
+        "W3090702692",
+        "W3136198539",
+        "W3167309973",
+        "W3183073652",
+        "W3211758902",
+        "W4281641923",
+        "W4282568518",
+        "W4293770403",
+        "W4311111384",
+        "W4311652871",
+        "W4327717002",
+        "W4380568714",
+        "W4381329151",
+        "W4385412238",
+        "W4391741549",
+        "W4394998969",
+        "W4399291253",
+        "W4399657463",
+        "W4403294788",
+        "W4404877558",
+        "W4410207591",
+        "W4411374351",
+        "W4411624695",
+        "W4413458591",
+        "W4414165965",
+        "W4414518606",
+        "W4414587731",
+        "W4415002956",
+        "W4415024310",
+        "W4415970909",
+        "W4416334291",
+        "W4416350373",
+        "W4416798136",
+        "W4416913753",
+        "W4417293140",
+        "W6930499682",
+        "W7084088199",
+        "W7105844470",
+        "W7132022775"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7118834249"
+      ],
+      "search_rank": 28,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Serverless data warehousing explicitly decouples compute from storage, but the paper's focus is zero-ETL and multi-region expansion strategies.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5077,
+        "cocitation": 0.51
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 33,
+        "internal": 30,
+        "issr": 33,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W7138929240",
+      "title": "Workload-Aware Incremental Reclustering in Cloud Data Warehouses",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Yipeng Liu",
+        "Renfei Zhou",
+        "Jiaqi Yan",
+        "Huanchen Zhang"
+      ],
+      "venue": "Proceedings of the ACM on Management of Data",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1145/3802127",
+      "abstract": "Modern cloud data warehouses store data in micro-partitions and rely on metadata (e.g., zonemaps) for efficient data pruning during query processing. Maintaining data clustering in a large-scale table is crucial for effective data pruning. Existing automatic clustering approaches lack the flexibility required in dynamic cloud environments with continuous data ingestion and evolving workloads. This paper advocates a clean separation between reclustering policy and clustering-key selection. We introduce the concept of boundary micro-partitions that sit on the boundary of query ranges. We then present WAIR, a workload-aware algorithm to identify and recluster only boundary micro-partitions most critical for pruning efficiency. WAIR achieves near-optimal (with respect to fully sorted table layouts) query performance but incurs significantly lower reclustering cost with a theoretical upper bound. We further implement the algorithm into a prototype reclustering service and evaluate on standard benchmarks (TPC-H, DSB) and a real-world workload. Results show that WAIR improves query performance and reduces the overall cost compared to existing solutions.",
+      "references": [
+        "W1494049834",
+        "W1979605853",
+        "W2020463726",
+        "W2430301697",
+        "W2562836854",
+        "W2750787376",
+        "W2949054050",
+        "W2969189988",
+        "W3009152278",
+        "W3020084632",
+        "W3085940077",
+        "W3086179797",
+        "W3146147323",
+        "W3158312191",
+        "W3207801254",
+        "W4239557348",
+        "W4281718197",
+        "W4317767746",
+        "W4386044154",
+        "W4386128195",
+        "W4398233718",
+        "W4398234629",
+        "W4398234834",
+        "W4400071957",
+        "W4404181240",
+        "W4406458090",
+        "W4411374391"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7138929240"
+      ],
+      "search_rank": 38,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Query processing and reclustering in cloud data warehouses with micro-partitions and metadata pruning, though decoupling is only implicit in the setting.",
+      "cocitation": null,
+      "coupling": 0.05295215947768689,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5661,
+        "internal": 0.5054,
+        "issr": 0.5687,
+        "cocitation": 0.51
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 25,
+        "internal": 31,
+        "issr": 27,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W7217749861",
+      "title": "Optimizing Cloud-Native Data Warehouses: A Comprehensive Analysis of Amazon Redshift in Modern Multi-Cloud Analytics Environments",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Natalia Soboleva"
+      ],
+      "venue": "International Research Journal of Advanced Engineering and Technology",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "The accelerating digitization of economic and social activity has transformed data into a central productive resource, demanding analytical infrastructures capable of storing, integrating, and processing unprecedented volumes of heterogeneous information at scale. Cloud-native data warehousing has emerged as a foundational response to this demand, enabling elastic, distributed, and service-oriented analytical platforms that diverge fundamentally from traditional on-premise data warehouse architectures. Within this rapidly evolving landscape, Amazon Redshift has become one of the most influential and widely deployed systems, shaping both industry practices and academic understandings of cloud data warehousing. This research article develops a comprehensive theoretical and analytical study of cloud-native data warehousing with a particular emphasis on Amazon Redshift, situating it within broader debates about cloud computing, big data platforms, and modern analytics pipelines. Drawing extensively on the technical, architectural, and operational insights articulated in Worlikar, Patel, and Challa\u2019s Amazon Redshift Cookbook (2025), the study integrates practitioner-oriented design patterns with scholarly frameworks of distributed systems, service-oriented computing, and data warehousing theory. The article argues that Redshift represents not merely an incremental technological upgrade but a paradigmatic shift toward simplified, managed, and deeply integrated analytical infrastructures that fundamentally alter how organizations conceptualize data storage, query processing, governance, and scalability. Through a methodologically rigorous synthesis of documentation, scholarly literature, and architectural case studies, the research analyzes Redshift\u2019s core design principles, including its columnar storage model, massively parallel processing architecture, decoupled storage and compute layers, concurrency scaling mechanisms, and tight integration with the Amazon Web Services ecosystem. The results indicate that while Redshift achieves high levels of performance, operational simplicity, and economic efficiency for many workloads, it also raises critical questions about data lock-in, governance complexity, and the long-term sustainability of highly specialized proprietary ecosystems. The discussion extends these findings by situating Redshift within ongoing theoretical debates about data warehouse as a service, platformization, and the political economy of cloud infrastructure. By critically engaging with both supportive and skeptical perspectives in the literature, the article outlines how Redshift both exemplifies and complicates the promise of cloud-native analytics. It concludes that understanding Redshift\u2019s role in modern data ecosystems requires moving beyond purely technical evaluations toward a more holistic appreciation of how cloud data warehouses reshape organizational power, knowledge production, and the future trajectory of digital economies.",
+      "references": [
+        "W1514951405",
+        "W1522041860",
+        "W1967091776",
+        "W1976797556",
+        "W2114296561",
+        "W2115023685",
+        "W2131646073",
+        "W2219822676",
+        "W2793541952",
+        "W4399701643"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7217749861"
+      ],
+      "search_rank": 14,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Comprehensive analysis of Amazon Redshift as a cloud-native data warehouse covering elasticity and architecture, but the abstract does not explicitly address storage-compute decoupling.",
+      "cocitation": null,
+      "coupling": 0.04358306575267553,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4669,
+        "internal": 0.4669,
+        "issr": 0.5194,
+        "cocitation": 0.4715
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 36,
+        "internal": 32,
+        "issr": 32,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W7217297383",
+      "title": "Modern Data Lakehouse Architectures: Integrating Cloud Warehousing, Analytics, and Scalable Data Management",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Jonathan K. Pierce"
+      ],
+      "venue": "International Journal of Advanced Artificial Intelligence Research",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": null,
+      "abstract": "The advent of data lakehouse architectures represents a significant evolution in the management, storage, and analytics of large-scale heterogeneous datasets. This research investigates the theoretical foundations, practical implementations, and operational dynamics of modern data lakehouse systems, with a particular emphasis on cloud-based solutions such as Amazon Redshift. By synthesizing contemporary scholarship, industrial best practices, and emerging frameworks, the study presents a comprehensive analysis of how integrated data storage paradigms can reconcile the traditional dichotomy between data lakes and data warehouses. The paper situates lakehouse architectures within the broader historical trajectory of data management systems, exploring their origins in relational database models, data warehousing, and big data processing frameworks. It critically evaluates the performance, scalability, and governance aspects of these systems, highlighting key challenges related to heterogeneity, consistency, and transactional reliability. Leveraging insights from the Amazon Redshift platform, the study provides detailed interpretations of cloud-native deployment strategies, schema evolution, partitioning techniques, and optimization practices that enable efficient large-scale analytics (Worlikar et al., 2025). The discussion integrates perspectives from both enterprise-grade implementations and academic research, comparing competing frameworks such as Delta Lake, Apache Iceberg, and hybrid approaches that strive to unify analytical and operational workloads (Armbrust et al., 2020; Gates et al., 2021). Methodologically, the study employs a qualitative synthesis approach grounded in case study analysis, design frameworks, and architectural evaluations. Results reveal that modern lakehouse systems exhibit superior flexibility and query performance relative to traditional warehousing solutions, particularly in environments characterized by diverse data formats, high ingestion velocity, and evolving schema requirements (Begoli et al., 2021; Giebler et al., 2020). However, persistent challenges remain regarding data governance, metadata management, and the harmonization of batch and streaming processes. The discussion underscores the theoretical and operational implications for data-intensive organizations, emphasizing the necessity of aligning architectural choices with business objectives, regulatory constraints, and technological capabilities. Finally, the research identifies gaps in current knowledge, proposing avenues for future exploration, including automated schema evolution, AI-driven query optimization, and the integration of real-time analytics within hybrid cloud-lakehouse ecosystems. The findings contribute a nuanced, practice-oriented perspective to the ongoing scholarly discourse on next-generation data management, offering both conceptual clarity and actionable guidance for practitioners and researchers in the field.",
+      "references": [
+        "W2074320593",
+        "W3085477028"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7217297383"
+      ],
+      "search_rank": 25,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Lakehouse/cloud warehouse architecture study where decoupled storage is implicit rather than the central focus.",
+      "cocitation": null,
+      "coupling": 0.05177643655441202,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5276,
+        "internal": 0.4669,
+        "issr": 0.5288,
+        "cocitation": 0.4715
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 32,
+        "internal": 33,
+        "issr": 31,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W2076416310",
+      "title": "Evolutionary Multiobjective Query Workload Optimization of Cloud Data Warehouses",
+      "year": 2014,
+      "type": "article",
+      "authors": [
+        "Tansel D\u00f6kero\u011flu",
+        "Seyyit Alper Sert",
+        "Muhammet Serkan C\u0131nar"
+      ],
+      "venue": "The Scientific World JOURNAL",
+      "venue_type": "journal",
+      "citations": 23,
+      "doi": "https://doi.org/10.1155/2014/435254",
+      "abstract": "With the advent of Cloud databases, query optimizers need to find paretooptimal solutions in terms of response time and monetary cost. Our novel approach minimizes both objectives by deploying alternative virtual resources and query plans making use of the virtual resource elasticity of the Cloud. We propose an exact multiobjective branch-and-bound and a robust multiobjective genetic algorithm for the optimization of distributed data warehouse query workloads on the Cloud. In order to investigate the effectiveness of our approach, we incorporate the devised algorithms into a prototype system. Finally, through several experiments that we have conducted with different workloads and virtual resource configurations, we conclude remarkable findings of alternative deployments as well as the advantages and disadvantages of the multiobjective algorithms we propose.",
+      "references": [
+        "W1565760524",
+        "W1664762403",
+        "W1976597724",
+        "W1984385885",
+        "W2015634136",
+        "W2019102956",
+        "W2053321925",
+        "W2072927190",
+        "W2080217302",
+        "W2094755648",
+        "W2104106703",
+        "W2104170204",
+        "W2105110214",
+        "W2109913494",
+        "W2114296561",
+        "W2117317732",
+        "W2117406969",
+        "W2118385974",
+        "W2119558533",
+        "W2120016402",
+        "W2120841053",
+        "W2122012536",
+        "W2128525985",
+        "W2129475290",
+        "W2131726714",
+        "W2136290019",
+        "W2138374787",
+        "W2140764275",
+        "W2145943173",
+        "W2156919037",
+        "W2158450867",
+        "W2161629069",
+        "W2167942260",
+        "W2294768397",
+        "W3011460294",
+        "W3150630553"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2076416310"
+      ],
+      "search_rank": 33,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Cloud data warehouse query workload optimization exploiting virtual resource elasticity, but does not address decoupling storage from compute.",
+      "cocitation": 0.0,
+      "coupling": 0.011448112065443453,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.606,
+        "internal": 0.4669,
+        "issr": 0.4801,
+        "cocitation": 0.4669
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 24,
+        "internal": 34,
+        "issr": 35,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W3216894939",
+      "title": "Migrating from a Centralized Data Warehouse to a Decentralized Data Platform Architecture",
+      "year": 2021,
+      "type": "conference-paper",
+      "authors": [
+        "Antti Loukiala",
+        "Juha-Pekka Joutsenlahti",
+        "Mikko Raatikainen",
+        "Tommi Mikkonen",
+        "Timo Lehtonen"
+      ],
+      "venue": "Lecture notes in computer science",
+      "venue_type": "book series",
+      "citations": 34,
+      "doi": "https://doi.org/10.1007/978-3-030-91452-3_3",
+      "abstract": "",
+      "references": [
+        "W806202468",
+        "W2136277350",
+        "W2146635036",
+        "W2530589556",
+        "W2613170448",
+        "W2771591873",
+        "W2792543416",
+        "W3084643966"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3216894939"
+      ],
+      "search_rank": 20,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "No abstract; the title suggests migrating from a centralized warehouse to a decentralized data platform, which concerns decentralization rather than storage-compute decoupling.",
+      "cocitation": 0.020833333333333332,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.4279,
+        "internal": 0.2723,
+        "issr": 0.3426,
+        "cocitation": 0.4129
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 39,
+        "internal": 42,
+        "issr": 37,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W7215327725",
+      "title": "ARCHITECTING SCALABLE CLOUD DATA WAREHOUSES THROUGH DISTRIBUTED STORAGE, MAPREDUCE PARADIGMS, AND AMAZON REDSHIFT ECOSYSTEMS",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Mireille Fontaine"
+      ],
+      "venue": "Ethiopian International Journal of Multidisciplinary Research",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "The unprecedented growth of digital data in the last two decades has fundamentally reshaped how organizations conceptualize, store, process, and analyze information. Cloud-based data warehousing, distributed storage systems, and large-scale data processing frameworks have become indispensable infrastructures underpinning modern analytics, decision-making, and artificial intelligence. This research article offers an in-depth theoretical and empirical exploration of how contemporary data warehousing architectures emerge from the intersection of distributed database theory, cloud storage systems, and computational paradigms such as MapReduce, with particular attention to Amazon Redshift as a mature industrial realization of these ideas. Drawing extensively upon both classical database architecture literature and recent practitioner-oriented scholarship, including the detailed engineering insights provided by Worlikar, Patel, and Challa in their treatment of Amazon Redshift (Worlikar et al., 2025), the article examines how scalable data warehouses reconcile competing demands for performance, elasticity, reliability, and governance. The study situates Redshift within a long lineage of distributed data systems, tracing conceptual roots from early relational database architectures to modern cloud-native massively parallel processing environments. It then integrates the evolving role of cloud storage technologies such as Amazon S3 as persistent, decoupled layers that reshape data lifecycle management and query optimization strategies (Kim, 2014; AWS Architecture Center, 2022). The research further interrogates how MapReduce-style abstractions, initially proposed as general-purpose data processing models, have been adapted and partially subsumed by data warehousing engines that require both transactional consistency and high-throughput analytics (Dean and Ghemawat, 2008; Stonebraker and Rowe, 2015). Methodologically, the article adopts a qualitative, literature-driven analytical framework that synthesizes architectural principles, system design trade-offs, and empirical patterns observed in industrial deployments documented across scholarly and technical sources. Rather than presenting numerical experiments, the research constructs a conceptual model of cloud data warehousing ecosystems that emphasizes architectural coupling between compute, storage, and orchestration layers. This approach allows for a nuanced interpretation of how systems such as Amazon Redshift manage query execution, workload isolation, and data distribution while integrating with cloud storage backends for durability and cost efficiency (Worlikar et al., 2025; Smith, 2022). Ultimately, this research contributes to the theoretical understanding of cloud data warehousing by articulating a historically grounded, analytically rigorous framework that connects foundational database theory with contemporary cloud-native implementations. It argues that platforms like Amazon Redshift exemplify a broader epistemic shift in data engineering, wherein the boundaries between storage, computation, and analytics dissolve into integrated ecosystems capable of supporting the complex data needs of the digital economy. This work thus offers scholars and practitioners a comprehensive lens through which to interpret, evaluate, and further develop the next generation of scalable data warehousing systems.",
+      "references": [
+        "W2173213060"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7215327725"
+      ],
+      "search_rank": 3,
+      "relevance": 0.556,
+      "overall": 1,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Discusses cloud data warehouse architecture and decoupled S3 storage layers, but prominently centers MapReduce paradigms, which the request excludes.",
+      "cocitation": null,
+      "coupling": 0.08627618157057818,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.3892,
+        "internal": 0.3892,
+        "issr": 0.4909,
+        "cocitation": 0.3938
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 43,
+        "internal": 36,
+        "issr": 34,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W4401624027",
+      "title": "The evolution of data storage architectures: examining the secure value of the Data Lakehouse",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Nathalie Janssen",
+        "Tharaka Ilayperuma",
+        "Jeewanie Jayasinghe Arachchige",
+        "Faiza Allah Bukhsh",
+        "Maya Daneva"
+      ],
+      "venue": "Journal of Data, Information and Management",
+      "venue_type": "journal",
+      "citations": 49,
+      "doi": "https://doi.org/10.1007/s42488-024-00132-1",
+      "abstract": "The digital shift in society is making continuous growth of data. However, choosing a suitable storage architecture to efficiently store, process, and manage data from numerous sources remains a challenge. Currently, there are three storage architecture generations in practice, and the most recent one is Data Lakehouse. Given its novelty, limited research has been done into the rationale behind its introduction, strengths, and weaknesses. In order to fill this gap, this study aims to investigate the secure value (comparative strengths) of the data lakehouse architecture compared to data warehouse and data lake architectures. After conducting a comprehensive systematic literature review, we propose a data storage evolution model showing the comparative strengths and weaknesses of data warehouse, lake, and lakehouse architectures. With the use of the proposed model and expert interviews, this study demonstrates the secure value of the data lakehouse compared to the preceding architectures. In addition, the study presents a high-level view of the overlapping strengths of data Lakehouse with both data warehouse and data lake. In essence, the artifact produced by this study can be used to explain the rationale behind the evolution of data storage architectures. Further, the proposed model will help the practitioners in studying the trade-off between different architectures to offer recommendations. Finally, authors acknowledge that this study has several limitations, such as the limited sample size for the interviews and the bias due to the use of qualitative research approach. However, all the available measures were taken to minimize the effects of these limitations.",
+      "references": [
+        "W49973284",
+        "W195956204",
+        "W351998173",
+        "W578677613",
+        "W1576405860",
+        "W1605824561",
+        "W1624245830",
+        "W1928156542",
+        "W2022695927",
+        "W2032074177",
+        "W2073866452",
+        "W2079229850",
+        "W2097116556",
+        "W2109574129",
+        "W2136922540",
+        "W2563015575",
+        "W2585682220",
+        "W2785444232",
+        "W2955074528",
+        "W2968918513",
+        "W2970992672",
+        "W2971636513",
+        "W3037921969",
+        "W3085477028",
+        "W3146147323",
+        "W3167309973",
+        "W3211870954",
+        "W4206680474",
+        "W4280631684",
+        "W4318185132",
+        "W4321257284",
+        "W4394932854",
+        "W6989638912",
+        "W7046595898"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4401624027"
+      ],
+      "search_rank": 30,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "High-level comparison of storage architecture generations (warehouse/lake/lakehouse) without focus on decoupled cloud warehouse systems.",
+      "cocitation": 0.020833333333333332,
+      "coupling": 0.012557630401878359,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.4043,
+        "internal": 0.2331,
+        "issr": 0.3179,
+        "cocitation": 0.3737
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 40,
+        "internal": 46,
+        "issr": 39,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W1884080078",
+      "title": "Elastic Processing of Analytical Query Workloads on IaaS Clouds",
+      "year": 2015,
+      "type": "preprint",
+      "authors": [
+        "Herald Kllapi",
+        "Panos Sakkos",
+        "Alex Delis",
+        "Dimitrios Gunopulos",
+        "Yannis Ioannidis"
+      ],
+      "venue": "arXiv",
+      "venue_type": "repository",
+      "citations": 13,
+      "doi": "https://doi.org/10.48550/arxiv.1501.01070",
+      "abstract": "Many modern applications require the evaluation of analytical queries on large amounts of data. Such queries entail joins and heavy aggregations that often include user-defined functions (UDFs). The most efficient way to process these specific type of queries is using tree execution plans. In this work, we develop an engine for analytical query processing and a suite of specialized techniques that collectively take advantage of the tree form of such plans. The engine executes these tree plans in an elastic IaaS cloud infrastructure and dynamically adapts by allocating and releasing pertinent resources based on the query workload monitored over a sliding time window. The engine offers its services for a fee according to service-level agreements (SLAs) associated with the incoming queries; its management of cloud resources aims at maximizing the profit after removing the costs of using these resources. We have fully implemented our algorithms in the Exareme dataflow processing system. We present an extensive evaluation that demonstrates that our approach is very efficient (exhibiting fast response times), elastic (successfully adjusting the cloud resources it uses as the engine continually adapts to query workload changes), and profitable (approximating very well the maximum difference between SLA-based income and cloud-based expenses).",
+      "references": [
+        "W14324141",
+        "W125576683",
+        "W141492675",
+        "W1978924650",
+        "W1993892970",
+        "W1995302096",
+        "W1995404885",
+        "W2000359198",
+        "W2006296837",
+        "W2012753837",
+        "W2020765652",
+        "W2024463287",
+        "W2061601738",
+        "W2074935284",
+        "W2085545327",
+        "W2096544401",
+        "W2098935637",
+        "W2103337291",
+        "W2111234506",
+        "W2114296561",
+        "W2119558533",
+        "W2119714163",
+        "W2119885577",
+        "W2138374787",
+        "W2139072600",
+        "W2140246545",
+        "W2140816534",
+        "W2150503355",
+        "W2166519306",
+        "W2173213060",
+        "W2296349066",
+        "W2496798823",
+        "W4232199389",
+        "W4238584892"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1884080078"
+      ],
+      "search_rank": 58,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Elastic analytical query processing on IaaS clouds addresses elasticity and query processing, but does not focus on decoupling storage from compute.",
+      "cocitation": 0.0,
+      "coupling": 0.0466081225979704,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4655,
+        "internal": 0.35,
+        "issr": 0.4037,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 37,
+        "internal": 37,
+        "issr": 36,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W4391955333",
+      "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Paolo Ceravolo",
+        "Tiziana Catarci",
+        "Marco Console",
+        "Philippe Cudr\u00e9-Mauroux",
+        "Sven Groppe",
+        "Katja Hose",
+        "Jaroslav Pokorny",
+        "Oscar E Romero",
+        "Robert Wrembel"
+      ],
+      "venue": "ACM SIGWEB Newsletter",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1145/3643603.3643607",
+      "abstract": "As companies store, process, and analyse bigger and bigger volumes of highly heterogeneous data, novel research and technological challenges are emerging. Traditional and rigid data integration and processing techniques become inadequate for a new class of data-intensive applications. There is a need for new architectural, software, and hardware solutions that are capable of providing dynamic data integration, assuring high data quality, and offering safety and security mechanisms, while facilitating online data analysis. In this context, we propose moduli, a novel disaggregated data management reference architecture for data-intensive applications that organizes data processing in various zones. Working on moduli allowed us also to identify open research and technological challenges.",
+      "references": [
+        "W101673200",
+        "W1549493899",
+        "W1567491469",
+        "W1581389189",
+        "W2004291985",
+        "W2034334856",
+        "W2071877593",
+        "W2095577883",
+        "W2100002396",
+        "W2101654853",
+        "W2103956991",
+        "W2105853067",
+        "W2111322878",
+        "W2113290770",
+        "W2125908420",
+        "W2134592632",
+        "W2141824507",
+        "W2151580670",
+        "W2167460663",
+        "W2185907055",
+        "W2186090720",
+        "W2292351001",
+        "W2295240344",
+        "W2341832822",
+        "W2399065163",
+        "W2404161646",
+        "W2425316268",
+        "W2437617937",
+        "W2479639269",
+        "W2481159763",
+        "W2527036487",
+        "W2529568279",
+        "W2566959321",
+        "W2581441561",
+        "W2584390088",
+        "W2613666425",
+        "W2752854719",
+        "W2766945679",
+        "W2787893614",
+        "W2801748224",
+        "W2803200182",
+        "W2893303656",
+        "W2912504589",
+        "W2964221236",
+        "W2966284335",
+        "W2969575792",
+        "W2969896603",
+        "W2970992672",
+        "W3000009382",
+        "W3006617566",
+        "W3086188703",
+        "W3092962901",
+        "W3096052452",
+        "W3099081599",
+        "W3110400169",
+        "W3112520120",
+        "W3136912235",
+        "W3146670357",
+        "W3157618408",
+        "W3158315496",
+        "W3192056702",
+        "W3211718387",
+        "W3215306199",
+        "W4200470330",
+        "W4220991771",
+        "W4224239544",
+        "W4281626245",
+        "W4281721339",
+        "W4281810104",
+        "W4288700207",
+        "W4288714147",
+        "W4292084264",
+        "W4294559022",
+        "W4297373189",
+        "W4300748870",
+        "W4312513543",
+        "W4318185132",
+        "W4320507232",
+        "W4360995249",
+        "W4367032190",
+        "W4378876097",
+        "W4379382797",
+        "W4380322754",
+        "W4380322861",
+        "W4383684329",
+        "W4383749478",
+        "W4385774813",
+        "W4385958576",
+        "W7098443098"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4391955333"
+      ],
+      "search_rank": 15,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        1,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Proposes a disaggregated data management reference architecture, but for general data-intensive workflows rather than cloud data warehouses or storage-compute separation specifically.",
+      "cocitation": null,
+      "coupling": 0.0022599230735278436,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3715,
+        "internal": 0.3108,
+        "issr": 0.3157,
+        "cocitation": 0.3154
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 44,
+        "internal": 38,
+        "issr": 41,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W2485382745",
+      "title": "Composable architecture for rack scale big data computing",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Chung\u2010Sheng Li",
+        "Hubertus Franke",
+        "Colin J. Parris",
+        "B\u00fclent Abali",
+        "Mukil Kesavan",
+        "Victor I. C. Chang"
+      ],
+      "venue": "Future Generation Computer Systems",
+      "venue_type": "journal",
+      "citations": 69,
+      "doi": "https://doi.org/10.1016/j.future.2016.07.014",
+      "abstract": "",
+      "references": [
+        "W100679602",
+        "W294835284",
+        "W1471723175",
+        "W1657853224",
+        "W1736169163",
+        "W1942382433",
+        "W1965364546",
+        "W1969617278",
+        "W1980759071",
+        "W1987359381",
+        "W1988480528",
+        "W2002884025",
+        "W2005574683",
+        "W2013626513",
+        "W2016632426",
+        "W2027541616",
+        "W2038845023",
+        "W2042737253",
+        "W2049165903",
+        "W2064635301",
+        "W2094593152",
+        "W2094864788",
+        "W2103059432",
+        "W2106625514",
+        "W2115743854",
+        "W2117813749",
+        "W2118791181",
+        "W2120422789",
+        "W2126814371",
+        "W2129542763",
+        "W2129554014",
+        "W2138440835",
+        "W2153657167",
+        "W2156094106",
+        "W2161047342",
+        "W2182419557",
+        "W2189465200",
+        "W2215643646",
+        "W2296750577",
+        "W2398502835",
+        "W2539193928",
+        "W3000564174",
+        "W4247312490",
+        "W4312920248"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2485382745"
+      ],
+      "search_rank": 45,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        1,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Concerns composable/disaggregated rack-scale infrastructure for big data rather than cloud data warehouses specifically, and no abstract is provided to confirm details.",
+      "cocitation": 0.0,
+      "coupling": 0.002478407985483048,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.4967,
+        "internal": 0.3108,
+        "issr": 0.3137,
+        "cocitation": 0.3108
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 34,
+        "internal": 39,
+        "issr": 42,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W4313152108",
+      "title": "The case for distributed shared-memory databases with RDMA-enabled memory disaggregation",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Ruihong Wang",
+        "Jianguo Wang",
+        "Stratos Idreos",
+        "M. Tamer \u00d6zsu",
+        "Walid G. Aref"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 71,
+      "doi": "https://doi.org/10.14778/3561261.3561263",
+      "abstract": "Memory disaggregation (MD) allows for scalable and elastic data center design by separating compute (CPU) from memory. With MD, compute and memory are no longer coupled into the same server box. Instead, they are connected to each other via ultra-fast networking such as RDMA. MD can bring many advantages, e.g., higher memory utilization, better independent scaling (of compute and memory), and lower cost of ownership. This paper makes the case that MD can fuel the next wave of innovation on database systems. We observe that MD revives the great debate of \"shared what\" in the database community. We envision that distributed shared-memory databases (DSM-DB, for short) - that have not received much attention before - can be promising in the future with MD. We present a list of challenges and opportunities that can inspire next steps in system design making the case for DSM-DB.",
+      "references": [
+        "W1497100682",
+        "W1532546444",
+        "W1542985837",
+        "W1860107648",
+        "W1963674762",
+        "W2003597767",
+        "W2014977566",
+        "W2023186718",
+        "W2030062409",
+        "W2043934800",
+        "W2044902313",
+        "W2054308357",
+        "W2060440895",
+        "W2068739275",
+        "W2071414195",
+        "W2072853307",
+        "W2097219246",
+        "W2127872526",
+        "W2128912667",
+        "W2136390693",
+        "W2138744797",
+        "W2144518192",
+        "W2144570882",
+        "W2165663045",
+        "W2394555589",
+        "W2420834298",
+        "W2427525016",
+        "W2430301697",
+        "W2548266162",
+        "W2571118757",
+        "W2578260324",
+        "W2585130803",
+        "W2605800201",
+        "W2612759782",
+        "W2798607736",
+        "W2889116347",
+        "W2889230848",
+        "W2945856970",
+        "W2948862017",
+        "W2964109949",
+        "W2971076479",
+        "W2980229124",
+        "W3013491233",
+        "W3029178323",
+        "W3031483518",
+        "W3033725271",
+        "W3037512697",
+        "W3086179797",
+        "W3094958164",
+        "W3170081062",
+        "W3173222269",
+        "W3173937074",
+        "W3174745414",
+        "W3177116918",
+        "W3177373676",
+        "W3177447202",
+        "W3198682658",
+        "W3204403191",
+        "W4226245918",
+        "W4226379841",
+        "W4282006522",
+        "W4282561327",
+        "W4292080258",
+        "W4318541517"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4313152108"
+      ],
+      "search_rank": 51,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Focuses on memory-compute disaggregation for distributed shared-memory databases, not storage-compute decoupling in cloud analytical warehouses.",
+      "cocitation": 0.0035714285714285713,
+      "coupling": 0.030947903249315355,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.4595,
+        "internal": 0.4259,
+        "issr": 0.32,
+        "cocitation": 0.2964
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 38,
+        "internal": 35,
+        "issr": 38,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W7218079384",
+      "title": "Reconfiguring Event-Driven Serverless Data Warehousing: Architectural, Operational, And Analytical Implications For Cloud-Native Analytics",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Amina Bouteflika"
+      ],
+      "venue": "International Journal of Advance Scientific Research",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "The convergence of event-driven architectures, serverless computing, and cloud-native data warehousing has produced one of the most consequential shifts in contemporary data engineering. Over the last decade, enterprises have moved from monolithic extract\u2013transform\u2013load pipelines toward elastic, decoupled, and highly automated data flows that are capable of responding to real-time business signals. This transformation has been driven not only by the maturation of Function-as-a-Service platforms and managed streaming frameworks, but also by the evolution of modern analytical databases that abstract infrastructure while preserving performance and governance. Within this context, the architectural synthesis between serverless orchestration layers and scalable data warehouses such as Amazon Redshift has become a focal point of both industrial practice and scholarly inquiry, as illustrated in the comprehensive design patterns articulated by Worlikar, Patel, and Challa (2025) and the broader theoretical foundations of serverless computing articulated by Castro et al. (2019), Fox (2017), and Baldini et al. (2017). This article develops a deeply elaborated analytical framework for understanding how event-driven serverless systems can be integrated with cloud-native data warehouses to support near real-time, resilient, and economically efficient analytics. Rather than treating serverless platforms and data warehouses as separate layers, the study conceptualizes them as a single socio-technical system in which execution models, storage semantics, and orchestration logics co-evolve. Drawing on the architectural insights of Redshift-centric data warehousing practices (Worlikar et al., 2025), the empirical observations of serverless platform behavior (Wang et al., 2018), and the critical perspectives on the limitations of stateless execution (Hellerstein et al., 2019; Zhang, 2019), the article proposes that event-driven serverless pipelines fundamentally reshape how data latency, reliability, and governance are negotiated. Methodologically, the study adopts a qualitative and design-oriented synthesis of the literature, combining multivocal sources from industrial blogs, open-source frameworks, and peer-reviewed research. Event-based integration patterns (Naeem et al., 2008), serverless design patterns (Taibi et al., 2020), and security-by-design approaches (Hong et al., 2018) are analyzed in relation to streaming infrastructures such as Kafka, Flink, Flume, and Airflow, which together constitute the connective tissue between ephemeral compute and persistent analytical storage. The findings reveal that while serverless data warehousing pipelines offer unprecedented elasticity and cost transparency, they also introduce new forms of architectural fragility associated with cold starts, hidden state, and operational observability. The article concludes that the future of cloud analytics lies not in replacing traditional data warehouses, but in re-embedding them within event-driven serverless ecosystems that continuously ingest, transform, and materialize data in response to business events. By situating Amazon Redshift within this broader paradigm, the study contributes a theoretically grounded and practically relevant account of how organizations can design data infrastructures that are simultaneously scalable, agile, and analytically robust.",
+      "references": [
+        "W2002834828",
+        "W2626970695",
+        "W2751079326",
+        "W2986083395",
+        "W2997561286",
+        "W3028078190",
+        "W7206610330"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7218079384"
+      ],
+      "search_rank": 17,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Concerns serverless event-driven integration with cloud data warehouses; 'decoupled' refers to data flows and pipelines, not storage-compute separation.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.2746,
+        "cocitation": 0.2769
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 48,
+        "internal": 41,
+        "issr": 47,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W7125692939",
+      "title": "Data Warehouse Architecture",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "M. Rhifky Wayahdi"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.13140/rg.2.2.35998.80969",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7125692939"
+      ],
+      "search_rank": 37,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates data warehouse architecture, but with no abstract there is no evidence of cloud context or storage-compute decoupling.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.3161,
+        "cocitation": 0.2769
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 49,
+        "internal": 43,
+        "issr": 40,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W7217607704",
+      "title": "Modernizing Data Warehouses Through Event-Driven Cloud Computing",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Viktor Havel"
+      ],
+      "venue": "European International Journal of Multidisciplinary Research and Management Studies",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Contemporary organizations increasingly depend on data-intensive decision-making, yet the velocity, variety, and volume of digital traces produced by modern applications have outpaced the capabilities of monolithic data warehouses. The convergence of microservices, event-driven architectures, real-time streaming, and serverless computing has therefore catalyzed a paradigmatic shift toward cloud-native data warehousing. This article develops a comprehensive theoretical and analytical account of how event-driven and microservice-based systems can be architected to support scalable, secure, and low-latency analytics pipelines, with particular emphasis on the operationalization of cloud data warehouses such as Amazon Redshift as described by Worlikar, Patel, and Challa (2025). Drawing on a wide spectrum of literature that spans distributed systems, requirements engineering, security, and real-time messaging, the article constructs an integrated framework that links upstream event generation, streaming infrastructures, and downstream analytical persistence. The abstract problem addressed is the persistent gap between transactional microservice workloads and analytical platforms, a gap that manifests as data inconsistency, latency, governance challenges, and escalating operational complexity (Laigner et al., 2021; Koyuncu & \u015eahin, 2020). By synthesizing event sourcing patterns (Lewis & Fowler, 2020), messaging infrastructures such as Kafka (Kreps et al., 2011) and Kinesis (Lakshman & Malik, 2020), and the pragmatic recipes for Redshift-centric pipelines articulated by Worlikar et al. (2025), this research proposes a cohesive methodological approach for building intelligence-driven data warehouses. The contribution is not an empirical experiment but a rigorous, literature-grounded analytical study that interprets existing practices as a coherent architectural paradigm. Results are presented as interpretive findings that demonstrate how event-driven ingestion, schema-evolution strategies, and serverless compute together enable near-real-time business intelligence, predictive analytics, and DevOps efficiency (Kumar, 2019). The discussion situates these findings within broader scholarly debates on cloud security (Rong et al., 2013), quality of service (Alhamazani et al., 2014), and agile requirements evolution (Kasauli et al., 2021), ultimately arguing that modern data warehouses must be treated as dynamic, software-defined platforms rather than static repositories. The article concludes that the synthesis of event-driven microservices and cloud-native warehousing, when guided by disciplined design and governance, constitutes the most viable path toward resilient, future-proof analytics infrastructures.",
+      "references": [
+        "W2016173666",
+        "W2033880120",
+        "W2135846084",
+        "W3094657276",
+        "W3210990339",
+        "W7206610330"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7217607704"
+      ],
+      "search_rank": 16,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Focuses on event-driven microservice and streaming pipelines feeding cloud data warehouses, not on decoupling storage from compute.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2354,
+        "cocitation": 0.2377
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 51,
+        "internal": 45,
+        "issr": 49,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W2401718870",
+      "title": "Int\u00e9gration des tableaux multidimensionnels en pig pour l'entreposage de donn\u00e9es sur les nuages",
+      "year": 2010,
+      "type": "conference-paper",
+      "authors": [
+        "Laurent d\u2019Orazio",
+        "Sandro Bimonte"
+      ],
+      "venue": "HAL",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Data warehouses and OLAP systems are business intelligence technologies. They allow decision-makers to analyze on the fly huge volume of data represented according to the multidimensional model. Cloud computing on the impulse of ICT majors like Google, Microsoft and Amazon, has recently focused the attention. OLAP querying and data warehousing in such a context consists in a major issue. Indeed, problems to be tackled are basic ones for large scale distributed OLAP systems (large amount of data querying, semantic and structural heterogeneity) from a new point of view, considering specificities from these architectures (pay-as-you-go rule, elasticity, and user-friendliness). In this paper we address the pay-as you-go rules for warehousing data storage. We propose to use the multidimensional arrays storage techniques for clouds. First experiments validate our proposal. Then we list research perspectives. / Les entrep\u00f4ts de donn\u00e9es et les syst\u00e8mes OLAP correspondent \u00e0 des technologies d'aide \u00e0 la d\u00e9cision. Ils permettent d'analyser \u00e0 la vol\u00e9e de gros volumes de donn\u00e9es repr\u00e9sent\u00e9s en fonction d'un mod\u00e8le multidimensionnel. L'informatique dans les nuages, sous l'impulsion des grandes compagnies telles que Google, Microsoft ou encore Amazon, a r\u00e9cemment suscit\u00e9 une attention particuli\u00e8re. Consid\u00e9rer l'interrogation OLAP et les entrep\u00f4ts de donn\u00e9es au sein de telles infrastructures devient alors un enjeu majeur. Les probl\u00e8mes devant \u00eatre consid\u00e9r\u00e9s sont ceux classiques des syst\u00e8mes largement distribu\u00e9s (interrogation de gros volumes de donn\u00e9es, h\u00e9t\u00e9rog\u00e9n\u00e9it\u00e9 s\u00e9mantique et structurelle ou encore variabilit\u00e9), mais d'un nouveau point de vue devant consid\u00e9rer les sp\u00e9cificit\u00e9s de ces architectures (facturation \u00e0 l'utilisation, \u00e9lasticit\u00e9 et facilit\u00e9 d'utilisation). Dans ce papier nous abordons dans un premier temps les r\u00e8gles de facturation \u00e0 l'utilisation pour le stockage des entrep\u00f4ts de donn\u00e9es. Nous proposons d'utiliser des techniques de stockage pour nuages \u00e0 base de tableaux multidimensionnels. De premi\u00e8res exp\u00e9rimentations montrent l'int\u00e9r\u00eat de notre proposition. Ensuite, nous listons des perspectives de recherche.",
+      "references": [
+        "W1508412218",
+        "W1521598322",
+        "W1546365363",
+        "W1563590781",
+        "W1874339954",
+        "W1971509121",
+        "W2044240774",
+        "W2085676663",
+        "W2086028392",
+        "W2094755648",
+        "W2098935637",
+        "W2100830825",
+        "W2105264620",
+        "W2108971776",
+        "W2110086534",
+        "W2119400430",
+        "W2119565742",
+        "W2119714163",
+        "W2120787923",
+        "W2131629857",
+        "W2132938172",
+        "W2153704625",
+        "W2154894831",
+        "W2173213060",
+        "W2918864124",
+        "W3094776422"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2401718870"
+      ],
+      "search_rank": 31,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Cloud OLAP/data warehousing paper using multidimensional array storage in Pig, but no storage-compute decoupling and built on MapReduce infrastructure.",
+      "cocitation": null,
+      "coupling": 0.04368382450131059,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2857,
+        "cocitation": 0.2377
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 52,
+        "internal": 47,
+        "issr": 44,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W7245326257",
+      "title": "Fully operational data warehouse to upload, store and query data and model output",
+      "year": 2026,
+      "type": "other",
+      "authors": [],
+      "venue": "CORDIS",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Operational online data warehouse running on the distributed cloud architecture.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7245326257"
+      ],
+      "search_rank": 42,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Minimal abstract only indicates a data warehouse on distributed cloud architecture with no evidence of storage-compute decoupling or architectural detail.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2769,
+        "cocitation": 0.2377
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 53,
+        "internal": 48,
+        "issr": 46,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W3089768585",
+      "title": "Elastic Query Processing on Function as a Service Platforms.",
+      "year": 2020,
+      "type": "conference-paper",
+      "authors": [
+        "Thomas Bodner"
+      ],
+      "venue": "CEUR Workshop Proceedings",
+      "venue_type": "conference",
+      "citations": 10,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W1534130940",
+        "W1967091776",
+        "W1993433750",
+        "W2406836379",
+        "W2430301697",
+        "W2591324491",
+        "W2809800674",
+        "W2900789484",
+        "W2918996793",
+        "W2924566404",
+        "W2962866832",
+        "W2970432078",
+        "W2986083395",
+        "W3009152278",
+        "W3010457348"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3089768585"
+      ],
+      "search_rank": 8,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates elastic query processing on FaaS, but with no abstract there is no evidence it concerns data warehouses or storage-compute decoupling.",
+      "cocitation": 0.0,
+      "coupling": 0.06777411113200534,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3381,
+        "internal": 0.2331,
+        "issr": 0.3112,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 47,
+        "internal": 44,
+        "issr": 43,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W4393157360",
+      "title": "Integration Methods and Advantages of Machine Learning with Cloud Data Warehouses",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Hanzhe Li",
+        "Xiangxiang Wang",
+        "Yuan Feng",
+        "Yaqian Qi",
+        "Jingxiao Tian"
+      ],
+      "venue": "International Journal of Computer Science and Information Technology",
+      "venue_type": "journal",
+      "citations": 35,
+      "doi": "https://doi.org/10.62051/ijcsit.v2n1.36",
+      "abstract": "A data warehouse is a subject-oriented, integrated, relatively stable collection of data that reflects historical changes and is used to support management decisions. Common tools for building a data warehouse are IBM Cognos and SAP BO. However, both of the above use centralized single-node mode to build data warehouses. This type of data warehouse has poor scalability, and due to the rapid increase in the scale of the Internet, traditional data warehouses can no longer meet the actual needs of use. This paper mainly introduces the integration of cloud data warehouse and machine learning as well as the importance and application of parallel integration methods. First, the paper describes how the combination of cloud data warehousing and machine learning can promote business innovation and increase output. It then discusses the challenges of managing machine learning models in production environments, and introduces the role of cloud data warehouses in addressing these challenges. Subsequently, the cloud computing integration of Snowflake, as well as the implementation steps and processes of the parallel integration approach are also introduced in detail. Finally, the results of parallel integration method are analyzed, and it is considered that it has a good application prospect and development potential in cloud data warehouse.",
+      "references": [
+        "W2997745647",
+        "W4383337542",
+        "W4389160146",
+        "W4391171352",
+        "W4391181722",
+        "W4391569430",
+        "W4391569451",
+        "W4391569498",
+        "W4392229250",
+        "W4392244024",
+        "W4392244069",
+        "W4392354265",
+        "W4392365753",
+        "W4392365831",
+        "W4392366177",
+        "W4392466020",
+        "W4392468121",
+        "W4392559530",
+        "W4392560063",
+        "W4392805620",
+        "W4392806008",
+        "W4395070049",
+        "W4399610663",
+        "W4399769719",
+        "W4403445835",
+        "W4403467727",
+        "W6892468631",
+        "W6963955716"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4393157360"
+      ],
+      "search_rank": 29,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "About integrating machine learning with cloud data warehouses, with no substantive treatment of storage-compute decoupling or elasticity.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3899,
+        "internal": 0.3099,
+        "issr": 0.2331,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 42,
+        "internal": 40,
+        "issr": 50,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W2144901544",
+      "title": "Multidimensional Arrays for Warehousing Data on Clouds",
+      "year": 2010,
+      "type": "conference-paper",
+      "authors": [
+        "Laurent d\u2019Orazio",
+        "Sandro Bimonte"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 19,
+      "doi": "https://doi.org/10.1007/978-3-642-15108-8_3",
+      "abstract": "",
+      "references": [
+        "W1508412218",
+        "W1521598322",
+        "W1563590781",
+        "W1971509121",
+        "W2044240774",
+        "W2044490410",
+        "W2085676663",
+        "W2086028392",
+        "W2098935637",
+        "W2105264620",
+        "W2110086534",
+        "W2119400430",
+        "W2119714163",
+        "W2120787923",
+        "W2142031898",
+        "W2154894831",
+        "W2173213060",
+        "W2918864124",
+        "W2950416404",
+        "W3094776422",
+        "W4238584892",
+        "W7017658868"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2144901544"
+      ],
+      "search_rank": 60,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Cloud data warehousing using multidimensional arrays, but no evidence of storage-compute decoupling or disaggregated architecture.",
+      "cocitation": 0.0,
+      "coupling": 0.04074732534287244,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3642,
+        "internal": 0.2331,
+        "issr": 0.28,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 45,
+        "internal": 49,
+        "issr": 45,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W7238400764",
+      "title": "Data Lake and Warehouse Architecture",
+      "year": 2026,
+      "type": "paratext",
+      "authors": [],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.83842/datalakwar",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7238400764"
+      ],
+      "search_rank": 21,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Title-only entry with no abstract or authors; suggests warehouse/lake architecture but gives no evidence of decoupled storage-compute focus.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.1946,
+        "internal": 0.1946,
+        "issr": 0.2384,
+        "cocitation": 0.1992
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 54,
+        "internal": 51,
+        "issr": 48,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W2133761249",
+      "title": "DMBVA - A Compression-Based Distributed Data Warehouse Management In Parallel Environment",
+      "year": 2007,
+      "type": "article",
+      "authors": [
+        "Fazlul Hasan Siddiqui",
+        "Abu Sayed Md. Latiful Hoque"
+      ],
+      "venue": "Malaysian Journal of Computer Science",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.22452/mjcs.vol20no1.6",
+      "abstract": "Parallel and distributed data warehouse architectures have been evolved to support online queries on massive data in a short time. Unfortunately, the emergence of e-application has been creating extremely high volume of data that reaches to terabyte threshold. The conventional data warehouse management system is costlier in terms of storage space and processing speed and sometimes it is unable to handle such huge amount of data. As a result, there is a crucial need for the new algorithms and techniques to store and manipulate these data. In this paper, we have presented a compression-based distributed data warehouse architecture \u2013 \u2018DMBVA\u2019 for storage of warehouse data, and support online queries efficiently. We have achieved a factor of 25-30 compression compared to SQL server data warehouse. The main computational component of data warehouse is the generation and querying on the data cube. Our algorithm \u2013 \u2018PCVDC\u2019 generates data cube directly from the compressed form of data in parallel. The reduction in the size of data cube is a factor of 30-45 compared to existing methods. The response time has also been significantly improved. These improvements are achieved by eliminating the suffix and prefix redundancy, virtual nature of the data cube, direct addressability of compressed form of data and parallel computation. Experimental evaluation shows the improved performance over the existing systems.",
+      "references": [
+        "W1965914555",
+        "W1988047138",
+        "W1999353401",
+        "W2096538108",
+        "W2101631389",
+        "W2116477113",
+        "W2118205076",
+        "W2120286218",
+        "W6981302553"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2133761249"
+      ],
+      "search_rank": 40,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Compression-based parallel data warehouse from 2007 with no cloud context and no storage-compute decoupling.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2427,
+        "internal": 0.1946,
+        "issr": 0.1969,
+        "cocitation": 0.1992
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 50,
+        "internal": 52,
+        "issr": 53,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W4375928190",
+      "title": "InfiniStore: Elastic Serverless Cloud Storage",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Jingyuan Zhang",
+        "Ao Wang",
+        "Xiaolong Ma",
+        "Benjamin Carver",
+        "Nicholas John Newman",
+        "Ali Anwar",
+        "Lukas Rupprecht",
+        "Vasily E. Tarasov",
+        "Dimitrios Skourtis",
+        "Feng Yan",
+        "Yue Cheng"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 29,
+      "doi": "https://doi.org/10.14778/3587136.3587139",
+      "abstract": "Cloud object storage such as AWS S3 is cost-effective and highly elastic but relatively slow, while high-performance cloud storage such as AWS ElastiCache is expensive and provides limited elasticity. We present a new cloud storage service called ServerlessMemory, which stores data using the memory of serverless functions. ServerlessMemory employs a sliding-window-based memory management strategy inspired by the garbage collection mechanisms used in the programming language to effectively segregate hot/cold data and provides fine-grained elasticity, good performance, and a pay-per-access cost model with extremely low cost. We then design and implement InfiniStore, a persistent and elastic cloud storage system, which seamlessly couples the function-based ServerlessMemory layer with a persistent, inexpensive cloud object store layer. InfiniStore enables durability despite function failures using a fast parallel recovery scheme built on the auto-scaling functionality of a FaaS (Function-as-a-Service) platform. We evaluate InfiniStore extensively using both microbenchmarking and two real-world applications. Results show that InfiniStore has more performance benefits for objects larger than 10 MB compared to AWS ElastiCache and Anna, and InfiniStore achieves 26.25% and 97.24% tenant-side cost reduction compared to InfiniCache and ElastiCache, respectively.",
+      "references": [
+        "W1236737278",
+        "W1445562690",
+        "W1583464938",
+        "W1965253814",
+        "W1985229168",
+        "W1986283364",
+        "W2003597767",
+        "W2004743445",
+        "W2020765652",
+        "W2076003312",
+        "W2108183412",
+        "W2110642323",
+        "W2125788329",
+        "W2129010304",
+        "W2159479644",
+        "W2159876753",
+        "W2414870526",
+        "W2591324491",
+        "W2775677097",
+        "W2789553548",
+        "W2799174450",
+        "W2885143938",
+        "W2899160556",
+        "W2913720937",
+        "W2918996793",
+        "W2970924126",
+        "W2984408162",
+        "W2986083395",
+        "W2999202099",
+        "W2999528689",
+        "W3003629522",
+        "W3009152278",
+        "W3010888038",
+        "W3029471531",
+        "W3093150360",
+        "W3159401322",
+        "W3163989200",
+        "W3176147180",
+        "W3209190856",
+        "W4220693924",
+        "W4252305983"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4375928190"
+      ],
+      "search_rank": 10,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Elastic serverless cloud storage system, but not about data warehouses or decoupling storage from compute in analytical database systems.",
+      "cocitation": 0.0,
+      "coupling": 0.008655438347960882,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.3435,
+        "internal": 0.1946,
+        "issr": 0.2046,
+        "cocitation": 0.1946
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 46,
+        "internal": 50,
+        "issr": 51,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W1995999642",
+      "title": "Research problems in data warehousing",
+      "year": 1995,
+      "type": "conference-paper",
+      "authors": [
+        "Jennifer Widom"
+      ],
+      "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+      "venue_type": "conference",
+      "citations": 731,
+      "doi": "https://doi.org/10.1145/221270.221319",
+      "abstract": "The topic of data warehousing encompasses architectures, algorithms, and tools for bringing together selected data from multiple databases or other information sources into a single repository, called a data warehouse, suitable for direct querying or analysis. In recent years data warehousing has become a prominent buzzword in the database industry, but attention from the database research community has been limited. In this paper we motivate the concept of a data warehouse, we outline a general data warehousing architecture, and we propose a number of technical issues arising from the architecture that we believe are suitable topics for exploratory research. 1 Introduction Providing integrated access to multiple, distributed, heterogeneous databases and other information sources has become one of the leading issues in database research and industry #6#. In the research community, most approaches to the data integration problem are based on the following very general two-step process...",
+      "references": [
+        "W1494307597",
+        "W1987873680"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1995999642"
+      ],
+      "search_rank": 55,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Pre-cloud data warehousing architecture and research problems survey with no storage-compute decoupling content.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.4833,
+        "internal": 0.1946,
+        "issr": 0.1946,
+        "cocitation": 0.1946
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 35,
+        "internal": 53,
+        "issr": 54,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W2052924490",
+      "title": "Towards elastic transactional cloud storage with range query support",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "Hoang Tam Vo",
+        "Chun Chen",
+        "Beng Chin Ooi"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 108,
+      "doi": "https://doi.org/10.14778/1920841.1920907",
+      "abstract": "Cloud storage is an emerging infrastructure that offers Platforms as a Service (PaaS). On such platforms, storage and compute power are adjusted dynamically, and therefore it is important to build a highly scalable and reliable storage that can elastically scale on-demand with minimal startup cost. In this paper, we propose ecStore -- an elastic cloud storage system that supports automated data partitioning and replication, load balancing, efficient range query, and transactional access. In ecStore, data objects are distributed and replicated in a cluster of commodity computer nodes located in the cloud. Users can access data via transactions which bundle read and write operations on multiple data items stored on possibly different cluster nodes. The architecture of ecStore follows a stratum design that leverages an underlying distributed index with a replication layer in the middle and a transaction management layer on top. ecStore provides adaptive read consistency on replicated data. We also enhance the system with an effective load balancing scheme using a self-tuning replication technique that is specially designed for large-scale data. Furthermore, a multi-version optimistic concurrency control scheme matches well with the characteristics of data in cloud storages. To validate the performance of the system, we have conducted extensive experiments on various platforms including a commercial cloud (Amazon's EC2), an in-house cluster, and PlanetLab.",
+      "references": [
+        "W1261868982",
+        "W1502450072",
+        "W1964517503",
+        "W1978115992",
+        "W1987358714",
+        "W2008317524",
+        "W2054584570",
+        "W2063663576",
+        "W2107212030",
+        "W2110020044",
+        "W2111586962",
+        "W2121763550",
+        "W2135315786",
+        "W2148998558",
+        "W2150013559",
+        "W2153704625",
+        "W2171707251",
+        "W2182688186",
+        "W4241435959",
+        "W4255671299"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2052924490"
+      ],
+      "search_rank": 59,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Elastic transactional cloud storage with range queries, not an analytical data warehouse and not storage-compute disaggregation.",
+      "cocitation": 0.0,
+      "coupling": 0.008716628638563383,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.3999,
+        "internal": 0.1946,
+        "issr": 0.2046,
+        "cocitation": 0.1946
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 41,
+        "internal": 54,
+        "issr": 52,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W7107882157",
+      "title": "Data Warehousing and Business Intelligence",
+      "year": 2025,
+      "type": "book",
+      "authors": [
+        "V. Ramu",
+        "L. Venkateswara Reddy",
+        "Mrs. K. E. Lakshmiprabha",
+        "Anjaneyulu Gudla",
+        "Dasaradha Arangi"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.17735463",
+      "abstract": "Data Warehousing and Business Intelligence provides a comprehensive foundation for understanding how data is transformed into strategic insight in modern organizations. The book covers the evolution of data management, data warehouse architectures, ETL processes, data modeling, OLAP systems, and the role of BI tools in decision-making. It bridges theory with real-world applications, including cloud data warehousing, dashboards, predictive analytics, and AI-driven intelligence for enterprise performance. Designed for students, researchers, and data professionals, this book equips readers with essential skills to manage, analyze, and leverage data as a valuable organizational asset in today\u2019s digital world.",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7107882157"
+      ],
+      "search_rank": 44,
+      "relevance": 0.167,
+      "overall": 0,
+      "scores": [
+        2,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "General data warehousing and BI textbook that only touches cloud data warehousing and does not address decoupled storage-compute architectures.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.167,
+        "citations": 0.1169,
+        "internal": 0.1169,
+        "issr": 0.1607,
+        "cocitation": 0.1215
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 56,
+        "internal": 55,
+        "issr": 55,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W3145908012",
+      "title": "Decoupled Storage: Free the Replicas!",
+      "year": 2003,
+      "type": "article",
+      "authors": [
+        "Andy Huang"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3145908012"
+      ],
+      "search_rank": 11,
+      "relevance": 0.056,
+      "overall": 0,
+      "scores": [
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract and a 2003 pre-cloud title about decoupled storage/replicas; no evidence it concerns cloud data warehousing or storage-compute decoupling.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.056,
+        "citations": 0.0392,
+        "internal": 0.0392,
+        "issr": 0.083,
+        "cocitation": 0.0438
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 57,
+        "internal": 56,
+        "issr": 56,
+        "cocitation": 56
+      }
+    },
+    {
+      "id": "W2276818008",
+      "title": "RDC Based Decentralized Data Storage In Cloud Computing",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Jijin Soman",
+        "M. Premkumar",
+        "K. Ambika"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W604802298",
+        "W1659280461",
+        "W1889645976",
+        "W1984496458",
+        "W1987633617",
+        "W2048459004",
+        "W2060208845",
+        "W2069667482",
+        "W2150512717",
+        "W2152924492",
+        "W2166067513",
+        "W2341759796"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2276818008"
+      ],
+      "search_rank": 32,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About decentralized cloud data storage (RDC), not data warehousing or decoupled compute-storage analytics; no abstract to suggest otherwise.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0023,
+        "cocitation": 0.0046
+      },
+      "ranks": {
+        "relevance": 57,
+        "citations": 58,
+        "internal": 57,
+        "issr": 58,
+        "cocitation": 57
+      }
+    },
+    {
+      "id": "W1560389839",
+      "title": "Data sharing using a common data architecture",
+      "year": 1994,
+      "type": "book",
+      "authors": [
+        "Michael H. Brackett"
+      ],
+      "venue": "Wiley eBooks",
+      "venue_type": "ebook platform",
+      "citations": 28,
+      "doi": null,
+      "abstract": "Shared Data Vision. Common Data Architecture. Data Names. Data Definition. Data Structure. Data Quality. Data Documentation. Data Refining. Disparate Data Description. Disparate Data Structure. Disparate Data Quality. Data Cross Reference. Data Translation. Mature Data Resource. Data Completeness. Shared Data Reality. Postscript. Appendices. Glossary. Bibliography. Index.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1560389839"
+      ],
+      "search_rank": 57,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About enterprise common data architecture and data sharing concepts, unrelated to cloud or decoupled systems.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1474,
+        "internal": 0.0,
+        "issr": 0.0415,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 58,
+        "citations": 55,
+        "internal": 58,
+        "issr": 57,
+        "cocitation": 58
+      }
+    }
+  ],
+  "removed": [
+    {
+      "id": "W2015939813",
+      "title": "Decoupling storage and computation in Hadoop with SuperDataNodes",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "George Porter"
+      ],
+      "venue": "ACM SIGOPS Operating Systems Review",
+      "venue_type": "journal",
+      "citations": 30,
+      "doi": "https://doi.org/10.1145/1773912.1773923",
+      "abstract": "The rise of ad-hoc data-intensive computing has led to the development of data-parallel programming systems such as Map/Reduce and Hadoop, which achieve scalability by tightly coupling storage and computation. This can be limiting when the ratio of computation to storage is not known in advance, or changes over time. In this work, we examine decoupling storage and computation in Hadoop through SuperDataNodes, which are servers that contain an order of magnitude more disks than traditional Hadoop nodes. We found that SuperDataNodes are not only capable of supporting workloads with high storage-to-processing workloads, but in some cases can outperform traditional Hadoop deployments through better management of a large centralized pool of disks.",
+      "references": [
+        "W2118955868",
+        "W2165376395",
+        "W2308312157"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2015939813"
+      ],
+      "search_rank": 6,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        1
+      ],
+      "excluded": true,
+      "why": "Decouples storage and computation but within Hadoop/MapReduce, which the request excludes, and is not a cloud data warehouse."
+    },
+    {
+      "id": "W2130518440",
+      "title": "A storage architecture for data-intensive computing",
+      "year": 2010,
+      "type": "dissertation",
+      "authors": [
+        "Scott Rixner",
+        "Jeffrey Shafer"
+      ],
+      "venue": "Rice Research Repository (Rice University)",
+      "venue_type": "repository",
+      "citations": 9,
+      "doi": null,
+      "abstract": "The assimilation of computing into our daily lives is enabling the generation of data at unprecedented rates. In 2008, IDC estimated that the \"digital universe\" contained 486 exabytes of data [9]. The computing industry is being challenged to develop methods for the cost-effective processing of data at these large scales. The MapReduce programming model has emerged as a scalable way to perform data-intensive computations on commodity cluster computers. Hadoop is a popular open-source implementation of MapReduce. To manage storage resources across the cluster, Hadoop uses a distributed user-level filesystem. This filesystem --- HDFS --- is written in Java and designed for portability across heterogeneous hardware and software platforms. The efficiency of a Hadoop cluster depends heavily on the performance of this underlying storage system. This thesis is the first to analyze the interactions between Hadoop and storage. It describes how the user-level Hadoop filesystem, instead of efficiently capturing the full performance potential of the underlying cluster hardware, actually degrades application performance significantly. Architectural bottlenecks in the Hadoop implementation result in inefficient HDFS usage due to delays in scheduling new MapReduce tasks. Further, HDFS implicitly makes assumptions about how the underlying native platform manages storage resources, even though native filesystems and I/O schedulers vary widely in design and behavior. Methods to eliminate these bottlenecks in HDFS are proposed and evaluated both in terms of their application performance improvement and impact on the portability of the Hadoop framework. In addition to improving the performance and efficiency of the Hadoop storage system, this thesis also focuses on improving its flexibility. The goal is to allow Hadoop to coexist in cluster computers shared with a variety of other applications through the use of virtualization technology. The introduction of virtualization breaks the traditional Hadoop storage architecture, where persistent HDFS data is stored on local disks installed directly in the computation nodes. To overcome this challenge, a new flexible network-based storage architecture is proposed, along with changes to the HDFS framework. Network-based storage enables Hadoop to operate efficiently in a dynamic virtualized environment and furthers the spread of the MapReduce parallel programming model to new applications.",
+      "references": [
+        "W1967212268",
+        "W1971739358",
+        "W1978115992",
+        "W1998899995",
+        "W1998927861",
+        "W2015521740",
+        "W2021890516",
+        "W2030685380",
+        "W2044490410",
+        "W2069583953",
+        "W2074425058",
+        "W2079369525",
+        "W2082993844",
+        "W2090244259",
+        "W2098935637",
+        "W2100830825",
+        "W2102146489",
+        "W2107779152",
+        "W2112312025",
+        "W2114303224",
+        "W2117538598",
+        "W2123521663",
+        "W2124288146",
+        "W2125499854",
+        "W2128994988",
+        "W2129599572",
+        "W2131746365",
+        "W2133718097",
+        "W2139086035",
+        "W2148132761",
+        "W2150013559",
+        "W2150199386",
+        "W2155254822",
+        "W2157355837",
+        "W2158181590",
+        "W2163726882",
+        "W2165890524",
+        "W2166527812",
+        "W2167506370",
+        "W2170924226",
+        "W2171197783",
+        "W2173213060",
+        "W2570528483",
+        "W2624304035",
+        "W3006030918",
+        "W4230805115",
+        "W4232342695",
+        "W4232389656",
+        "W4236944670",
+        "W4238584892",
+        "W4241595398",
+        "W4243700854",
+        "W4250543487"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2130518440"
+      ],
+      "search_rank": 26,
+      "relevance": 0.056,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        1
+      ],
+      "excluded": true,
+      "why": "Mainly about Hadoop/HDFS storage for MapReduce workloads, not decoupled cloud data warehouses."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+# Paper finder agent
+
+Describe the research papers you want in plain language, and the agent returns a ranked list with a reason for each one. It ranks papers by how well they match the request and by **co-citation**: how often later papers cite them together with the most relevant results.
+
+## What you need
+
+- Python 3.10 or later
+- A free [OpenAlex API key](https://openalex.org/settings/api)
+- A key for an OpenAI-compatible LLM service. The agent was built and tested with GLM-5.3 on the University of Illinois [Lumen](https://lumen.ncsa.illinois.edu/) service.
+- Optional: a [Semantic Scholar API key](https://www.semanticscholar.org/product/api), used only for the coupling comparison in `evaluate.py`
+
+## Set it up
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+```
+
+Open `.env` and add your keys. Git ignores this file, so your keys stay on your computer.
+
+To use a different LLM service, change `LUMEN_BASE_URL` and `LUMEN_MODEL`. It must support the `/chat/completions` format.
+
+## Run it
+
+**Web page:**
+
+```bash
+python3 web.py
+```
+
+Then open http://localhost:8000. A new request usually takes one to two minutes, depending on the LLM service. Use the switch above the results to compare the ranking with and without citation links.
+
+**Terminal:**
+
+```bash
+python3 agent.py "LSM tree Bloom filter merge policy read write amplification" --find "Monkey"
+```
+
+`--find` is optional. It shows where one paper ranks under each method.
+
+## How it works
+
+1. **Plan.** The LLM extracts a topic, keyword queries, relevance criteria, exclusions, and likely titles.
+2. **Check.** A date or journal filter is used only if the request contains the words for it.
+3. **Search.** OpenAlex is searched by keywords and by meaning, and suggested titles are confirmed by title and author.
+4. **Score.** The LLM rates each paper against the criteria and the whole request.
+5. **Rerank.** The final score is 70% relevance and 30% co-citation with up to 10 of the most relevant papers.
+
+| File | What it does |
+|---|---|
+| `agent.py` | Plans the search, checks filters, and scores papers |
+| `search.py` | Searches OpenAlex and merges the results |
+| `links.py` | Calculates co-citation and the comparison rankings |
+| `web.py`, `page.html` | The web page |
+| `evaluate.py` | Runs the test queries |
+
+## Results
+
+Number of target papers in the top 10:
+
+| Ranking | First 15 queries (11 targets) | New queries (17 targets) |
+|---|---|---|
+| Relevance only | 9 | 5 |
+| Relevance + total citations | 10 | 8 |
+| Relevance + citations within the results | 10 | 8 |
+| Relevance + co-citation + coupling | 10 | 7 |
+| **Relevance + co-citation (final)** | **10** | **8** |
+
+The first 15 queries were used to improve the agent. The new queries were run after the design was fixed. Co-citation improved on relevance alone but did not beat total citation counts.
+
+To run the tests again:
+
+```bash
+python3 evaluate.py         # first 15 queries
+python3 evaluate.py --new   # 10 new queries
+```
+
+The saved results are in `results/`, and the relevance scores for the new queries are in `to_score_new.csv`. A new run can give slightly different results, because the LLM and OpenAlex change over time.
+
+## Limits
+
+- The agent can miss papers that OpenAlex does not list or that its searches do not reach.
+- It reads titles and abstracts, not full papers.
+- Papers with fewer than five citations get a middle co-citation score, because there is too little data to judge them.
+- The web page is for use on your own computer. It is not set up to be a public website.
+
+## AI use
+
+The code was written with the help of Claude (Anthropic).

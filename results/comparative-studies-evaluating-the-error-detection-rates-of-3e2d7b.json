@@ -1,0 +1,3318 @@
+{
+  "request": "Comparative studies evaluating the error-detection rates of ISBN-10, Verhoeff dihedral group codes, and Damm quasigroup algorithms against phonetic and twin errors",
+  "plan": {
+    "topic": "Comparative evaluation of the error-detection rates of the check digit algorithms ISBN-10, Verhoeff, and Damm against phonetic and twin errors.",
+    "queries": [
+      "check digit algorithms error detection comparison",
+      "Verhoeff Damm ISBN-10 check digits",
+      "phonetic twin errors check digit schemes"
+    ],
+    "titles": [
+      {
+        "title": "Error Detecting Decimal Codes",
+        "author": "Verhoeff"
+      },
+      {
+        "title": "Error detection methods",
+        "author": "Gallian"
+      },
+      {
+        "title": "Totally anti-symmetric quasigroups for all orders n \u2260 2, 3, 6",
+        "author": "Damm"
+      }
+    ],
+    "exclude": [],
+    "criteria": [
+      "Evaluates or compares decimal check digit schemes such as ISBN-10, Verhoeff, or Damm",
+      "Measures error-detection rates or failure rates of the schemes",
+      "Considers phonetic errors and/or twin errors specifically"
+    ],
+    "year_from": null,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "Error detecting decimal codes",
+      "n-T-quasigroup codes with one check symbol and their error detection capabilities",
+      "Check Digit System Based on Quasigroup String Transformation",
+      "A check digit system over a group of arbitrary order",
+      "Deterministic Detection of Four Human Transcription Error Classes via Phase-Coupled (D5)^3 Decimal Folds",
+      "Total anti-symmetrische Quasigruppen",
+      "On the Error Detection Capability of One Check Digit",
+      "Comparison of checksum procedures by simulation",
+      "Error detection methods",
+      "Check digit methods"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W1606380055",
+      "title": "Error detecting decimal codes",
+      "year": 1969,
+      "type": "book",
+      "authors": [
+        "J. Verhoeff"
+      ],
+      "venue": "Centrum Wiskunde & Informatica (CWI), the national research institute for mathematics and computer science in the Netherlands",
+      "venue_type": "repository",
+      "citations": 136,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W1980073965",
+        "W2003149796",
+        "W2060108852",
+        "W2069490433",
+        "W2088107618",
+        "W2092438431",
+        "W2121567355",
+        "W2159617083",
+        "W2163962630",
+        "W2170716519",
+        "W2327358471",
+        "W4229875880",
+        "W4243285511",
+        "W4247549312",
+        "W4411692840"
+      ],
+      "found_by": [
+        "keywords",
+        "title"
+      ],
+      "ids": [
+        "W1606380055"
+      ],
+      "search_rank": 21,
+      "relevance": 0.833,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Verhoeff's foundational monograph compares decimal check codes and their error-detection rates including phonetic and twin errors, but predates Damm and does not compare all three named schemes.",
+      "cocitation": 0.15583597075193714,
+      "coupling": 0.06309435414106511,
+      "final": {
+        "relevance": 0.833,
+        "citations": 0.8818,
+        "internal": 0.832,
+        "issr": 0.7458,
+        "cocitation": 0.8472
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W130371158",
+      "title": "Total anti-symmetrische Quasigruppen",
+      "year": 2004,
+      "type": "dissertation",
+      "authors": [
+        "Michael Damm"
+      ],
+      "venue": "Publikationsserver (Universitat Marburg)",
+      "venue_type": "repository",
+      "citations": 19,
+      "doi": "https://doi.org/10.17192/z2004.0516",
+      "abstract": "Bei der Untersuchung von Pr\u00fcfziffersystemen \u00fcber Quasigruppen st\u00f6\u00dft man auf die so genannten total anti-symmetrischen Quasigruppen. Bislang war ihre Existenz f\u00fcr alle Ordnungen $4k+2\\geq 10$ ungekl\u00e4rt. Ecker und Poch vermuteten 1986, dass es keine total anti-symmetrischen Quasigruppen der Ordnung $4k+2$ gibt. In der vorliegenden Arbeit widerlegen wir diese Vermutung und entwickeln Konstruktionen f\u00fcr total anti-symmetrische Quasigruppen der Ordnung $n$ f\u00fcr alle $n\\neq 2,6$. Per Computersuche weisen wir au\u00dferdem nach, dass Pr\u00fcfziffersysteme \u00fcber einer 2-Quasigruppe der Ordnung 10, ebenso wie Pr\u00fcfziffersysteme \u00fcber Gruppen der Ordnung 10, nicht alle (Sprung-)Zwillingsfehler oder Sprung-Transpositionen erkennen k\u00f6nnen. Als weiteres Ergebnis zeigen wir, dass die Klasse der total anti-symmetrischen Quasigruppen keine Variet\u00e4t ist.",
+      "references": [
+        "W90640822",
+        "W205212231",
+        "W618749107",
+        "W827782183",
+        "W1564749955",
+        "W1606380055",
+        "W1964323576",
+        "W1965142549",
+        "W1968679391",
+        "W1988086797",
+        "W1998599437",
+        "W2006915904",
+        "W2008689074",
+        "W2010419688",
+        "W2010423080",
+        "W2019189820",
+        "W2024326340",
+        "W2024423882",
+        "W2029316744",
+        "W2029634214",
+        "W2038242273",
+        "W2044321413",
+        "W2045330594",
+        "W2047100175",
+        "W2048933451",
+        "W2049352524",
+        "W2052521933",
+        "W2058940670",
+        "W2073936290",
+        "W2080436694",
+        "W2083532276",
+        "W2093703806",
+        "W2108045769",
+        "W2157782562",
+        "W2162349605",
+        "W2320377306",
+        "W2322433244",
+        "W2324843770",
+        "W2327879081",
+        "W2510841239",
+        "W2962548986",
+        "W3000496913",
+        "W3197714832",
+        "W4231874819",
+        "W4233578447",
+        "W4235597204",
+        "W4238074878",
+        "W4250854641",
+        "W4293176479",
+        "W4411692840",
+        "W7067919942"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W130371158"
+      ],
+      "search_rank": 56,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Damm's foundational work on totally anti-symmetric quasigroup check digit systems, using computer search to show order-10 quasigroup and group systems fail to detect all (jump) twin errors, but it is not a rate comparison of ISBN-10/Verhoeff/Damm.",
+      "cocitation": 0.04265706282513005,
+      "coupling": 0.14821129077881845,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6873,
+        "internal": 0.6724,
+        "issr": 0.6136,
+        "cocitation": 0.5777
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 2,
+        "internal": 3,
+        "issr": 5,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W2686551",
+      "title": "n-T-quasigroup codes with one check symbol and their error detection capabilities",
+      "year": 2004,
+      "type": "other",
+      "authors": [
+        "Gary L. Mullen",
+        "Victor A. Shcherbacov"
+      ],
+      "venue": "Czech digital mathematics library",
+      "venue_type": "repository",
+      "citations": 12,
+      "doi": null,
+      "abstract": "summary:It is well known that there exist some types of the most frequent errors made by human operators during transmission of data which it is possible to detect using a code with one check symbol. We prove that there does not exist an $n$-T-code that can detect all single, adjacent transposition, jump transposition, twin, jump twin and phonetic errors over an alphabet that contains 0 and 1. Systems that detect all single, adjacent transposition, jump transposition, twin, jump twin errors and almost all phonetic errors of the form $a0\\rightarrow 1a$, $a\\neq 0$, $a\\neq 1$ over alphabets of different, and minimal size, are constructed. We study some connections between the properties of anti-commutativity and parastroph orthogonality of T-quasigroups. We also list possible errors of some types (jump transposition, twin error, jump twin error and phonetic error) that the system of the serial numbers of German banknotes cannot detect.",
+      "references": [
+        "W205212231",
+        "W1504181400",
+        "W1574042277",
+        "W1576330500",
+        "W2108045769",
+        "W4411692840",
+        "W6982959109",
+        "W7096136794"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2686551"
+      ],
+      "search_rank": 22,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Theoretical analysis of quasigroup check codes explicitly covering twin and phonetic error detection, but not a rate comparison of ISBN-10, Verhoeff, or Damm.",
+      "cocitation": 0.030983302411873838,
+      "coupling": 0.19496729942067675,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6611,
+        "internal": 0.6724,
+        "issr": 0.6264,
+        "cocitation": 0.5579
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 3,
+        "internal": 2,
+        "issr": 3,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W2747696585",
+      "title": "Check Digit System Based on Quasigroup String Transformation",
+      "year": 2017,
+      "type": "conference-paper",
+      "authors": [
+        "Zahraddeen Abubakar Pindar",
+        "Sapiee Haji Jamel",
+        "Abdulkadir Hassan Disina",
+        "Abdulrahman Aminu Ghali",
+        "Ku Nur Afiqah binti Ku Mahazer",
+        "Mustafa Mat Deris"
+      ],
+      "venue": "IOP Conference Series: Materials Science and Engineering",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": "https://doi.org/10.1088/1757-899x/226/1/012109",
+      "abstract": "The advent of check digit methods has aided the detection of errors which are caused by human operations when information is typed wrongly. For instance, errors do often occur when numbers or characters are typed wrongly into a database and this may lead to many unwanted outcomes. Classical check digit system are usually based on basic arithmetic operations such as addition and modulo operation, and some of the classical check digit systems have been shown to be unable to detect certain types of errors. This paper proposes a check digit system based on the concept quasigroup string transformation (QTS). The error detection rate of the proposed check digit system was compared with other systems. The result of 95.56%, 57.78%, 79.67% 96% and 66.8% was obtained for ISBN, Luhn 10, UPC, Modified-UPC and Proposed Method respectively.",
+      "references": [
+        "W2889497",
+        "W117259513",
+        "W205212231",
+        "W2024326340",
+        "W2093186967"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2747696585"
+      ],
+      "search_rank": 24,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Comparative study measuring error-detection rates including ISBN, but excludes Verhoeff/Damm and does not specifically address phonetic or twin errors.",
+      "cocitation": null,
+      "coupling": 0.11723886083142099,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5851,
+        "cocitation": 0.5508
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 9,
+        "internal": 7,
+        "issr": 7,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W2536794469",
+      "title": "A check digit system over a group of arbitrary order",
+      "year": 2013,
+      "type": "conference-paper",
+      "authors": [
+        "Yanling Chen",
+        "Markku Niemenmaa",
+        "A. J. Han Vinck"
+      ],
+      "venue": "International Conference on Communications and Networking in China (ChinaCom)",
+      "venue_type": "conference",
+      "citations": 2,
+      "doi": "https://doi.org/10.1109/chinacom.2013.6694722",
+      "abstract": "In this paper, we study a check digit system over an abelian group of an arbitrary order. The work is a generalization of a recently introduced check digit system which is based on the use of elementary abelian p-group of order pk. Furthermore, we challenge the current standards by comparing our system with several well-known and widely used systems such as ISBN, MEID, ISAN and the system over alphanumeric characters. We show that our design outperforms all of them in terms of the error detection capability.",
+      "references": [
+        "W2686551",
+        "W205212231",
+        "W1495414886",
+        "W1606380055",
+        "W1988830734",
+        "W1994885429",
+        "W2024326340",
+        "W2029634214",
+        "W2045330594",
+        "W2058940670",
+        "W2076971051",
+        "W2108045769",
+        "W2141886221",
+        "W2144653159",
+        "W4411692840"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2536794469"
+      ],
+      "search_rank": 28,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Compares error-detection capability against ISBN and other standards, but does not include Verhoeff/Damm or explicitly address phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": 0.2920940957019919,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5721,
+        "internal": 0.5773,
+        "issr": 0.6701,
+        "cocitation": 0.5508
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 5,
+        "internal": 5,
+        "issr": 2,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W7160766295",
+      "title": "Deterministic Detection of Four Human Transcription Error Classes via Phase-Coupled (D5)^3 Decimal Folds",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Csaba Balogh"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.20113239",
+      "abstract": "v2 clarifies the systematic encoding rule and adds a proof of error detection within the check block and across the check/payload boundary. It corrects the twin-error argument and the comparison with MOD 97-10, and distinguishes the uniform-word acceptance probability from the asymptotic payload-collision probability. The construction, the 42 successful phase pairs and the reported Monte Carlo results remain unchanged and have been independently reverified. The supplementary material includes a self-contained verifier and machine-readable results. The title now explicitly identifies the four error classes considered. The exposition and author affiliations have also been updated.-- Abstract We construct a three-digit decimal checksum on the direct product G = D53 that deterministically detects four human transcription error classes throughout the systematic codeword. The classes are single-digit substitution, adjacent transposition, twin error (aa \u2192 bb), and jump transposition (a_b \u2192 b_a). We previously constructed a phase-coupled D5 \u00d7 D5 fold [1]. Here we add a third dihedral factor with phase offsets (k1, k2) and store each coordinate of the inverse payload fold as one check digit. Injectivity and anti-symmetry give substitution and adjacent-transposition detection. For twin errors, the two anomalous phases act on different pairs in the T0-collision set C0, so every one of the 72 non-degenerate phase pairs gives deterministic detection. Exhaustive verification of 9,000 local jump configurations per phase pair gives 42 pairs with no simultaneous collision in all three factors. We extend these payload guarantees to the complete codeword through a separate argument for errors within the check block and across its boundary. For independent uniform payloads, the collision probability decreases to 1/1000 as payload length grows, while uniform replacement of the complete received word gives acceptance probability exactly 1/1000 at every length. All payload and check symbols are decimal digits.",
+      "references": [
+        "W2010595692",
+        "W2034163998",
+        "W2066792529",
+        "W2108045769",
+        "W2150874274",
+        "W4302376714",
+        "W4390051088",
+        "W4411692840",
+        "W6910734819",
+        "W7160758008"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7160766295"
+      ],
+      "search_rank": 43,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Constructs a dihedral-group decimal checksum with proven twin-error detection and Monte Carlo results, but is a new scheme design rather than a comparative evaluation of ISBN-10/Verhoeff/Damm rates.",
+      "cocitation": null,
+      "coupling": 0.1286067025659833,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5906,
+        "cocitation": 0.5508
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 10,
+        "internal": 8,
+        "issr": 6,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W2093186967",
+      "title": "Error detection methods",
+      "year": 1996,
+      "type": "article",
+      "authors": [
+        "Joseph A. Gallian"
+      ],
+      "venue": "ACM Computing Surveys",
+      "venue_type": "journal",
+      "citations": 30,
+      "doi": "https://doi.org/10.1145/243439.243457",
+      "abstract": "The use of check digits with identification numbers for error detection is now standard practice. Notable exceptions such as social security numbers, telephone numbers and serial numbers on currency predate computers. Despite their ubiquity and utility, few people are knowledgeable about the myriad of check digit schemes in use by businesses. In this article we survey many of these schemes. Among them are three that have not been described in journal articles previously.",
+      "references": [
+        "W205212231",
+        "W1968518332",
+        "W1969418186",
+        "W1980010839",
+        "W1990687976",
+        "W1998937125",
+        "W2005204387",
+        "W2015129111",
+        "W2029469640",
+        "W2048160875",
+        "W2058940670",
+        "W2108045769",
+        "W2114328099",
+        "W2150874274",
+        "W2159617083",
+        "W2168061686",
+        "W2171912977",
+        "W2798099814",
+        "W2815330977",
+        "W4252998869",
+        "W4411692840",
+        "W4411694341",
+        "W4411731323",
+        "W4411731574",
+        "W4411733685"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords",
+        "title"
+      ],
+      "ids": [
+        "W2093186967"
+      ],
+      "search_rank": 1,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Gallian's survey compares many check digit schemes and their error-type coverage (including phonetic and twin errors), but reports capabilities rather than measured rates and predates Damm.",
+      "cocitation": 0.05108225108225108,
+      "coupling": 0.15817156964485132,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.6362,
+        "internal": 0.6558,
+        "issr": 0.5479,
+        "cocitation": 0.5143
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 4,
+        "internal": 4,
+        "issr": 8,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W2052187614",
+      "title": "On the Error Detection Capability of One Check Digit",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Yanling Chen",
+        "Markku Niemenmaa",
+        "A. J. Han Vinck",
+        "Danilo Gligoroski"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1109/tit.2013.2287698",
+      "abstract": "In this paper, we study a check digit system which is based on the use of elementary abelian p-groups of order pk. This paper is inspired by a recently introduced check digit system for hexadecimal numbers. By interpreting its check equation in terminology of matrix algebra, we generalize the idea to build systems over a group of order pk, while keeping the ability to detect all the: 1) single errors; 2) adjacent transpositions; 3) twin errors; 4) jump transpositions; and 5) jump twin errors. Besides, we consider two categories of jump errors: 1) t-jump transpositions and 2) t-jump twin errors, which include and further extend the double error types of 2)-5). In particular, we explore Rc, the maximum detection radius of the system on detecting these two kinds of generalized jump errors, and show that it is 2k-2 for p=2 and (pk-1)/2-1 for an odd prime p. Also, we show how to build such a system that detects all the single errors and these two kinds of double jump-errors within Rc.",
+      "references": [
+        "W2686551",
+        "W205212231",
+        "W1495414886",
+        "W1607799559",
+        "W1610556314",
+        "W1988830734",
+        "W1994885429",
+        "W2024326340",
+        "W2029634214",
+        "W2045330594",
+        "W2058940670",
+        "W2073185868",
+        "W2076971051",
+        "W2094801618",
+        "W2108045769",
+        "W2141886221",
+        "W4411692840"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2052187614"
+      ],
+      "search_rank": 42,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        1,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Analyzes error-detection capability including twin errors explicitly, but for check digit systems over elementary abelian p-groups rather than the requested decimal schemes.",
+      "cocitation": null,
+      "coupling": 0.2765780435191618,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5511,
+        "internal": 0.4669,
+        "issr": 0.624,
+        "cocitation": 0.5123
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 6,
+        "internal": 12,
+        "issr": 4,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W2161861926",
+      "title": "Check Digits and the Pentagon",
+      "year": 2010,
+      "type": "book-chapter",
+      "authors": [
+        "Stan Wagon"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-0-387-75477-2_17",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2161861926"
+      ],
+      "search_rank": 45,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Explains Verhoeff's pentagon/dihedral check digit scheme and its error-detection properties, but no clear evidence of measured rates or a phonetic/twin error focus.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4669,
+        "internal": 0.4669,
+        "issr": 0.5203,
+        "cocitation": 0.5123
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 12,
+        "internal": 13,
+        "issr": 9,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W2070442152",
+      "title": "Comparison of checksum procedures by simulation",
+      "year": 1975,
+      "type": "article",
+      "authors": [
+        "John M. Carroll",
+        "John Cakarnis"
+      ],
+      "venue": "Journal of the American Society for Information Science",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1002/asi.4630260208",
+      "abstract": "Appending a checksum (also known as checkring] digit[sl, or control digit[s] /sum) to a lengthy non\u2010mnemonic number sequence represents one technical control over transcription errors. Different checksum procedures are used by different nations (e.g., France, Denmark, Canada) for their personal identifiers (The U.S. does not use a checksum). This study reflects an attempt to discover the most effective procedure.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2070442152"
+      ],
+      "search_rank": 46,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Simulation-based comparison measuring effectiveness of checksum procedures against transcription errors, but predates and does not name ISBN-10/Verhoeff/Damm or phonetic/twin errors specifically.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.509,
+        "internal": 0.4669,
+        "issr": 0.5203,
+        "cocitation": 0.5123
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 8,
+        "internal": 14,
+        "issr": 10,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W2108045769",
+      "title": "A new class of check-digit methods for arbitrary number systems (Corresp.)",
+      "year": 1985,
+      "type": "article",
+      "authors": [
+        "H. Peter Gumm"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 50,
+      "doi": "https://doi.org/10.1109/tit.1985.1056991",
+      "abstract": "For arbitrary number systems we present a new check-digit method that detects all single-digit errors and all transpositions of adjacent digits using a single check digit from the given number system. In previous methods at least one type of transpositional error had to remain undetected. The key to this method lies in using the dihedral groups together with appropriate transformations in the important cases, where the numbers are represented in base2rwithrodd.",
+      "references": [
+        "W1969418186",
+        "W1998937125",
+        "W2114328099",
+        "W4213165878",
+        "W4250665859",
+        "W4411731574"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2108045769"
+      ],
+      "search_rank": 6,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Proposes a new dihedral-group check-digit method detecting single-digit and adjacent transposition errors, with no rates and no phonetic or twin error analysis.",
+      "cocitation": 0.17699181945505474,
+      "coupling": 0.040824829046386304,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.4333,
+        "internal": 0.4946,
+        "issr": 0.3644,
+        "cocitation": 0.4946
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 15,
+        "internal": 11,
+        "issr": 20,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W2815330977",
+      "title": "Check digit methods",
+      "year": 1989,
+      "type": "article",
+      "authors": [
+        "Joseph A. Gallian"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 5,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2815330977"
+      ],
+      "search_rank": 9,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Gallian's survey of check digit methods compares schemes' detection of standard error types including phonetic and twin errors, though without quantitative rates or coverage of Damm.",
+      "cocitation": 0.011124449779911965,
+      "coupling": null,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.5365,
+        "internal": 0.4996,
+        "issr": 0.4678,
+        "cocitation": 0.4466
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 7,
+        "internal": 9,
+        "issr": 12,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W4416526816",
+      "title": "Totally Disjoint 3-Digit Decimal Check Digit Codes",
+      "year": 2025,
+      "type": "preprint",
+      "authors": [
+        "Larry A. Dunning"
+      ],
+      "venue": "arXiv",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.48550/arxiv.2504.05326",
+      "abstract": "In 1969 J. Verhoeff provided the first examples of a decimal error detecting code using a single check digit to provide protection against all single, transposition and adjacent twin errors. The three versions of such a code that he presented are length 3-digit codes with 2 information digits. Existence of a 4-digit code would imply the existence of 10 such disjoint 3-digit codes. This paper presents 3 pairwise disjoint 3-digit codes. The codes developed herein, have the property that the knowledge of the multiset of digits included in a word is sufficient to determine the entire codeword even though their positions were unknown. Thus the codes are permutation-free, and this fulfills Verhoeff's desire to eliminate \"cyclic errors\". Phonetic errors, where 2 digit pairs of the forms X0 and 1X are interchanged, are also eliminated.",
+      "references": [
+        "W2000053548",
+        "W2128189789",
+        "W2153189850",
+        "W4390051088",
+        "W6910734819"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4416526816"
+      ],
+      "search_rank": 3,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Presents new disjoint 3-digit codes eliminating twin and phonetic errors in the Verhoeff tradition, but measures no error-detection rates.",
+      "cocitation": null,
+      "coupling": 0.035355339059327376,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.3899,
+        "cocitation": 0.3954
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 19,
+        "internal": 19,
+        "issr": 15,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W2015858207",
+      "title": "The detection of double errors in ISBN- and ISSN-like codes",
+      "year": 2001,
+      "type": "book-review",
+      "authors": [
+        "Leo Egghe",
+        "R. Rousseau"
+      ],
+      "venue": "Mathematical and Computer Modelling",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1016/s0895-7177(00)00291-0",
+      "abstract": "",
+      "references": [
+        "W2012191867",
+        "W2065598192",
+        "W2114328099",
+        "W2136410613",
+        "W4253665807",
+        "W6998806057"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2015858207"
+      ],
+      "search_rank": 31,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Analyzes double-error detection in ISBN/ISSN-like codes, but is not a comparison of ISBN-10, Verhoeff and Damm and does not specifically target phonetic or twin errors.",
+      "cocitation": null,
+      "coupling": 0.010206207261596576,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4342,
+        "internal": 0.35,
+        "issr": 0.3777,
+        "cocitation": 0.3954
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 14,
+        "internal": 20,
+        "issr": 18,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W4390051088",
+      "title": "Length 3 Check Digit Codes with Grouped Tags and Disjoint Coding Applications",
+      "year": 2023,
+      "type": "preprint",
+      "authors": [
+        "Larry A. Dunning"
+      ],
+      "venue": "arXiv",
+      "venue_type": "repository",
+      "citations": 5,
+      "doi": "https://doi.org/10.48550/arxiv.2312.12116",
+      "abstract": "In 1969 J. Verhoeff provided the first examples of a decimal error detecting code using a single check digit to provide protection against all single, transposition, and adjacent twin errors. The three codes he presented are length 3-digit codes with 2 information digits. To date, the existence of a length 4-digit code with 3 information digits having these properties remains an open question. Existence of a 4-digit code would imply the existence of 10 disjoint 3-digit codes. Apparently, no pair of such disjoint 3-digit codes is known. Phonetic errors, where 2-digit pairs of the forms X0 and 1X are interchanged, are language dependent, but can often be eliminated. Alternate 3-digit codes are developed here which enhance the level of protection beyond Verhoeff's codes while still optionally providing protection against phonetic errors. Through almost-disjoint coding schemes, it is shown how copies of these new codes can fill in the gap between such 3 and 4-digit codes. The results are extended to other useful alphabet sizes such as 26 and 36 with stronger permutation of digits error detection, and to \"tag codes\" where digits are grouped.",
+      "references": [
+        "W2686551",
+        "W1969418186",
+        "W2000053548",
+        "W2007042206",
+        "W2015870858",
+        "W2048160875",
+        "W2101433350",
+        "W2108045769",
+        "W2128189789",
+        "W2150874274",
+        "W2153189850",
+        "W2320743697",
+        "W2327358471",
+        "W2620634096",
+        "W3190526780",
+        "W3209473270",
+        "W4411692840",
+        "W4411731323"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4390051088"
+      ],
+      "search_rank": 2,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Constructs new 3-digit codes that, like Verhoeff's, protect against twin and phonetic errors, but it is a design paper without detection-rate comparisons of ISBN-10 or Damm.",
+      "cocitation": 0.009358288770053475,
+      "coupling": 0.15186436349466384,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4588,
+        "internal": 0.517,
+        "issr": 0.4318,
+        "cocitation": 0.3659
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 13,
+        "internal": 6,
+        "issr": 13,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W7202150719",
+      "title": "Check-digit error-detection rates: China's Unified Social Credit Code (GB 32100-2015) versus the US Vehicle Identification Number (49 CFR 565)",
+      "year": 2026,
+      "type": "dataset",
+      "authors": [
+        "Bao L. Zhou"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.21867382",
+      "abstract": "Measured error-detection rates for the check characters of two national identifier schemes: China's 18-character Unified Social Credit Code, whose check character follows GB 32100-2015 (a modulus-31 weighted scheme), and the United States Vehicle Identification Number, whose check digit follows 49 CFR 565 (a modulus-11 scheme with character transliteration). Three error classes were measured over 2,000 generated codes per scheme: exhaustive single-character substitution at every position with every alternative character; exhaustive two-position transposition over every unordered pair of differing characters, reported both overall and restricted to the data positions; and fixed-seed Monte-Carlo random double substitutions. Detection means the mutated code fails the scheme's own check equation. Every single-substitution miss in the VIN scheme was attributed to a single cause: the transliteration table assigns equal numeric values to distinct characters, so substituting one for another leaves the checksum unchanged. The runs are reproducible: codes were generated with a fixed-seed PRNG (seed 20260809), the substitution and transposition passes are exhaustive rather than sampled, and the VIN implementation validates against the sample VIN published in NHTSA's manufacturer handbook. Limit that travels with the figures: a check character measures transcription integrity only. A code that passes is evidence of correct copying, not evidence that the company or vehicle exists \u2014 anyone who knows the algorithm can construct a passing code.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7202150719"
+      ],
+      "search_rank": 16,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Comparative measurement of check-character detection rates, but for VIN and Unified Social Credit Code schemes against substitution/transposition/double-substitution classes, not ISBN-10/Verhoeff/Damm or phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3108,
+        "internal": 0.3108,
+        "issr": 0.3642,
+        "cocitation": 0.3562
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 26,
+        "internal": 22,
+        "issr": 21,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W1935719981",
+      "title": "Code \uc0ac\uc6a9\uc744 \uc81c\uace0\ub97c \uc704\ud55c Check Digit Algorithm \uc5f0\uad6c",
+      "year": 1989,
+      "type": "conference-paper",
+      "authors": [
+        "\ub958\uc778\ud658",
+        "\ub958\uc131\uc5f4"
+      ],
+      "venue": "\ud55c\uad6d\uc815\ubcf4\uacfc\ud559\ud68c \ud559\uc220\ubc1c\ud45c\ub17c\ubb38\uc9d1",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Check Digit Code\ub97c \uc774\uc6a9\ud55c \uc624\ub958\uac80\ucd9c\ubc29\ubc95\uc73c\ub85c Transcription error, Transposition error, Double transposition error\ub4f1 3\uac00\uc9c0 \ubc29\ubc95\uc774 \uc8fc\ub85c \uc4f0\uc5ec \uc654\ub2e4, \uadf8\ub7ec\ub098 \uae30\uc874 \ubc29\ubc95\uc5d0 \uc758\ud55c \uc624\ub958 \uac80\ucd9c\uc728\uc774 \ud604\uc800\ud788 \ub0ae\uc544 Code \uc0ac\uc6a9\uc728\uc774 \uc57d 39%\uc5d0 \ubd88\uacfc\ud558\uc5ec \ub0ae\uc740 Code \ud65c\uc6a9\uc728\uc774 \ubb38\uc81c\uc810\uc73c\ub85c \uc81c\uae30\ub418\uc5b4 \uc654\ub2e4. \ubcf8 \uc5f0\uad6c\uc5d0\uc11c\ub294 Error\ubc1c\uc0dd\uc720\ud615\uc744 \ucc3e\uc544\ub0b4\uc5b4 \uae30\uc874\uc758 \uc624\ub958\uac80\ucd9c\ubc29\ubc95\uc73c\ub85c\ub294 Code\uc758 \uc0ac\uc6a9\uc728\uc744 100%\ub85c \ud560 \uc218 \uc5c6\uc74c\uc744 \ud655\uc778\ud558\uace0, \uc624\ub958 \uac80\ucd9c\uc744 100%\uc778 Error generation Algorithm\uc744 \uc0dd\uc131\ud558\uc600\uc73c\uba70, \uc0dd\uc131\ub41c Algorithm\uc5d0 \uc758\ud574 Check Digit\ub97c 1\uc790\ub9ac \ucd94\uac00\ud558\uace0 Modulus\uc640 Wight\ub97c \ubcc0\ud654\uc2dc\ucf1c\ub098\uac00\ub294 \ubaa8\uc758 \uc2e4\ud5d8\ubc29\uc2dd\uc744 \uc2e4\uc2dc\ud558\uc5ec \uc624\ub958 \uac80\ucd9c\uc728\uacfc Code \uc0ac\uc6a9\uc728\uc774 100%\ub85c \uc81c\uace0 \ub418\uc5c8\uc74c\uc744 \uac80\uc99d\ud558\uc600\ub2e4.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1935719981"
+      ],
+      "search_rank": 18,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Simulates error-detection rates of modulus/weight check digit methods versus a new algorithm, but covers transcription/transposition errors rather than phonetic/twin and not the named schemes.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3108,
+        "internal": 0.3108,
+        "issr": 0.3642,
+        "cocitation": 0.3562
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 27,
+        "internal": 23,
+        "issr": 22,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W1504181400",
+      "title": "Check Character Systems and Anti-symmetric Mappings",
+      "year": 2001,
+      "type": "conference-paper",
+      "authors": [
+        "Ralph-Hardo Schulz"
+      ],
+      "venue": "Lecture notes in computer science",
+      "venue_type": "book series",
+      "citations": 15,
+      "doi": "https://doi.org/10.1007/3-540-45506-x_10",
+      "abstract": "",
+      "references": [
+        "W205212231",
+        "W1495414886",
+        "W1576330500",
+        "W1607799559",
+        "W1954214817",
+        "W2010423080",
+        "W2024326340",
+        "W2029316744",
+        "W2029634214",
+        "W2045330594",
+        "W2058940670",
+        "W2076971051",
+        "W2108045769",
+        "W2124824034",
+        "W2327358471",
+        "W4235597204",
+        "W4411692840",
+        "W6992341588",
+        "W7096136794"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1504181400"
+      ],
+      "search_rank": 25,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Theoretical work on check character systems and anti-symmetric mappings addressing standard error types, but no measurement of detection rates for the named schemes.",
+      "cocitation": 0.026779348102877513,
+      "coupling": 0.30857774913420816,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.4791,
+        "internal": 0.4968,
+        "issr": 0.4835,
+        "cocitation": 0.3562
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 11,
+        "internal": 10,
+        "issr": 11,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W7202386238",
+      "title": "Check-digit error detection: Chinas Unified Social Credit Code mod-31 versus the US VIN mod-11",
+      "year": 2026,
+      "type": "dataset",
+      "authors": [
+        "Bao L. Zhou"
+      ],
+      "venue": "Harvard Dataverse",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.7910/dvn/engbtm",
+      "abstract": "How much protection a check digit actually gives, measured on two real-world schemes: Chinas Unified Social Credit Code under GB 32100 using mod-31, and the US Vehicle Identification Number under 49 CFR 565 using mod-11. 2,000 generated codes per scheme, with exhaustive substitution and transposition passes plus a Monte-Carlo double-error pass. Single-character substitution: the credit code caught 1,080,000 of 1,080,000 attempts, or 100 percent; the VIN caught 1,006,623 of 1,088,000, or 92.52 percent. Adjacent transposition: 99.338 percent for the credit code, rising to 100 percent when restricted to data positions; 88.061 percent for the VIN, and 86.753 percent on data positions only. Random double errors: 96.414 percent versus 91.516 percent. The VIN misses have a single explanation: on a 500-code attribution sample, all 20,364 missed cases came from same-value transliteration, because the VIN scheme maps several letters onto the same numeric value. None of the misses came from any other cause. The credit-code algorithm is the one used by the sites public checker; the VIN implementation was validated against a published handbook sample; randomness uses a mulberry32 PRNG with fixed seed 20260809, so the run is reproducible.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7202386238"
+      ],
+      "search_rank": 34,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Thorough comparative detection-rate measurements, but for mod-31 and mod-11 credit/VIN codes rather than ISBN-10/Verhoeff/Damm, with no phonetic or twin errors.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3108,
+        "internal": 0.3108,
+        "issr": 0.3642,
+        "cocitation": 0.3562
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 28,
+        "internal": 24,
+        "issr": 23,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W2245944557",
+      "title": "An Enhanced UPC Mod 10 Check Digit Method",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Zahraddeen Abubakar Pindar",
+        "Sapiee Haji Jamel",
+        "Abdulkadir Hassan Disina"
+      ],
+      "venue": "International Journal of Knowledge Based Computer Systems",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": null,
+      "abstract": "The advent of check digit methods has aided the detection of errors while computing data into an information system. Prominent check digit methods such as Universal Product Code (UPC), International Standard Book Number (ISBN-10), Luhn and Verhoeff check digit methods are widely used in detecting errors. This research will focus on the current UPC method as it is used widely around the world. The current UPC method does not effectively detect all types of errors. Thus, failure to detect errors can lead to undesired consequences like purchasing a wrong item or letting perpetrators to get away with their crimes. This paper examines the limitations of the UPC check digit method and proposes the idea of a double check digit method which produces two check digits. The proposed method is an enhancement of the current UPC modulus 10 check digit method. A comparative test was conducted to compare the ability of the proposed method and the current UPC method in detecting errors. However, results have shown that the proposed method has an average of 95.75 accuracy of detecting all tested errors as compared to the current UPC which detects 65% of tested errors respectively. Thus, the proposed method is more efficient than the current UPC check digit method in detecting errors.",
+      "references": [
+        "W1606380055",
+        "W2000053548",
+        "W2029469640",
+        "W2029634214",
+        "W2093186967",
+        "W2144653159",
+        "W2188238415"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2245944557"
+      ],
+      "search_rank": 39,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Comparative detection-rate testing, but of UPC mod-10 versus an enhanced UPC rather than ISBN-10/Verhoeff/Damm, with no explicit phonetic or twin error results.",
+      "cocitation": null,
+      "coupling": 0.09186435524249031,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3529,
+        "internal": 0.3108,
+        "issr": 0.3782,
+        "cocitation": 0.3562
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 18,
+        "internal": 25,
+        "issr": 17,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W7154476792",
+      "title": "Hardening Legacy Patient Identifiers Against Transcription Errors: A Table-Free Verhoeff Formulation",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Csaba Balogh"
+      ],
+      "venue": "Research Square",
+      "venue_type": "repository",
+      "citations": 2,
+      "doi": "https://doi.org/10.21203/rs.3.rs-9370549/v4",
+      "abstract": "Background. Patient identification in health registries relies on decimal identifiers whose integrity checks were designed for isolated systems. In a densely allocated namespace, an undetected transcription error may silently retrieve another person\u2019s clinical record. Commutative check-digit schemes are structurally blind to certain adjacent transpositions; the Hungarian Social Security Number serves as our case study. Methods. We formalise the identified blind spot and propose a backward-compatible supplementary fold-check digit derived from a non-commutative fold over the ten-element dihedral group. We give a cycle-conjugate arithmetic realisation of the Verhoeff permutation that replaces the standard permutation and multiplication tables with two 10-element vectors, modulo-5 and modulo-10 arithmetic, and a single exclusive-or operation. To our knowledge, this is the first table-free realisation suitable for safety-critical audit. Results. Under the legacy check, 20 of the 100 ordered digit pairs are invisible to the checksum; excluding identical- digit swaps leaves 10 non-trivial cases, or 10/100 = 10% of all ordered pairs. Among the 100\u2212 10 = 90 pairs whose swap actually changes the identifier, these 10 undetected casesrepresent 10/90 \u2248 11.11% under uniform pair sampling. The proposed fold-check digit deterministically eliminates this gap for adjacent transpositions and single-digit substitutions. Monte Carlo experiments with 8,000 and 150,000 trials per configuration confirm 100% rejection of both error types. Conclusions. The hardened protocol offers minimal-footprint hardening layer: no change to the primary identifier, backward compatibility, and a deterministic guarantee against adjacent transpositions and single-digit substitutions. The cycle-conjugate formulation reduces the classical Verhoeff table footprint by roughly 90%, and the framework generalises to any legacy decimal identifier with a commutative check. The approach strengthens the identifier infrastructure on which clinical decision support and health information exchange rely, closing a foundational patient-safety gap.",
+      "references": [
+        "W130371158",
+        "W1504181400",
+        "W1969393223",
+        "W1994790101",
+        "W2010595692",
+        "W2034163998",
+        "W2066792529",
+        "W2108045769",
+        "W2150874274",
+        "W2157459668",
+        "W2247691582",
+        "W3193621367",
+        "W4361980291",
+        "W4411692840"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7154476792"
+      ],
+      "search_rank": 40,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        2,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Verhoeff-based proposal with measured failure rates, but for adjacent transpositions and substitutions in patient identifiers, not phonetic/twin errors or a three-scheme comparison.",
+      "cocitation": null,
+      "coupling": 0.170303898013892,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.3775,
+        "internal": 0.4248,
+        "issr": 0.4163,
+        "cocitation": 0.3562
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 16,
+        "internal": 15,
+        "issr": 14,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W7160758008",
+      "title": "Beyond Mod-97: Phase-Coupled D5\u00d7D5 Folds for Two-Digit Decimal Checksums with Exact Bounds",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Csaba Balogh"
+      ],
+      "venue": "Research Square",
+      "venue_type": "repository",
+      "citations": 2,
+      "doi": "https://doi.org/10.21203/rs.3.rs-9658199/v2",
+      "abstract": "Verhoeff\u2019s classical decimal check-digit scheme embeds a check alphabet into the dihedral group D 5 and detects every adjacent transposition of distinct digits through an antisymmetry condition on the permutation family. Single-digit constructions provide roughly log 2 10 \u2248 3.32 bits of redundancy, which is insufficient when identifiers are densely allocated, while the classical alternative ISO 7064 mod-11 requires an eleventh symbol and is therefore unsuitable for purely decimal identifier spaces. We construct a two-digit decimal checksum on the direct product G = D 5 \u00d7 D 5; its 100 elements correspond bijectively to two decimal check digits without any non-decimal residue. A phase parameter k\u0338\u2261 0 (mod 10) couples two copies of the Verhoeff permutation family into position-dependent contributions \u03a8 (k) i (d) \u2208 G, and the resulting fold detects every adjacent transposition of distinct digits and every single-digit substitution. Adjacent-transposition detection follows algebraically from antisymmetry on the first factor of G, confirmed exhaustively over all 9 000 relevant instances. Surjectivity onto G holds for sequence lengths n \u2265 3 and every non-degenerate k, and exact preimage counts show that the undetected uniform-noise probability approaches 10 \u22122 as the sequence length grows. We are not aware of a previously published two-digit decimal checksum that simultaneously provides adjacent-transposition detection, singledigit substitution detection, decimal purity, and a formally proven random-noise miss bound. All proofs are either closed-form algebraic arguments or finite exhaustive verifications reproduced by a companion script.",
+      "references": [
+        "W130371158",
+        "W1504181400",
+        "W1596709027",
+        "W1980073965",
+        "W2010595692",
+        "W2034163998",
+        "W2066792529",
+        "W2101433350",
+        "W2108045769",
+        "W2150874274",
+        "W2620634096",
+        "W4390051088",
+        "W4411692840",
+        "W7154476792"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7160758008"
+      ],
+      "search_rank": 4,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "Extends Verhoeff's dihedral construction with exact undetected-error probability bounds, but targets transposition and substitution errors, not phonetic or twin errors.",
+      "cocitation": null,
+      "coupling": 0.1894941456897779,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.339,
+        "internal": 0.3863,
+        "issr": 0.3871,
+        "cocitation": 0.3177
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 20,
+        "internal": 16,
+        "issr": 16,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W3209473270",
+      "title": "A New Checksum Formula for Error Detecting Decimal Codes",
+      "year": 2017,
+      "type": "report",
+      "authors": [
+        "Mert Bora Alper"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": "https://doi.org/10.5281/zenodo.2541760",
+      "abstract": "Abstract Decimal codes are used everywhere in modern societies to identify things such as credit cards, books, and even human beings through passport numbers. All these integers are subject to various transmission errors, due to machine, and mostly human errors. Hence various error detection algorithms have been developed to mitigate the issue, even if not completely solve it through error correction. This essay addresses the problem of detecting transmission errors in decimal codes using a single decimal checksum digit. The aim is to develop a new algorithm that can detect most of the transmission errors while being flexible at the same time so that it can be adapted to different situations. The scope of the transmission errors are limited to the 6 most common transmission errors, which constitutes 91.4% of all transmission errors, according to the Kirtland's investigation. For the scope of this paper, the new error detection algorithm is expected to deal with situations where only one transmission error occurs at a time. In the development of The New Algorithm, a mathematical model of the problem domain is created using arrays, and afterwards, the conditions which the modelling arrays must satisfy for detecting errors are identified under the concept of The Ideal Algorithm. Afterwards, each of the modelling conditions is assigned a score depending on how \"detrimental\" their violation will be (which is based on the frequency of the error the condition is interested in), which in turn allowed computer assisted brute-force method to be used to find the most suitable arrays for The New Algorithm. The New Algorithm can detect 91.05% of all transmission errors and yet, thanks to the mathematical modelling, it can be adapted to different situations in future and different local contexts.",
+      "references": [
+        "W1835562844",
+        "W2128189789",
+        "W4302376714"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W3209473270"
+      ],
+      "search_rank": 7,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Designs a new checksum algorithm scored against the six most common error types (which per Kirtland include phonetic and twin errors), but does not compare ISBN-10/Verhoeff/Damm rates.",
+      "cocitation": null,
+      "coupling": 0.02282177322938192,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3144,
+        "internal": 0.3442,
+        "issr": 0.3061,
+        "cocitation": 0.3177
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 23,
+        "internal": 21,
+        "issr": 29,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W7225740894",
+      "title": "A Grain-Bank Ledger That Catches Its Own Mistakes: Check Digits, Cross-Casts, and the Errors That Still Get Through",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "William Alexander Aldred"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.24114666",
+      "abstract": "A grain bank keeps its members' balances in a handwritten ledger, and a single copying error can take grain from one family and give it to another. This paper designs a checking scheme that a clerk can run with pencil and paper and computes what it catches. Each member receives a five-digit account number whose final digit is a modulo-11 check digit computed from the first four digits with weights 5, 4, 3, and 2; account payloads that would require a check value of 10 are not issued, which removes 909 of 10000 payloads (9.09 percent) and leaves 9091 issuable accounts. Exhaustive enumeration over every issued account finds that the check digit catches all 409095 possible single-digit substitutions (100.0 percent) and all 32728 possible adjacent transpositions (100.0 percent). Amounts are controlled separately by cross-casting each 25-entry page, comparing column totals against the page net computed from the rows. Under a stated clerk-error model totalling 27.0 errors per 1000 entries, the combined scheme leaves 1.56 undetected errors per 1000 entries, detects 94.22 percent of all errors, and improves on an unchecked book with member-spotting alone (21.6 undetected per 1000 entries) by a factor of 13.84. The residual is dominated by one class the scheme cannot see: a whole entry omitted from the book altogether contributes 0.0015 of the 0.00156 undetected probability per entry. The scheme costs 17.5 extra seconds per entry, or 291.7 minutes per 1000 entries, nearly half of which is time spent resolving pages that the checks flag, which happens for 47.49 percent of pages. All results are simulated, not measured.",
+      "references": [
+        "W1572982068",
+        "W2093186967",
+        "W4302376714"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7225740894"
+      ],
+      "search_rank": 20,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Measures detection rates of a single bespoke mod-11 ledger scheme; no comparison of ISBN-10/Verhoeff/Damm and no phonetic/twin error analysis.",
+      "cocitation": null,
+      "coupling": 0.05509663444777706,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.3218,
+        "cocitation": 0.3177
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 35,
+        "internal": 26,
+        "issr": 28,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W118954402",
+      "title": "Checksums and Error Control",
+      "year": 2014,
+      "type": "book-chapter",
+      "authors": [
+        "Peter M. Fenwick"
+      ],
+      "venue": "BENTHAM SCIENCE PUBLISHERS eBooks",
+      "venue_type": "ebook platform",
+      "citations": 1,
+      "doi": "https://doi.org/10.2174/9781608058822114010013",
+      "abstract": "Much computer data is prone to errors, especially when transmitted in space (or in time, as in data storage). The corresponding need for error detection and correction has been recognised from the very beginning of electrical computation. Error correction is a large and complex subject which is just touched-on here, but error detection is a much simpler, but seldom discussed subject and is the main emphasis of this chapter. After a brief mention of parity checks in textual data transmission, the emphasis is on checksums for verifying strings of decimal digits. Check-digit algorithms include the Luhn, those used in ISBN codes, and the Verhoe and Damm checks, both based on advanced number theory. The chapter concludes with discussion of the more-powerful message checksums, especially those of Fletcher and Adler, and the Cyclic Redundancy checks.",
+      "references": [
+        "W603649248",
+        "W934537791",
+        "W1572982068",
+        "W1579464677",
+        "W1593683169",
+        "W1606380055",
+        "W1743861851",
+        "W1977699224",
+        "W2053856160",
+        "W2088616774",
+        "W2088629997",
+        "W2108045769",
+        "W2114676697",
+        "W2150874274",
+        "W2494144625",
+        "W2904841226"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W118954402"
+      ],
+      "search_rank": 23,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Survey chapter describing Luhn, ISBN, Verhoeff, and Damm checks, but the abstract gives no evidence of measured detection rates or phonetic/twin error analysis.",
+      "cocitation": null,
+      "coupling": 0.07578119824885021,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3144,
+        "internal": 0.2723,
+        "issr": 0.3318,
+        "cocitation": 0.3177
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 24,
+        "internal": 27,
+        "issr": 26,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W2186502817",
+      "title": "Check Digits for Detecting Recording Errors in Horticultural Research: Theory and Examples",
+      "year": 2005,
+      "type": "article",
+      "authors": [
+        "William R. Okie",
+        "E.G. Okie"
+      ],
+      "venue": "HortScience",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.21273/hortsci.40.7.1956",
+      "abstract": "Check digit technology is frequently used in commercial applications such as shipping labels and credit cards to flag errors in numbers as they are used. Most systems use modular arithmetic to calculate a check digit from the digits in the identification number. Check digits are little used in horticultural research because the guidelines for implementing them are neither well known nor readily accessible. The USDA\u2013ARS stone fruit breeding program at Byron, Ga., plants thousands of trees annually, which are identified using a 2-digit year prefix followed by a sequential number that identifies the tree location in the rows. Various records are taken over the life of the tree including bloom and fruit characteristics. Selected trees are propagated and tested further. To improve the accuracy of our records we have implemented a system which uses a check number which is calculated from the identification number and then converted to a letter that is added onto the end of the identification number. The check letter is calculated by summing the products of each of the digits in the number multiplied by sequential integers, dividing this sum by 23, and converting the remainder into a letter. Adding a single letter suffix is a small change and does not add much complexity to existing data collection. The types of errors caught by this system are discussed, along with those caught by other common check digit systems. Check digit terminology and theory are also covered.",
+      "references": [
+        "W1606380055",
+        "W2093186967",
+        "W2108045769",
+        "W4411694341"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2186502817"
+      ],
+      "search_rank": 30,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Practical application of check digits in horticultural records with qualitative discussion of error types caught, but no rates or specific phonetic/twin analysis.",
+      "cocitation": null,
+      "coupling": 0.15974901084039542,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.3726,
+        "cocitation": 0.3177
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 36,
+        "internal": 28,
+        "issr": 19,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W4411323087",
+      "title": "Decimal numbers with two check digits",
+      "year": 1972,
+      "type": "article",
+      "authors": [
+        "A M Andrew"
+      ],
+      "venue": "ITNOW",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1093/combul/15.3.156",
+      "abstract": "Attention is given to three types of error which are likely to be introduced when numbers are transcribed manually. A previous scheme, which is a variant of modulus-11 checking, is extended to the two-check-digit case. It allows the detection of most, but not all, double errors.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4411323087"
+      ],
+      "search_rank": 33,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Extends a modulus-11 variant to two check digits and mentions transcription error types and double errors, but reports no rates for the named schemes and no specific phonetic/twin analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3144,
+        "internal": 0.2723,
+        "issr": 0.3257,
+        "cocitation": 0.3177
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 25,
+        "internal": 29,
+        "issr": 27,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W2620634096",
+      "title": "Optimal Check Digit Systems Based on Modular Arithmetic",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Lu\u00e9rbio Faria",
+        "Paulo E. D. Pinto",
+        "Nat\u00e1lia Pedroza de Souza"
+      ],
+      "venue": "TEMA (S\u00e3o Carlos)",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.5540/tema.2017.018.01.0105",
+      "abstract": "In this article, we discuss check digits systems based on modular arithmetic, which are used worldwide. Check digits were created to eliminate most errors in data input of computational systems. Though old, a discussion about the optimality of the systems used is not found in the literature. We describe the main existing systems worldwide and highlight those adopted in Brazil. We present the necessary improvements in order to make all systems optimal. We also propose a new optimal system with 3 permutations for systems with modular base 10.",
+      "references": [
+        "W54324326",
+        "W205212231",
+        "W1504181400",
+        "W1973360819",
+        "W1994885429",
+        "W2093186967",
+        "W2108045769",
+        "W2128189789"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2620634096"
+      ],
+      "search_rank": 11,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Describes and improves modular-arithmetic check digit systems and their optimality, but reports no measured detection rates and does not address phonetic or twin errors.",
+      "cocitation": null,
+      "coupling": 0.19682205398664382,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3308,
+        "internal": 0.377,
+        "issr": 0.3515,
+        "cocitation": 0.2785
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 21,
+        "internal": 17,
+        "issr": 24,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W4255829740",
+      "title": "Pr\u00fcfzeichen-Verfahren",
+      "year": 1986,
+      "type": "book-chapter",
+      "authors": [
+        "A. Ecker",
+        "G. Poch"
+      ],
+      "venue": "Medizinische Informatik und Statistik",
+      "venue_type": "book series",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-3-642-82852-2_136",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4255829740"
+      ],
+      "search_rank": 47,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "German-language work on check digit procedures, but no abstract evidence of detection-rate measurements or phonetic/twin error analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2865,
+        "cocitation": 0.2785
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 40,
+        "internal": 35,
+        "issr": 30,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W1973360819",
+      "title": "A general check digit system based on finite groups",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Yanling Chen",
+        "Markku Niemenmaa",
+        "A. J. Han Vinck"
+      ],
+      "venue": "Designs, Codes and Cryptography",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.1007/s10623-015-0072-8",
+      "abstract": "",
+      "references": [
+        "W2686551",
+        "W130371158",
+        "W573183286",
+        "W1607799559",
+        "W1994885429",
+        "W2108045769",
+        "W2141886221",
+        "W2144653159",
+        "W2536794469",
+        "W4229509428",
+        "W4255185305"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1973360819"
+      ],
+      "search_rank": 10,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "With no abstract, the title only indicates a general finite-group check digit system, with no evidence of comparative rate evaluation or phonetic/twin error analysis.",
+      "cocitation": 0.06333237840590782,
+      "coupling": 0.13241932540678986,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.2642,
+        "internal": 0.2694,
+        "issr": 0.2734,
+        "cocitation": 0.2627
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 37,
+        "internal": 30,
+        "issr": 32,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W2150874274",
+      "title": "Error detecting decimal digits",
+      "year": 1989,
+      "type": "article",
+      "authors": [
+        "Paul S. Putter",
+        "Neal R. Wagner"
+      ],
+      "venue": "Communications of the ACM",
+      "venue_type": "journal",
+      "citations": 26,
+      "doi": "https://doi.org/10.1145/63238.63246",
+      "abstract": "Decimal-oriented error detection schemes are explored in the context of one particular company project.",
+      "references": [
+        "W1606380055",
+        "W1968518332",
+        "W1977699224",
+        "W2108045769",
+        "W2321224916",
+        "W7028394351"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2150874274"
+      ],
+      "search_rank": 8,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "The one-sentence abstract only indicates exploration of decimal error-detection schemes for a company project, with no evidence of rate measurement or phonetic/twin focus.",
+      "cocitation": 0.05593646549528903,
+      "coupling": 0.1076127479283872,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.3555,
+        "internal": 0.3712,
+        "issr": 0.2551,
+        "cocitation": 0.2502
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 17,
+        "internal": 18,
+        "issr": 34,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W2171912977",
+      "title": "Generalized double modulus 11 check digit error detection",
+      "year": 1983,
+      "type": "article",
+      "authors": [
+        "Henrik Legind Larsen"
+      ],
+      "venue": "BIT Numerical Mathematics",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.1007/bf01934459",
+      "abstract": "",
+      "references": [
+        "W2798099814"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2171912977"
+      ],
+      "search_rank": 14,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Title-only evidence on mod-11 check digit error detection; no evidence of comparing ISBN-10/Verhoeff/Damm or of phonetic/twin errors.",
+      "cocitation": 0.029866946778711486,
+      "coupling": 0.025,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.3034,
+        "internal": 0.2665,
+        "issr": 0.2321,
+        "cocitation": 0.2452
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 29,
+        "internal": 33,
+        "issr": 35,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W7160919193",
+      "title": "A General Theory of Error Detection via Symmetry Breaking",
+      "year": 2026,
+      "type": "preprint",
+      "authors": [
+        "Csaba Balogh"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 3,
+      "doi": "https://doi.org/10.5281/zenodo.20129750",
+      "abstract": "v4: (September 2026). Corrects an error in the submitted/previous version: Section 4.1 stated that the two-check-digit completion map is surjective, which is false (a parity argument on the dihedral group excludes it). The encoding is now stated as a systematic code with a unique check vector per payload; a boundary lemma extends the four-class guarantee to the complete codeword; the quasigroup section and the probability statement are restated and claim is narrowed to what is proved; a new section gives a Hall\u2013Paige lower bound showing that two decimal check digits are optimal. Theorem-type items are renumbered by one from Definition 10 onward. ---------------------------------------------------------------------- Abstract We present a general framework for the design of check-digit codes over finite alphabets in which the fundamental question is not how much redundancy to add, but how to break the symmetries of the error channel. The framework rests on three elements: (1) a state group G = Dnm , where Dn is the dihedral group of order 2n matching the alphabet size q = 2n, and m is the number of check digits; (2) a phase-coupled fold F(\u03c3,k) parameterised by an anti-symmetric permutation \u03c3 and a phase vector k; and (3) the symmetry-matching condition Stab(G,F) \u2229 E= {e}, which asserts that the algebraic stabiliser of the code (its set of fold-invariant sequence transformations) has trivial intersection with the channel-realisable error family E. We prove a stabiliser monotonicity theorem, under which each additional phase factor can only shrink the stabiliser. Since the distinct phases form a finite set, the joint search over m and the phase vectors is finite, and a minimal check-digit count m* is well-defined whenever a feasible vector exists. We further show, through two explicit constructions, that m* depends not only on E but, critically, on the choice of \u03c3, turning permutation selection into the principal design parameter. As a constructive proof we exhibit a decimal (n= 5) permutation \u03c3opt = [3,8,5,2,1,4,0,6,9,7] with phase k= 4 for which m*= 2, so two decimal check digits deterministically detect substitutions, adjacent transpositions, twin errors and jump transpositions throughout the systematic codeword. A Hall\u2013Paige parity argument proves that two digits are necessary within this dihedral fold family. To the author\u2019s knowledge no previously published two-check-digit construction is known to combine this four-class deterministic guarantee with all 100 decimal check pairs for every payload length at least three and a payload-collision probability that decreases to 1/100 as the length increases. Over totally anti-symmetric quasigroups, a finite test over incoming states gives a sufficient detection criterion with a monotonically contracting local collision set, which extends the method to odd alphabets. The framework is alphabet-independent and reduces check-digit design to a finite intersection problem.",
+      "references": [
+        "W205212231",
+        "W1504181400",
+        "W1596709027",
+        "W1968518332",
+        "W1973360819",
+        "W1980073965",
+        "W1994885429",
+        "W2010595692",
+        "W2029469640",
+        "W2029634214",
+        "W2034163998",
+        "W2058940670",
+        "W2066792529",
+        "W2093186967",
+        "W2101433350",
+        "W2108045769",
+        "W2128189789",
+        "W2150874274",
+        "W2157782562",
+        "W2620634096",
+        "W4235597204",
+        "W4302376714",
+        "W4390051088",
+        "W4411692840",
+        "W6910734819",
+        "W7154476792",
+        "W7160758008"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7160919193"
+      ],
+      "search_rank": 5,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "A general design theory for check-digit codes over dihedral groups and quasigroups with probability claims, not a comparative rate study of the named schemes or phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": 0.2735658621863701,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2788,
+        "internal": 0.1946,
+        "issr": 0.3503,
+        "cocitation": 0.24
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 32,
+        "internal": 36,
+        "issr": 25,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W2062020661",
+      "title": "A two-error-detecting arithmetical check system for decimal identification numbers",
+      "year": 1991,
+      "type": "article",
+      "authors": [
+        "Patrick Stevens"
+      ],
+      "venue": "European Journal of Operational Research",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1016/0377-2217(91)90173-s",
+      "abstract": "",
+      "references": [
+        "W1968518332",
+        "W2064694091",
+        "W2108045769"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2062020661"
+      ],
+      "search_rank": 15,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Proposes a two-error-detecting decimal check system rather than evaluating named schemes; no measured rates or phonetic/twin analysis evident.",
+      "cocitation": null,
+      "coupling": 0.12344785674888356,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2788,
+        "internal": 0.1946,
+        "issr": 0.2773,
+        "cocitation": 0.24
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 33,
+        "internal": 37,
+        "issr": 31,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W2188722154",
+      "title": "An investigation into the mathematical theory behind check-dig!ts for the purpose of error-detection*",
+      "year": 1989,
+      "type": "article",
+      "authors": [
+        "Ng Weng Leong"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W1495550473"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2188722154"
+      ],
+      "search_rank": 17,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Title-only evidence of a general mathematical investigation of check digits for error detection; no evidence of rate measurement or phonetic/twin focus.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.1946,
+        "internal": 0.1946,
+        "issr": 0.2173,
+        "cocitation": 0.24
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 45,
+        "internal": 38,
+        "issr": 37,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W2065598192",
+      "title": "A note concerning two ISBN-checking algorithms",
+      "year": 1985,
+      "type": "book-review",
+      "authors": [
+        "L. Egghe"
+      ],
+      "venue": "Journal of Information Science",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1177/016555158501100106",
+      "abstract": "This note comments on a paper of G. McMurdo concerning two ISBN-checking algorithms. It is shown in a trivial way that both algorithms are exactly the same in all cases. So there was no need to check 2000 ISBN-numbers by computer as did McMurdo.",
+      "references": [
+        "W2136410613"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2065598192"
+      ],
+      "search_rank": 35,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Merely shows two ISBN-checking algorithms are identical; no error-detection rates or phonetic/twin error consideration.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2788,
+        "internal": 0.2665,
+        "issr": 0.2173,
+        "cocitation": 0.24
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 34,
+        "internal": 34,
+        "issr": 38,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W2124824034",
+      "title": "Error detection in decimal numbers",
+      "year": 1972,
+      "type": "article",
+      "authors": [
+        "William L. Black"
+      ],
+      "venue": "Proceedings of the IEEE",
+      "venue_type": "journal",
+      "citations": 7,
+      "doi": "https://doi.org/10.1109/proc.1972.8629",
+      "abstract": "The code described detects those errors people most frequently make when transmitting decimal numbers. N digit numbers are encoded by appending a check digit determined by a computation involving the N digits. N + 1 digit numbers are \"checked\" by another computation. If an N digit number is encoded, and then any single digit is altered or any adjacent pair of digits is interchanged, the \"check\" computation will detect the error. A possible application: X-rays in hospitals are often indexed by patient number. Physicians request X-rays by number. Errors are discovered only when the plate is pulled and found to correspond to the wrong patient. By then the requester may no longer be available to supply the correct number. If numbers were encoded, most errors would be detected at the time the request was made.",
+      "references": [
+        "W1990687976",
+        "W2048160875"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2124824034"
+      ],
+      "search_rank": 12,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Proposes a single decimal check scheme guaranteeing detection of single substitutions and adjacent transpositions, without comparing schemes or considering phonetic/twin errors.",
+      "cocitation": 0.017366946778711485,
+      "coupling": 0.035355339059327376,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.3208,
+        "internal": 0.2665,
+        "issr": 0.2265,
+        "cocitation": 0.224
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 22,
+        "internal": 32,
+        "issr": 36,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W258311245",
+      "title": "\"Sistemas de verifica\u00e7\u00e3o de d\u00edgitos\" em \"Treze Viagens pelo Mundo da Matem\u00e1tica\", C.S\u00e1 e J.Rocha (eds.), UP",
+      "year": 2010,
+      "type": "book",
+      "authors": [
+        "Christian Lomp",
+        "Sandra Pires"
+      ],
+      "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "Sistemas de verifica\u00e7\u00e3o de d\u00edgitospor Christian Lomp e Sandra M\u00f3nica Costa Pires Introdu\u00e7\u00e3oSempre que se transmite ou se recebe uma mensagem, existe a possibilidade de ocorrerem erros. Por este motivo pretende-se que os sistemas de comunica\u00e7\u00e3o sejam o mais fi\u00e1veis poss\u00edvel. No dia-a-dia, e nas mais variadas situa\u00e7\u00f5es, s\u00e3o transmitidas diferentes mensagens, que podem ser m\u00fasicas, imagens ou textos digitalizados. Existe uma necessidade permanente de desenvolver processos que permitam codificar e que permitam detectar, ou mesmo corrigir, eventuais erros ocorridos durante a transmiss\u00e3o. Nesse sentido, muitas vezes introduzimos d\u00edgitos de controlo. Ou seja, introduzem-se s\u00edmbolos redundantes que s\u00e3o de grande import\u00e2ncia no controlo e na correc\u00e7\u00e3o de erros. Assim surgem os sistemas de verifica\u00e7\u00e3o de d\u00edgitos, ou check digit systems, que se encontram hoje em diversas situa\u00e7\u00f5es do nosso dia-a-dia. Estudamos agora, alguns exemplos de c\u00f3digos e a forma com que detectam e/ou corrigem eventuais erros de transmiss\u00e3o.O exemplo mais b\u00e1sico de um c\u00f3digo \u00e9 o c\u00f3digo de verifica\u00e7\u00e3o de paridade: um byte \u00e9 uma sequ\u00eancia de oito d\u00edgitos (bits), tal que cada bit tem o valor 0 ou 1. Para verificar a transmiss\u00e3o correcta de bytes por um canal (um fio de telefone, por exemplo) utiliza-se o \u00faltimo bit. Se a 0 , a 1 , . . ., a 6 s\u00e3o os primeiros sete bits calcula-se:.1) onde a \u2261 b (mod n) significa que n \u00e9 divisor de b -a.O receptor do byte a 0 a 1 . . .a 7 pode verificar se o d\u00edgito de verifica\u00e7\u00e3o a 7 satisfaz a equa\u00e7\u00e3o (12.1). Se o byte recebido n\u00e3o satisfizer esta equa\u00e7\u00e3o, o receptor detectou o erro na transmiss\u00e3o e pode pedir uma retransmiss\u00e3o.O c\u00f3digo ASCII, American",
+      "references": [
+        "W1495414886",
+        "W1606380055",
+        "W2024326340",
+        "W2029316744",
+        "W2058940670",
+        "W2076971051"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W258311245"
+      ],
+      "search_rank": 41,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Introductory educational chapter on check digit systems in general; no evidence of comparing ISBN-10/Verhoeff/Damm, measuring detection rates, or addressing phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": 0.17699923975040494,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.1975,
+        "internal": 0.1554,
+        "issr": 0.2641,
+        "cocitation": 0.2008
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 44,
+        "internal": 41,
+        "issr": 33,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W4411121426",
+      "title": "A Principled Approach to Validation of Persistent Identifiers",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Antoon Bronselaer"
+      ],
+      "venue": "Journal of Data and Information Quality",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1145/3743145",
+      "abstract": "In order to make data collections abide to the FAIR data principles, FAIRification pipelines have recently been proposed. Such pipelines typically start with an assessment phase, in which potential issues can be identified. One such issue, that negatively impacts the interoperability of data, is the incorrect usage of persistent identifiers that refer to external data sources. We address this issue by proposing a formal framework for validation of persistent identifiers. We show that a robust implementation of this framework can be achieved by introducing group expressions. These are formulas where variables refer to capture groups of a regular expression. The increase in expressivity obtained by group expressions is shown to be necessary when confronted with important validation steps like check digit verification, prefix rules, and cross-referencing. We demonstrate the potential of this framework by implementing a validation server as a REST interface and provide empirical results on three real-life datasets. Our results show that the proposed approach scales to millions of instances and provides a robust method for validation of persistent identifiers.",
+      "references": [
+        "W130371158",
+        "W1522629397",
+        "W1567491469",
+        "W1606380055",
+        "W2021342457",
+        "W2029469640",
+        "W2036216993",
+        "W2059009730",
+        "W2093186967",
+        "W2098720114",
+        "W2099637074",
+        "W2141456009",
+        "W2296350496",
+        "W2507056890",
+        "W2600485169",
+        "W2798323405",
+        "W2952037138",
+        "W2959277738",
+        "W2982576244",
+        "W2983093386",
+        "W2987816848",
+        "W3004034804",
+        "W3040579653",
+        "W3174380000",
+        "W3198120129",
+        "W4226271820",
+        "W4240301789",
+        "W4280551616",
+        "W4281624554",
+        "W4285257663",
+        "W4312971344",
+        "W4377096557",
+        "W4387553228",
+        "W4387960472",
+        "W6948009507"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4411121426"
+      ],
+      "search_rank": 53,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Framework for validating persistent identifiers includes check digit verification as a step, but does not evaluate or compare schemes' detection rates or consider phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": 0.022088962031842765,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.2221,
+        "internal": 0.1554,
+        "issr": 0.1888,
+        "cocitation": 0.2008
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 41,
+        "internal": 42,
+        "issr": 40,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W2141886221",
+      "title": "A check digit system for hexadecimal numbers",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Markku Niemenmaa"
+      ],
+      "venue": "Applicable Algebra in Engineering, Communication and Computing",
+      "venue_type": "journal",
+      "citations": 9,
+      "doi": "https://doi.org/10.1007/s00200-011-0139-3",
+      "abstract": "",
+      "references": [
+        "W1495414886",
+        "W1606380055",
+        "W2045330594",
+        "W2058940670",
+        "W2093186967",
+        "W4411692840"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2141886221"
+      ],
+      "search_rank": 13,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Hexadecimal check digit system with no abstract; no evidence of decimal schemes, measured rates, or phonetic/twin errors.",
+      "cocitation": 0.111311115355233,
+      "coupling": 0.23456123045074312,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1398,
+        "internal": 0.1439,
+        "issr": 0.2084,
+        "cocitation": 0.1887
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 48,
+        "internal": 43,
+        "issr": 39,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W2136410613",
+      "title": "An alternative ISBN checking algorithm",
+      "year": 1981,
+      "type": "book-review",
+      "authors": [
+        "George McMurdo"
+      ],
+      "venue": "Journal of Information Science",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.1177/016555158100300504",
+      "abstract": "The International Standard Book Number (ISBN) has an inbuilt validity check. An alternative checking algorithm to that defined by the Standard Book Numbering Agency is presented. The alternative algorithm is demonstrated to pro duce identical results and is marginally more efficient.",
+      "references": [
+        "W600080033"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2136410613"
+      ],
+      "search_rank": 29,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Presents an equivalent, more efficient ISBN checking algorithm with no error-detection rate analysis or phonetic/twin error consideration.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.2642,
+        "internal": 0.2694,
+        "issr": 0.1554,
+        "cocitation": 0.1554
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 38,
+        "internal": 31,
+        "issr": 41,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W1969418186",
+      "title": "Biquinary decimal error detection codes with one, two and three check digits",
+      "year": 1974,
+      "type": "article",
+      "authors": [
+        "D. A. H. Brown"
+      ],
+      "venue": "The Computer Journal",
+      "venue_type": "journal",
+      "citations": 6,
+      "doi": "https://doi.org/10.1093/comjnl/17.3.201",
+      "abstract": "The biquinary system of representing the decimal integers 0 to 9 is combined with polynomial coding to produce true decimal codes having any required number of check digits added to an integer of any length.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1969418186"
+      ],
+      "search_rank": 32,
+      "relevance": 0.056,
+      "overall": 0,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Proposes biquinary decimal codes with check digits; no evaluation of the named schemes, no detection rates, and no phonetic/twin errors.",
+      "cocitation": 0.03721988795518207,
+      "coupling": null,
+      "final": {
+        "relevance": 0.056,
+        "citations": 0.1573,
+        "internal": 0.1831,
+        "issr": 0.1014,
+        "cocitation": 0.1023
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 47,
+        "internal": 39,
+        "issr": 42,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W4399520980",
+      "title": "verhoeff: Implementation of the 'Verhoeff' Check Digit Algorithm",
+      "year": 2021,
+      "type": "dataset",
+      "authors": [
+        "Conor Neilson"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.32614/cran.package.verhoeff",
+      "abstract": "An implementation of the 'Verhoeff' algorithm for calculating check digits (Verhoeff, J. (1969) <doi:10.1002/zamm.19710510323>).Functions are provided to calculate a check digit given an input number, calculate and append a check digit to an input number, and validate that a check digit is correct given an input number.",
+      "references": [
+        "W2153189850"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4399520980"
+      ],
+      "search_rank": 36,
+      "relevance": 0.056,
+      "overall": 0,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A software implementation of the Verhoeff algorithm with no evaluation of detection rates or phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.056,
+        "citations": 0.0392,
+        "internal": 0.0392,
+        "issr": 0.0619,
+        "cocitation": 0.0846
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 50,
+        "internal": 44,
+        "issr": 44,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W2101433350",
+      "title": "Single and double length error detecting decimal codes",
+      "year": 2003,
+      "type": "conference-paper",
+      "authors": [
+        "Larry A. Dunning",
+        "G. Arora"
+      ],
+      "venue": "IEEE International Symposium on Information Theory (ISIT)",
+      "venue_type": "conference",
+      "citations": 3,
+      "doi": "https://doi.org/10.1109/isit.2002.1023641",
+      "abstract": "Decimal error detecting codes are frequently used to protect fixed length decimal data from data entry errors such as the substitution of an erroneous digit in place of a correct one or the transposition of adjacent digits. This work develops codes which, in addition, detect length errors resulting from the erroneous omission or insertion of digits.",
+      "references": [
+        "W1606380055",
+        "W2048160875"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2101433350"
+      ],
+      "search_rank": 38,
+      "relevance": 0.056,
+      "overall": 0,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Constructs decimal codes for substitution, transposition and length errors rather than evaluating ISBN-10/Verhoeff/Damm detection rates or phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": 0.052876287046254036,
+      "final": {
+        "relevance": 0.056,
+        "citations": 0.1234,
+        "internal": 0.1831,
+        "issr": 0.0876,
+        "cocitation": 0.0846
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 49,
+        "internal": 40,
+        "issr": 43,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W7243460203",
+      "title": "Historical Systems for Modern Resilience: Re-Engineering Pre-Electric Civilization with Twenty-First-Century Science",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Andrei Nicolae BESLEAGA"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.24858226",
+      "abstract": "What began as an exploratory thought experiment\u2014asking an artificial intelligence to infer a turn-of-the-nineteenth-century trade from a public digital footprint\u2014evolves into an interdisciplinary engineering investigation of civilizational resilience. Opening with the boundary between an online persona and an unrecorded human life, the paper surveys three millennia of non-electric telecommunications across nine major families, spanning ancient fire beacons, hydraulic relays, and West African tonal talking drums to continental European optical semaphores, the 1834\u20131836 Chappe covert-channel breach, and pre-digital systems still active today\u2014including hospital pneumatic tube networks that cut clinical specimen turnaround times by over 90%, maritime distress codes, and La Gomera's whistled Silbo Gomero. Evaluating empirical late-2026 evidence across four interlocking threat vectors\u2014extreme space weather compounded by 144\u2013160+ week generator step-up transformer lead times, contested high-altitude EMP (HEMP) modeling, software monoculture and subsea cable chokepoints, and agentic AI alongside NIST IR 8547 (2030\u20132035) post-quantum cryptography deadlines\u2014the paper argues that prolonged regional digital disruption is structurally plausible even if overnight global collapse is not. It defines a graded three-layer survival architecture enforcing graceful degradation from Layer 1 (local-first CRDT software, solar LoRa/Meshtastic and HF Winlink radio, Delay-Tolerant Networking, offline EMV chip payments, and pre-shared AES-256 keys) to Layer 2 (IEEE-islanded microgrids with priority load shedding, low-power offline Kiwix knowledge vaults, and ISO 9706 archival paper and ISO 18901 LE-500 microfilm under 3-2-1-1-0 backups) before activating Layer 3 (zero electricity). At Layer 3, the paper specifies AEGIS-ZERO v3, a zero-electricity optical and acoustic signaling protocol that maps a prime-field GF(5) [6,4,3]\u2085 perfect Maximum Distance Separable (MDS) code bijectively onto three-hearth (8-state) physical stations. Achieving minimum Hamming distance 3, the code detects 100% of single- and double-symbol errors and swaps, reduces analytical silent corruption by 6\u00d7 to 88.9\u00d7 (at 15% and 1% symbol error) over a composite Z\u2084 draft, mandates pure Stop-and-Wait ARQ over blind FEC for life-safety traffic, and aligns four operating modes to Shannon's 5-ary channel capacity curve (requiring acoustic or runner failover above 41% symbol error). The specification integrates optical siting bounds, sharp-orifice Mariotte water-clock fluid mechanics, 24/7 dual-observer staffing and fuel budgets (reducing charcoal demand by ~44% via a pilot brazier), four SRE field runbooks, and an explicit analysis of seven known operational limits. The study closes by extending zero-silicon integrity to metrology, mechanical control, and paper ledgers\u2014highlighting H. Michael Damm's 2004 check-digit quasigroup\u2014and separating information-theoretic secrecy (Shannon's necessary key-entropy bound, true One-Time Pads, and Wegman\u2013Carter authentication) from computational post-quantum migration (NIST FIPS 203/204/205) and QKD constraints. All algebraic checks, Monte Carlo ARQ simulations, Shannon capacity calculations, physical engineering figures, and Damm check-digit verifications are publicly reproducible via the companion open-source repository (version 1.0.0; 305 tests, 100% line coverage): https://github.com/andreibesleaga/aegis-zero-verification.",
+      "references": [
+        "W1529425827",
+        "W1985623009",
+        "W2042805989",
+        "W2060108852",
+        "W2109394932",
+        "W2128189789",
+        "W2158700277",
+        "W2182325315",
+        "W2562647817",
+        "W2774785892",
+        "W2917727114",
+        "W2952684570",
+        "W3016208401",
+        "W3016888718",
+        "W3094377838",
+        "W4213270490",
+        "W7147321415",
+        "W7212679639"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7243460203"
+      ],
+      "search_rank": 26,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Paper on civilizational resilience and pre-electric telecommunications, entirely unrelated to check digit schemes or error-detection rates.",
+      "cocitation": null,
+      "coupling": 0.007607257743127307,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0264,
+        "cocitation": 0.0454
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 51,
+        "internal": 46,
+        "issr": 49,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W7248369208",
+      "title": "A scheme of error-detecting codes",
+      "year": 2001,
+      "type": "article",
+      "authors": [
+        "Weisheng Qiu"
+      ],
+      "venue": "zbMATH Open",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7248369208"
+      ],
+      "search_rank": 37,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract and a generic title provide no evidence it evaluates the named schemes, their rates, or phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0534,
+        "cocitation": 0.0454
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 52,
+        "internal": 48,
+        "issr": 45,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W7248597083",
+      "title": "Diagnosis of digital devices using error-locating codes",
+      "year": 1989,
+      "type": "article",
+      "authors": [
+        "V. L. Geurkov",
+        "V. N. Dyn'kin"
+      ],
+      "venue": "zbMATH Open",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7248597083"
+      ],
+      "search_rank": 44,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About error-locating codes for diagnosing digital hardware, unrelated to check digit schemes or human transcription errors.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0534,
+        "cocitation": 0.0454
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 53,
+        "internal": 49,
+        "issr": 46,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W7153296173",
+      "title": "Schizopetalum Verhoeff, 1900",
+      "year": 2026,
+      "type": "dataset",
+      "authors": [
+        "University of Gothenburg"
+      ],
+      "venue": "DiSSCo",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.3535/4hq-hrr-4jk",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7153296173"
+      ],
+      "search_rank": 49,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Taxonomic record of a millipede genus authored by the biologist Verhoeff, unrelated to check digit algorithms.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0534,
+        "cocitation": 0.0454
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 54,
+        "internal": 51,
+        "issr": 47,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W7124544669",
+      "title": "Chaetophiloscia Verhoeff, 1908",
+      "year": 2026,
+      "type": "dataset",
+      "authors": [
+        "Senckenberg Research Institute and Natural History Museum Frankfurt/M"
+      ],
+      "venue": "DiSSCo",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.3535/jeh-enx-3ed",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7124544669",
+        "W7124597193",
+        "W7124578176",
+        "W7124531339",
+        "W7124575591"
+      ],
+      "search_rank": 50,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Taxonomic record of a woodlouse genus named after Verhoeff, unrelated to check digit algorithms.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0534,
+        "cocitation": 0.0454
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 55,
+        "internal": 52,
+        "issr": 48,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W2150255964",
+      "title": "Error detection in number-theoretic and algebraic algorithms",
+      "year": 2008,
+      "type": "dissertation",
+      "authors": [
+        "Troy Vasiga"
+      ],
+      "venue": "UWSpace (University of Waterloo)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "CPU's are unreliable: at any point in a computation, a bit may be altered with some (small) probability. This probability may seem negligible, but for large calculations (i.e., months of CPU time), the likelihood of an error being introduced becomes increasingly significant. Relying on this fact, this thesis defines a statistical measure called robustness, and measures the robustness of several number-theoretic and algebraic algorithms. Consider an algorithm A that implements function f, such that f has range O and algorithm A has range O' where O\u2286O'. That is, the algorithm may produce results which are not in the possible range of the function. Specifically, given an algorithm A and a function f, this thesis classifies the output of A into one of three categories: 1. Correct and feasible -- the algorithm computes the correct result, 2. Incorrect and feasible -- the algorithm computes an incorrect result and this output is in O, 3. Incorrect and infeasible -- the algorithm computes an incorrect result and output is in O'\\O. Using probabilistic measures, we apply this classification scheme to quantify the robustness of algorithms for computing primality (i.e., the Lucas-Lehmer and Pepin tests), group order and quadratic residues. Moreover, we show that typically, there will be an \"error threshold\" above which the algorithm is unreliable (that is, it will rarely give the correct result).",
+      "references": [
+        "W85716342",
+        "W151450991",
+        "W200332012",
+        "W1498769399",
+        "W1513023431",
+        "W1545630812",
+        "W1569612250",
+        "W1574486381",
+        "W1575965946",
+        "W1964669678",
+        "W1966224414",
+        "W1967835393",
+        "W1970252670",
+        "W1977182854",
+        "W1978408607",
+        "W1980280740",
+        "W1980903065",
+        "W1983039309",
+        "W1996839061",
+        "W1997057667",
+        "W2000009242",
+        "W2003345268",
+        "W2009031764",
+        "W2009224261",
+        "W2020194172",
+        "W2029388714",
+        "W2029536980",
+        "W2032766768",
+        "W2038204127",
+        "W2038435918",
+        "W2041524352",
+        "W2046375787",
+        "W2048175848",
+        "W2048858877",
+        "W2051623275",
+        "W2052824821",
+        "W2056833032",
+        "W2062563944",
+        "W2071593615",
+        "W2072257486",
+        "W2085759780",
+        "W2099692688",
+        "W2113644636",
+        "W2131306093",
+        "W2132967058",
+        "W2133079921",
+        "W2139563752",
+        "W2146584722",
+        "W2146995124",
+        "W2314596157",
+        "W2316865302",
+        "W2326644008",
+        "W2627281306",
+        "W2734350854",
+        "W3004537778",
+        "W3023302315",
+        "W3182208082",
+        "W4205204514",
+        "W4233146631",
+        "W4233598629",
+        "W4235903219",
+        "W4236291594",
+        "W4238105952",
+        "W4402623008",
+        "W4402822554",
+        "W4402832228",
+        "W4402919017",
+        "W4403205874",
+        "W6990023262",
+        "W7046019588",
+        "W7065389129"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2150255964"
+      ],
+      "search_rank": 55,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Measures robustness of number-theoretic and algebraic algorithms against computational bit errors, not check digit schemes or phonetic/twin errors.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0227,
+        "cocitation": 0.0454
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 56,
+        "internal": 56,
+        "issr": 50,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W2171825114",
+      "title": "A class of systematic codes for non-independent errors",
+      "year": 1959,
+      "type": "article",
+      "authors": [
+        "Norman Abramson"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 139,
+      "doi": "https://doi.org/10.1109/tit.1959.1057524",
+      "abstract": "A class of systematic codes has been obtained which will correct all single errors and all double errors which occur in adjacent digits. These codes use significantly fewer checking digits than codes which correct all double errors. In addition, because of inherent regularities in their structure, these codes may be instrumented in a strikingly simple fashion.",
+      "references": [
+        "W1980073965",
+        "W2049182389",
+        "W2121417875",
+        "W2122164576",
+        "W2165731899",
+        "W3089501184"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2171825114"
+      ],
+      "search_rank": 19,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About binary systematic error-correcting codes for adjacent double errors, not decimal check digit schemes or detection-rate comparisons.",
+      "cocitation": 0.0,
+      "coupling": 0.013176156917368247,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.3,
+        "internal": 0.0,
+        "issr": 0.0064,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 30,
+        "internal": 45,
+        "issr": 51,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W1973499424",
+      "title": "Fletcher's error detection algorithm: how to implement it efficiently and how toavoid the most common pitfalls",
+      "year": 1988,
+      "type": "article",
+      "authors": [
+        "Anastase Nakassis"
+      ],
+      "venue": "ACM SIGCOMM Computer Communication Review",
+      "venue_type": "journal",
+      "citations": 27,
+      "doi": "https://doi.org/10.1145/53644.53648",
+      "abstract": "In what follows we pursue the following objectives:(a) to present efficient versions of Fletcher's Arithmetic Checksum Algorithm,(b) to discuss the issues that arise when these versions are implemented,(c) to present possible implementation independent shortcomings of the algorithm, and(d) to contrast its properties to those of a CRC encoding scheme.",
+      "references": [
+        "W2046510620",
+        "W2088616774",
+        "W4213449833"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1973499424"
+      ],
+      "search_rank": 27,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About Fletcher's arithmetic checksum for binary data, not decimal check digit schemes or phonetic/twin errors.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2023,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 43,
+        "internal": 47,
+        "issr": 53,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W2796820929",
+      "title": "Handwritten Digit Recognition Using Machine Learning Algorithms",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "S. M. Shamim",
+        "Mohammad Badrul Alam Miah",
+        "Angona Sarker",
+        "Masud Rana",
+        "Abdullah Al Jobair"
+      ],
+      "venue": "Indonesian Journal of Science and Technology",
+      "venue_type": "journal",
+      "citations": 136,
+      "doi": "https://doi.org/10.17509/ijost.v3i1.10795",
+      "abstract": "Handwritten character recognition is one of the practically important issues in pattern recognition applications. The applications of digit recognition include in postal mail sorting, bank check processing, form data entry, etc. The main problem lies within the ability on developing an efficient algorithm that can recognize hand written digits, which is submitted by users by the way of a scanner, tablet, and other digital devices. This paper presents an approach to off-line handwritten digit recognition based on different machine learning techniques. The main objective of this paper is to ensure the effectiveness and reliability of the approached recognition of handwritten digits. Several machines learning algorithms (i.e. Multilayer Perceptron, Support Vector Machine, Na\u00efve Bayes, Bayes Net, Random Forest, J48, and Random Tree) have been used for the recognition of digits using WEKA. The experimental results showed that the highest accuracy was obtained by Multilayer Perceptron with the value of 90.37%.",
+      "references": [
+        "W14456953",
+        "W31376329",
+        "W46219046",
+        "W1486487250",
+        "W1500550729",
+        "W1551931549",
+        "W1912123407",
+        "W1934306740",
+        "W1969959732",
+        "W1998237531",
+        "W2017787659",
+        "W2023576919",
+        "W2024986448",
+        "W2048035780",
+        "W2066105393",
+        "W2074925883",
+        "W2076063813",
+        "W2100734569",
+        "W2106808671",
+        "W2111376842",
+        "W2112796928",
+        "W2120480077",
+        "W2141125852",
+        "W2142069714",
+        "W2158485497",
+        "W2171498274",
+        "W2173697476",
+        "W2607819912",
+        "W2963047498"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2796820929"
+      ],
+      "search_rank": 48,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Machine learning handwritten digit recognition, unrelated to check digit schemes or error-detection rates.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2987,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 31,
+        "internal": 50,
+        "issr": 54,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W2616562168",
+      "title": "Novel Error Detection Algorithm for LZSS Compressed Data",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Beom Kwon",
+        "Myongsik Gong",
+        "Sanghoon Lee"
+      ],
+      "venue": "IEEE Access",
+      "venue_type": "journal",
+      "citations": 17,
+      "doi": "https://doi.org/10.1109/access.2017.2704900",
+      "abstract": "Conventional error detection schemes, such as the repetition code, parity bit, and Hamming code, have been used to detect bit errors in data. These conventional schemes require the insertion of additional bits to detect bit errors, but the code rate decreases in proportion to the number of additional bits. In order to avoid this problem, in this paper, we introduce three special bit patterns in Lempel-Ziv-Storer-Szymanski (LZSS) compressed data. In addition, based on the three bit patterns, we propose a novel error detection algorithm for LZSS compressed data, which does not need to use additional bits to detect bit errors. In the simulation, it is demonstrated that the compression ratio and running time of the proposed algorithm are better than those of the conventional schemes, such as repetition code, parity bit, and Hamming code. In addition, it is shown that when more than/equal to seven bit errors occur, the proposed algorithm nearly always detects the presence of errors in the LZSS compressed data.",
+      "references": [
+        "W406720747",
+        "W1830917984",
+        "W1976329362",
+        "W1980073965",
+        "W1990653637",
+        "W2012603689",
+        "W2022126655",
+        "W2060719524",
+        "W2076393711",
+        "W2096258819",
+        "W2107745473",
+        "W2119878143",
+        "W2122962290",
+        "W2128029258",
+        "W2157954477",
+        "W2160818941",
+        "W2167505895",
+        "W2513013314",
+        "W2547761216",
+        "W2565537534",
+        "W2586530066",
+        "W3145648531"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2616562168"
+      ],
+      "search_rank": 51,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Proposes error detection for LZSS compressed data via bit patterns, unrelated to decimal check digit schemes or phonetic/twin errors.",
+      "cocitation": 0.0,
+      "coupling": 0.006881023532039754,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1755,
+        "internal": 0.0,
+        "issr": 0.0033,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 46,
+        "internal": 53,
+        "issr": 52,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W2146805127",
+      "title": "Analysis of checksums, extended-precision checksums, and cyclic redundancy checks",
+      "year": 1990,
+      "type": "article",
+      "authors": [
+        "Nirmal Raj Saxena",
+        "Edward J. McCluskey"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 60,
+      "doi": "https://doi.org/10.1109/12.55701",
+      "abstract": "The effectiveness of extended-precision checksums is thoroughly analyzed. It is demonstrated that the extended-precision checksums most effectively exploit natural redundancy occurring in program codes. Honeywell checksums and cyclic redundancy checks are compared to extended-precision checksums. Two's complement, unsigned, and one's complement arithmetic checksums are treated in a unified manner. Results are also extended to any general radix-p arithmetic checksum. Asymptotic and closed-form formulas of aliasing probabilities for the various error models are derived.",
+      "references": [
+        "W1489870749",
+        "W1507120185",
+        "W1572474464",
+        "W1573749901",
+        "W1981514768",
+        "W2088616774",
+        "W4213070174"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2146805127"
+      ],
+      "search_rank": 52,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Analyzes aliasing probabilities of checksums and CRCs, not decimal check digit schemes or phonetic/twin errors.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2496,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 39,
+        "internal": 54,
+        "issr": 55,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W1993260327",
+      "title": "A new algorithm for single residue digit error correction in Redundant Residue Number System",
+      "year": 2014,
+      "type": "conference-paper",
+      "authors": [
+        "Thian Fatt Tay",
+        "Chip-Hong Chang"
+      ],
+      "venue": "IEEE International Symposium on Circuits and Systems proceedings",
+      "venue_type": "conference",
+      "citations": 36,
+      "doi": "https://doi.org/10.1109/iscas.2014.6865493",
+      "abstract": "This paper presents a new algorithm for the correction of single residue digit error in Redundant Residue Number System. The location and magnitude of error can be extracted directly from a minimum size lookup table. This is made possible by the introduction of a new syndrome, which is proven to be unique for every different residue digit error with two criteria imposed on the choice of redundant moduli. The erroneous residue digit can be corrected by deducting the error digit retrieved from the lookup table indexed by the syndrome. Our proposed algorithm compares favorably against existing single residue digit correction algorithms, and is more amenable to hardware implementation.",
+      "references": [
+        "W1598865715",
+        "W1996686229",
+        "W2022278172",
+        "W2076490805",
+        "W2115417744",
+        "W2116314988",
+        "W2132781954",
+        "W2145800822",
+        "W2151579031",
+        "W2153261046",
+        "W2163839950",
+        "W2166418032",
+        "W7097436550"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1993260327"
+      ],
+      "search_rank": 54,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Corrects single residue digit errors in redundant residue number systems, unrelated to decimal check digit schemes or phonetic/twin errors.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2192,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 42,
+        "internal": 55,
+        "issr": 56,
+        "cocitation": 56
+      }
+    }
+  ],
+  "removed": []
+}

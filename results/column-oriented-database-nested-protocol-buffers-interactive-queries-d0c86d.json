@@ -1,0 +1,4484 @@
+{
+  "request": "column-oriented database nested protocol buffers interactive queries petabytes",
+  "plan": {
+    "topic": "Column-oriented database systems that store nested data such as protocol buffers and support interactive queries over petabyte-scale datasets.",
+    "queries": [
+      "columnar storage nested data interactive analysis",
+      "column-oriented database protocol buffers queries",
+      "petabyte-scale query engine nested records"
+    ],
+    "titles": [
+      {
+        "title": "Dremel: Interactive Analysis of Web-Scale Datasets",
+        "author": "Melnik"
+      },
+      {
+        "title": "C-Store: A Column-oriented DBMS",
+        "author": "Stonebraker"
+      },
+      {
+        "title": "The Design and Implementation of Modern Column-Oriented Database Systems",
+        "author": "Abadi"
+      }
+    ],
+    "exclude": [],
+    "criteria": [
+      "Involves column-oriented or columnar data storage",
+      "Handles nested data structures such as protocol buffers",
+      "Supports interactive or low-latency query processing",
+      "Targets petabyte-scale datasets"
+    ],
+    "year_from": null,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "Dremel: interactive analysis of web-scale datasets",
+      "Nested Parquet Is Flat, Why Not Use It? How To Scan Nested Data With On-the-Fly Key Generation and Joins",
+      "Processing a trillion cells per mouse click",
+      "CORES: Towards Scan-Optimized Columnar Storage for Nested Records",
+      "Fast access to columnar, hierarchically nested data via code transformation",
+      "Improving the Performance of Precise Query Processing on Large-scale Nested Data with UniHash Index",
+      "Parallel Writing of Nested Data in Columnar Formats"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W2074935284",
+      "title": "Dremel: interactive analysis of web-scale datasets",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "Sergey Melnik",
+        "Andrey Gubarev",
+        "Jing Jing Long",
+        "Geoffrey Romer",
+        "Shiva Shivakumar",
+        "Matt Tolton",
+        "Theo Vassilakis"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 947,
+      "doi": "https://doi.org/10.14778/1920841.1920886",
+      "abstract": "Dremel is a scalable, interactive ad-hoc query system for analysis of read-only nested data. By combining multi-level execution trees and columnar data layout, it is capable of running aggregation queries over trillion-row tables in seconds. The system scales to thousands of CPUs and petabytes of data, and has thousands of users at Google. In this paper, we describe the architecture and implementation of Dremel, and explain how it complements MapReduce-based computing. We present a novel columnar storage representation for nested records and discuss experiments on few-thousand node instances of the system.",
+      "references": [
+        "W1493893823",
+        "W1558832481",
+        "W1785933978",
+        "W1978924650",
+        "W2032866865",
+        "W2044490410",
+        "W2085601491",
+        "W2098935637",
+        "W2109221906",
+        "W2111087864",
+        "W2119400430",
+        "W2119714163",
+        "W2125775320",
+        "W2157355837",
+        "W2173213060",
+        "W2624304035",
+        "W4235095233",
+        "W4238584892",
+        "W4313016175"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords",
+        "title"
+      ],
+      "ids": [
+        "W2074935284",
+        "W3139115194"
+      ],
+      "search_rank": 1,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "This is the Dremel paper, which exactly matches the request: columnar storage for nested (protocol buffer) records, interactive ad-hoc queries, at petabyte scale.",
+      "cocitation": 0.2115079365079365,
+      "coupling": 0.04803670998983517,
+      "final": {
+        "relevance": 1.0,
+        "citations": 1.0,
+        "internal": 1.0,
+        "issr": 0.9619,
+        "cocitation": 1.0
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W2003580796",
+      "title": "Processing a trillion cells per mouse click",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "Alexander Hall",
+        "Olaf Bachmann",
+        "Robert B\u00fcssow",
+        "Silviu G\u0103nceanu",
+        "Marc Nunkesser"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 107,
+      "doi": "https://doi.org/10.14778/2350229.2350259",
+      "abstract": "Column-oriented database systems have been a real game changer for the industry in recent years. Highly tuned and performant systems have evolved that provide users with the possibility of answering ad hoc queries over large datasets in an interactive manner. In this paper we present the column-oriented datastore developed as one of the central components of PowerDrill. It combines the advantages of columnar data layout with other known techniques (such as using composite range partitions) and extensive algorithmic engineering on key data structures. The main goal of the latter being to reduce the main memory footprint and to increase the efficiency in processing typical user queries. In this combination we achieve large speed-ups. These enable a highly interactive Web UI where it is common that a single mouse click leads to processing a trillion values in the underlying dataset.",
+      "references": [
+        "W1494049834",
+        "W1565225458",
+        "W1570051269",
+        "W1785933978",
+        "W1981420413",
+        "W1998964210",
+        "W2003549201",
+        "W2005112390",
+        "W2020635076",
+        "W2025051251",
+        "W2032866865",
+        "W2072764742",
+        "W2080600916",
+        "W2085601491",
+        "W2106867122",
+        "W2114720809",
+        "W2123686039",
+        "W2124851765",
+        "W2126683703",
+        "W2144570882",
+        "W2167631575",
+        "W2173213060",
+        "W3139115194",
+        "W4238584892"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2003580796"
+      ],
+      "search_rank": 5,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "PowerDrill's columnar datastore supports highly interactive queries over trillion-value datasets, but nested data structures are not addressed.",
+      "cocitation": 0.0047619047619047615,
+      "coupling": 0.05857884021563168,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.6718,
+        "internal": 0.4669,
+        "issr": 0.6067,
+        "cocitation": 0.4737
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 2,
+        "internal": 5,
+        "issr": 2,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W4411403517",
+      "title": "Nested Parquet Is Flat, Why Not Use It? How To Scan Nested Data With On-the-Fly Key Generation and Joins",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Alice Rey",
+        "Maximilian Rieger",
+        "Thomas Neumann"
+      ],
+      "venue": "Proceedings of the ACM on Management of Data",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.1145/3725329",
+      "abstract": "Parquet is the most commonly used file format to store data in a columnar, binary structure. The format also supports storing nested data in this flattened columnar layout. However, many query engines either do not support nested data or process it with substantially worse performance than relational data. In this work, we close this gap and present a new way to leverage relational query engines for nested data that is stored in this flat columnar file format. Specifically, we demonstrate how to process nested Parquet files much more efficiently. Our approach does not store a copy of the data in an internal format but reads directly from the Parquet file. During query computation, the required flat columns are scanned independently and the nesting is reconstructed using joins with on-the-fly generated join keys. Our approach can be easily integrated into existing query engines to support querying nested Parquet files. Furthermore, we achieve orders of magnitude faster analytical query performance than existing solutions, which makes it a valuable addition.",
+      "references": [
+        "W1527872672",
+        "W2007074710",
+        "W2074935284",
+        "W2097880677",
+        "W2104476081",
+        "W2107907225",
+        "W2125529470",
+        "W2137924956",
+        "W2165286227",
+        "W2230830246",
+        "W2252077026",
+        "W2265297126",
+        "W2406955896",
+        "W2612636236",
+        "W2949054050",
+        "W3013316555",
+        "W3085940077",
+        "W3102379468",
+        "W3124246886",
+        "W3173993340",
+        "W3176391989",
+        "W3216464615",
+        "W4233419801",
+        "W4246599120",
+        "W4282585030",
+        "W4376599704",
+        "W4381329140",
+        "W4386128176",
+        "W4389539860",
+        "W4399163753",
+        "W6944437697",
+        "W7095161781",
+        "W7100658970"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4411403517"
+      ],
+      "search_rank": 2,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "Strongly matches columnar and nested data criteria with fast analytical queries, but gives no evidence of petabyte-scale datasets or explicitly interactive workloads.",
+      "cocitation": null,
+      "coupling": 0.026270578374929424,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5373,
+        "internal": 0.4669,
+        "issr": 0.5312,
+        "cocitation": 0.4732
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 5,
+        "internal": 4,
+        "issr": 5,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W2954034700",
+      "title": "CORES: Towards Scan-Optimized Columnar Storage for Nested Records",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Weidong Wen",
+        "Yang Li",
+        "Wenhai Li",
+        "Lingfeng Deng",
+        "Yanxiang He"
+      ],
+      "venue": "ACM Transactions on Storage",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.1145/3321704",
+      "abstract": "The relatively high cost of record deserialization is increasingly becoming the bottleneck of column-based storage systems in tree-structured applications [58]. Due to record transformation in the storage layer, unnecessary processing costs derived from fields and rows irrelevant to queries may be very heavy in nested schemas, significantly wasting the computational resources in large-scale analytical workloads. This leads to the question of how to reduce both the deserialization and IO costs of queries with highly selective filters following arbitrary paths in a nested schema. We present CORES (Column-Oriented Regeneration Embedding Scheme) to push highly selective filters down into column-based storage engines, where each filter consists of several filtering conditions on a field. By applying highly selective filters in the storage layer, we demonstrate that both the deserialization and IO costs could be significantly reduced. We show how to introduce fine-grained composition on filtering results. We generalize this technique by two pair-wise operations, rollup and drilldown, such that a series of conjunctive filters can effectively deliver their payloads in nested schema. The proposed methods are implemented on an open-source platform. For practical purposes, we highlight how to build a column storage engine and how to drive a query efficiently based on a cost model. We apply this design to the nested relational model especially when hierarchical entities are frequently required by ad hoc queries. The experiments, including a real workload and the modified TPCH benchmark, demonstrate that CORES improves the performance by 0.7\u00d7--26.9\u00d7 compared to state-of-the-art platforms in scan-intensive workloads.",
+      "references": [
+        "W1509841269",
+        "W1964647853",
+        "W1967601791",
+        "W1969375478",
+        "W1972115340",
+        "W1975355536",
+        "W1981387614",
+        "W1985621987",
+        "W1987562803",
+        "W1987748328",
+        "W2006008271",
+        "W2006296837",
+        "W2011716962",
+        "W2016590848",
+        "W2022858489",
+        "W2030012828",
+        "W2042992924",
+        "W2062919558",
+        "W2083541728",
+        "W2087378048",
+        "W2092103580",
+        "W2106625078",
+        "W2107169849",
+        "W2119738171",
+        "W2161109697",
+        "W2170016254",
+        "W2182237911",
+        "W2210479044",
+        "W2252077026",
+        "W2265297126",
+        "W2296150852",
+        "W2460411447",
+        "W2488477570",
+        "W2548945327",
+        "W2612636236",
+        "W2735791165",
+        "W2748059461",
+        "W2789732395",
+        "W2790638889",
+        "W3139115194"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2954034700"
+      ],
+      "search_rank": 7,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "CORES addresses columnar storage for nested records with query cost reduction, but interactive processing and petabyte scale are only weakly evidenced.",
+      "cocitation": null,
+      "coupling": 0.025729269059162823,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5373,
+        "internal": 0.4669,
+        "issr": 0.53,
+        "cocitation": 0.4732
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 6,
+        "internal": 6,
+        "issr": 6,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W2775232038",
+      "title": "Fast access to columnar, hierarchically nested data via code transformation",
+      "year": 2017,
+      "type": "conference-paper",
+      "authors": [
+        "Jim Pivarski",
+        "Peter Elmer",
+        "Brian Paul Bockelman",
+        "Zhe Zhang"
+      ],
+      "venue": "IEEE International Conference on Big Data (BigData)",
+      "venue_type": "conference",
+      "citations": 9,
+      "doi": "https://doi.org/10.1109/bigdata.2017.8257933",
+      "abstract": "Big Data query systems represent data in a columnar format for fast, selective access, and in some cases (e.g. Apache Drill), perform calculations directly on the columnar data without row materialization, avoiding runtime costs. However, many analysis procedures cannot be easily or efficiently expressed as SQL. In High Energy Physics, the majority of data processing requires nested loops with complex dependencies. When faced with tasks like these, the conventional approach is to convert the columnar data back into an object form, usually with a performance price. This paper describes a new technique to transform procedural code so that it operates on hierarchically nested, columnar data natively, without row materialization. It can be viewed as a compiler pass on the typed abstract syntax tree, rewriting references to objects as columnar array lookups. We will also present performance comparisons between transformed code and conventional object-oriented code in a High Energy Physics context.",
+      "references": [
+        "W1965245408",
+        "W2010478558",
+        "W2038412523",
+        "W2048672894",
+        "W2165693128",
+        "W2245493112",
+        "W2384495648",
+        "W2542459869",
+        "W2594347925",
+        "W7097896100"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2775232038"
+      ],
+      "search_rank": 19,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Directly handles hierarchically nested columnar data with fast access, though via code transformation rather than interactive queries and with scale only implied as big data.",
+      "cocitation": 0.0,
+      "coupling": 0.013176156917368247,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5677,
+        "internal": 0.4669,
+        "issr": 0.4976,
+        "cocitation": 0.4669
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 4,
+        "internal": 7,
+        "issr": 8,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W2186992431",
+      "title": "Improving the Performance of Precise Query Processing on Large-scale Nested Data with UniHash Index",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Li Wang",
+        "Dunlu Peng",
+        "Ping Jiang"
+      ],
+      "venue": "International Journal of Database Theory and Application",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.14257/ijdta.2015.8.1.13",
+      "abstract": "Querying nested data has become one of the most pivotal issues for seeking desired information on the Web. Unlike the traditional information retrieval, to effectively manage nested data, we generally need store the data and its structures separately, which significantly reduces the performance of data retrieving, especially when the dataset is in a large scale. More seriously, it brings a big challenge on ensuring the efficiency of processing precise queries that need to locate the exact positions of some certain values in a nested dataset. Combining the techniques of column-strip storage and inverted index, this paper defines an expression to represent the data objects' unique location in nested records-UPath, and based on which we present a new index structure-UniHash to support precise query processing on nested datasets. In addition, this work develops the related algorithms for building UPath, establishing UniHash, performing precise queries on UniHash with MapReduce platform and maintaining UniHash as well. Compared with some existing approaches, such as XPath-based and Dremel, UniHash index is capable of supporting the execution of precise queries over nested dataset with better performance. We give the results of a group of experiments, which were conducted on different real datasets, to demonstrate the efficiency of the approach.",
+      "references": [
+        "W69638526",
+        "W124369656",
+        "W1598064945",
+        "W2032417141",
+        "W2074863013",
+        "W2074935284",
+        "W2082174382",
+        "W2100830825",
+        "W2110086534",
+        "W2110326034",
+        "W2111087864",
+        "W2127315934",
+        "W2128475980",
+        "W2143100570",
+        "W2144945506",
+        "W2167482028",
+        "W2182307229",
+        "W6978044437"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2186992431"
+      ],
+      "search_rank": 32,
+      "relevance": 0.625,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Uses column-strip storage and indexing for precise queries on large-scale nested data (compared against Dremel), but is MapReduce-based rather than interactive and does not claim petabyte scale.",
+      "cocitation": null,
+      "coupling": 0.015850717339449736,
+      "final": {
+        "relevance": 0.625,
+        "citations": 0.4856,
+        "internal": 0.4375,
+        "issr": 0.4775,
+        "cocitation": 0.4438
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 13,
+        "internal": 9,
+        "issr": 10,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W2941262733",
+      "title": "4.-8. M\u00e4rz 2019",
+      "year": 2019,
+      "type": "conference-paper",
+      "authors": [
+        "Marcus Pinnecke",
+        "Gabriel Campero Durand",
+        "Roman Zoun",
+        "David Broneske",
+        "Gunter Saake"
+      ],
+      "venue": "Gesellschaft f\u00fcr Informatik (GI)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.18420/btw2019-35",
+      "abstract": "In this interactive demonstration, we show the current state of Protobase, our main-memory analytic document store that is designed from scratch to enable rapid prototyping of efficient microservices that perform analytics and explorations on (third-party) JSON-like documents stored in a novel columnar binary-encoded format, called the Cabin file format. In contrast to other solutions, our database system exposes neither a particular query language, nor a fixed REST API to its clients. Instead, the entire user-defined backend logic, whose user code is written in Python, is placed inside a sandbox that runs in the systems process. Protobase in turn exposes a user-defined REST API that the (frontend) application interacts with. Thus, our system acts as a backend server while at the same time avoids full exposure of its database to the clients. Consequently, a Protobase instance (database + user code + REST API) serves as (the entire) microservice -potentially minimizing the number of systems running in a typical analytic software stack. In terms of execution performance, Protobase therefore takes the inter-process communication overhead between backend and database system out of the picture and heavily utilizes columnar binary document storage to scale-up for analytic queries. Both features lead to a notable performance gain for non-trivial services, potentially minimizing the number of required nodes in a cloud setting, too. In our demo, we overview Protobases internals, spot major design decisions, and show how to prototype a scholarly search engine managing the Microsoft Academic Graph, a real-world scientific paper graph of roughly 154 mio. Documents.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2941262733"
+      ],
+      "search_rank": 37,
+      "relevance": 0.625,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "Main-memory columnar document store for JSON-like nested data with fast analytic and exploratory processing, but not petabyte-scale.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.625,
+        "citations": 0.4375,
+        "internal": 0.4375,
+        "issr": 0.4896,
+        "cocitation": 0.4438
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 19,
+        "internal": 10,
+        "issr": 9,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W4401861814",
+      "title": "Parallel Writing of Nested Data in Columnar Formats",
+      "year": 2024,
+      "type": "conference-paper",
+      "authors": [
+        "Jonas Hahnfeld",
+        "Jakob Blomer",
+        "Thorsten Sven Kollegger"
+      ],
+      "venue": "Lecture notes in computer science",
+      "venue_type": "book series",
+      "citations": 4,
+      "doi": "https://doi.org/10.1007/978-3-031-69766-1_2",
+      "abstract": "",
+      "references": [
+        "W1987822482",
+        "W2010478558",
+        "W2024171325",
+        "W2032756564",
+        "W2156077349",
+        "W2766016052",
+        "W2963103848",
+        "W2973592282",
+        "W3011735680",
+        "W3139115194",
+        "W3181941150",
+        "W4230804723",
+        "W4237212714",
+        "W4310235780",
+        "W4320915766",
+        "W6892719486"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4401861814"
+      ],
+      "search_rank": 54,
+      "relevance": 0.625,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Directly addresses nested data in columnar formats, but focuses on parallel writing rather than interactive queries, with no clear petabyte-scale claim.",
+      "cocitation": null,
+      "coupling": 0.028269408094049518,
+      "final": {
+        "relevance": 0.625,
+        "citations": 0.5079,
+        "internal": 0.4375,
+        "issr": 0.5065,
+        "cocitation": 0.4438
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 9,
+        "internal": 11,
+        "issr": 7,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W2911321315",
+      "title": "WarpFlow: Exploring Petabytes of Space-Time Data",
+      "year": 2019,
+      "type": "preprint",
+      "authors": [
+        "Catalin Teodor Popescu",
+        "Deepak Merugu",
+        "Giao Nguyen",
+        "Shiva Shivakumar"
+      ],
+      "venue": "arXiv",
+      "venue_type": "repository",
+      "citations": 2,
+      "doi": "https://doi.org/10.48550/arxiv.1902.03338",
+      "abstract": "WarpFlow is a fast, interactive data querying and processing system with a focus on petabyte-scale spatiotemporal datasets and Tesseract queries. With the rapid growth in smartphones and mobile navigation services, we now have an opportunity to radically improve urban mobility and reduce friction in how people and packages move globally every minute-mile, with data. WarpFlow speeds up three key metrics for data engineers working on such datasets -- time-to-first-result, time-to-full-scale-result, and time-to-trained-model for machine learning.",
+      "references": [
+        "W1965236620",
+        "W1972115340",
+        "W1978924650",
+        "W1981420413",
+        "W2008196645",
+        "W2065820792",
+        "W2074935284",
+        "W2123845384",
+        "W2144982963",
+        "W2148566104",
+        "W2173213060",
+        "W2189465200",
+        "W2295338537",
+        "W2436533802",
+        "W2437511805",
+        "W2598374301",
+        "W2610195107",
+        "W2751600782",
+        "W2799180173"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2911321315"
+      ],
+      "search_rank": 53,
+      "relevance": 0.583,
+      "overall": 2,
+      "scores": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Interactive querying of petabyte-scale spatiotemporal data, but no evidence of columnar storage or nested data structures.",
+      "cocitation": null,
+      "coupling": 0.054822854907505145,
+      "final": {
+        "relevance": 0.583,
+        "citations": 0.4562,
+        "internal": 0.4081,
+        "issr": 0.5389,
+        "cocitation": 0.4144
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 14,
+        "internal": 15,
+        "issr": 4,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W2064784803",
+      "title": "An analytic data engine for visualization in tableau",
+      "year": 2011,
+      "type": "conference-paper",
+      "authors": [
+        "Richard Wesley",
+        "Matthew Eldridge",
+        "Pawe\u0142 Terlecki"
+      ],
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "venue_type": "conference",
+      "citations": 75,
+      "doi": "https://doi.org/10.1145/1989323.1989449",
+      "abstract": "Efficient data processing is critical for interactive visualization of analytic data sets. Inspired by the large amount of recent research on column-oriented stores, we have developed a new specialized analytic data engine tightly-coupled with the Tableau data visualization system. The Tableau Data Engine ships as an integral part of Tableau 6.0 and is intended for the desktop and server environments. This paper covers the main requirements of our project, system architecture and query-processing pipeline. We use real-life visualization scenarios to illustrate basic concepts and provide experimental evaluation.",
+      "references": [
+        "W1967807191",
+        "W2005112390",
+        "W2023758372",
+        "W2119414841",
+        "W2124851765",
+        "W2132998471",
+        "W2164219265",
+        "W3138135046"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2064784803"
+      ],
+      "search_rank": 55,
+      "relevance": 0.583,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Column-oriented analytic engine built for interactive visualization, but targets desktop/server-scale data with no nested data or petabyte scale.",
+      "cocitation": 0.001360544217687075,
+      "coupling": 0.020619652471058066,
+      "final": {
+        "relevance": 0.583,
+        "citations": 0.5976,
+        "internal": 0.4081,
+        "issr": 0.4571,
+        "cocitation": 0.41
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 3,
+        "internal": 16,
+        "issr": 11,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W1416657969",
+      "title": "Banian: A cross-platform interactive query system for structured big data",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Tao Xu",
+        "Dongsheng Wang",
+        "Guodong Liu"
+      ],
+      "venue": "Tsinghua Science & Technology",
+      "venue_type": "journal",
+      "citations": 11,
+      "doi": "https://doi.org/10.1109/tst.2015.7040514",
+      "abstract": "The rapid growth of structured data has presented new technological challenges in the research fields of big data and relational database. In this paper, we present an efficient system for managing and analyzing PB level structured data called Banian. Banian overcomes the storage structure limitation of relational database and effectively integrates interactive query with large-scale storage management. It provides a uniform query interface for cross-platform datasets and thus shows favorable compatibility and scalability. Banian's system architecture mainly includes three layers: (1) a storage layer using HDFS for the distributed storage of massive data; (2) a scheduling and execution layer employing the splitting and scheduling technology of parallel database; and (3) an application layer providing a cross-platform query interface and supporting standard SQL. We evaluate Banian using PB level Internet data and the TPC-H benchmark. The results show that when compared with Hive, Banian improves the query performance to a maximum of 30 times and achieves better scalability and concurrency.",
+      "references": [
+        "W1500027804",
+        "W1546006613",
+        "W1965893058",
+        "W1985419898",
+        "W1993892970",
+        "W1997020216",
+        "W2044490410",
+        "W2071989194",
+        "W2074011316",
+        "W2074935284",
+        "W2081495863",
+        "W2086747090",
+        "W2106296596",
+        "W2110086534",
+        "W2118110552",
+        "W2119738171",
+        "W2125775320",
+        "W2130010548",
+        "W2143551636",
+        "W2145812340",
+        "W2150478767",
+        "W2163669329",
+        "W2170503676",
+        "W2173213060",
+        "W2185907055",
+        "W2294316975",
+        "W4229791920",
+        "W4238584892"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1416657969"
+      ],
+      "search_rank": 44,
+      "relevance": 0.583,
+      "overall": 2,
+      "scores": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Interactive queries over PB-level structured data, but uses HDFS/row-oriented storage with no columnar or nested data support.",
+      "cocitation": 0.0,
+      "coupling": 0.06413760857494523,
+      "final": {
+        "relevance": 0.583,
+        "citations": 0.5169,
+        "internal": 0.4081,
+        "issr": 0.5575,
+        "cocitation": 0.4081
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 8,
+        "internal": 14,
+        "issr": 3,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W2123686039",
+      "title": "Integrating compression and execution in column-oriented database systems",
+      "year": 2006,
+      "type": "conference-paper",
+      "authors": [
+        "Daniel J. Abadi",
+        "Samuel R. Madden",
+        "Miguel Ferreira"
+      ],
+      "venue": "ACM SIGMOD International Conference on Management of Data (SIGMOD)",
+      "venue_type": "conference",
+      "citations": 758,
+      "doi": "https://doi.org/10.1145/1142473.1142548",
+      "abstract": "Column-oriented database system architectures invite a re-evaluation of how and when data in databases is compressed. Storing data in a column-oriented fashion greatly increases the similarity of adjacent records on disk and thus opportunities for compression. The ability to compress many adjacent tuples at once lowers the per-tuple cost of compression, both in terms of CPU and space overheads. In this paper, we discuss how we extended C-Store (a column-oriented DBMS) with a compression sub-system. We show how compression schemes not traditionally used in row-oriented DBMSs can be applied to column-oriented systems. We then evaluate a set of compression schemes and show that the best scheme depends not only on the properties of the data but also on the nature of the query workload.",
+      "references": [
+        "W11308288",
+        "W21419474",
+        "W1561200998",
+        "W1570477871",
+        "W1576757369",
+        "W1600355623",
+        "W1993819379",
+        "W2056007277",
+        "W2060108852",
+        "W2063601856",
+        "W2068644217",
+        "W2101566835",
+        "W2105326258",
+        "W2107745473",
+        "W2108392934",
+        "W2111967617",
+        "W2122962290",
+        "W2124851765",
+        "W2130598739",
+        "W2130642985",
+        "W2140453381",
+        "W2152580645",
+        "W2167911783",
+        "W2341510490"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2123686039"
+      ],
+      "search_rank": 12,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Columnar compression in C-Store, but no nested data like protocol buffers, no interactive querying, and no petabyte-scale target.",
+      "cocitation": 0.09586167800453514,
+      "coupling": 0.005952380952380952,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.4947,
+        "internal": 0.476,
+        "issr": 0.2862,
+        "cocitation": 0.3404
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 10,
+        "internal": 3,
+        "issr": 30,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W2972702295",
+      "title": "The impact of columnar file formats on SQL\u2010on\u2010hadoop engine performance: A study on ORC and Parquet",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Todor Ivanov",
+        "Matteo Pergolesi"
+      ],
+      "venue": "Concurrency and Computation: Practice and Experience",
+      "venue_type": "journal",
+      "citations": 75,
+      "doi": "https://doi.org/10.1002/cpe.5523",
+      "abstract": "Summary Columnar file formats provide an efficient way to store data to be queried by SQL\u2010on\u2010Hadoop engines. Related works consider the performance of processing engine and file format together, which makes it impossible to predict their individual impact. In this work, we propose an alternative approach: by executing each file format on the same processing engine, we compare the different file formats as well as their different parameter settings. We apply our strategy to two processing engines, Hive and SparkSQL, and evaluate the performance of two columnar file formats, ORC and Parquet. We use BigBench (TPCx\u2010BB), a standardized application\u2010level benchmark for Big Data scenarios. Our experiments confirm that the file format selection and its configuration significantly affect the overall performance. We show that ORC generally performs better on Hive, whereas Parquet achieves best performance with SparkSQL. Using ZLIB compression brings up to 60.2% improvement with ORC, while Parquet achieves up to 7% improvement with Snappy. Exceptions are the queries involving text processing, which do not benefit from using any compression.",
+      "references": [
+        "W33602388",
+        "W1494137514",
+        "W1977556410",
+        "W1981988185",
+        "W1993892970",
+        "W2038412523",
+        "W2048672894",
+        "W2052312648",
+        "W2074935284",
+        "W2080092502",
+        "W2087177601",
+        "W2098935637",
+        "W2106625078",
+        "W2110086534",
+        "W2171094780",
+        "W2172220707",
+        "W2182237911",
+        "W2189465200",
+        "W2265110944",
+        "W2265297126",
+        "W2279919853",
+        "W2394680079",
+        "W2433128352",
+        "W2558012959",
+        "W2559753769",
+        "W2574861468",
+        "W2584041701",
+        "W2605049359",
+        "W2616102449",
+        "W2784053383",
+        "W2797182919",
+        "W2797375933",
+        "W2801116843",
+        "W2807696278",
+        "W2886990233"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2972702295"
+      ],
+      "search_rank": 29,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Compares columnar file formats (ORC/Parquet) on SQL-on-Hadoop engines for big data workloads, but focuses on batch performance rather than nested data or interactive petabyte-scale queries.",
+      "cocitation": 0.03310657596371882,
+      "coupling": 0.056248637931709734,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.452,
+        "internal": 0.3359,
+        "issr": 0.417,
+        "cocitation": 0.3095
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 15,
+        "internal": 18,
+        "issr": 12,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W4411755462",
+      "title": "The Status-Quo in nested data processing for high-energy physics",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Dan Graur",
+        "Ingo M\u00fcller",
+        "M. L. Proffitt",
+        "Ghislain Fourny",
+        "Gordon T. Watts",
+        "Gustavo Alonso"
+      ],
+      "venue": "The VLDB Journal",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/s00778-025-00924-w",
+      "abstract": "Nested data is valuable and ubiquitous. It is being generated in ever-increasing volumes across industrial and research environments and frequently contains valuable information that is extracted through analytical workloads. Despite its popularity and value, there is no clear-cut understanding of the status quo in analytical workloads for nested data in high-energy physics (HEP). In this paper, we seek to define the landscape of nested data processing in HEP by evaluating 10 systems and their query languages on the IRIS HEP ADL benchmark, a popular and representative HEP benchmark. We attempt not only to understand how well these systems perform from a query latency and scalability point of view but also from a query language usability perspective. The result of our evaluation paints an interesting and rather complex picture of existing solutions. Many of the evaluated systems are between one and two orders of magnitude slower than the domain-specific system used in HEP today, while a few of the commodity systems provide on-par performance at greater costs. Moreover, the evaluated query languages and dialects vary greatly in how naturally and concisely they can express nested query patterns. These observations suggest that while commodity data management systems and their query languages are viable tools for nested data processing, significant work remains to make them competitive with domain-specific solutions like those used by the HEP community.",
+      "references": [
+        "W143775050",
+        "W146594972",
+        "W162365910",
+        "W173554183",
+        "W894089540",
+        "W1497498786",
+        "W1556528519",
+        "W1560626952",
+        "W1568584476",
+        "W1568607665",
+        "W1573888911",
+        "W1599833144",
+        "W1643747228",
+        "W1960206217",
+        "W1987238352",
+        "W2000832705",
+        "W2010478558",
+        "W2021888130",
+        "W2023693305",
+        "W2038412523",
+        "W2048672894",
+        "W2072627547",
+        "W2074935284",
+        "W2080766767",
+        "W2082425356",
+        "W2093369250",
+        "W2097599414",
+        "W2107907225",
+        "W2109464129",
+        "W2110982271",
+        "W2121008273",
+        "W2131323387",
+        "W2135375553",
+        "W2148608412",
+        "W2150528099",
+        "W2155970976",
+        "W2159640405",
+        "W2161938331",
+        "W2163728484",
+        "W2189465200",
+        "W2265297126",
+        "W2293133468",
+        "W2293566892",
+        "W2294792814",
+        "W2324773265",
+        "W2396727930",
+        "W2430301697",
+        "W2553046117",
+        "W2591528216",
+        "W2612323846",
+        "W2612759782",
+        "W2767190032",
+        "W2767632308",
+        "W2808073448",
+        "W2897461471",
+        "W2910741930",
+        "W2943669684",
+        "W2949762319",
+        "W2955704268",
+        "W2974052131",
+        "W2976857482",
+        "W2979477376",
+        "W3101664573",
+        "W3133347443",
+        "W3159853465",
+        "W3162257791",
+        "W3197563807",
+        "W3202074821",
+        "W3206389892",
+        "W4230287978",
+        "W4233419801",
+        "W4243649771",
+        "W4388041378",
+        "W4400909944",
+        "W6891332511",
+        "W6912980823",
+        "W6948644765",
+        "W6950536934",
+        "W6959002842",
+        "W6968414579",
+        "W7096166300"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4411755462"
+      ],
+      "search_rank": 6,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Focuses on nested data processing with query latency evaluation, but columnar storage is not mentioned and petabyte scale is only vaguely implied.",
+      "cocitation": null,
+      "coupling": 0.043473081348093745,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.2919,
+        "internal": 0.2919,
+        "issr": 0.3963,
+        "cocitation": 0.2982
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 35,
+        "internal": 21,
+        "issr": 13,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W2358685446",
+      "title": "Column-Oriented Distributed Storage for RDF Database",
+      "year": 2014,
+      "type": "article",
+      "authors": [
+        "Li Xiong"
+      ],
+      "venue": "Shuxue de shijian yu renshi",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": null,
+      "abstract": "NoSQL database,especially column-oriented NoSQL database become a hot research for the explosive growth of RDF data and the insurmountable bottleneck of relational database. This paper compares the popular solutions in RDF storage,and presents a new idea in column-oriented database in RDF data distributed storage,what's more it proposes a solution to using SPARQL to query the column-oriented database. At the end of this paper,experimental comparison column-oriented database and graph database based on the RDF data processing performance.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2358685446"
+      ],
+      "search_rank": 35,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Column-oriented distributed RDF storage with SPARQL querying, but RDF is not nested protobuf-style data and there are no interactive or petabyte-scale claims.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.3222,
+        "internal": 0.2919,
+        "issr": 0.344,
+        "cocitation": 0.2982
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 32,
+        "internal": 22,
+        "issr": 17,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W2088427910",
+      "title": "Column-oriented Database Systems and XML Compression",
+      "year": 2014,
+      "type": "conference-paper",
+      "authors": [
+        "Tyler Corbin",
+        "Tomasz M\u00fcldner",
+        "Jan Krzysztof Mizio\u0142ek"
+      ],
+      "venue": "International Conference on Data Science, Technology and Applications (DATA)",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": "https://doi.org/10.5220/0004995001070115",
+      "abstract": "The verbose nature of XML requires data compression, which makes it more difficult to efficiently implement querying. At the same time, the renewed industrial and academic interest in Column-Oriented DBMS (column-stores) resulted in improved efficiency of queries in these DBMS. Nevertheless there has been no research on relations between XML compression and column-stores. This paper describes an existing XML compressor and shows the inherent similarities between its compression technique and column-stores. Efficiency of compression is tested using specially designed benchmark data.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2088427910"
+      ],
+      "search_rank": 40,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Links XML compression to column-stores, involving nested XML data, but no interactive query processing or petabyte-scale targets.",
+      "cocitation": null,
+      "coupling": 0.032893336371172456,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.2919,
+        "internal": 0.2919,
+        "issr": 0.3716,
+        "cocitation": 0.2982
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 36,
+        "internal": 23,
+        "issr": 15,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W1521148341",
+      "title": "MonetDB: Two Decades of Research in Column-oriented Database Architectures",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "Stratos Idreos",
+        "Fabian Groffen",
+        "Niels J. Nes",
+        "Stefan Manegold",
+        "K. Sjoerd Mullender",
+        "Martin L. Kersten"
+      ],
+      "venue": "UvA-DARE (University of Amsterdam)",
+      "venue_type": "repository",
+      "citations": 465,
+      "doi": null,
+      "abstract": "MonetDB is a state-of-the-art open-source column-store database management system targeting applications in need for analytics over large collections of data. MonetDB is actively used nowadays in health care, in telecommunications as well as in scientific databases and in data management research, accumulating on average more than 10,000 downloads on a monthly basis. This paper gives a brief overview of the MonetDB technology as it developed over the past two decades and the main research highlights which drive the current MonetDB design and form the basis for its future evolution. 1",
+      "references": [
+        "W1555849593",
+        "W1565225458",
+        "W1570477871",
+        "W1987238352",
+        "W2039618387",
+        "W2124851765",
+        "W2128246354",
+        "W2140453381",
+        "W2151181047",
+        "W2155595639",
+        "W2159726625",
+        "W2167631575",
+        "W2170016254"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1521148341"
+      ],
+      "search_rank": 10,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "MonetDB overview covers columnar analytics over large data collections, but not nested data structures, interactive queries, or petabyte scale.",
+      "cocitation": 0.023299319727891156,
+      "coupling": 0.03052777944100583,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.5314,
+        "internal": 0.4827,
+        "issr": 0.3501,
+        "cocitation": 0.2955
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 7,
+        "internal": 2,
+        "issr": 16,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W2085601491",
+      "title": "Column-oriented database systems",
+      "year": 2009,
+      "type": "article",
+      "authors": [
+        "Daniel J. Abadi",
+        "Peter A. Boncz",
+        "Stavros Harizopoulos"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 331,
+      "doi": "https://doi.org/10.14778/1687553.1687625",
+      "abstract": "Column-oriented database systems (column-stores) have attracted a lot of attention in the past few years. Column-stores, in a nutshell, store each database table column separately, with attribute values belonging to the same column stored contiguously, compressed, and densely packed, as opposed to traditional database systems that store entire records (rows) one after the other. Reading a subset of a table's columns becomes faster, at the potential expense of excessive disk-head seeking from column to column for scattered reads or updates. After several dozens of research papers and at least a dozen of new column-store start-ups, several questions remain. Are these a new breed of systems or simply old wine in new bottles? How easily can a major row-based system achieve column-store performance? Are column-stores the answer to effortlessly support large-scale data-intensive applications? What are the new, exciting system research problems to tackle? What are the new applications that can be potentially enabled by column-stores? In this tutorial, we present an overview of column-oriented database system technology and address these and other related questions.",
+      "references": [
+        "W1874295121",
+        "W2005112390",
+        "W2058178853",
+        "W2123686039",
+        "W2140453381",
+        "W2144839430",
+        "W2157979971"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2085601491"
+      ],
+      "search_rank": 8,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "A tutorial overview of column-oriented database technology, with no treatment of nested data, interactivity, or petabyte scale.",
+      "cocitation": 0.038945578231292514,
+      "coupling": 0.022043335708870272,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.4872,
+        "internal": 0.4533,
+        "issr": 0.3121,
+        "cocitation": 0.2883
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 12,
+        "internal": 8,
+        "issr": 23,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W2117546628",
+      "title": "The Design and Implementation of Modern Column-Oriented Database Systems",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Daniel J. Abadi",
+        "Peter A. Boncz",
+        "Stavros Harizopoulos",
+        "Stratos Idreos",
+        "Samuel R. Madden"
+      ],
+      "venue": "Foundations and Trends in Databases",
+      "venue_type": "journal",
+      "citations": 335,
+      "doi": "https://doi.org/10.1561/1900000024",
+      "abstract": "In this article, we survey recent research on column-oriented database systems, or column-stores, where each attribute of a table is stored in a separate file or region on storage. Such databases have seen a resurgence in recent years with a rise in interest in analytic queries that perform scans and aggregates over large portions of a few columns of a table. The main advantage of a column-store is that it can access just the columns needed to answer such queries. We specifically focus on three influential research prototypes, MonetDB [46], VectorWise [18], and C-Store [88]. These systems have formed the basis for several wellknown commercial column-store implementations. We describe their similarities and differences and discuss their specific architectural features for compression, late materialization, join processing, vectorization and adaptive indexing (database cracking).",
+      "references": [
+        "W48643016",
+        "W126684907",
+        "W162574940",
+        "W181564082",
+        "W221792252",
+        "W1494272377",
+        "W1510874905",
+        "W1521148341",
+        "W1526124194",
+        "W1546274087",
+        "W1547206386",
+        "W1561200998",
+        "W1570477871",
+        "W1576757369",
+        "W1636112402",
+        "W1645807896",
+        "W1806858515",
+        "W1851390469",
+        "W1874295121",
+        "W1912964554",
+        "W1967601791",
+        "W1974671283",
+        "W1982558719",
+        "W2003515726",
+        "W2005112390",
+        "W2005294557",
+        "W2006296837",
+        "W2010413210",
+        "W2020463726",
+        "W2041414515",
+        "W2041668559",
+        "W2047753162",
+        "W2054046497",
+        "W2058178853",
+        "W2063601856",
+        "W2064619860",
+        "W2068644217",
+        "W2072541977",
+        "W2074125039",
+        "W2075018787",
+        "W2080427212",
+        "W2084757499",
+        "W2088267379",
+        "W2088398920",
+        "W2096229429",
+        "W2100542992",
+        "W2101566835",
+        "W2102729946",
+        "W2102987499",
+        "W2106771621",
+        "W2107023417",
+        "W2111967617",
+        "W2112312025",
+        "W2112735105",
+        "W2113045536",
+        "W2113601246",
+        "W2113831242",
+        "W2114474644",
+        "W2114854276",
+        "W2123686039",
+        "W2124851765",
+        "W2130598739",
+        "W2130642985",
+        "W2132019011",
+        "W2132998471",
+        "W2133300302",
+        "W2135003477",
+        "W2138512691",
+        "W2140453381",
+        "W2142512143",
+        "W2143125604",
+        "W2144839430",
+        "W2146043654",
+        "W2151181047",
+        "W2153084230",
+        "W2153485419",
+        "W2155595639",
+        "W2156000104",
+        "W2157979971",
+        "W2158237121",
+        "W2161437384",
+        "W2167631575",
+        "W2167911783",
+        "W2169333950",
+        "W2243512312",
+        "W2295880318",
+        "W2341510490",
+        "W2396727930",
+        "W2399004477",
+        "W2406955896",
+        "W3021418519",
+        "W3023647491",
+        "W4246113854",
+        "W6992722577",
+        "W7095364794",
+        "W7096976119",
+        "W7098173601",
+        "W7135543042"
+      ],
+      "found_by": [
+        "meaning",
+        "title"
+      ],
+      "ids": [
+        "W2117546628",
+        "W4233550397"
+      ],
+      "search_rank": 3,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "A survey of column-store systems for analytic queries, but does not address nested data, interactivity, or petabyte scale.",
+      "cocitation": 0.035600907029478455,
+      "coupling": 0.018858133835080358,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.4877,
+        "internal": 0.4228,
+        "issr": 0.3023,
+        "cocitation": 0.2836
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 11,
+        "internal": 13,
+        "issr": 25,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W4389539860",
+      "title": "An Empirical Evaluation of Columnar Storage Formats",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Xinyu Zeng",
+        "Yulong Hui",
+        "Jiahong Shen",
+        "Andrew Pavlo",
+        "Wes McKinney",
+        "Huanchen Zhang"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 130,
+      "doi": "https://doi.org/10.14778/3626292.3626298",
+      "abstract": "Columnar storage is a core component of a modern data analytics system. Although many database management systems (DBMSs) have proprietary storage formats, most provide extensive support to open-source storage formats such as Parquet and ORC to facilitate cross-platform data sharing. But these formats were developed over a decade ago, in the early 2010s, for the Hadoop ecosystem. Since then, both the hardware and workload landscapes have changed. In this paper, we revisit the most widely adopted open-source columnar storage formats (Parquet and ORC) with a deep dive into their internals. We designed a benchmark to stress-test the formats' performance and space efficiency under different workload configurations. From our comprehensive evaluation of Parquet and ORC, we identify design decisions advantageous with modern hardware and real-world data distributions. These include using dictionary encoding by default, favoring decoding speed over compression ratio for integer encoding algorithms, making block compression optional, and embedding finer-grained auxiliary data structures. We also point out the inefficiencies in the format designs when handling common machine learning workloads and using GPUs for decoding. Our analysis identified important considerations that may guide future formats to better fit modern technology trends.",
+      "references": [
+        "W1521148341",
+        "W1791987072",
+        "W1967091776",
+        "W1970752613",
+        "W1985229168",
+        "W2032756564",
+        "W2055774867",
+        "W2074935284",
+        "W2080092502",
+        "W2103670492",
+        "W2106625078",
+        "W2110086534",
+        "W2112735105",
+        "W2117546628",
+        "W2123686039",
+        "W2125763460",
+        "W2130642985",
+        "W2131975293",
+        "W2140453381",
+        "W2150478767",
+        "W2156000104",
+        "W2172220707",
+        "W2294581520",
+        "W2430301697",
+        "W2558012959",
+        "W2593864460",
+        "W2784053383",
+        "W2798891709",
+        "W2798926543",
+        "W2806056912",
+        "W2886990233",
+        "W2949762319",
+        "W2967032974",
+        "W2972702295",
+        "W3031206277",
+        "W3032789239",
+        "W3084651990",
+        "W3085477028",
+        "W3085940077",
+        "W3146147323",
+        "W3174809957",
+        "W3175356203",
+        "W3197796305",
+        "W3207801254",
+        "W3216464615",
+        "W4244180879",
+        "W4281927114",
+        "W4283319958",
+        "W4289533769",
+        "W4312429406",
+        "W4312559100",
+        "W4376599704",
+        "W4381329140",
+        "W4383749437",
+        "W4393180321",
+        "W7096976119",
+        "W7133250524"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4389539860"
+      ],
+      "search_rank": 20,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Empirical benchmark of Parquet/ORC columnar formats, but no focus on nested structures, interactive latency, or petabyte datasets.",
+      "cocitation": 0.05306122448979592,
+      "coupling": 0.03697395799230429,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.4178,
+        "internal": 0.2778,
+        "issr": 0.3281,
+        "cocitation": 0.2797
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 21,
+        "internal": 25,
+        "issr": 21,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W2144839430",
+      "title": "Materialization Strategies in a Column-Oriented DBMS",
+      "year": 2007,
+      "type": "conference-paper",
+      "authors": [
+        "Daniel J. Abadi",
+        "Daniel S. Myers",
+        "David J. DeWitt",
+        "Samuel R. Madden"
+      ],
+      "venue": "IEEE International Conference on Data Engineering (ICDE)",
+      "venue_type": "conference",
+      "citations": 281,
+      "doi": "https://doi.org/10.1109/icde.2007.367892",
+      "abstract": "There has been renewed interest in column-oriented database architectures in recent years. For read-mostly query workloads such as those found in data warehouse and decision support applications, \"column-stores\" have been shown to perform particularly well relative to \"row-stores\" In order for column-stores to be readily adopted as a replacement for row-stores, however, they must present the same interface to client applications as do row stores, which implies that they must output row-store-style tuples. Thus, the input columns stored on disk must be converted to rows at some point in the query plan, but the optimal point at which to do the conversion is not obvious. This problem can be considered as the opposite of the projection problem in row-store systems: while row-stores need to determine where in query plans to place projection operators to make tuples narrower, column-stores need to determine when to combine single-column projections into wider tuples. This paper describes a variety of strategies for tuple construction and intermediate result representations and provides a systematic evaluation of these strategies.",
+      "references": [
+        "W1547206386",
+        "W1874295121",
+        "W2068644217",
+        "W2123686039",
+        "W2124851765",
+        "W2130642985",
+        "W2138512691",
+        "W2157979971",
+        "W2161437384",
+        "W3021418519"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2144839430"
+      ],
+      "search_rank": 11,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Core column-store paper on tuple materialization strategies, but flat relational data with no nested structures, interactivity, or petabyte scale.",
+      "cocitation": 0.04642857142857143,
+      "coupling": 0.018442777839082936,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.4513,
+        "internal": 0.4246,
+        "issr": 0.2803,
+        "cocitation": 0.2703
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 16,
+        "internal": 12,
+        "issr": 37,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W4400909944",
+      "title": "Addressing the Nested Data Processing Gap: JSONiq Queries on Snowflake Through Snowpark",
+      "year": 2024,
+      "type": "conference-paper",
+      "authors": [
+        "Dan Graur",
+        "Remo R\u00f6thlisberger",
+        "Adrian Jenny",
+        "Ghislain Fourny",
+        "Filip Drozdowski",
+        "Choden Konigsmark",
+        "Ingo M\u00fcller",
+        "Gustavo Alonso"
+      ],
+      "venue": "IEEE International Conference on Data Engineering (ICDE)",
+      "venue_type": "conference",
+      "citations": 3,
+      "doi": "https://doi.org/10.1109/icde60146.2024.00395",
+      "abstract": "Nested data is common in many use cases but querying it is still not well supported. Options available today include using: (1) SQL extensions, which are often unintuitive and error-prone; (2) user-defined functions, which limit portability and reusability, and often reduce performance; or (3) domain-specific query languages (DSQL), which often have limited scalability and performance. In this paper, we address the shortcomings of the latter approach by translating a language specifically designed for nested data, JSONiq, to a highly efficient, scalable, and feature rich RDBMS, the Snowflake Database. For this purpose, we use the Snowpark API, a data-frame-based client library for writing applications on Snowflake, which allows us to translate each JSONiq query into a single native Snowflake SQL query. In contrast to previous approaches, this does not introduce any interpretation overhead or optimization barriers that may limit efficient execution in the target system. We evaluate the resulting system on an established benchmark for large-scale nested data from the high-energy physics (HEP) domain on up to 1 TiB as well as the SSB benchmark from the relational domain. Our approach is on par or better than handwritten SQL baselines while allowing for significantly more readable query formulations and typically outperforms the state-of-the-art systems specialized for nested data by an order of magnitude.",
+      "references": [
+        "W33041674",
+        "W146594972",
+        "W151059316",
+        "W162365910",
+        "W1556528519",
+        "W1568607665",
+        "W1575324001",
+        "W1578512165",
+        "W1599833144",
+        "W1960206217",
+        "W2074935284",
+        "W2082425356",
+        "W2093369250",
+        "W2107907225",
+        "W2109464129",
+        "W2110982271",
+        "W2121008273",
+        "W2131323387",
+        "W2131975293",
+        "W2133491514",
+        "W2148608412",
+        "W2161938331",
+        "W2162098589",
+        "W2265297126",
+        "W2294792814",
+        "W2430301697",
+        "W2810906576",
+        "W2955704268",
+        "W2970186360",
+        "W2974715912",
+        "W2979477376",
+        "W3133347443",
+        "W3159853465",
+        "W3202074821",
+        "W4230287978",
+        "W4233419801",
+        "W4243649771",
+        "W6968414579",
+        "W7020729299",
+        "W7055242836",
+        "W7096166300"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4400909944"
+      ],
+      "search_rank": 24,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Strongly addresses nested data querying (JSONiq) on Snowflake with good performance, but only 1 TiB scale, JSON rather than protobufs, and no explicit interactive/low-latency or columnar focus.",
+      "cocitation": null,
+      "coupling": 0.0243213140247518,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.3232,
+        "internal": 0.3359,
+        "issr": 0.3223,
+        "cocitation": 0.2688
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 29,
+        "internal": 17,
+        "issr": 22,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W1956179383",
+      "title": "Column-Oriented Database Systems (Tutorial)",
+      "year": 2009,
+      "type": "conference-paper",
+      "authors": [
+        "Daniel J. Abadi",
+        "Peter A. Boncz",
+        "Stavros Harizopoulos"
+      ],
+      "venue": "Centrum Wiskunde & Informatica (CWI), the national research institute for mathematics and computer science in the Netherlands",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "Column-oriented database systems (column-stores) have attracted a lot of attention in the past few years. Column-stores, in a nutshell, store each database table column separately, with attribute values belonging to the same column stored contiguously, compressed, and densely packed, as opposed to traditional database systems that store entire records (rows) one after the other. Reading a subset of a table\u2019s columns becomes faster, at the potential expense of excessive disk-head seeking from column to column for scattered reads or updates. After several dozens of research papers and at least a dozen of new column-store start-ups, several questions remain. Are these a new breed of systems or simply old wine in new bottles? How easily can a major row-based system achieve column-store performance? Are column-stores the answer to effortlessly support large-scale data-intensive applications? What are the new, exciting system research problems to tackle? What are the new applications that can be potentially enabled by column-stores? In this tutorial, we present an overview of column-oriented database system technology and address these and other related questions.",
+      "references": [
+        "W1874295121",
+        "W2112312025",
+        "W2123686039",
+        "W2138512691",
+        "W2140453381",
+        "W2157979971",
+        "W7096976119",
+        "W7100633969"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1956179383"
+      ],
+      "search_rank": 30,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Tutorial overview of column-store technology for large-scale analytical applications, but no nested data handling, interactive querying specifics, or petabyte-scale focus.",
+      "cocitation": null,
+      "coupling": 0.010309826235529033,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.2928,
+        "internal": 0.2625,
+        "issr": 0.2896,
+        "cocitation": 0.2688
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 34,
+        "internal": 26,
+        "issr": 28,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W2787862532",
+      "title": "PosDB: A Distributed Column-Store Engine",
+      "year": 2018,
+      "type": "conference-paper",
+      "authors": [
+        "George A. Chernishev",
+        "\u0412. \u0410. \u0413\u0430\u043b\u0430\u043a\u0442\u0438\u043e\u043d\u043e\u0432",
+        "Valentin Grigorev",
+        "Evgeniy Klyuchikov",
+        "Kirill K. Smirnov"
+      ],
+      "venue": "Lecture notes in computer science",
+      "venue_type": "book series",
+      "citations": 3,
+      "doi": "https://doi.org/10.1007/978-3-319-74313-4_7",
+      "abstract": "",
+      "references": [
+        "W1521148341",
+        "W1570893074",
+        "W1573460030",
+        "W2085601491",
+        "W2158237121",
+        "W2173217535",
+        "W2269824762",
+        "W2295596515",
+        "W2426624872",
+        "W2603980949",
+        "W4233550397"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2787862532"
+      ],
+      "search_rank": 36,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Distributed column-store engine for analytical workloads, but no evidence of nested data support or petabyte-scale datasets.",
+      "cocitation": null,
+      "coupling": 0.018673884553753406,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.3232,
+        "internal": 0.2625,
+        "issr": 0.3091,
+        "cocitation": 0.2688
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 30,
+        "internal": 27,
+        "issr": 24,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W2079710322",
+      "title": "Column-Oriented Data Store for Astrophysical Data",
+      "year": 2014,
+      "type": "conference-paper",
+      "authors": [
+        "Jakub Yaghob",
+        "David Bedn\u00e1rek",
+        "Martin Kruli",
+        "Filip Zavoral"
+      ],
+      "venue": "International Workshop on Database and Expert Systems Applications (DEXA)",
+      "venue_type": "conference",
+      "citations": 3,
+      "doi": "https://doi.org/10.1109/dexa.2014.60",
+      "abstract": "Astrophysical databases have used proprietary formats (especially the FITS format) to represent measured data and related metadata. The design of the FITS format was influenced by punch cards, thus it is extremely inappropriate for modern hardware. Even though this format is well established in the domain of astrophysics and will be definitely used as a common ground for data exchange, a new representation is required if the data are to be processed efficiently in a high performance manner. In this paper, we propose a specialized column-oriented format for the measured data, which allows much faster loading from the persistent data storage and direct application of the data in computational operations. Furthermore, we have tested various I/O methods implemented in modern operating systems to accommodate different access patterns that were observed in various use cases. We have created a prototype implementation of the proposed methods and experimentally evaluated their benefits.",
+      "references": [
+        "W1496496039",
+        "W1811859202",
+        "W1976892175",
+        "W2014830756",
+        "W2092802411",
+        "W2099230441",
+        "W2153937939",
+        "W2158734081",
+        "W2161062388",
+        "W2170016254",
+        "W4240977821",
+        "W7062332301"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2079710322"
+      ],
+      "search_rank": 39,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Specialized columnar format for fast access to astrophysical data, but it handles flat measured data with no nested structures or interactive/petabyte focus.",
+      "cocitation": null,
+      "coupling": 0.006520506636966262,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.3232,
+        "internal": 0.2625,
+        "issr": 0.2808,
+        "cocitation": 0.2688
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 31,
+        "internal": 28,
+        "issr": 34,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W2301964364",
+      "title": "Integration of an In-Memory Column-Oriented Database Engine as Back-End of a BI Application",
+      "year": 2014,
+      "type": "dissertation",
+      "authors": [
+        "Noura A\u00efna Rabardeau"
+      ],
+      "venue": "KTH Publication Database DiVA (KTH Royal Institute of Technology)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "The benefits of Business Intelligence (BI) activities are widely recognized and arouse more and more interest nowadays. In particular, self-service analytics is getting more and more popular. Enabling end users to process their data by themselves allow them to be more reactive to business changes by making better decisions faster. One of the challenges in this area is to provide tools easy to use with a high computational performance to enable end users who often aren\u2019t developers to process their data by themselves in a simple and fast manner. The BI application that we will call BITX belongs to that category. This thesis presents the integration of an in-memory columnoriented database engine that we will call DBEX as backend for this application. The purpose of this experiment is to optimize BITX\u2019s performance by providing it with a lightweight back-end well adapted to BI analysis. The architecture and implementation of the driver developed for DBEX are detailed. The query execution mechanism and SQL functions representation in the engine are studied and performance optimizations for SQL functions implementation are proposed. The system performance is then analyzed following two axis: DBEX\u2019s memory consumption and the respone time of the subsystem {DBEX+driver}. Improvements made further to the performance evaluation and speeding up some of the driver\u2019s operations are presented.",
+      "references": [
+        "W2137259192",
+        "W2205454589"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2301964364"
+      ],
+      "search_rank": 56,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "In-memory column-oriented BI backend optimized for fast response, but no nested data structures or petabyte-scale datasets.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.2625,
+        "internal": 0.2625,
+        "issr": 0.2656,
+        "cocitation": 0.2688
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 41,
+        "internal": 30,
+        "issr": 40,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W4399553940",
+      "title": "Data Caching for Enterprise-Grade Petabyte-Scale OLAP",
+      "year": 2024,
+      "type": "preprint",
+      "authors": [
+        "Chunxu Tang",
+        "Bin Fan",
+        "Jing Zhao",
+        "Liang Chen",
+        "Yi Wang",
+        "Beinan Wang",
+        "Ziyue Qiu",
+        "Lu Qiu",
+        "Bowen Ding",
+        "Shouzhuo Sun",
+        "Saiguang Che",
+        "Jiaming Mai",
+        "Shouwei Chen",
+        "Yu Zhu",
+        "Jianjian Xie",
+        "Yutian",
+        "Sun",
+        "Yao Li",
+        "Yangjun Zhang",
+        "Ke Wang",
+        "Mingmin Chen"
+      ],
+      "venue": "arXiv",
+      "venue_type": "repository",
+      "citations": 11,
+      "doi": "https://doi.org/10.48550/arxiv.2406.05962",
+      "abstract": "With the exponential growth of data and evolving use cases, petabyte-scale OLAP data platforms are increasingly adopting a model that decouples compute from storage. This shift, evident in organizations like Uber and Meta, introduces operational challenges including massive, read-heavy I/O traffic with potential throttling, as well as skewed and fragmented data access patterns. Addressing these challenges, this paper introduces the Alluxio local (edge) cache, a highly effective architectural optimization tailored for such environments. This embeddable cache, optimized for petabyte-scale data analytics, leverages local SSD resources to alleviate network I/O and API call pressures, significantly improving data transfer efficiency. Integrated with OLAP systems like Presto and storage services like HDFS, the Alluxio local cache has demonstrated its effectiveness in handling large-scale, enterprise-grade workloads over three years of deployment at Uber and Meta. We share insights and operational experiences in implementing these optimizations, providing valuable perspectives on managing modern, massive-scale OLAP workloads.",
+      "references": [
+        "W1785664926",
+        "W1967091776",
+        "W2038157364",
+        "W2047899835",
+        "W2103207352",
+        "W2141992894",
+        "W2272535669",
+        "W2892073027",
+        "W2949762319",
+        "W2954729276",
+        "W2970432078",
+        "W3192056702",
+        "W3194881980",
+        "W3198682658",
+        "W3216895209",
+        "W4237212714",
+        "W4289866570",
+        "W4300122981",
+        "W4318187616",
+        "W4381329367",
+        "W4388275082"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4399553940"
+      ],
+      "search_rank": 49,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Petabyte-scale OLAP caching with Presto, but focused on caching rather than columnar storage, nested data, or interactive query processing.",
+      "cocitation": 0.0,
+      "coupling": 0.007793496079856871,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.3713,
+        "internal": 0.2625,
+        "issr": 0.2806,
+        "cocitation": 0.2625
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 24,
+        "internal": 29,
+        "issr": 35,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W1791587242",
+      "title": "C-store: a column-oriented DBMS",
+      "year": 2018,
+      "type": "book-chapter",
+      "authors": [
+        "Michael R Stonebraker",
+        "Daniel J. Abadi",
+        "Adam Batkin",
+        "Xuedong Chen",
+        "Mitch Cherniack",
+        "Miguel Ferreira",
+        "Edmond Lau",
+        "Amerson H. Lin",
+        "Samuel R. Madden",
+        "Elizabeth J. O'Neil",
+        "Pat O'Neil",
+        "Alex Rasin",
+        "Nga Tran",
+        "Stan Zdonik"
+      ],
+      "venue": "ACM eBooks",
+      "venue_type": "ebook platform",
+      "citations": 141,
+      "doi": "https://doi.org/10.1145/3226595.3226638",
+      "abstract": "This paper presents the design of a read-optimized relational DBMS that contrasts sharply with most current systems, which are write-optimized. Among the many differences in its design are: storage of data by column rather than by row, careful coding and packing of objects into storage including main memory during query processing, storing an overlapping collection of column-oriented projections, rather than the current fare of tables and indexes, a non-traditional implementation of transactions which includes high availability and snapshot isolation for read-only transactions, and the extensive use of bitmap indexes to complement B-tree structures. We present preliminary performance data on a subset of TPC-H and show that the system we are building, C-Store, is substantially faster than popular commercial products. Hence, the architecture looks very encouraging.",
+      "references": [
+        "W760598031",
+        "W1521148341",
+        "W1552081212",
+        "W1646696449",
+        "W1967435718",
+        "W1974021718",
+        "W1974695870",
+        "W1976732638",
+        "W1977101058",
+        "W1977484138",
+        "W1983170052",
+        "W1987238352",
+        "W1991199257",
+        "W1992479406",
+        "W1993819379",
+        "W1997020216",
+        "W1997033370",
+        "W2002099615",
+        "W2006296837",
+        "W2010413210",
+        "W2010801412",
+        "W2012056301",
+        "W2013012235",
+        "W2014977566",
+        "W2020649320",
+        "W2021078717",
+        "W2024444228",
+        "W2029036662",
+        "W2041442195",
+        "W2041780659",
+        "W2044240774",
+        "W2044469685",
+        "W2046298800",
+        "W2047182010",
+        "W2064766209",
+        "W2068739275",
+        "W2076523597",
+        "W2078132546",
+        "W2080427212",
+        "W2103201239",
+        "W2104954161",
+        "W2110631345",
+        "W2111967617",
+        "W2115503987",
+        "W2116436709",
+        "W2117608012",
+        "W2117917070",
+        "W2118269922",
+        "W2124988342",
+        "W2129652681",
+        "W2132692154",
+        "W2135003477",
+        "W2137901744",
+        "W2139445852",
+        "W2140955554",
+        "W2144261930",
+        "W2148294372",
+        "W2151834759",
+        "W2153329411",
+        "W2157022252",
+        "W2158237121",
+        "W2163728484",
+        "W2164128653",
+        "W2167184472",
+        "W2169012378",
+        "W2170712852",
+        "W2185907055",
+        "W2257756289",
+        "W2295468252",
+        "W2336692326",
+        "W2341510490",
+        "W2346151344",
+        "W2396881363",
+        "W2397219120",
+        "W2401974969",
+        "W2469745933",
+        "W2524947710",
+        "W2557049100",
+        "W2558840806",
+        "W2561190943",
+        "W2583699183",
+        "W2583914191",
+        "W2584177841",
+        "W2613751718",
+        "W2766842049",
+        "W2783360436",
+        "W3000214033",
+        "W3160136729",
+        "W4232534713",
+        "W4245035583",
+        "W4250587856",
+        "W4253046889",
+        "W4255826646"
+      ],
+      "found_by": [
+        "meaning",
+        "title"
+      ],
+      "ids": [
+        "W1791587242"
+      ],
+      "search_rank": 4,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "C-Store is a column-oriented DBMS for fast read-optimized queries, but covers no nested data or petabyte-scale targeting.",
+      "cocitation": 0.011564625850340135,
+      "coupling": 0.0023422351277998317,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.45,
+        "internal": 0.3065,
+        "issr": 0.2468,
+        "cocitation": 0.2495
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 17,
+        "internal": 19,
+        "issr": 48,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W3131834909",
+      "title": "Mainlining databases: supporting fast transactional workloads on universal columnar data file formats",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Tianyu Li",
+        "Matthew Butrovich",
+        "Amadou Latyr Ngom",
+        "Wan Shen Lim",
+        "Wes McKinney",
+        "Andrew Pavlo"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 31,
+      "doi": "https://doi.org/10.14778/3436905.3436913",
+      "abstract": "The proliferation of modern data processing tools has given rise to open-source columnar data formats. These formats help organizations avoid repeated conversion of data to a new format for each application. However, these formats are read-only, and organizations must use a heavy-weight transformation process to load data from on-line transactional processing (OLTP) systems. As a result, DBMSs often fail to take advantage of full network bandwidth when transferring data. We aim to reduce or even eliminate this overhead by developing a storage architecture for in-memory database management systems (DBMSs) that is aware of the eventual usage of its data and emits columnar storage blocks in a universal open-source format. We introduce relaxations to common analytical data formats to efficiently update records and rely on a lightweight transformation process to convert blocks to a read-optimized layout when they are cold. We also describe how to access data from third-party analytical tools with minimal serialization overhead. We implemented our storage engine based on the Apache Arrow format and integrated it into the NoisePage DBMS to evaluate our work. Our experiments show that our approach achieves comparable performance with dedicated OLTP DBMSs while enabling orders-of-magnitude faster data exports to external data science and machine learning tools than existing methods.",
+      "references": [
+        "W1497100682",
+        "W2005112390",
+        "W2007888220",
+        "W2011395086",
+        "W2020129682",
+        "W2039910065",
+        "W2043934800",
+        "W2075345089",
+        "W2102639991",
+        "W2102729946",
+        "W2104954161",
+        "W2109626831",
+        "W2124851765",
+        "W2141710443",
+        "W2163231231",
+        "W2164502281",
+        "W2170853664",
+        "W2240667924",
+        "W2290782711",
+        "W2394555589",
+        "W2420834298",
+        "W2426624872",
+        "W2435606122",
+        "W2439390339",
+        "W2441046553",
+        "W2443378670",
+        "W2604961016",
+        "W2727863938",
+        "W2765206444",
+        "W2795182149",
+        "W2798418112",
+        "W3136655632",
+        "W3138135046",
+        "W4238675359"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3131834909"
+      ],
+      "search_rank": 14,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Uses columnar Arrow formats for fast transactional workloads and exports, but targets OLTP rather than interactive queries on nested petabyte data.",
+      "cocitation": 0.01020408163265306,
+      "coupling": 0.010002000600200069,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3848,
+        "internal": 0.3065,
+        "issr": 0.2636,
+        "cocitation": 0.2476
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 22,
+        "internal": 20,
+        "issr": 41,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W4312363059",
+      "title": "Column-oriented data model for data-intensive systems",
+      "year": 2022,
+      "type": "conference-paper",
+      "authors": [
+        "Simeon Emanuilov",
+        "Aleksandar Dimov"
+      ],
+      "venue": "International Scientific Conference on Computer Science (COMSCI)",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": "https://doi.org/10.1109/comsci55378.2022.9912610",
+      "abstract": "Traditional relational row-oriented databases have some performance issues in the case of data-intensive systems that process large amounts of data. On the other hand, a column-oriented approach to data presentation has shown promising results when applied in analytical processing. This paper shows a design for a webhook (event notifications) software system to facilitate the usage of the columnar approach in data-intensive software systems. It will be an example of using the column store where the analytical requirement is not the primary one. The approach can be applied to any system in the data-intensive context, which has many data points and requirements to store, fetch, and aggregate based on a few specific from many fields.",
+      "references": [
+        "W958279453",
+        "W1521148341",
+        "W1964185708",
+        "W2098951156",
+        "W2117546628",
+        "W2124851765",
+        "W2294581520",
+        "W2910828880",
+        "W2916281080",
+        "W2992028429",
+        "W3036837253",
+        "W3196580506",
+        "W4231223969",
+        "W7096976119"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4312363059"
+      ],
+      "search_rank": 9,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Applies a column-oriented data model to data-intensive webhook systems, but involves no nested data, interactivity, or petabyte scale.",
+      "cocitation": null,
+      "coupling": 0.007793496079856871,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2544,
+        "cocitation": 0.2394
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 46,
+        "internal": 31,
+        "issr": 46,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W1594369696",
+      "title": "Efficient Query Processing and Data Integrity in Cloud using Column Oriented Database",
+      "year": 2014,
+      "type": "article",
+      "authors": [
+        "C H Shwetha",
+        "Balapradeep K.N",
+        "P J Antony"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W2005112390",
+        "W2085601491"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1594369696"
+      ],
+      "search_rank": 22,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract; title indicates a column-oriented database with efficient query processing in the cloud, but no evidence of nested data, interactivity, or petabyte scale.",
+      "cocitation": null,
+      "coupling": 0.06441379367508221,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.3862,
+        "cocitation": 0.2394
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 47,
+        "internal": 32,
+        "issr": 14,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W2186883912",
+      "title": "Column-Oriented Database Implementation in PostgreSql for Improving Performance of Read-Only",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "Aditi D. Andurkar"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 4,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W1514659981",
+        "W1570477871",
+        "W1600355623",
+        "W2005112390",
+        "W2063601856",
+        "W2069325139",
+        "W2085601491",
+        "W2099427938",
+        "W2111967617",
+        "W2113045536",
+        "W2123686039",
+        "W2132019011",
+        "W2134964460",
+        "W2140453381",
+        "W2144361113",
+        "W2144839430",
+        "W2152580645",
+        "W2156000104",
+        "W2157979971",
+        "W2161437384"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2186883912"
+      ],
+      "search_rank": 25,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract; title shows column-oriented implementation in PostgreSQL for read-only performance, with no evidence of nested data, interactivity, or petabyte scale.",
+      "cocitation": null,
+      "coupling": 0.02688993671150703,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3035,
+        "internal": 0.2331,
+        "issr": 0.2989,
+        "cocitation": 0.2394
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 33,
+        "internal": 34,
+        "issr": 26,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W1515827909",
+      "title": "Column-oriented database management systems",
+      "year": 2013,
+      "type": "dissertation",
+      "authors": [
+        "David Mo\u017eina"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "In the following thesis I will present column-oriented database. Among other things, I will answer on a question why there is a need for a column-oriented database. In recent years there have been a lot of attention regarding a column-oriented database, even if the existence of a columnar database management systems dates back in the early seventies of the last century. I will compare both systems for a database management \u2013 a colum-oriented database system and a row-oriented database system and describe key features of the column-oriented database that allow faster query execution. In the practical part I will introduce two different techniques that can be used to implement a columnar-oriented database design in row-oriented database management system. This two techniques are Vertical partitioning and Index organized table (IOT). I will compare the performance of previous two techniques, row-store and a column-store and show that the row-store performance is significaly slower on analytical queries then a column-store.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1515827909"
+      ],
+      "search_rank": 28,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Thesis on column-oriented DBMSs showing faster analytical queries, but purely relational with no nested data, interactivity focus, or petabyte scale.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2852,
+        "cocitation": 0.2394
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 48,
+        "internal": 36,
+        "issr": 31,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W2083168373",
+      "title": "Implementation of Column-Oriented Database in POSTGRESQL for Optimization of Read-Only Queries",
+      "year": 2012,
+      "type": "conference-paper",
+      "authors": [
+        "Aditi D. Andurkar"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 1,
+      "doi": "https://doi.org/10.5121/csit.2012.2343",
+      "abstract": "The era of column-oriented database systems has truly begun with open source database systems like C-Store, MonetDb, LucidDb and commercial ones like Vertica. Column-oriented database stores data column-by-column which means it stores information of single attribute collectively. The need for Column-oriented database arose from the need of business intelligence for efficient decision making where traditional row-oriented database gives poor performance. PostgreSql is an open source row-oriented and most widely used relational database management system which does not have facility for storing data in column-oriented fashion. In our work we propose the best method for implementing column-store on top of rowstore in PostgreSql along with successful design and implementation of the same.",
+      "references": [
+        "W2063601856",
+        "W2069325139",
+        "W2074125039",
+        "W2099427938",
+        "W2123686039",
+        "W2138512691",
+        "W2144839430",
+        "W2161437384",
+        "W7024367303",
+        "W7096976119"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2083168373"
+      ],
+      "search_rank": 38,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Implements column storage in PostgreSQL to speed read-only queries, but no nested data, interactivity, or petabyte-scale focus.",
+      "cocitation": null,
+      "coupling": 0.03968253968253969,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2634,
+        "internal": 0.2331,
+        "issr": 0.3286,
+        "cocitation": 0.2394
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 39,
+        "internal": 37,
+        "issr": 20,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W1678529612",
+      "title": "Column-Oriented Table Access Using STIL: Fast Analysis of Very Large Tables",
+      "year": 2008,
+      "type": "conference-paper",
+      "authors": [
+        "Mark B. Taylor",
+        "C. G. Page"
+      ],
+      "venue": "Bristol Research (University of Bristol)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "By use of column-oriented storage and file mapping, great improvements in efficiency over more conventional methods can be made for some important kinds of access to large and very large tabular datasets. These techniques have been implemented in the STIL library, enabling their use in the established table analysis applications TOPCAT and STILTS. Benchmarks are presented which show certain common analysistasks running 10--40 times faster than their MySQL equivalents. Applied to datasets in the range hundreds of Mbyte to hundreds of Gbyte this speedup can be put to good use both on the desktop and at the datacenter to bring new regimes of data exploration within practical reach.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1678529612"
+      ],
+      "search_rank": 41,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Clearly column-oriented storage with fast analysis, but only GB-scale tables and no nested data or petabyte scale.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2634,
+        "internal": 0.2331,
+        "issr": 0.2852,
+        "cocitation": 0.2394
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 40,
+        "internal": 38,
+        "issr": 32,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W7135782096",
+      "title": "C-store: storing relational data by columns",
+      "year": 2009,
+      "type": "dissertation",
+      "authors": [
+        "Petr \u010c\u00e1stek"
+      ],
+      "venue": "Digital Repository (National Repository of Grey Literature)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Non standard approach to the implementation of relational databases this work implements a database system storing the data by columns instead of rows. It is based on the C Store system design and is limited only to the fundamental solution issues. Two areas are being solved: the initial creation of the database, including import of static database data from another source, and querying. The database does not store the data in tables but in projections groups of columns of the same length. By using this database layout it is possible to evaluate queries faster than with database storing by rows as the database engine does not have to read irrelevant columns. Querying is allowed by providing an execution plan consisting of the C Store query operators that work with columns or projections. Composition of these operators can replace queries in SQL notation. This work sets the rules of behavior of various operators, implements these operators and also mentions the optimization of the execution plan. The optimization also includes a C Store system extension providing direct access to data items, which in some cases radically reduce the amount of IO operations. The practical output of the work is a library that provides a programming interface for database access and manipulation.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7135782096"
+      ],
+      "search_rank": 46,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Implements C-Store columnar storage with faster queries, but no nested data handling or petabyte-scale targeting.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2852,
+        "cocitation": 0.2394
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 49,
+        "internal": 39,
+        "issr": 33,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W3009152278",
+      "title": "Building An Elastic Query Engine on Disaggregated Storage",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Midhul Vuppalapati",
+        "Justin Miron",
+        "Rachit Agarwal",
+        "Dan Truong",
+        "Ashish Motivala",
+        "Thierry Cruanes"
+      ],
+      "venue": "Networked Systems Design and Implementation",
+      "venue_type": "conference",
+      "citations": 175,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W1579147384",
+        "W1589020577",
+        "W1967091776",
+        "W2006761638",
+        "W2072764742",
+        "W2074935284",
+        "W2093941454",
+        "W2121542813",
+        "W2129542763",
+        "W2130642985",
+        "W2149877754",
+        "W2168595508",
+        "W2577489668",
+        "W2604701668",
+        "W2756779857",
+        "W2813776146",
+        "W2899160556",
+        "W4229957475"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3009152278"
+      ],
+      "search_rank": 58,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Elastic query engine on disaggregated storage suggests large-scale analytics, but no evidence of columnar storage, nested data, or petabyte scale from the title alone.",
+      "cocitation": 0.021938775510204084,
+      "coupling": 0.02067122499730504,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.4307,
+        "internal": 0.2044,
+        "issr": 0.2681,
+        "cocitation": 0.2355
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 20,
+        "internal": 50,
+        "issr": 39,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W2789596806",
+      "title": "PosDB: An Architecture Overview",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "George A. Chernishev",
+        "Vladimir Alexandrovich Galaktionov",
+        "Valentin Grigorev",
+        "Evgeniy Klyuchikov",
+        "Kirill K. Smirnov"
+      ],
+      "venue": "Programming and Computer Software",
+      "venue_type": "journal",
+      "citations": 10,
+      "doi": "https://doi.org/10.1134/s0361768818010024",
+      "abstract": "PosDB is an engine of a disk-based column-store DBMS designed for processing OLAP queries in a shared nothing environment. It is written completely from scratch and aims to become a platform for studying the distributed query processing in column-stores. This paper presents the first comprehensive description of the system. The presentation begins with the history of column-stores in order to clarify the reasons of their success. Next, the creation of a new system is justified, and an overview of its architecture is given. Finally, all its components are described in detail. Currently, query execution in PosDB is based on the Volcano model with block-oriented processing and late materialization. Various physical operators have been developed for relational operations such as join, aggregation, and selection. Some auxiliary operators were developed to support intraquery parallelism and network communication. Data distribution is achieved using horizontal range partitioning and data replication. The current version of PosDB can execute all queries from the Star Schema Benchmark in both centralized and distributed environments.",
+      "references": [
+        "W181564082",
+        "W221792252",
+        "W1521148341",
+        "W1570893074",
+        "W1573460030",
+        "W1594783524",
+        "W1605782097",
+        "W1800534043",
+        "W1970298499",
+        "W1997020216",
+        "W1999883293",
+        "W2005112390",
+        "W2026354416",
+        "W2041668559",
+        "W2058178853",
+        "W2064619860",
+        "W2069433961",
+        "W2085601491",
+        "W2106771621",
+        "W2112101330",
+        "W2114474644",
+        "W2123686039",
+        "W2124624809",
+        "W2124851765",
+        "W2130642985",
+        "W2132019011",
+        "W2133300302",
+        "W2144839430",
+        "W2158237121",
+        "W2169333950",
+        "W2171543585",
+        "W2173217535",
+        "W2269824762",
+        "W2426624872",
+        "W2603980949",
+        "W2619513240",
+        "W4233550397",
+        "W4240972220",
+        "W4244180879"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2789596806"
+      ],
+      "search_rank": 23,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "A distributed column-store DBMS for OLAP queries, but purely relational with no nested structures, interactivity claims, or petabyte-scale focus.",
+      "cocitation": 0.0,
+      "coupling": 0.02392571543009356,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3381,
+        "internal": 0.2331,
+        "issr": 0.2888,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 27,
+        "internal": 33,
+        "issr": 29,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W3203073056",
+      "title": "Evaluating Lightweight Integer Compression Algorithms in Column-Oriented In-Memory DBMS.",
+      "year": 2021,
+      "type": "conference-paper",
+      "authors": [
+        "Linus Heinzl",
+        "Ben Hurdelhey",
+        "Martin Boissier",
+        "Michael Perscheid",
+        "Hasso Plattner"
+      ],
+      "venue": "Very Large Data Bases",
+      "venue_type": "conference",
+      "citations": 11,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W1791987072",
+        "W1999003664",
+        "W2006296837",
+        "W2032866865",
+        "W2104003087",
+        "W2107745473",
+        "W2123686039",
+        "W2136390693",
+        "W2144839430",
+        "W2156000104",
+        "W2341510490",
+        "W2396727930",
+        "W2439390339",
+        "W2558012959",
+        "W2605002790",
+        "W2758508602",
+        "W2795300088",
+        "W2806056912",
+        "W2903881938",
+        "W2927747968",
+        "W2934461450",
+        "W2950461515",
+        "W2951870329",
+        "W3011207305",
+        "W3081593267",
+        "W3084651990",
+        "W3152363703",
+        "W3163308175",
+        "W3174394491",
+        "W3175356203",
+        "W3175907350"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3203073056"
+      ],
+      "search_rank": 26,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract; title indicates compression in column-oriented in-memory DBMSs, involving columnar storage and fast queries but not nested data or petabyte scale.",
+      "cocitation": 0.0,
+      "coupling": 0.020417990199220908,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3419,
+        "internal": 0.2331,
+        "issr": 0.2806,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 25,
+        "internal": 35,
+        "issr": 36,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W4404317166",
+      "title": "Darwin: A DRAM-Based Multi-Level Processing-in-Memory Architecture for Column-Oriented Database",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Donghyuk Kim",
+        "Jaeyoung Kim",
+        "Wontak Han",
+        "Jongsoon Won",
+        "Haerang Choi",
+        "Yongkee Kwon",
+        "Joo-Young Kim"
+      ],
+      "venue": "IEEE Transactions on Emerging Topics in Computing",
+      "venue_type": "journal",
+      "citations": 9,
+      "doi": "https://doi.org/10.1109/tetc.2024.3493132",
+      "abstract": "We propose Darwin, a practical LRDIMM-based multi-level Processing-in-memory (PIM) architecture for data analytics, which exploits the internal bandwidth of DRAM using the bank-, bank group-, chip-, and rank-level parallelisms. Considering the properties of data analytics operators and DRAM's area constraints, Darwin maximizes the internal bandwidth by placing the PIM processing units, buffers, and control circuits across the hierarchy of DRAM. Darwin supports a novel PIM instruction architecture that concatenates instructions for multiple thread executions on bank group processing entities, addressing the command bottleneck by enabling separate control of up to 512 different in-memory processing units simultaneously. We build a cycle-accurate simulation framework to evaluate Darwin with various DRAM configurations, optimization schemes and workloads. Darwin achieves up to 14.7\u00d7 speedup over the non-optimized version, leveraging many optimization schemes. Darwin architecture achieves 4.0 \u00d7 \u221243.9\u00d7 higher throughput and reduces energy consumption by 85.7% than the baseline CPU system (Intel Xeon Gold 6226 + 4 channels of DDR4-2933) for essential data analytics operators. Compared to the state-of-the-art PIM, Darwin achieves up to 7.5\u00d7 and 7.1\u00d7 in the basic query operators and TPC-H queries, respectively. Darwin in GDDR6 configuration requires only 5.6% area overhead, suggesting a promising PIM solution for the future main memory system.",
+      "references": [
+        "W3118130",
+        "W1521148341",
+        "W1791587242",
+        "W1982685588",
+        "W2012541386",
+        "W2038412523",
+        "W2072764742",
+        "W2103028615",
+        "W2124851765",
+        "W2141389982",
+        "W2143522680",
+        "W2162639668",
+        "W2166955231",
+        "W2170257519",
+        "W2398519237",
+        "W2405670011",
+        "W2406955896",
+        "W2548941637",
+        "W2724920573",
+        "W2761132374",
+        "W2765234579",
+        "W2766489088",
+        "W2791561716",
+        "W2896090304",
+        "W2905687955",
+        "W2919115771",
+        "W2950590973",
+        "W2979719709",
+        "W2979874885",
+        "W2997464342",
+        "W2998432270",
+        "W3005997294",
+        "W3016765354",
+        "W3016903199",
+        "W3032789239",
+        "W3042598257",
+        "W3043023836",
+        "W3099436583",
+        "W3100710793",
+        "W3115641744",
+        "W3135001592",
+        "W3158275024",
+        "W3158634533",
+        "W3189166979",
+        "W3191222816",
+        "W3207399097",
+        "W4221001402",
+        "W4225739994",
+        "W4226126604",
+        "W4241439505",
+        "W4280496502",
+        "W4281621462",
+        "W4281731825",
+        "W4301607055",
+        "W4381326936",
+        "W4386763995",
+        "W4389476267",
+        "W4390280304"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4404317166"
+      ],
+      "search_rank": 48,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "PIM architecture for column-oriented databases with fast operators, but no nested data or petabyte-scale focus.",
+      "cocitation": 0.0,
+      "coupling": 0.02020132807237137,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3339,
+        "internal": 0.2331,
+        "issr": 0.2801,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 28,
+        "internal": 40,
+        "issr": 38,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W1603642881",
+      "title": "Big Data Query Parallelization",
+      "year": 2013,
+      "type": "dissertation",
+      "authors": [
+        "Julien Ribon"
+      ],
+      "venue": "Repository for Publications and Research Data (ETH Zurich)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.3929/ethz-a-009767753",
+      "abstract": "The amount of data stored worldwide has reached the exabyte range (one quintillion of bytes). The first generation of databases based on relational algebra is hitting its limits. Therefore, companies dealing with Big Data such as Google, Facebook, or Twitter had to come up with their own frameworks and database systems in order to cope with such data scale. In parallel, a second generation of databases based on a semi-structured model like XML, YAML, or JSON rather than traditional relation databases has been emerging during the last ten years. All these systems are part of the NoSQL family which provides higher scalability and availability than traditional relational databases. In order for storage systems to scale, the data is partitioned horizontally into shards that are then replicated across several nodes. As for querying at large scales, declarative -parallelizable and highly optimizable -query languages are needed. This is what XQuery is to XML.Since the core of XQuery is free of side-effects, a huge parallelization potential lies in the execution of programs written in this language. Data-intensive queries can be distributed on a farm of computers, each of them working on a shard, while computation-intensive queries can be parallelized by duplicating sub-parts of the query plan. In this master's thesis, we investigate how execution of queries on a large amount of highly distributed data can best be orchestrated using XQuery. We come up with use cases to clearly illustrate the parallelization challenges, and present a logical model, called the Tree-Hammock pattern, that allows to parallelize XQuery programs. We also design and implement a framework which exposes parallelization capabilities to XQuery developers and allows them to manually parallelize their queries.A first version of the parallelization infrastructure is developed on top of the 28msec's platform and used to evaluate some of the use cases presented in this thesis. Experiments are then carried out to validate our approach and demonstrate performance improvements compared to sequential query processing, as well as to study which factors have the most impact on our framework.iii",
+      "references": [
+        "W204770603",
+        "W1570320352",
+        "W1581906976",
+        "W1606108344",
+        "W1970196737",
+        "W1997020216",
+        "W2002075602",
+        "W2065661737",
+        "W2074935284",
+        "W2104777670",
+        "W2106397943",
+        "W2112101330",
+        "W2173213060",
+        "W2182307229",
+        "W2282938285",
+        "W2408744229"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1603642881"
+      ],
+      "search_rank": 17,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "XQuery parallelization over nested semi-structured XML at big data scale, but not columnar storage or interactive query processing.",
+      "cocitation": null,
+      "coupling": 0.038536501994615106,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2044,
+        "internal": 0.2044,
+        "issr": 0.2973,
+        "cocitation": 0.2107
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 50,
+        "internal": 41,
+        "issr": 27,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W1571316056",
+      "title": "A Vision Towards Column-Oriented Databases",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "Punam Bajaj",
+        "Simranjit Kaur Dhindsa"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 1,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W2005112390",
+        "W2085601491",
+        "W2134761497"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1571316056"
+      ],
+      "search_rank": 18,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Title indicates column-oriented databases, but with no abstract there is no evidence of nested data, interactivity, or petabyte scale.",
+      "cocitation": null,
+      "coupling": 0.05259364230028861,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2347,
+        "internal": 0.2044,
+        "issr": 0.33,
+        "cocitation": 0.2107
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 44,
+        "internal": 42,
+        "issr": 19,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W2329906541",
+      "title": "A Storage Polarization Scheme for Column-oriented Database Systems",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Siwoo Byun"
+      ],
+      "venue": "Journal of Convergence Information Technology",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.4156/jcit.vol8.issue11.48",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2329906541"
+      ],
+      "search_rank": 33,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A column-oriented storage scheme, but no evidence of nested data handling, interactive querying, or petabyte-scale targets.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2044,
+        "internal": 0.2044,
+        "issr": 0.2565,
+        "cocitation": 0.2107
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 51,
+        "internal": 43,
+        "issr": 42,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W2573826490",
+      "title": "Model-Driven Integration of Compression Algorithms in Column-Store Database Systems.",
+      "year": 2016,
+      "type": "conference-paper",
+      "authors": [
+        "Juliana Hildebrandt",
+        "Dirk Habich",
+        "Wolfgang Lehner"
+      ],
+      "venue": "CEUR Workshop Proceedings",
+      "venue_type": "conference",
+      "citations": 1,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W169702471",
+        "W172082822",
+        "W570690303",
+        "W1791987072",
+        "W1987238352",
+        "W2003033664",
+        "W2041668559",
+        "W2046845773",
+        "W2068235152",
+        "W2092505860",
+        "W2104027502",
+        "W2106771621",
+        "W2123686039",
+        "W2140453381",
+        "W2156000104",
+        "W2160900894",
+        "W2341510490",
+        "W2401079970",
+        "W2404056497",
+        "W2404395772",
+        "W4244180879"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2573826490"
+      ],
+      "search_rank": 42,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About compression in column-store systems, but no evidence of nested data, interactive queries, or petabyte scale.",
+      "cocitation": null,
+      "coupling": 0.006363362902676771,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2347,
+        "internal": 0.2044,
+        "issr": 0.2224,
+        "cocitation": 0.2107
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 45,
+        "internal": 44,
+        "issr": 51,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W3001883070",
+      "title": "Column-Oriented Join Order Optimization in Column Store Systems",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Mei Wang",
+        "Xuchen Lu",
+        "Le Jiajin"
+      ],
+      "venue": "Journal of Computer Research and Development",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3001883070"
+      ],
+      "search_rank": 43,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Column-store join optimization only; no nested data, interactivity, or petabyte-scale evidence.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2044,
+        "internal": 0.2044,
+        "issr": 0.2565,
+        "cocitation": 0.2107
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 52,
+        "internal": 45,
+        "issr": 43,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W3021547157",
+      "title": "Columnar Databases",
+      "year": 2014,
+      "type": "book-chapter",
+      "authors": [
+        "William McKnight"
+      ],
+      "venue": "Elsevier eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1016/b978-0-12-408056-0.00005-9",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3021547157"
+      ],
+      "search_rank": 45,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "General overview of columnar databases with no evidence of nested data, interactive queries, or petabyte scale.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2044,
+        "internal": 0.2044,
+        "issr": 0.2565,
+        "cocitation": 0.2107
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 53,
+        "internal": 46,
+        "issr": 44,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W7214321733",
+      "title": "Columnar/OLAP Databases: Large-Scale Aggregation",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Gabor Koos"
+      ],
+      "venue": "Apress eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/979-8-8688-2709-9_2",
+      "abstract": "This chapter will cover columnar (OLAP) databases and explain why they are fundamental to large-scale analytical workloads, and provide a framework for reasoning about when\u2014and when not\u2014to use them in a modern data stack. You will learn how analytical queries differ from transactional workloads, why traditional row-oriented databases struggle as data volumes grow, and how columnar storage, compression, and execution models are designed specifically to address these challenges. By the end of this chapter, you will understand the core architectural principles behind columnar databases, the trade-offs they make, and how to reason about when\u2014and when not\u2014to use them in a modern data stack.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7214321733"
+      ],
+      "search_rank": 47,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Chapter on columnar OLAP databases for large-scale aggregation, but no nested data, interactivity, or petabyte specifics.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2044,
+        "internal": 0.2044,
+        "issr": 0.2565,
+        "cocitation": 0.2107
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 54,
+        "internal": 47,
+        "issr": 45,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W2158056686",
+      "title": "The family of mapreduce and large-scale data processing systems",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Sherif Sakr",
+        "Anna Liu",
+        "Ayman G. Fayoumi"
+      ],
+      "venue": "ACM Computing Surveys",
+      "venue_type": "journal",
+      "citations": 208,
+      "doi": "https://doi.org/10.1145/2522968.2522979",
+      "abstract": "In the last two decades, the continuous increase of computational power has produced an overwhelming flow of data which has called for a paradigm shift in the computing architecture and large-scale data processing mechanisms. MapReduce is a simple and powerful programming model that enables easy development of scalable parallel applications to process vast amounts of data on large clusters of commodity machines. It isolates the application from the details of running a distributed program such as issues on data distribution, scheduling, and fault tolerance. However, the original implementation of the MapReduce framework had some limitations that have been tackled by many research efforts in several followup works after its introduction. This article provides a comprehensive survey for a family of approaches and mechanisms of large-scale data processing mechanisms that have been implemented based on the original idea of the MapReduce framework and are currently gaining a lot of momentum in both research and industrial communities. We also cover a set of introduced systems that have been implemented to provide declarative programming interfaces on top of the MapReduce framework. In addition, we review several large-scale data processing systems that resemble some of the ideas of the MapReduce framework for different purposes and application scenarios. Finally, we discuss some of the future research directions for implementing the next generation of MapReduce-like solutions.",
+      "references": [
+        "W60117112",
+        "W126394981",
+        "W134051198",
+        "W144096106",
+        "W182911965",
+        "W205696660",
+        "W1493893823",
+        "W1495663756",
+        "W1509301014",
+        "W1575324001",
+        "W1794174336",
+        "W1834532152",
+        "W1861377444",
+        "W1889066674",
+        "W1896160955",
+        "W1975283025",
+        "W1976597724",
+        "W1976860187",
+        "W1978924650",
+        "W1981420413",
+        "W1984979859",
+        "W1986017822",
+        "W1987004884",
+        "W1993433750",
+        "W1993892970",
+        "W1994986714",
+        "W1997020216",
+        "W2001782903",
+        "W2003500287",
+        "W2010279913",
+        "W2010929544",
+        "W2013344760",
+        "W2013373704",
+        "W2017194553",
+        "W2022865143",
+        "W2026705124",
+        "W2027720485",
+        "W2034616054",
+        "W2035355147",
+        "W2035367810",
+        "W2035543557",
+        "W2038685484",
+        "W2040395858",
+        "W2043099794",
+        "W2044490410",
+        "W2045271686",
+        "W2049160854",
+        "W2060280513",
+        "W2062028408",
+        "W2065259291",
+        "W2070162726",
+        "W2074935284",
+        "W2075620950",
+        "W2075854425",
+        "W2077677671",
+        "W2081186283",
+        "W2083541728",
+        "W2089247435",
+        "W2095223744",
+        "W2096125134",
+        "W2096544401",
+        "W2097745829",
+        "W2098935637",
+        "W2100830825",
+        "W2102294813",
+        "W2102440263",
+        "W2102458936",
+        "W2104599107",
+        "W2106019582",
+        "W2109282506",
+        "W2110086534",
+        "W2110173188",
+        "W2110317924",
+        "W2112013978",
+        "W2112485457",
+        "W2114303224",
+        "W2114854276",
+        "W2116420167",
+        "W2116440993",
+        "W2119400430",
+        "W2119528150",
+        "W2119714163",
+        "W2120458882",
+        "W2121509107",
+        "W2122950698",
+        "W2125520775",
+        "W2125775320",
+        "W2125816831",
+        "W2126547925",
+        "W2127164716",
+        "W2128912667",
+        "W2131314981",
+        "W2131629857",
+        "W2131975293",
+        "W2133473621",
+        "W2137152505",
+        "W2142031898",
+        "W2145812340",
+        "W2151930506",
+        "W2152191782",
+        "W2153329411",
+        "W2153889808",
+        "W2153977620",
+        "W2154894831",
+        "W2156546605",
+        "W2157355837",
+        "W2162709812",
+        "W2163669329",
+        "W2167927436",
+        "W2169387919",
+        "W2169724035",
+        "W2170425001",
+        "W2170616854",
+        "W2172220707",
+        "W2173213060",
+        "W2182307229",
+        "W2189465200",
+        "W2242459625",
+        "W2293919922",
+        "W2294316975",
+        "W2295114861",
+        "W2296349066",
+        "W2296425978",
+        "W2408744229",
+        "W2624660963",
+        "W4238584892",
+        "W4245268933",
+        "W7026342688"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2158056686"
+      ],
+      "search_rank": 51,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Survey of MapReduce-family large-scale data processing systems touches petabyte-scale batch workloads but not columnar storage, nested data, or interactive queries specifically.",
+      "cocitation": 0.004081632653061225,
+      "coupling": 0.05460316107925876,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.4382,
+        "internal": 0.2044,
+        "issr": 0.3344,
+        "cocitation": 0.2102
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 18,
+        "internal": 48,
+        "issr": 18,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W1514659981",
+      "title": "Query execution in column-oriented database systems",
+      "year": 2008,
+      "type": "dissertation",
+      "authors": [
+        "Samuel R. Madden",
+        "Daniel J. Abadi"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 21,
+      "doi": null,
+      "abstract": "There are two obvious ways to map a two-dimension relational database table onto a one-dimensional storage interface: store the table row-by-row, or store the table column-by-column. Historically, database system implementations and research have focused on the row-by row data layout, since it performs best on the most common application for database systems: business transactional data processing. However, there are a set of emerging applications for database systems for which the row-by-row layout performs poorly. These applications are more analytical in nature, whose goal is to read through the data to gain new insight and use it to drive decision making and planning. In this dissertation, we study the problem of poor performance of row-by-row data layout for these emerging applications, and evaluate the column-by-column data layout opportunity as a solution to this problem. There have been a variety of proposals in the literature for how to build a database system on top of column-by-column layout. These proposals have different levels of implementation effort, and have different performance characteristics. If one wanted to build a new database system that utilizes the column-by-column data layout, it is unclear which proposal to follow. This dissertation provides (to the best of our knowledge) the only detailed study of multiple implementation approaches of such systems, categorizing the different approaches into three broad categories, and evaluating the tradeoffs between approaches. We conclude that building a query executor specifically designed for the column-by-column query layout is essential to achieve good performance. Consequently, we describe the implementation of C-Store, a new database system with a storage layer and query executor built for column-by-column data layout. We introduce three new query execution techniques that significantly improve performance. First, we look at the problem of integrating compression and execution so that the query executor is capable of directly operating on compressed data. This improves performance by improving I/O (less data needs to be read off disk), and CPU (the data need not be decompressed). We describe our solution to the problem of executor extensibility\u2014how can new compression techniques be added to the system without having to rewrite the operator code? Second, we analyze the problem of tuple construction (stitching together attributes from multiple columns into a row-oriented tuple). Tuple construction is required when operators need to access multiple attributes from the same tuple; however, if done at the wrong point in a query plan, a significant performance penalty is paid. We introduce an analytical model and some heuristics to use that help decide when in a query plan tuple construction should occur. Third, we introduce a new join technique, the invisible join that improves performance of a specific type of join that is common in the applications for which column-by-column data layout is a good idea. Finally, we benchmark performance of the complete C-Store database system against other column-oriented database system implementation approaches, and against row-oriented databases. We benchmark two applications. The first application is a typical analytical application for which column-by-column data layout is known to outperform row-by-row data layout. The second application is another emerging application, the Semantic Web, for which column-oriented database systems are not currently used. We find that on the first application, the complete C-Store system performed 10 to 18 times faster than alternative column-store implementation approaches, and 6 to 12 times faster than a commercial database system that uses a row-by-row data layout. On the Semantic Web application, we find that C-Store outperforms other state-of-the-art data management techniques by an order of magnitude, and outperforms other common data management techniques by almost two orders of magnitude. Benchmark queries, which used to take multiple minutes to execute, can now be answered in several seconds. (Copies available exclusively from MIT Libraries, Rm. 14-0551, Cambridge, MA 02139-4307. Ph. 617-253-5668; Fax 617-253-1690.)",
+      "references": [
+        "W11308288",
+        "W21419474",
+        "W29172951",
+        "W97077349",
+        "W125925666",
+        "W126684907",
+        "W163708704",
+        "W1504439773",
+        "W1539367018",
+        "W1546274087",
+        "W1547206386",
+        "W1561200998",
+        "W1570477871",
+        "W1576757369",
+        "W1600355623",
+        "W1605782097",
+        "W1806858515",
+        "W1812636409",
+        "W1993819379",
+        "W1996406244",
+        "W2056007277",
+        "W2060108852",
+        "W2063601856",
+        "W2068644217",
+        "W2069325139",
+        "W2099427938",
+        "W2101566835",
+        "W2105326258",
+        "W2107745473",
+        "W2108392934",
+        "W2111967617",
+        "W2112132204",
+        "W2116420167",
+        "W2122962290",
+        "W2123686039",
+        "W2124851765",
+        "W2130642985",
+        "W2132019011",
+        "W2134964460",
+        "W2138489156",
+        "W2138512691",
+        "W2140453381",
+        "W2140646908",
+        "W2144361113",
+        "W2144839430",
+        "W2145055832",
+        "W2152580645",
+        "W2153485419",
+        "W2156000104",
+        "W2157979971",
+        "W2161437384",
+        "W2165286227",
+        "W2167911783",
+        "W2187405563",
+        "W2341510490"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1514659981"
+      ],
+      "search_rank": 13,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Dissertation on column-oriented query execution for analytical workloads, but no nested data, interactivity, or petabyte-scale focus.",
+      "cocitation": 0.001360544217687075,
+      "coupling": 0.011217259228138435,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.3397,
+        "internal": 0.2778,
+        "issr": 0.2315,
+        "cocitation": 0.2063
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 26,
+        "internal": 24,
+        "issr": 49,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W2098966262",
+      "title": "Information systems playground\u2014the target infrastructure: Scaling Astro-WISE into the petabyte range",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Andrey N. Belikov",
+        "Fokke Dijkstra",
+        "Hans Gankema",
+        "Jeroen B. A. N. van Hoof",
+        "R. M. Koopman"
+      ],
+      "venue": "Experimental Astronomy",
+      "venue_type": "journal",
+      "citations": 6,
+      "doi": "https://doi.org/10.1007/s10686-011-9262-1",
+      "abstract": "The Target infrastructure has been specially built as a storage and compute infrastructure for the information systems derived from Astro-WISE. This infrastructure will be used by several applications that collaborate in the area of information systems within the Target project. It currently consists of 10 PB of storage and thousands of computational cores. The infrastructure has been constructed based on the requirements of the applications. The storage is controlled by the Global Parallel File System of IBM. This file system takes care of the required flexibility by combining storage hardware with different characteristics into a single file system. It is also very scalable, which allows the system to be extended into the future, while replacing old hardware with new technology.",
+      "references": [
+        "W1575777113",
+        "W1637714442",
+        "W1663866169",
+        "W1805309753",
+        "W1964658365",
+        "W2074115437",
+        "W2096695793",
+        "W2097346412",
+        "W2128525985",
+        "W2129222937",
+        "W2130451799",
+        "W2131645490",
+        "W2153583882",
+        "W2156538001",
+        "W4238584892"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2098966262"
+      ],
+      "search_rank": 57,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Petabyte-scale storage and compute infrastructure for astronomy, but no columnar storage, nested data, or interactive query processing.",
+      "cocitation": 0.0,
+      "coupling": 0.021422390014458875,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2896,
+        "internal": 0.2044,
+        "issr": 0.2543,
+        "cocitation": 0.2044
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 37,
+        "internal": 49,
+        "issr": 47,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W2599741724",
+      "title": "Survey of NoSQL Database Engines for Big Data",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Kuldeep Singh"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 4,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2599741724"
+      ],
+      "search_rank": 31,
+      "relevance": 0.25,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "General NoSQL survey that may mention column-family stores and big data but has no focus on nested data, interactive queries, or petabyte scale.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.25,
+        "citations": 0.2454,
+        "internal": 0.175,
+        "issr": 0.2271,
+        "cocitation": 0.1813
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 42,
+        "internal": 52,
+        "issr": 50,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W7172535302",
+      "title": "Optimization of Query Processing Through Nested Persistent Storage Implementation of Relational Tables",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Hammad Alenezi",
+        "Janusz R. Getta",
+        "Tianbing Xia"
+      ],
+      "venue": "American Journal of Information Science and Technology",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.11648/j.ajist.20261003.11",
+      "abstract": "Relational databases use physical design techniques such as indexing, clustering, and partitioning to improve performance without altering the logical schema seen by applications. This paper proposes nesting of persistent storage structures as a new physical optimisation technique. Related tables can be implemented as a single nested persistent storage structure, eliminating join operations when processing complex queries and removing redundant foreign key repetitions on the many side of the relationship. The paper describes two independent nesting strategies. The schema driven approach selects nesting candidates from the logical schema before any workload is known. This selection subject to storage optimisation and database organisation constraints, formulating the selection as a constrained maximum-weight branching problem. The workload driven approach determines nesting decisions subject to aggregate query processing frequencies, applying nesting transformations in descending order of join frequency. To preserve logical transparency, mapping metadata records each attribute's physical access path. The paper shows how SQL queries expressed over the logical schema can be automatically transformed into equivalent queries over the nested physical structures, keeping the nested representation hidden from applications. A prototype implementation in PostgreSQL on the TPC-H benchmark demonstrates the feasibility of the proposed approach and confirms that standard indexing techniques can recover the query performance overhead introduced by nesting. By reducing storage redundancy and eliminating join operations while remaining compatible with existing relational interfaces, the technique preserves the relational programming model.",
+      "references": [
+        "W66807521",
+        "W2089781037",
+        "W2102729564",
+        "W2117546628",
+        "W2152191782",
+        "W2185907055",
+        "W2755385361",
+        "W2992058379",
+        "W3025775630",
+        "W3029327553",
+        "W3095166039",
+        "W3131834909",
+        "W3171487259",
+        "W3173993340",
+        "W3216464615",
+        "W4292080258",
+        "W4312656534"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7172535302"
+      ],
+      "search_rank": 34,
+      "relevance": 0.25,
+      "overall": 1,
+      "scores": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Nests relational table storage to speed query processing, but this is physical row-storage optimization rather than columnar storage of nested data formats, with no petabyte scale.",
+      "cocitation": null,
+      "coupling": 0.013041013273932525,
+      "final": {
+        "relevance": 0.25,
+        "citations": 0.175,
+        "internal": 0.175,
+        "issr": 0.2085,
+        "cocitation": 0.1813
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 55,
+        "internal": 53,
+        "issr": 53,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W3049458846",
+      "title": "Extracting rules to help in the conversion of a relational database to NoSQL (column-oriented) database technology",
+      "year": 2020,
+      "type": "dissertation",
+      "authors": [
+        "Rafik Ouanouki"
+      ],
+      "venue": "Espace \u00c9TS (ETS)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "This research aims to support software engineers in their first attempt at a conversion of relational databases to a database technology recognized as better suited to cloud computing (NoSQL), which in this particular case study is HBase. To do this, an initial research activity aims to understand and clarify the notions of essential and optional characteristics in the cloud computing definition. This discussion is considered by taking the perspective of this research (i.e. a database conversion from RDB to NoSQL). Subsequently, the main contribution of this research explores the possibility of extracting database conversion rules. Two experiments were carried out to identify an initial list of conversion rules: 1. The first experiment consisted of asking participants (engineers from \u00c9cole de technologie sup\u00e9rieure) to convert a particular schema, without the use of a guide or conversion rules. Several questionnaires were completed by the participants during the experiment. The main goal of this experiment was to evaluate the need for conversion rules to help software engineers in the conversion of relational schemas to non-relational schemas. 2. The second experiment consisted of dividing the participants into sub-groups tasked to convert a single RDB relation (i.e. one-to-one) to a possible schema in HBase. The goal was to test the results of a basic relationship compared with all the schematic conversion possibilities in HBase, a particular non-relational database, and then extract the conversion rules. This experiment would show why one particular schema is better than another and would allow for the identification of conversion rules based on facts (e.g., performance measurement of a query on each of the resulting schemas). The main contributions of this thesis are: 1. A list of rules for converting relational database schemas to the schema of a non-relational database: a. Rules on data proximity; b. Rules on column families; c. Rules on data quantity; d. Rules on access patterns. 2. Clarification to the term cloud computing is also proposed by introducing the notion of mandatory and optional characteristics excluded from the most popular definition.",
+      "references": [
+        "W388536124",
+        "W397180395",
+        "W1488255798",
+        "W1509603776",
+        "W1519858174",
+        "W1556456748",
+        "W1564114037",
+        "W1564248361",
+        "W1594748481",
+        "W1598064945",
+        "W1677822096",
+        "W1964464249",
+        "W1977762250",
+        "W1985081702",
+        "W1993949541",
+        "W2012753837",
+        "W2030565040",
+        "W2032069936",
+        "W2042887355",
+        "W2047742073",
+        "W2081354636",
+        "W2130966700",
+        "W2142947709",
+        "W2153704625",
+        "W2154158105",
+        "W2162145559",
+        "W2243912027",
+        "W2275614916",
+        "W2296349066",
+        "W2540958303",
+        "W2605149445",
+        "W2752726133",
+        "W2786806247",
+        "W2899405533",
+        "W2980821238",
+        "W4239670432",
+        "W6903443146"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3049458846"
+      ],
+      "search_rank": 52,
+      "relevance": 0.25,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About converting relational schemas to column-oriented HBase, but no nested data handling, interactive querying, or petabyte scale.",
+      "cocitation": null,
+      "coupling": 0.005535601844943776,
+      "final": {
+        "relevance": 0.25,
+        "citations": 0.175,
+        "internal": 0.175,
+        "issr": 0.191,
+        "cocitation": 0.1813
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 56,
+        "internal": 54,
+        "issr": 54,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W2408576377",
+      "title": "Big Data Storage",
+      "year": 2016,
+      "type": "book-chapter",
+      "authors": [
+        "Martin Strohbach",
+        "J\u00f6rg Daubert",
+        "Herman Ravkin",
+        "Mario Lischka"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 88,
+      "doi": "https://doi.org/10.1007/978-3-319-21569-3_7",
+      "abstract": "This chapter provides an overview of big data storage technologies. It is the result of a survey of the current state of the art in data storage technologies in order to create a cross-sectorial technology roadmap. This chapter provides a concise overview of big data storage systems that are capable of dealing with high velocity, high volumes, and high varieties of data. It describes distributed file systems, NoSQL databases, graph databases, and NewSQL databases. The chapter investigates the challenge of storing data in a secure and privacy-preserving way. The social and economic impact of big data storage technologies is described, open research challenges highlighted, and three selected case studies are provided from the health, finance, and energy sector. Some of the key insights on big data storage are (1) in-memory databases and columnar databases typically outperform traditional relational database systems, (2) the major technical barrier to widespread up-take of big data storage solutions are missing standards, and (3) there is a need to address open research challenges related to the scalability and performance of graph databases.",
+      "references": [
+        "W12599678",
+        "W89955767",
+        "W135267584",
+        "W1494137514",
+        "W1511886987",
+        "W1543225912",
+        "W1590823599",
+        "W1598064945",
+        "W1995310630",
+        "W2000830239",
+        "W2026608204",
+        "W2029467255",
+        "W2053817981",
+        "W2054075931",
+        "W2072956666",
+        "W2110086534",
+        "W2110756927",
+        "W2116626915",
+        "W2118875948",
+        "W2119738171",
+        "W2138001464",
+        "W2139072600",
+        "W2149212714",
+        "W2156543375",
+        "W2163231231",
+        "W2189465200",
+        "W2282054813",
+        "W2405066551",
+        "W7052163283"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2408576377"
+      ],
+      "search_rank": 16,
+      "relevance": 0.25,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Big data storage survey that only briefly mentions columnar databases and high data volumes, with no nested data or interactive querying.",
+      "cocitation": 0.0,
+      "coupling": 0.016699804697459554,
+      "final": {
+        "relevance": 0.25,
+        "citations": 0.3715,
+        "internal": 0.175,
+        "issr": 0.2139,
+        "cocitation": 0.175
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 23,
+        "internal": 51,
+        "issr": 52,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W7111647548",
+      "title": "Survey of NoSQL database engines for bg data",
+      "year": 2015,
+      "type": "dissertation",
+      "authors": [
+        "Singh, Kuldeep"
+      ],
+      "venue": "Aaltodoc (Aalto University)",
+      "venue_type": "repository",
+      "citations": 2,
+      "doi": null,
+      "abstract": "Cloud computing is a paradigm shift that provides computing over Internet. With growing outreach of Internet in the lives of people, everyday large volume of data is generated from different sources such as cellphones, electronic gadgets, e-commerce transactions, social media, and sensors. Eventually, the size of generated data is so large that it is also referred as Big Data. Companies harvesting business opportunities in digital world need to invest their budget and time to scale their IT infrastructure for the expansion of their businesses. The traditional relational databases have limitations in scaling for large Internet scale distributed systems. To store rapidly expanding high volume Big Data efficiently, NoSQL data stores have been developed as an alternative solution to the relational databases. The purpose of this thesis is to provide a holistic overview of different NoSQL data stores. We cover different fundamental principles supporting the NoSQL data store development. Many NoSQL data stores have specific and exclusive features and properties. They also differ in their architecture, data model, storage system, and fault tolerance abilities. This thesis describes different aspects of few NoSQL data stores in detail. The thesis also covers the experiments to evaluate and compare the performance of different NoSQL data stores on a distributed cluster. In the scope of this thesis, HBase, Cassandra, MongoDB, and Riak are four NoSQL data stores selected for the benchmarking experiments.",
+      "references": [
+        "W130334606",
+        "W192446467",
+        "W319268398",
+        "W1516319412",
+        "W1526422476",
+        "W1533740939",
+        "W1600255172",
+        "W1689093460",
+        "W1964517503",
+        "W1965269973",
+        "W1967838552",
+        "W1981420413",
+        "W1985229168",
+        "W1992479210",
+        "W2011339461",
+        "W2020765652",
+        "W2025516544",
+        "W2030877481",
+        "W2050465692",
+        "W2054584570",
+        "W2068739275",
+        "W2084568010",
+        "W2087946700",
+        "W2102407227",
+        "W2104332750",
+        "W2105232714",
+        "W2114296561",
+        "W2123845384",
+        "W2129412326",
+        "W2137042154",
+        "W2153704625",
+        "W2173213060",
+        "W2185907055",
+        "W2200488424",
+        "W2341655714",
+        "W2400669547",
+        "W2424831258",
+        "W3137220996",
+        "W4244634541",
+        "W7000841819"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7111647548"
+      ],
+      "search_rank": 21,
+      "relevance": 0.083,
+      "overall": 0,
+      "scores": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Broad NoSQL survey touching big data and column-family stores, but no nested data handling, interactive querying, or petabyte-scale columnar analysis.",
+      "cocitation": null,
+      "coupling": 0.014403362134612978,
+      "final": {
+        "relevance": 0.083,
+        "citations": 0.1062,
+        "internal": 0.0581,
+        "issr": 0.0948,
+        "cocitation": 0.0644
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 58,
+        "internal": 56,
+        "issr": 56,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W2151892596",
+      "title": "Just-In-Time Data Virtualization: Lightweight Data Management with ViDa",
+      "year": 2015,
+      "type": "conference-paper",
+      "authors": [
+        "Manos Karpathiotakis",
+        "Ioannis Alagiannis",
+        "Thomas Heinis",
+        "Miguel Castelo\u2010Branco",
+        "Anastasia Ailamaki"
+      ],
+      "venue": "Infoscience (Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne)",
+      "venue_type": "repository",
+      "citations": 57,
+      "doi": null,
+      "abstract": "As the size of data and its heterogeneity increase, traditional database system architecture becomes an obstacle to data analysis. Integrating and ingesting (loading) data into databases is quickly becoming a bottleneck in face of massive data as well as increasingly heterogeneous data formats. Still, state-of-the-art approaches typically rely on copying and transforming data into one (or few) repositories. Queries, on the other hand, are often ad-hoc and supported by pre-cooked operators which are not adaptive enough to optimize access to data. As data formats and queries increasingly vary, there is a need to depart from the current status quo of static query processing primitives and build dynamic, fully adaptive architectures. We build ViDa, a system which reads data in its raw format and processes queries using adaptive, just-in-time operators. Our key insight is use of virtualization, i.e., abstracting data and manipulating it regardless of its original format, and dynamic generation of operators. ViDa's query engine is generated just-in-time; its caches and its query operators adapt to the current query and the workload, while also treating raw datasets as its native storage structures. Finally, ViDa features a language expressive enough to support heterogeneous data models, and to which existing languages can be translated. Users therefore have the power to choose the language best suited for an analysis.",
+      "references": [
+        "W31634058",
+        "W1527772953",
+        "W1552950512",
+        "W1565225458",
+        "W1579471886",
+        "W1590198000",
+        "W1593503233",
+        "W1679901020",
+        "W1980073965",
+        "W1985954365",
+        "W2010150096",
+        "W2010639459",
+        "W2033229728",
+        "W2050810837",
+        "W2059267851",
+        "W2074935284",
+        "W2075539780",
+        "W2087177601",
+        "W2093793584",
+        "W2098935637",
+        "W2100852567",
+        "W2105079611",
+        "W2106771621",
+        "W2108996071",
+        "W2110086534",
+        "W2112491581",
+        "W2113601246",
+        "W2150708135",
+        "W2155970976",
+        "W2156000708",
+        "W2161666572",
+        "W2161692763",
+        "W2173213060",
+        "W2217945669",
+        "W2288244345",
+        "W2290079659",
+        "W2295766156",
+        "W2295914203",
+        "W2339920159",
+        "W2401029678",
+        "W4206606839",
+        "W4246166885",
+        "W7097383861",
+        "W7099021709"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2151892596"
+      ],
+      "search_rank": 27,
+      "relevance": 0.083,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Virtualizes raw heterogeneous data with adaptive just-in-time querying at massive scale, but is not column-oriented and does not handle nested structures like protocol buffers.",
+      "cocitation": 0.001360544217687075,
+      "coupling": 0.03257532734031684,
+      "final": {
+        "relevance": 0.083,
+        "citations": 0.2358,
+        "internal": 0.0581,
+        "issr": 0.1349,
+        "cocitation": 0.06
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 43,
+        "internal": 57,
+        "issr": 55,
+        "cocitation": 56
+      }
+    },
+    {
+      "id": "W3159853465",
+      "title": "Evaluating query languages and systems for high-energy physics data",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Dan Graur",
+        "Ingo M\u00fcller",
+        "M. L. Proffitt",
+        "Ghislain Fourny",
+        "Gordon T. Watts",
+        "Gustavo Alonso"
+      ],
+      "venue": "Proceedings of the VLDB Endowment",
+      "venue_type": "conference",
+      "citations": 20,
+      "doi": "https://doi.org/10.14778/3489496.3489498",
+      "abstract": "In the domain of high-energy physics (HEP), query languages in general and SQL in particular have found limited acceptance. This is surprising since HEP data analysis matches the SQL model well: the data is fully structured and queried using mostly standard operators. To gain insights on why this is the case, we perform a comprehensive analysis of six diverse, general-purpose data processing platforms using an HEP benchmark. The result of the evaluation is an interesting and rather complex picture of existing solutions: Their query languages vary greatly in how natural and concise HEP query patterns can be expressed. Furthermore, most of them are also between one and two orders of magnitude slower than the domain-specific system used by particle physicists today. These observations suggest that, while database systems and their query languages are in principle viable tools for HEP, significant work remains to make them relevant to HEP researchers.",
+      "references": [
+        "W143775050",
+        "W173554183",
+        "W894089540",
+        "W1485514228",
+        "W1497498786",
+        "W1568584476",
+        "W1568607665",
+        "W1573888911",
+        "W1643747228",
+        "W1987238352",
+        "W2000832705",
+        "W2010478558",
+        "W2021888130",
+        "W2023693305",
+        "W2038412523",
+        "W2048672894",
+        "W2072627547",
+        "W2074935284",
+        "W2080766767",
+        "W2097599414",
+        "W2135375553",
+        "W2150528099",
+        "W2155970976",
+        "W2159640405",
+        "W2163728484",
+        "W2265297126",
+        "W2293133468",
+        "W2293566892",
+        "W2324773265",
+        "W2396727930",
+        "W2430301697",
+        "W2553046117",
+        "W2591528216",
+        "W2612323846",
+        "W2612759782",
+        "W2766389342",
+        "W2767190032",
+        "W2767632308",
+        "W2808073448",
+        "W2897461471",
+        "W2910741930",
+        "W2943669684",
+        "W2949762319",
+        "W2974052131",
+        "W2976857482",
+        "W3100726162",
+        "W3101664573",
+        "W3133347443",
+        "W3197563807",
+        "W3206389892",
+        "W4237407586",
+        "W4256443269",
+        "W6912980823",
+        "W6948644765",
+        "W6950536934",
+        "W6959002842",
+        "W6968414579",
+        "W7016082449"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3159853465"
+      ],
+      "search_rank": 15,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Evaluation of query languages for HEP data with no abstract evidence of columnar storage, nested structures, interactivity, or petabyte scale.",
+      "cocitation": 0.01020408163265306,
+      "coupling": 0.03640292186810481,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1333,
+        "internal": 0.1163,
+        "issr": 0.092,
+        "cocitation": 0.0145
+      },
+      "ranks": {
+        "relevance": 57,
+        "citations": 57,
+        "internal": 55,
+        "issr": 57,
+        "cocitation": 57
+      }
+    },
+    {
+      "id": "W2008116177",
+      "title": "On optimizing an SQL-like nested query",
+      "year": 1982,
+      "type": "article",
+      "authors": [
+        "Won Bae Kim"
+      ],
+      "venue": "ACM Transactions on Database Systems",
+      "venue_type": "journal",
+      "citations": 459,
+      "doi": "https://doi.org/10.1145/319732.319745",
+      "abstract": "SQL is a high-level nonprocedural data language which has received wide recognition in relational databases. One of the most interesting features of SQL is the nesting of query blocks to an arbitrary depth. An SQL-like query nested to an arbitrary depth is shown to be composed of five basic types of nesting. Four of them have not been well understood and more work needs to be done to improve their execution efficiency. Algorithms are developed that transform queries involving these basic types of nesting into semantically equivalent queries that are amenable to efficient processing by existing query-processing subsystems. These algorithms are then combined into a coherent strategy for processing a general nested query of arbitrary complexity.",
+      "references": [
+        "W2012056301",
+        "W2012802704",
+        "W2020601345",
+        "W2034409909",
+        "W2081226401",
+        "W2116436709",
+        "W2133384222",
+        "W2153329411",
+        "W2156455652",
+        "W2169012378",
+        "W2185907055"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2008116177"
+      ],
+      "search_rank": 50,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "1982 paper on optimizing nested SQL query blocks, which is nested queries not nested data structures, with no columnar or scale aspects.",
+      "cocitation": 0.001360544217687075,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2684,
+        "internal": 0.0,
+        "issr": 0.001,
+        "cocitation": 0.0019
+      },
+      "ranks": {
+        "relevance": 58,
+        "citations": 38,
+        "internal": 58,
+        "issr": 58,
+        "cocitation": 58
+      }
+    }
+  ],
+  "removed": []
+}

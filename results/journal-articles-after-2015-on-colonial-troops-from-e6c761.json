@@ -1,0 +1,3671 @@
+{
+  "request": "journal articles after 2015 on colonial troops from South Asia or Africa in WWII, not European strategic bombing",
+  "plan": {
+    "topic": "Colonial troops from South Asia or Africa serving in World War II.",
+    "queries": [
+      "colonial troops South Asia World War II",
+      "African soldiers Second World War",
+      "sepoys askaris wartime military service"
+    ],
+    "titles": [
+      {
+        "title": "Soldiers of Empire: Indian and British Troops in Malaysia and Burma, 1941-45",
+        "author": "Barkawi"
+      },
+      {
+        "title": "Fighting for Britain: African Soldiers in the Second World War",
+        "author": "Killingray"
+      },
+      {
+        "title": "The British Empire and the Second World War",
+        "author": "Jackson"
+      }
+    ],
+    "exclude": [
+      "European strategic bombing"
+    ],
+    "criteria": [
+      "Examines colonial troops from South Asia or Africa",
+      "Concerns their service or role in World War II"
+    ],
+    "year_from": 2016,
+    "year_to": null,
+    "journal_only": true,
+    "rejected": [],
+    "trusted_papers": [
+      "African Correspondents in the Second World War in Burma: Reporting on Soldiers\u2019 Experiences of Conflict, June\u2013August 1945",
+      "Between Image and Erasure",
+      "New Perspectives on West Africa and World War Two",
+      "Northern Rhodesia in the Second World War: Contribution to the Victory in Burma",
+      "Soldiers of Empire: Indian and British armies in World War II by Tarak Barkawi",
+      "The Forgotten Narratives: Mobilization, Recruitment and Wartime Experiences of World War Two African Servicemen from Southern Rhodesia, (Colonial Zimbabwe) c.1939\u20131945",
+      "Japanese Perceptions of African Soldiers in the Second World War -Insights from Wartime and Postwar Writings and Memoirs-",
+      "The African Participation and Experiences in the First and Second World Wars in Northern Rhodesia: A Historical Perspective 1914\u20131948",
+      "Photography, Colonialism, and the Archive: Photographic Representation of East African Soldiers Serving in the British Army in the Second World War",
+      "Dangerous Adventures: Using Oral History and Family Recollections to Reconstruct Male Kissi Soldiers\u2019 Lived Experiences in the Second World War of the Burma Campaign of 1943-1945"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W3107687470",
+      "title": "New Perspectives on West Africa and World War Two",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Oliver Coates"
+      ],
+      "venue": "Journal of African Military History",
+      "venue_type": "journal",
+      "citations": 17,
+      "doi": "https://doi.org/10.1163/24680966-00401007",
+      "abstract": "Focusing on Anglophone West Africa, particularly Nigeria and the Gold Coast (Ghana), this article analyses the historiography of World War Two, examining recruitment, civil defence, intelligence gathering, combat, demobilisation, and the predicament of ex-servicemen. It argues that we must avoid an overly homogeneous notion of African participation in the war, and that we should instead attempt to distinguish between combatants and non-combatants, as well as differentiating in terms of geography and education, all variables that made a significant difference to wartime labour conditions and post-war prospects. It will show how the existing historiography facilitates an appreciation of the role of West Africans in distinct theatres of combat, and examine the role of such sources as African war memoirs, journalism and photography in developing our understanding of Africans in East Africa, South and South-East Asia, and the Middle East. More generally, it will demonstrate how recent scholarship has further complicated our comprehension of the conflict, opening new fields of study such as the interaction of gender and warfare, the role of religion in colonial armed forces, and the transnational experiences of West Africans during the war. The article concludes with a discussion of the historical memory of the war in contemporary West African fiction and documentary film.",
+      "references": [
+        "W81160933",
+        "W108503575",
+        "W583848597",
+        "W610442724",
+        "W1519574445",
+        "W1603576845",
+        "W1772395154",
+        "W1963925903",
+        "W1973475797",
+        "W2000390815",
+        "W2017122535",
+        "W2025845034",
+        "W2029717299",
+        "W2053195964",
+        "W2097561927",
+        "W2097648374",
+        "W2100070615",
+        "W2100092456",
+        "W2105797990",
+        "W2121865563",
+        "W2125949699",
+        "W2126762166",
+        "W2130159178",
+        "W2153338794",
+        "W2163218572",
+        "W2194433158",
+        "W2254873880",
+        "W2275600274",
+        "W2312709301",
+        "W2330763361",
+        "W2588631302",
+        "W2621675350",
+        "W2736318807",
+        "W2949001920",
+        "W2980769445",
+        "W2995360095",
+        "W2997975177",
+        "W3034327596",
+        "W3104679202",
+        "W3108555198",
+        "W3109347926",
+        "W3110257311",
+        "W4392046653",
+        "W6980624488",
+        "W7007954799"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3107687470"
+      ],
+      "search_rank": 3,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Historiographical analysis of West African participation in WWII including recruitment, combat, and demobilisation.",
+      "cocitation": 0.037037037037037035,
+      "coupling": 0.04282767872440352,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.9351,
+        "internal": 0.7,
+        "issr": 0.9266,
+        "cocitation": 0.98
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 1,
+        "internal": 5,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W3034327596",
+      "title": "\u2018No Longer Required for Operations\u2019: Troops\u2019 Repatriation to West Africa after the Second World War, 1945\u20131950",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Emmanuel Nwafor Mordi"
+      ],
+      "venue": "The Journal of Imperial & Commonwealth History",
+      "venue_type": "journal",
+      "citations": 7,
+      "doi": "https://doi.org/10.1080/03086534.2020.1765536",
+      "abstract": "This paper deploys the historical method to critically examine the delayed post-war repatriation of West African troops from the Middle East and Southeast Asia. This previously neglected theme in the historiography of Africa and the Second World War is studied in detail. Delayed and slow troops\u2019 repatriation had bred anxiety in the metropolitan capital, indiscipline, including mutiny and passive mutiny, in the Far East as well as lowered the prestige and rating of the imperial power in the estimation of the colonised. The study questions the official attribution of the delay solely to shipping difficulties. It demonstrates that the lack of shipping space was not the obstacle to the speedy repatriation of troops. Rather there was no decision to repatriate the troops up to the time of the sudden Japanese surrender on 15 August 1945. It thus views the phenomenon as a deliberate strategy to facilitate the deployment of the soldiers for post-war garrison duties and as an army of occupation in furtherance of British strategic imperial designs in Malaya and Java. Thus, slowing down the return of West African servicemen to a long anticipated, volatile post-war militant nationalist scene was part of a broader strategic, imperial objective. It was committed to driving Britain\u2019s renewed yearning to rebuild, or at least defend what was left of its crumbling Empire.",
+      "references": [
+        "W94491006",
+        "W422773322",
+        "W629333171",
+        "W2000390815",
+        "W2005544199",
+        "W2014017133",
+        "W2017004827",
+        "W2022702116",
+        "W2041917273",
+        "W2100092456",
+        "W2100438895",
+        "W2108205421",
+        "W2118033251",
+        "W2120015548",
+        "W2130159178",
+        "W2204515155",
+        "W2336525932",
+        "W2564189574",
+        "W4255613604",
+        "W4392046653",
+        "W7046348056",
+        "W7055185848"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3034327596"
+      ],
+      "search_rank": 15,
+      "relevance": 0.75,
+      "overall": 2,
+      "scores": [
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Directly about West African colonial troops, focusing on their delayed repatriation following WWII service.",
+      "cocitation": 0.023809523809523808,
+      "coupling": 0.0742099548862069,
+      "final": {
+        "relevance": 0.75,
+        "citations": 0.6941,
+        "internal": 0.7143,
+        "issr": 0.765,
+        "cocitation": 0.705
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 13,
+        "internal": 2,
+        "issr": 6,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W4415041209",
+      "title": "African Correspondents in the Second World War in Burma: Reporting on Soldiers\u2019 Experiences of Conflict, June\u2013August 1945",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Oliver Coates"
+      ],
+      "venue": "The Journal of African History",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1017/s0021853725100613",
+      "abstract": "The four pioneering African war correspondents who travelled to Asia in 1945 develop our understanding of Africa and the Second World War. This article argues that their tour challenges the existing scholarship on the conflict in two ways. Firstly, it bridges the common divide between \u201chome\u201d and fighting fronts in our understanding of wartime Africa. Secondly, due to the correspondents\u2019 own positionality as colonial African newspapermen, it offers insights into African military service in ways not permitted by colonial and military archives. Within an overarching frame examining the tour\u2019s origin and conclusion in Africa, the article assesses the correspondents\u2019 activities in Asia in terms of their interactions with and analysis of African troops. Cumulatively, it contends that the correspondents\u2019 tour both considerably expands our understanding of African soldiers\u2019 lives in the Second World War, and also directly connects the \u201chome front\u201d with the Asian theatre of combat.",
+      "references": [
+        "W1495994503",
+        "W2025845034",
+        "W2268343331",
+        "W2269707729",
+        "W2490933673",
+        "W2621675350",
+        "W2944145158",
+        "W3168045575",
+        "W4213005893",
+        "W4362688893",
+        "W7054544388"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4415041209"
+      ],
+      "search_rank": 1,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines African troops' service in WWII Burma through African war correspondents' reporting.",
+      "cocitation": null,
+      "coupling": 0.01811339526753467,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7366,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 6,
+        "internal": 3,
+        "issr": 7,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W2944015379",
+      "title": "Between Image and Erasure",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Oliver Coates"
+      ],
+      "venue": "Radical History Review",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.1215/01636545-6942513",
+      "abstract": "Approximately 73,290 West Africans traveled to South Asia during World War II, but relatively little is known about their activities on the subcontinent. The photographs of African soldiers in India published in the British Army\u2019s RWAFF News, a Bombay-printed newspaper specifically designed for West African troops overseas, provide a rare and little-known insight into the lives of African soldiers in India. Existing accounts of African military service in India often outline the soldiers\u2019 experience of India in only very general terms and typically privilege the combat experience of troops in Burma. The images described in this brief article reveal a very different face of African overseas military service: they depict a group of soldiers visiting the Taj Mahal and encountering the Mughal monument. Although published and choreographed by the British, these images reflect a moment of South-South encounter between West Africans and India\u2019s Islamic history.",
+      "references": [
+        "W579210750",
+        "W1974738372",
+        "W2003770329",
+        "W2029717299",
+        "W2097605240",
+        "W2112031868",
+        "W2128703327",
+        "W2142372548",
+        "W2476154686",
+        "W2486490617",
+        "W2490933673",
+        "W2501833561",
+        "W2504459310",
+        "W2798717623",
+        "W3149770940",
+        "W4248963271",
+        "W4392046653"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2944015379"
+      ],
+      "search_rank": 2,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Studies West African soldiers' experiences in South Asia during WWII through photographs.",
+      "cocitation": null,
+      "coupling": 0.04337659118679666,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8309,
+        "internal": 0.7,
+        "issr": 0.7877,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 2,
+        "internal": 4,
+        "issr": 3,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W7218374484",
+      "title": "Northern Rhodesia in the Second World War: Contribution to the Victory in Burma",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Chimuka Singuwa"
+      ],
+      "venue": "Genesis: \u0438\u0441\u0442\u043e\u0440\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u044f",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.25136/2409-868x.2026.9.74379",
+      "abstract": "The Second World War was a global conflict whose consequences extended far beyond the main fronts in Europe and Asia, involving millions of soldiers from colonial territories in Africa and Asia. Nevertheless, the contribution of African troops, especially from Zambia (then Northern Rhodesia, a British protectorate in Southern Africa), is often overlooked in official historiography. This article examines the role of Northern Rhodesian soldiers in the Second World War, with particular emphasis on their participation in the Burma Campaign\u2014one of the most difficult theatres of war, highlighting their resilience, sacrifice, and the broader implications of their service for post-war African nationalism and decolonization movements. The study addresses the mechanisms of colonial recruitment, the involvement of Northern Rhodesian soldiers in combat under the harsh conditions of tropical jungles on the Allied side, and the significant impact of their contribution on the course of military operations in Southeast Asia. The methodological framework combines historical-analytical approaches, museum materials, military documents, and secondary scholarly literature to reconstruct and assess the experience of Northern Rhodesian servicemen in the Burma Campaign. The article makes an important contribution to the rethinking of colonial participation in the Second World War, revealing forgotten or deliberately marginalized aspects of history. It demonstrates that soldiers from Northern Rhodesia were not merely auxiliary colonial forces, but full-fledged participants in combat operations, capable of adapting to the harsh conditions of the jungle, building vital infrastructure, and taking part in key battles. Their courage and sacrifices played a significant role in halting the Japanese advance and ensuring Allied success in the region. Despite this, after returning home, veterans faced marginalization and a lack of proper recognition from the colonial authorities. Understanding their contribution helps to fill an important gap both in the history of Northern Rhodesia and in global memory of the Second World War.",
+      "references": [
+        "W1493935192",
+        "W2016124577",
+        "W2130159178",
+        "W2161098497",
+        "W2313081202",
+        "W2496132464",
+        "W2566190050",
+        "W2945394025",
+        "W3194047070",
+        "W3214723173",
+        "W4230963225",
+        "W4231339619",
+        "W4379516013",
+        "W4382937413",
+        "W4385702184"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7218374484"
+      ],
+      "search_rank": 5,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines Northern Rhodesian (African) soldiers' role in the WWII Burma Campaign.",
+      "cocitation": null,
+      "coupling": 0.004276668660663894,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7086,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 7,
+        "internal": 6,
+        "issr": 8,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W2904705026",
+      "title": "Soldiers of Empire: Indian and British armies in World War II by Tarak Barkawi",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Adam Prime"
+      ],
+      "venue": "Journal of Colonialism and Colonial History",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1353/cch.2018.0033",
+      "abstract": "",
+      "references": [
+        "W1990615548"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2904705026"
+      ],
+      "search_rank": 10,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Review of Barkawi's well-known book on Indian and British army soldiers' service in World War II.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 8,
+        "internal": 7,
+        "issr": 9,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W4403171916",
+      "title": "The Forgotten Narratives: Mobilization, Recruitment and Wartime Experiences of World War Two African Servicemen from Southern Rhodesia, (Colonial Zimbabwe) c.1939\u20131945",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Anotida Chikumbu"
+      ],
+      "venue": "International Journal of Military History and Historiography",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1163/24683302-bja10068",
+      "abstract": "This article discusses the mobilization, recruitment and wartime experiences of Africans who participated in the Second World War. Centred on the accounts of ex-servicemen, their families, and friends, this article argues that some Africans were either hoodwinked or forced to join the imperial forces. Consequently, they began to question their position as colonial subjects in the war. Their experiences revived anticolonial sentiments and abetted the rise of labour activism and mass nationalism in the colony during the war. The bulk of the material for this article was obtained from written family records, oral histories, and archival sources.",
+      "references": [
+        "W194535112",
+        "W419215267",
+        "W1184803916",
+        "W1510815272",
+        "W1608515955",
+        "W1966703143",
+        "W1974787170",
+        "W2049777455",
+        "W2077888155",
+        "W4245604967",
+        "W4391570392"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4403171916"
+      ],
+      "search_rank": 16,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines mobilization, recruitment, and wartime experiences of African servicemen from Southern Rhodesia in WWII.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7564,
+        "internal": 0.7,
+        "issr": 0.7,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 4,
+        "internal": 8,
+        "issr": 10,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W4210333339",
+      "title": "The Unremembered: Indian Soldiers of World War II",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Annu Palakunnathu Matthew"
+      ],
+      "venue": "Ars Orientalis",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.3998/ars.13441566.0051.009",
+      "abstract": "UNREMEMBEREDIndian Soldiers of World War II Memory . . . is the diary that we all carry about with us. -Oscar Wilde 1Here are snippets of the stories that I heard: a soldier fell into the ocean and was there so long his nails fell off; a young groom left his wife of six weeks to fight on another continent; five prisoners of war (POWs) escaped and were hidden in caves during a bitter winter in Italy; a soldier came home to find his wife remarried, thinking he was dead. These stories are from some of the 2.5 million Indians who fought in World War II (WWII; fig.1). Why are the contributions of those from South Asia barely mentioned as we mark the seventy-fifth anniversary of WWII?By 1945, two and a half million Indians had stepped forward and \"volunteered\" to take up arms for their British colonial rulers in support of the Allies. They fought in the mountains of Burma, the hills of Italy, and the deserts of North Africa. They transported artillery, repaired jeeps, and, under enemy fire, carried the wounded from the battlefield to safety. Thirty of them won Victoria Crosses, England's highest military honor, and more than eighty-seven thousand died. When I stumbled onto this underappreciated history, I was astounded by the number of people who sacrificed and died, and the fact that this is not part of our history books in India, South Asia, or globally. This is especially astonishing because WWII was truly global, with pivotal conflicts outside the European and Pacific theaters, and critical battles in British India and across Asia.I've slowly discovered that the story of these soldiers has left us with a complex and incomplete narrative of what happened as we gained independence from British colonial rule. For some context, millions of South Asian veterans of WWII returned home just as the subcontinent was preparing to split into the independent countries of India and Pakistan after being under British colonial rule for nearly two hundred years. All experienced the upheaval of the 1947 Partition of British India and its brutal ramifications, which created more than twelve million refugees and left a million dead in just three months. As I ponder this history, I would argue that South Asia's independence was brought about by the confluence of three factors. The first was the Quit India Movement launched by Mohandas Gandhi (1869-1948) in 1942, which was the final push for independence after nearly a century of trying to end British rule in India. The movement practiced nonviolent resistance against British rule. The second was the Indian National Army (INA), led by Subhas Chandra",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4210333339"
+      ],
+      "search_rank": 24,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines Indian colonial soldiers and their service in World War II.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 9,
+        "internal": 9,
+        "issr": 11,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W7144675571",
+      "title": "Japanese Perceptions of African Soldiers in the Second World War -Insights from Wartime and Postwar Writings and Memoirs-",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Yasu\u2019o Mizobe"
+      ],
+      "venue": "\u660e\u6cbb\u5927\u5b66\u56fd\u969b\u65e5\u672c\u5b66\u7814\u7a76",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "This paper examines Japanese perspectives on encounters with African soldiers during the Second World War, focusing on the India-Burma theatre. Drawing on Japanese writings, memoirs, and contemporary newspaper articles, it explores how Japanese soldiers, journalists, and others depicted African troops. The study begins by providing historical context, emphasising Japan's military campaigns in Southeast Asia and the Allied forces' deployment of African troops to the region. It analyses Japanese perceptions of African soldiers, which often combined admiration for their bravery and physical prowess with misunderstandings about their identity, including instances of mistaking them for Indian soldiers. Using primary sources such as diaries and media reports, the paper investigates representations of African soldiers in the Japanese press, particularly the Asahi Shimbun. The findings reveal both respect for the African soldiers' strength and underlying racial biases, evidenced by the use of derogatory terms. The study offers insights into cross-cultural interactions during wartime and sheds light on the Japanese imperial worldview.",
+      "references": [
+        "W2255025980",
+        "W2336525932"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7144675571"
+      ],
+      "search_rank": 32,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly studies African colonial soldiers and their role in WWII in the India-Burma theatre.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 10,
+        "internal": 10,
+        "issr": 12,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W3214723173",
+      "title": "The African Participation and Experiences in the First and Second World Wars in Northern Rhodesia: A Historical Perspective 1914\u20131948",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Bizeck Jube Phiri"
+      ],
+      "venue": "Journal of Asian and African Studies",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.1177/00219096211054909",
+      "abstract": "Unlike existing studies that examined each of the two World Wars and Africans separately, this study explores African participation and experiences in the First and Second World Wars in Northern Rhodesia (colonial Zambia) together during the period, 1914\u20131948. A lot has been written on the history of the World Wars in colonial Africa. However, there is not much literature that focuses on African participation and experiences during the two world wars. This study is focused on the core theme, that is, the role played by Africans in both World Wars. This is the main theme that informs the study. The core theme is sub-divided into the following three sub-themes: the making of the Northern Rhodesia Police under the British South African Company, BSACo, a Chartered Company that prohibited by law from housing a standing; recruitment of personnel for the Northern Rhodesia Regiment; the role played by traditional authorities in the recruitment of \u2018Askari\u2019 \u2013 the Foot Soldiers and the \u2018Tenga-Tenga\u2019 War Carriers and the role of government propaganda while bringing to the fore African agency during both Wars. Also discussed in the study is the demobilisation process in which African servicemen \u2013 the Foot Soldiers and the \u2018Tenga-Tenga\u2019 War Carriers \u2013 felt cheated by an Empire-wide system of racial discrimination and hierarchy. Although an expanded government propaganda machinery contributed to the growth of an African political voice in Northern Rhodesia during the period, 1914\u20131948, that political voice neither included nor translated to much debate or discussion about the concerns of African ex-servicemen and their personal affairs. The study equally examines how their state of affairs affected the relationship between the ex-servicemen and their traditional leaders who were active in the recruitment process that brought them into the Wars in the first place. The study concludes with the re-examination of the older arguments that African servicemen did not play an active role in nationalist politics after the World Wars, and submits otherwise, that is, that they actually did.",
+      "references": [
+        "W1564698565",
+        "W2227113298",
+        "W4247218797",
+        "W4392046653",
+        "W7008397930"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3214723173"
+      ],
+      "search_rank": 39,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines African soldiers and war carriers from Northern Rhodesia and their participation in both World Wars including WWII.",
+      "cocitation": null,
+      "coupling": 0.04742232547605513,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8309,
+        "internal": 0.8893,
+        "issr": 0.7959,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 3,
+        "internal": 1,
+        "issr": 2,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W7117741199",
+      "title": "Photography, Colonialism, and the Archive: Photographic Representation of East African Soldiers Serving in the British Army in the Second World War",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Sarah Charlotte Tehan"
+      ],
+      "venue": "Membrana \u2013 Journal of Photography Theory and Visual Culture",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.47659/mj-v8n2id150",
+      "abstract": "Visual culture has been shaped through the \"Colonial lens\", which continues to play a role in photographic practice. Historical conflict photography presents images of social upheaval and cultural interaction that demonstrate Colonialism and the Archive\u2019s role in representing our cultural historical past. A re-reading of historical photographs through a contemporary understanding can re-address visual culture. The article focuses on the representation of British East African Soldiers in the Second World War, an underrepresented group in historical remembrance. Hundreds of thousands of Africans fought for the British in the War. Unofficial photographs taken by British Officers serving alongside Africans captured Africans\u2019 forgotten role in the War. These photographs seen within the contemporary can initiate a discussion on the impact of the photographic past on the present. By readdressing these photographs and questioning the interactions contained within them, we can start to decolonise the photographic lens.",
+      "references": [
+        "W216756370",
+        "W629333171",
+        "W1987059523",
+        "W2100438895",
+        "W2555850113",
+        "W2599694156",
+        "W2883539404",
+        "W4392046653",
+        "W7027621635"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7117741199"
+      ],
+      "search_rank": 41,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines East African soldiers serving in the British Army during WWII through archival photography.",
+      "cocitation": null,
+      "coupling": 0.03956430195951254,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.78,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 11,
+        "internal": 11,
+        "issr": 4,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W7165130589",
+      "title": "Dangerous Adventures: Using Oral History and Family Recollections to Reconstruct Male Kissi Soldiers\u2019 Lived Experiences in the Second World War of the Burma Campaign of 1943-1945",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Ibrahim Sahr Momoh"
+      ],
+      "venue": "African Journal of Culture History Religion and Traditions",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.52589/ajchrt-ae4ndofx",
+      "abstract": "Kissi soldiers from Sierra Leone served as part of the Allied Forces in the Burma Campaign of 1943\u20131945, yet their experiences remain marginal in mainstream military histories. Existing archival records provide limited insight into how these men interpreted danger, displacement, and survival in a foreign war. This article uses an ethnographically informed historical reconstruction grounded in oral histories from the families of two deceased veterans and supported by archival records and secondary literature. Six narrative vignettes\u2014fictionalised but historically grounded\u2014are used to illuminate the cultural, sensory, and moral frameworks through which Kissi soldiers understood their wartime experiences. Analysis reveals that Kissi soldiers navigated the Burma Campaign through culturally grounded logics of ritual protection, ancestral presence, and ethical obligation. Their interpretations of danger, death, and environmental dislocation were shaped by cosmological frameworks carried from Upper Guinea. Racialised labour expectations placed disproportionate physical burdens on African troops, while personal objects and ritual practices served as emotional anchors. Post-war reintegration was marked by silence, spiritual imbalance, and reliance on community-based cleansing rites in the absence of institutional psychological support. Conclusion: By centring Kissi epistemologies, this article expands the cultural and comparative dimensions of Second World War history. It demonstrates that African soldiers were key to the Allied victory, active interpreters of global conflict whose embodied, moral, and cosmological experiences deepen our understanding of trauma, resilience, and the long-term implications of wartime service for men\u2019s health in contemporary Sierra Leone.",
+      "references": [
+        "W577313279",
+        "W2461101075",
+        "W2490718620",
+        "W2506306713",
+        "W2588397250",
+        "W2942635651",
+        "W2959830262",
+        "W3049300643",
+        "W3215010212",
+        "W4247217722",
+        "W4252443680",
+        "W4253891728",
+        "W4391651454",
+        "W4392046653",
+        "W4406466391",
+        "W4408314908",
+        "W4409380916",
+        "W6931315643",
+        "W7007954799"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7165130589"
+      ],
+      "search_rank": 60,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines Kissi soldiers from Sierra Leone (African colonial troops) and their WWII service in the Burma Campaign.",
+      "cocitation": null,
+      "coupling": 0.033678865745760594,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7681,
+        "cocitation": 0.7
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 12,
+        "internal": 12,
+        "issr": 5,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W2589237490",
+      "title": "The Springboks in East Africa: The role of 1 SA Survey Company (SAEC) in the East African Campaign of World War II, 1940-1941",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Elri Liebenberg"
+      ],
+      "venue": "Scientia Militaria: South African Journal of Military Studies",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.5787/44-2-1177",
+      "abstract": "As a member of the British Commonwealth, South Africa was part of Britain\u2019s war effort from September 1939 onward. When Italy entered the War on the side of Germany on 10 June 1940, the territories governed by Italy in East Africa comprised Abyssinia together with Eritrea, now part of Ethiopia, and Italian Somaliland, now part of the Somali Democratic Republic. Although pre-war plans did not anticipate that the South African (SA) Army would fight outside southern Africa, Italy\u2019s involvement in northeast Africa made it inevitable that SA troops would be deployed to the new war front. The SA forces (nicknamed \u2018Springboks\u2019 in the media) played a major role in the demise of Mussolini\u2019s East African Empire. The war was fought under extreme physical conditions, and it was especially the SAEC (South African Engineering Corps) who rendered invaluable service. By 1940 East Africa was still largely unmapped, and one of the SAEC units, 1 SA Survey Company (initially named the 1st Field Survey Company), supported by 60 Photographic Squadron of the SA Air Force (SAAF), mapped large parts of the war zone and provided essential military intelligence. Although the role the SAEC as a whole played in the East African Campaign has received attention in publications on South Africa\u2019s involvement in World War II, little attention has been paid to the essential cartographical services rendered by 1 SA Survey Company. This article deals with the formation and subsequent successful deployment of 1 SA Survey Company in Kenya, and the former Abyssinia and Somaliland, and the maps it produced for strategic and combat purposes. Attention is given to the operational structure of the Company, the mapping policy decisions the Company had to adhere to, the way the company sections operated in the field, the prevailing conditions under which the men worked, and the types of map that were produced.",
+      "references": [
+        "W2020427788",
+        "W2171199117"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2589237490"
+      ],
+      "search_rank": 18,
+      "relevance": 0.75,
+      "overall": 2,
+      "scores": [
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Details South African troops' role in the WWII East African Campaign, though as dominion rather than colonial troops.",
+      "cocitation": 0.011904761904761904,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.75,
+        "citations": 0.6707,
+        "internal": 0.525,
+        "issr": 0.57,
+        "cocitation": 0.615
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 14,
+        "internal": 16,
+        "issr": 13,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W4410298929",
+      "title": "Beer and World War: Reflections on Consumption by Troops in Nairobi, Kenya:1939-1945",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Antony Kimani Murathi",
+        "Pius Kakai",
+        "Felistus Kinyanjui"
+      ],
+      "venue": "International Journal of History and Philosophical Research",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.37745/ijhphr.13/vol13n1127",
+      "abstract": "This article examines the question of beer consumption by second world war troops in Nairobi, Kenya between 1939 and 1945. World War II was one of the most destructive conflicts in African history with regard to the human costs, the numbers of people mobilized, the scale of violence and destruction experienced. Archival sources indicate that recruitment of manpower for combat and war related labour was the most important contribution of Kenya colony to the Allied cause. In this regard, 98,240 Kenyans were recruited as askaris (soldiers) into the King\u2019s African Rifles, representing 30% of the unit\u2019s total strength during the war. Substantial debate surrounded the question of access to beer by servicemen in Africa and Europe. Some historians claim that alcohol consumption was ubiquitous during the war among servicemen of all races and ranks. The article demonstrates that beer was a vital part of the experience for the soldiers. The article examines Kenya\u2019s central role as the home of the East African force, the Eastern Fleet, and also as a war front with Italy and seeks to unravel how this impacted beer consumption in Nairobi. An equally important theme in the article is access to beer by white military men in Kenya during the turbulent war years. Analyzing the archival data and existing research on the role of Africans in the world war, this article reveals important points about war, military recruitment, beer consumption and alcoholism among combatants in the second world war. The study made extensive use of archival materials and oral interviews as primary sources. Secondary sources used to fill gaps in primary sources were books, unpublished thesis and relevant articles in journals.",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4410298929"
+      ],
+      "search_rank": 9,
+      "relevance": 0.75,
+      "overall": 2,
+      "scores": [
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Covers Kenyan askaris' WWII service but through the narrow lens of beer consumption and includes white troops.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.75,
+        "citations": 0.525,
+        "internal": 0.525,
+        "issr": 0.525,
+        "cocitation": 0.525
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 19,
+        "internal": 14,
+        "issr": 16,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W4403233962",
+      "title": "Otherness at war: Poles and World War II British Indian Army",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Paulina Stanik"
+      ],
+      "venue": "Contemporary South Asia",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1080/09584935.2024.2410710",
+      "abstract": "This essay investigates the representation of Indians and Nepalese Gurkhas of the British Indian Army in Polish Second World War memoirs. It argues that by focusing on the Other\u2019s social, religious, and physical differences, the authors constructed an exoticised image of the South Asians that contributes to the perception of war as a site of Orientalism. Since the Poles faced the British imperial army apparatus that manipulated the relations with the Other through its hierarchical organisation, the analysis explores the power relations implicated in the Polish-South Asian encounters. The study is based on excerpts from twenty memoirs written by soldiers of the Polish Armed Forces who cooperated with the British Indian Army in North Africa, the Middle East, and Italy. It is primarily concerned with manners, customs, and appearance of the South Asians to reflect the authors\u2019 emphasis on those components of their Otherness.",
+      "references": [
+        "W1524315585",
+        "W1840939257",
+        "W1966484891",
+        "W2075810535",
+        "W2149576253",
+        "W2154218297",
+        "W2476584733",
+        "W2796512859",
+        "W2798717623",
+        "W2903828745",
+        "W2927886871",
+        "W2970699948",
+        "W3043893028",
+        "W3187404861",
+        "W4214805748",
+        "W4230398889",
+        "W4232137940",
+        "W4232783842",
+        "W4236452272",
+        "W4240532372",
+        "W4248976721",
+        "W4249492826",
+        "W4250768342",
+        "W4251186526",
+        "W4253573131",
+        "W4300106171",
+        "W4396758262",
+        "W4409479880",
+        "W6894078108",
+        "W6989700741",
+        "W7037026504"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4403233962"
+      ],
+      "search_rank": 11,
+      "relevance": 0.75,
+      "overall": 2,
+      "scores": [
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines South Asian colonial troops (Indian Army, Gurkhas) in WWII, though through Polish memoir representations rather than their service directly.",
+      "cocitation": null,
+      "coupling": 0.004356068418690321,
+      "final": {
+        "relevance": 0.75,
+        "citations": 0.525,
+        "internal": 0.525,
+        "issr": 0.5338,
+        "cocitation": 0.525
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 20,
+        "internal": 15,
+        "issr": 15,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W2612745086",
+      "title": "Victor\u2019s Law?: Colonial Peoples, World War II and International Law",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Radha D\u2019Souza"
+      ],
+      "venue": "International Comparative Jurisprudence",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.13165/j.icj.2017.03.006",
+      "abstract": "Contemporary world order rests on a fault-line. On the one hand it is an interstate system founded on the legal equality of all states. On the other hand it establishes institutions that privilege a small number of states in economy and politics. This article examines the fault-line, which has widened in recent times and threatens to destabilise the order established after the end of World War II. The \u2018world\u2019 in World wars is because of the global scope of the inter-European wars. The world wars were fought over colonies, in colonial territories, with the manpower and material resources of the colonies. Yet dominant narratives about the world wars speak about the wars as a European war between European nations and write-out colonial questions, colonial contributions and more importantly for this article the colonial impulses in the writing of contemporary international law and establishment of international organisations. This paper examines the human, monetary and material contributions of India in World War II. Britain was the preeminent Empire during the world wars and India the \u2018jewel in the British Crown\u2019. India was crucial to British conduct of the world wars. At the same time racism and repression during the interwar period fuelled powerful anti-colonial movements in India. Those struggles ended the British Empire. The irony of racism against millions of people who fought and died for Britain presents many perplexing questions about the legacies of World War II for racism and international law. This article examines the responses of different European powers to the independence movements in India during the world wars and argues that the responses of different Empires of the time to the anti-colonial struggles holds the cues to understanding the widening fault-line in the international order today.",
+      "references": [
+        "W131226387",
+        "W438364532",
+        "W623356142",
+        "W1491579528",
+        "W1522770142",
+        "W1526226689",
+        "W1534968101",
+        "W1536100427",
+        "W1574382931",
+        "W1587294828",
+        "W1602499964",
+        "W1826687014",
+        "W1964085565",
+        "W1980283327",
+        "W1984949227",
+        "W2019143843",
+        "W2032299800",
+        "W2096706811",
+        "W2106069507",
+        "W2126401628",
+        "W2136033008",
+        "W2138903234",
+        "W2142580894",
+        "W2147623862",
+        "W2155356118",
+        "W2170313804",
+        "W2259293751",
+        "W2271761019",
+        "W2275913971",
+        "W2316783651",
+        "W2476618252",
+        "W2483623614",
+        "W2487082830",
+        "W2596378622",
+        "W2786147587",
+        "W2799795895",
+        "W2985484166",
+        "W3121281591",
+        "W4213369051",
+        "W4232594528",
+        "W4252127148",
+        "W4298055681",
+        "W4299319898",
+        "W4388057709",
+        "W7006032868",
+        "W7042216838",
+        "W7066381459"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2612745086"
+      ],
+      "search_rank": 35,
+      "relevance": 0.75,
+      "overall": 2,
+      "scores": [
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines India's manpower and other contributions to WWII, though framed through international law rather than troops specifically.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.75,
+        "citations": 0.6559,
+        "internal": 0.525,
+        "issr": 0.525,
+        "cocitation": 0.525
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 15,
+        "internal": 17,
+        "issr": 17,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W7236601454",
+      "title": "War and Memory in Zambia: Soldier Narratives of the First and Second World Wars",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Mutale T. Mazimba",
+        "Alfred Tembo"
+      ],
+      "venue": "International Journal of Military History and Historiography",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1163/24683302-bja10133",
+      "abstract": "Several studies exist on the wartime narratives of soldiers of the First and Second World Wars in the global north, largely because of the abundance of written sources recounting wartime experiences. Compared with the global south, there is a paucity of such materials on the African continent because local servicemen (askari) did not extensively document their war experiences in writing. Using limited literary documents, this article compares the experiences of Zambian servicemen in the two world wars, tracing a transformation from martial masculinity to memorial politics. It argues that Zambian men enlisted in both conflicts, driven by an ideology of martial masculinity that promised adult manhood through military sacrifice. However, by the end of the Second World War, veterans no longer sought validation through material performance alone. Instead, they redirected their claims to manhood and citizenship into a new arena: memorial politics.",
+      "references": [
+        "W821233247",
+        "W2016124577",
+        "W2081184454",
+        "W2100070615",
+        "W2155198316",
+        "W2600182522",
+        "W7214644751"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7236601454"
+      ],
+      "search_rank": 49,
+      "relevance": 0.75,
+      "overall": 2,
+      "scores": [
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines Zambian servicemen's narratives across both world wars, including their WWII service and its aftermath.",
+      "cocitation": null,
+      "coupling": 0.015393362427675444,
+      "final": {
+        "relevance": 0.75,
+        "citations": 0.525,
+        "internal": 0.525,
+        "issr": 0.5561,
+        "cocitation": 0.525
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 21,
+        "internal": 18,
+        "issr": 14,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W3101289575",
+      "title": "The Warfare \u2013 Welfare Nexus in French African Colonies in the Course of the First and Second World War",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Carina Schmitt"
+      ],
+      "venue": "Historical social research",
+      "venue_type": "journal",
+      "citations": 20,
+      "doi": "https://doi.org/10.12759/hsr.45.2020.2.217-238",
+      "abstract": "The effect of warfare on welfare state development in Western democracies has been a matter of growing interest among scholars. The question of how mass warfare influenced social reforms in former colonies on the other hand, has been completely neglected. This is astounding, considering the fact that most European colonial powers relied on colonial troops to maintain the colonial order, to conquer new territories, and to repress struggles for independence and colonial revolts. This contribution addresses the role of the military, warfare, and conscription for the provision of social protection in former French African colonies, particularly in French West Africa from the beginning of the 20th century until shortly after World War II. French African colonies are most likely cases to exhibit such an effect, as no other imperial power militarized its colonial societies to the extent France did. The results show that World War I and the introduction of mass conscription did not lead to any systematic handling of social issues in French West Africa. However, the militarization and the experience of the First World War formed soldiers and veterans as a societal group that started to demand social rights. This development paved the way for later social changes and major reforms in the course of World War II such as the introduction of uniform pensions for soldiers throughout the Empire and the expansion of education and health services.",
+      "references": [
+        "W603720376",
+        "W1527749979",
+        "W1580551318",
+        "W1600982073",
+        "W2008611080",
+        "W2044550271",
+        "W2047514361",
+        "W2077799062",
+        "W2126762166",
+        "W2147897916",
+        "W2265692798",
+        "W2589429661",
+        "W2752468288",
+        "W3099490140",
+        "W3110165034",
+        "W3144114332",
+        "W4213005893",
+        "W4237059270",
+        "W4255164290",
+        "W4389412650",
+        "W7056892715"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3101289575"
+      ],
+      "search_rank": 4,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Discusses French African colonial troops and conscription across both world wars but centers on welfare-state development.",
+      "cocitation": 0.0,
+      "coupling": 0.009832517192759467,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.7145,
+        "internal": 0.4669,
+        "issr": 0.4868,
+        "cocitation": 0.4669
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 5,
+        "internal": 20,
+        "issr": 19,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W3138596398",
+      "title": "The Political and Economic Impacts of WWII on the Gold Coast of West Africa",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Aziz Mostefaoui"
+      ],
+      "venue": "Langues & Cultures",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.62339/jlc.v2i01.126",
+      "abstract": "La Seconde Guerre mondiale a \u00e9clat\u00e9 en septembre 1939, a dur\u00e9 six ans et a co\u00fbt\u00e9 des millions de vies. Bien que l'Europe ait \u00e9t\u00e9 le principal champ de bataille de la guerre, l'Afrique a \u00e9t\u00e9 impliqu\u00e9e dans les hostilit\u00e9s \u00e0 travers la participation de milliers de soldats africains aux combats, dans diff\u00e9rentes parties du monde. En effet, la Seconde Guerre mondiale a cr\u00e9\u00e9 un besoin pour l'engagement des arm\u00e9es coloniales \u00e0 se battre pour la Grande-Bretagne, surtout apr\u00e8s l'avanc\u00e9e du nazisme allemand et du fascisme italien en Europe. Cet article examine les circonstances qui ont conduit la Grande-Bretagne \u00e0 recourir \u00e0 ses colonies ouest-africaines, notamment la C\u00f4te de l\u2019Or (l\u2019actuel Ghana), afin de poursuivre son effort de guerre pendant la Seconde Guerre mondiale, en Europe et ailleurs. Il tente\u00e9galement de faire la lumi\u00e8re sur les impacts politiques et \u00e9conomiques de l\u2019implication directe des africains dans cette guerre. Abstract The Second World War broke out in September 1939, lasted for six years, and cost millions of lives. Although Europe was the major battlefield of the war, Africa was involved in the hostilities through the participation of thousands of African soldiers in the fighting, in some parts of the African continent, in Europe, and in Asia. Indeed, the Second World War created a need for the engagement of colonial armies to fight for Britain, especially after the advance of German Nazism and Italian Fascism in Europe. This paper examines the circumstances that led Britain to have recourse to her West African colonies, particularly the Gold Coast, in order to keep up her war effort during the Second World War, in Europe and elsewhere. It also attempts to shed light on the political as well as the economic impacts of the Gold Coasters\u2019 direct involvement in this war.",
+      "references": [
+        "W583848597",
+        "W656130623",
+        "W1584381854",
+        "W2049721674",
+        "W2098629269",
+        "W2100070615",
+        "W2129025039",
+        "W2138779384",
+        "W2147803837",
+        "W2153234941",
+        "W2163218572",
+        "W7009971788"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3138596398"
+      ],
+      "search_rank": 19,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Discusses African colonial soldiers fighting for Britain in WWII, but centers on political and economic impacts on the Gold Coast.",
+      "cocitation": null,
+      "coupling": 0.012909944487358058,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5233,
+        "internal": 0.4669,
+        "issr": 0.493,
+        "cocitation": 0.4669
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 22,
+        "internal": 21,
+        "issr": 18,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W2335852434",
+      "title": "\u00ab La Guerre et ce qui s\u2019ensuivit \u00bb",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Anthony Mangeon"
+      ],
+      "venue": "\u00c9tudes litt\u00e9raires africaines",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.7202/1035978ar",
+      "abstract": "Cet article \u00e9tudie la mani\u00e8re dont l\u2019implication des troupes africaines dans la Seconde Guerre mondiale s\u2019est trouv\u00e9e mise en sc\u00e8ne par des \u00e9crivains fran\u00e7ais (Aragon, C\u00e9line), puis par des \u00e9crivains africains. Apr\u00e8s avoir constat\u00e9 quels traitements partiels, car historiquement allusifs, sont offerts par les \u00e9crivains congolais Tchicaya U Tam\u2019si et Henri Lopes, l\u2019\u00e9tude se d\u00e9place vers les modes ironiques par lesquels le Malien Yambo Ouologuem et l\u2019Ivoirien Ahmadou Kourouma abord\u00e8rent \u00e0 leur tour l\u2019histoire de la Seconde Guerre mondiale. Une troisi\u00e8me partie est enfin consacr\u00e9e aux infl\u00e9chissements contemporains apport\u00e9s par les romanciers Tierno Mon\u00e9nembo et Patrice Nganang, dans leur souci de repr\u00e9senter une Afrique guerri\u00e8re autant en r\u00e9sistance qu\u2019en guerre, en France et sur le continent africain.",
+      "references": [
+        "W2085571293"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2335852434"
+      ],
+      "search_rank": 52,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Literary study of African colonial troops' involvement in WWII as represented by French and African writers.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5233,
+        "internal": 0.4669,
+        "issr": 0.4669,
+        "cocitation": 0.4669
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 23,
+        "internal": 22,
+        "issr": 20,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W3083255408",
+      "title": "International political significance of the African and Latin American countries accession to the anti-Hitler coalition in World War II (on the example of the French colonies)",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "\u0421\u0438\u0434\u043e\u0440\u043e\u0432\u0430 \u0413\u0430\u043b\u0438\u043d\u0430 \u041c\u0438\u0445\u0430\u0439\u043b\u043e\u0432\u043d\u0430",
+        "A. I. Emelianov",
+        "Maria V. Pupysheva"
+      ],
+      "venue": "OOO Zhurnal Voprosy Istorii",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.31166/voprosyistorii202009statyi20",
+      "abstract": "The article reviews the participation of the African and Latin American colonies of France in the events of World War II. The research focuses on the features of the participation of the French \"old\" and \"new colonies\" in the General struggle over the Axis Powers. In this regard, the authors pay special attention to the contradictions among the elites of the French colonies, the material and technical equipment of the armed forces of African and American military units of France, as well as the ethnic characteristics of soldiers from the French colonies.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3083255408"
+      ],
+      "search_rank": 56,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Reviews French African colonial military units and soldiers' participation in WWII, though with a broader political focus.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5233,
+        "internal": 0.4669,
+        "issr": 0.4669,
+        "cocitation": 0.4669
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 24,
+        "internal": 23,
+        "issr": 21,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W4399281239",
+      "title": "The Libyan askaris on the eve of national independence: two life stories across different strategies of intermediation",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Antonio Maria Morone"
+      ],
+      "venue": "The Journal of North African Studies",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1080/13629387.2024.2360911",
+      "abstract": "Italian colonial authorities heavily relied on the askaris (i.e. native soldiers) throughout the history of colonialism to alleviate the economic and political burdens of colonial warfare. For that, the askaris became privileged intermediaries for the Italians and emerged as a de facto elite within colonial society, seeking social mobility for themselves and their families. After the end of the Second World War, the askaris lost their role as soldiers, but gained new relevance as political intermediaries for Italian or British plans regarding the final resolution of the Italian colonies affaire. The article delves into the life stories of two askaris, which were documented by the author on 3rd November 2009, in Tripoli. Their memories highlight the relationships of friendship or intimacy that existed with the colonisers and showcase the askaris\u2019 ability to downplay colonial elements of domination and oppression through their intermediation. Being an askar entailed, on one hand, questioning the political and racial boundaries of society, and on the other hand, challenging the agendas of nationalist groups. The transition to independence indeed involved a struggle between colonisers and the colonised, as well as among various groups of colonial subjects, all vying for power within the post-colonial State and society.",
+      "references": [
+        "W569778400",
+        "W572821886",
+        "W574969430",
+        "W589705235",
+        "W598681881",
+        "W605383716",
+        "W605945199",
+        "W625284391",
+        "W1520728668",
+        "W1573809277",
+        "W1992988796",
+        "W2029555997",
+        "W2067130949",
+        "W2496158495",
+        "W2736313858",
+        "W2798802401",
+        "W2803208671",
+        "W2897702990",
+        "W2930401637",
+        "W2982877564",
+        "W2995427292",
+        "W4231554235",
+        "W6982074498",
+        "W6987507935",
+        "W7019950277",
+        "W7039130740",
+        "W7053301157",
+        "W7060991841"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4399281239"
+      ],
+      "search_rank": 53,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Examines Libyan askaris (African colonial troops) but centers on their post-WWII political intermediation rather than their WWII service.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.35,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 30,
+        "internal": 24,
+        "issr": 22,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W2934347599",
+      "title": "Rival jihads: Islam and the Great War in the Middle East, 1914-1918",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Eugene Lawrence Rogan"
+      ],
+      "venue": "Journal of the British Academy",
+      "venue_type": "journal",
+      "citations": 23,
+      "doi": "https://doi.org/10.5871/jba/004.001",
+      "abstract": "The Ottoman Empire, under pressure from its ally Germany, declared a jihad shortly after entering the First World War. The move was calculated to rouse Muslims in the British, French and Russian empires to rebellion. Dismissed at the time and since as a \u2018jihad made in Germany\u2019, the Ottoman attempt to turn the Great War into a holy war failed to provoke mass revolt in any part of the Muslim world. Yet, as German Orientalists predicted, the mere threat of such a rebellion, particularly in British India, was enough to force Britain and its allies to divert scarce manpower and materiel away from the main theatre of operations in the Western Front to the Ottoman front. The deepening of Britain\u2019s engagement in the Middle Eastern theatre of war across the four years of World War I can be attributed in large part to combating the threat of jihad.",
+      "references": [
+        "W654105919",
+        "W658346107",
+        "W1592105904",
+        "W2043491550",
+        "W2074239387",
+        "W4404935757",
+        "W6997037806",
+        "W7020224160",
+        "W7028759415",
+        "W7204309513"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2934347599"
+      ],
+      "search_rank": 33,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About WWI Ottoman jihad propaganda in the Middle East, not South Asian or African colonial troops in WWII.",
+      "cocitation": 0.03968253968253968,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2585,
+        "internal": 0.0,
+        "issr": 0.15,
+        "cocitation": 0.3
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 39,
+        "internal": 52,
+        "issr": 37,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W2808928765",
+      "title": "Color Lines, Front Lines",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Michelle R. Moyd"
+      ],
+      "venue": "Radical History Review",
+      "venue_type": "journal",
+      "citations": 20,
+      "doi": "https://doi.org/10.1215/01636545-4355109",
+      "abstract": "The Great War was waged as much by workers\u2014including soldiers\u2014from the South as the North. Black and Brown soldiers recruited from across European empires experienced and perpetrated extreme violence in the African campaigns in which they took part. This essay imagines colonial troops as Global South soldiers, using the space of German East Africa as a site where they become visible as such. It foregrounds their battlefield histories to call attention to new ways of thinking about their roles in the war. First, it speculates on how experiences between 1914 and 1918 in one African theater of the war created shared meanings amongst soldiers, regardless of their origins. Second, it posits that the violent work soldiers performed in the name of empire was a formative experience for millions of men who fought, and suggests that a shift in vantage point for thinking about the war is constructive in reassessing the war\u2019s legacies one hundred years on.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2808928765"
+      ],
+      "search_rank": 7,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines colonial troops in African campaigns but focuses on World War I, not WWII.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.5395,
+        "internal": 0.4812,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 16,
+        "internal": 19,
+        "issr": 24,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W2888955757",
+      "title": "Imperial Amnesia: Race, Trauma and Indian Troops in the First World War",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Hilary Buxton"
+      ],
+      "venue": "Past & Present",
+      "venue_type": "journal",
+      "citations": 19,
+      "doi": "https://doi.org/10.1093/pastj/gty023",
+      "abstract": "World War I was a watershed both for military psychiatry and British imperial mobilization. This article investigates how clinicians, psychiatrists, and British and Indian officials responded to the psychological crises of their South Asian servicemen, of whom over 1.4 million served between 1914 and 1918. It argues that mental health treatment in the Great War served as an experimental site where officers and soldiers contested ideas about race, pain, and the body, revealing the flexibility of racial ideologies. Army and medical personnel routinely mobilized racial taxonomies in order to diagnose \u2013 and, at times, ignore altogether \u2013 non-white servicemen\u2019s mental disorders. As the mental health crisis among British and Indian Army soldiers expanded, some experts began to acknowledge psychological illness among Indian troops and rethink the interplay of therapeutic care and racial identity. This insight was willfully forgotten in the interwar decades, an amnesia facilitated by medical authorities\u2019 investment in pre-war ideas of \u2018martial races\u2019 and ethnic difference.",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2888955757"
+      ],
+      "search_rank": 8,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns South Asian troops but their service in World War I, not World War II.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.5355,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 17,
+        "internal": 25,
+        "issr": 25,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W3049115170",
+      "title": "AN ANALYSIS ON THE PARADOXICAL EFFECT OF COLONIAL MUSLIM MILITARY USED IN THE ARMY OF THE ALLIED STATES IN THE FIRST WORLD WAR",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Faruk T\u00fcrk\u00f6z\u00fc",
+        "Server Sevil Aky\u00fcrek"
+      ],
+      "venue": "Kayseri \u00dcniversitesi Sosyal Bilimler Dergisi",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "After the rapid development of colonial activities in Europe at the beginning of the 19th century, a large amount of population resources became very popular with the use of underground resources of the colonial countries. This very low cost human resource has started to appear in the agricultural fields, service sectors, factories and finally its armies of western countries. People from Eritrea, Somalia, Indian, Tunisian, Algerian, Moroccan, Senegalese, and Madagascar, Kazakhstan, Kyrgyzstan and Uzbekistan began to be conscripted extensively in the armies of the Allied Powers, especially in the First World War. This use had both positive and negative effects on imperial states until the end of the war. In this article, the soldiers in question and their effects are discussed and archival data collection method has been utilized.",
+      "references": [
+        "W2008611080"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3049115170"
+      ],
+      "search_rank": 28,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines colonial troops from Africa and India but in the First World War, not WWII.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.2919,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 33,
+        "internal": 26,
+        "issr": 26,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W4406842765",
+      "title": "The South African Native Labour Corps \u2018Somewhere in France\u2019: First World War photography, racial hierarchies and combatant status",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Anna Maguire"
+      ],
+      "venue": "War & Society",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1080/07292473.2025.2446096",
+      "abstract": "During the First World War, the utilisation of non-white manpower, especially in Europe, presented a new challenge to British colonial rule. These structures of control informed the representation of colonial service, especially visually. This article argues for the important intersection of racial hierarchies and combatant status in determining the visual repertoire of service, using the example of the South African Native Labour Corps (SANLC). Restrictions placed upon the SANLC\u2019s service were echoed and enforced in the official photography of their service in Western Europe. The article remains alert to moments and possibilities of resistance within the photographs of this time.",
+      "references": [
+        "W2109489780",
+        "W2157070348",
+        "W2196354723",
+        "W4245095065"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4406842765"
+      ],
+      "search_rank": 31,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines South African Native Labour Corps troops, but their service was in World War I, not WWII.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.3812,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 28,
+        "internal": 27,
+        "issr": 27,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W4416683191",
+      "title": "The Sepoy\u2019s Triple Burden in the East India Company\u2019s Army(1757-1857)",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Avish Patel"
+      ],
+      "venue": "International Journal of Research Publication and Reviews",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.55248/gengpi.06.1125.3834",
+      "abstract": "This study explores the evolution of the sepoy system under the East India Company (1757-1857), with a particular focus on the triple burden that is service, stigma and subversion in the army, and its central role in consolidating British colonial power while simultaneously generating systemic instability. Emerging from the Mughal sipahi tradition, sepoys were gradually institutionalized into the Bengal, Madras, and Bombay Armies, with the Bengal Army developing into a caste-conscious force largely dominated by Brahmins and Rajputs. The paper argues that the Company's military apparatus rested on a paradox. On one hand, colonial policies emphasized discipline, caste accommodations, and selective economic incentives to secure sepoy loyalty; on the other, structural inequalities, racial hierarchies, stagnant wages, and cultural insensitivity fuelled dissatisfaction and unrest. Through a close examination of key flashpoints, including the Battle of Plassey (1757), Battle of Buxar (1765), Anglo-Nepalese War (1814-1816), and the Barrackpore Mutiny ( 1824), the research highlights the sepoy's complex dual identity as both an instrument of colonial enforcement and a source of resistance within the Company's military structure. Rejecting the reductionist \"slave soldier\" narrative, this study positions sepoys as pragmatic historical actors who negotiated military service within a framework of colonial exploitation, caste identity, and emerging political consciousness. By reassessing recruitment patterns, military discipline, and socio-economic conditions, the paper demonstrates that the sepoys were not passive victims but active participants in shaping the dynamics of colonial power and instability in eighteenth-and nineteenth-century India.",
+      "references": [
+        "W632425076",
+        "W1484200882",
+        "W1969417283",
+        "W2082234507",
+        "W4302375741",
+        "W6983488519",
+        "W7026661730",
+        "W7146730937",
+        "W7207973205"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4416683191"
+      ],
+      "search_rank": 34,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns South Asian sepoys but in the East India Company era (1757-1857), long before WWII.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.2919,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 34,
+        "internal": 28,
+        "issr": 28,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W3117322349",
+      "title": "\u2018WITH THE INDIAN SOLDIERS IN THE WAR\u2019: YMCA WORK AMONG THE SEPOYS IN MESOPOTAMIA, 1914-18",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Sarda Singh",
+        "Ganesh Kr Gupta"
+      ],
+      "venue": "International Education and Research Journal",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "The focus of this work is to look into the services of Y.M.C.A with the Indian sepoys in First World War. It is an effort to look into its activities during the Great War ranging from its educational programmes, letter-writing services and entertainment technologies for the sepoys. This paper is an attempt to look into the role of Y.M.C.A. as a comfort zone for the sepoys softening the adversities of the soldiers resulting from the strain of military service in wartime conditions.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3117322349"
+      ],
+      "search_rank": 36,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "About Indian sepoys but their service in WWI Mesopotamia, not WWII.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.2919,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 35,
+        "internal": 29,
+        "issr": 29,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W3049300643",
+      "title": "Race and hospitality: Allied troops of colour on the South African home front during the Second World War",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Jean Paul Smith"
+      ],
+      "venue": "War & Society",
+      "venue_type": "journal",
+      "citations": 6,
+      "doi": "https://doi.org/10.1080/07292473.2020.1786890",
+      "abstract": "Though often marginalised in histories of the Second World War, South Africa, in addition to contributing manpower and economic support to the Allied war effort, was a transport hub and a site for military training. Millions of Allied servicemen and women spent time in South Africa, which became an important node in both imperial and Allied wartime networks. Examining the varied experiences of Allied personnel of colour in South Africa, with a focus on the M\u0101ori battalion, this essay, working towards a transnational social history of the conflict, highlights the ways in which wartime hospitality both reflected and subverted ideologies and practices of racial segregation.",
+      "references": [
+        "W1591274215",
+        "W1999683529",
+        "W2047687996",
+        "W2075589380",
+        "W2121724480",
+        "W2312719596",
+        "W2506057380",
+        "W2782540718",
+        "W2970162948",
+        "W3034014743",
+        "W4210991350",
+        "W7061478156"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3049300643"
+      ],
+      "search_rank": 37,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Set in WWII South Africa, but focuses on the M\u0101ori battalion and Allied troops of colour generally rather than South Asian or African colonial troops.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.4502,
+        "internal": 0.5919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 27,
+        "internal": 13,
+        "issr": 30,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W4403861817",
+      "title": "How the government\u2019s portrayal differed from Black activists\u2019 portrayal of the African American soldiers in the second world war",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Shengyi Gao"
+      ],
+      "venue": "Arts, Culture and Language",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.61173/5c1mhw54",
+      "abstract": "This article is about the difference between the portrayal from black activists and the government of the African American soldiers in the Second World War, focusing on the real situation of human right of the African Americans during the second world war, when the United States was still in the Jim Crow System. Through comparing the film made by the War Department, which represent the government and the pamphlet made by black activists which call for equal rights, we can have a comprehensive understanding of the Black\u2019s human right.",
+      "references": [
+        "W7204301338"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4403861817"
+      ],
+      "search_rank": 38,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Concerns WWII soldiers, but African American troops are not colonial troops from South Asia or Africa.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.2919,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 36,
+        "internal": 30,
+        "issr": 31,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W2963001900",
+      "title": "\u0130ngiliz Do\u011fu Hindistan \u015eirketi\u2019nin Yerli Birlikleri: Sepoy Ayaklanmas\u0131",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Furkan K\u00fcl\u00fcnk"
+      ],
+      "venue": "Tarih \u0130ncelemeleri Dergisi",
+      "venue_type": "journal",
+      "citations": 7,
+      "doi": "https://doi.org/10.18513/egetid.596124",
+      "abstract": "17. y\u00fczy\u0131l\u0131n hemen ba\u015f\u0131nda uzun soluklu Hindistan ser\u00fcvenine ba\u015flayan \u0130ngiltere men\u015feli Do\u011fu Hindistan \u015eirketi, bu topraklarda kal\u0131c\u0131 olmak istiyordu. Bu do\u011frultuda b\u00f6lgeye gelen devletlerin aksine \u00f6ncelikli olarak daha \u0131l\u0131ml\u0131 ve kal\u0131c\u0131 ticari ili\u015fkilere y\u00f6nelen \u015firket k\u0131sa zamanda Bab\u00fcrl\u00fc saray\u0131nda bir etkinlik sahas\u0131 tesis etti. Sahip oldu\u011fu etkinli\u011fi ve beraberindeki kazan\u0131mlar\u0131n\u0131 koruma zorunlulu\u011fu do\u011fdu\u011fundan askeri yap\u0131lanma politikas\u0131 g\u00fctmeye ba\u015flad\u0131. \u00d6zellikle ticari merkezlerin korunmas\u0131 konusunda hassas bir politika g\u00fcden \u015firket, \u0130ngiliz askerlerin yan\u0131nda yine \u0130ngiliz subaylar\u0131n emri alt\u0131nda olmak \u00fczere asker ihtiyac\u0131n\u0131 yerli halktan kar\u015f\u0131lamaya ba\u015flad\u0131. Ba\u015flarda var olan y\u00fcksek sadakat yerini ba\u011f\u0131ms\u0131zl\u0131k d\u00fcrt\u00fclerinden beslenen ayaklanmaya b\u0131rakt\u0131. \u0130ngiliz Do\u011fu Hindistan \u015eirketi\u2019nin yeti\u015ftirdi\u011fi askerler \u015fimdi \u0130ngilizlere kar\u015f\u0131 duruyorlard\u0131. Bir\u00e7ok sebebin sonucunda yard\u0131mc\u0131 birlikten isyanc\u0131 asi ordusuna d\u00f6n\u00fc\u015fen Sepoylar i\u015fte bu noktada Hindistan tarihinde ba\u011f\u0131ms\u0131zl\u0131k hareketinin \u00f6nc\u00fcleri olarak an\u0131lacaklard\u0131. Bu \u00e7al\u0131\u015fma, Sepoylar\u0131n \u0130ngiliz Do\u011fu Hindistan \u015eirketi ordusunun b\u00fcnyesine nas\u0131l dahil olduklar\u0131ndan bahsedecek ve sonras\u0131nda hangi nedenlerden dolay\u0131 bir ayaklanma ba\u015flatt\u0131klar\u0131 \u00fczerinde duracakt\u0131r.",
+      "references": [
+        "W602722732",
+        "W628395472",
+        "W647950238",
+        "W650389836",
+        "W1539291524",
+        "W2000603739",
+        "W2789902574",
+        "W3027111134",
+        "W7005169307",
+        "W7048799688",
+        "W7221420672"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2963001900"
+      ],
+      "search_rank": 40,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "About South Asian sepoys of the East India Company and the 1857 mutiny, not WWII service.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.461,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 26,
+        "internal": 31,
+        "issr": 32,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W3197816556",
+      "title": "In search of sepoys: Indian soldiers and the Dutch East India Company in India and Sri Lanka, 1760\u20131795",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Erik \u00d8deg\u00e5rd"
+      ],
+      "venue": "War in History",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1177/09683445211030301",
+      "abstract": "Unlike the French and English India, the Dutch East India Company did not shift to recruiting predominantly Indian soldier personnel for service in India, sepoys, from the 1740s onwards. Although Dutch Company (VOC) remained much more reliant on European recruitment, it did in fact also recruit sepoys in India. These soldiers remain little noted in the sources and the historical record. This article will explain why the VOC did not follow the French and English lead. The VOC\u2019s late acceptance of sepoys as full-time soldiers meant it could not effectively compete with either French or English companies in India.",
+      "references": [
+        "W2765804286"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3197816556"
+      ],
+      "search_rank": 42,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "About South Asian sepoys but serving the Dutch East India Company in the 18th century, not WWII.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.3812,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 29,
+        "internal": 32,
+        "issr": 33,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W4415366101",
+      "title": "\u2018Tippoo\u2026Was Just Such a Man As I Am\u2019: Protest, Rebellion and Military Labour in South India",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Christina Welsch"
+      ],
+      "venue": "South Asia: Journal of South Asian Studies",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1080/00856401.2025.2564007",
+      "abstract": "The East India Company\u2019s expansion over South India profoundly disrupted economic networks. Scholarship on this \u2018colonial transition\u2019 has shown that colonial subjects challenged the Company\u2019s rule in protests that ran from petitions to strikes to rebellion. Yet military labour has often been overlooked. Sepoys in the Madras Army were, like their civilian counterparts, active in challenging the colonial state. Their demands can be glimpsed in moments of contradiction between the army\u2019s official narratives and the protests they described. Colonial officials frequently connected sepoy discontent to Haider Ali and Tipu Sultan, rulers of Mysore and rivals to Company power, but sepoys\u2019 invocations of these figures rarely fit British perceptions. Instead, sepoys used them as evolving foils, even after Tipu Sultan\u2019s death, to critique the Company\u2019s military service. Exploring this rhetoric brings agency to an understudied body of colonial subjects, as they fought to define their employment within the Company.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4415366101"
+      ],
+      "search_rank": 43,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines South Indian sepoy military labour but in the East India Company era, not WWII.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.3483,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 31,
+        "internal": 33,
+        "issr": 34,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W2995344219",
+      "title": "Radical potentials, conservative realities: African veterans of the German colonial army in post-World War I Tanganyika",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Michelle R. Moyd"
+      ],
+      "venue": "First World War Studies",
+      "venue_type": "journal",
+      "citations": 10,
+      "doi": "https://doi.org/10.1080/19475020.2019.1701521",
+      "abstract": "During World War I, African colonial soldiers (askari) of the Schutztruppe f\u00fcr Deutsch Ostafrika fought a difficult campaign in German East Africa. In November 1918, they surrendered to the British alongside their commander, General Paul von Lettow-Vorbeck. Within a few months, their German officers had left East Africa to return to Germany. Most of the ex-askari found it difficult to make new lives for themselves in Tanganyika, as the former Germany colony came to be known in 1920. In British Mandate Tanganyika, the ex-askari had limited options for making a living commensurate with the status they had occupied before the war. Their paths through British colonial rule from 1918 to 1961, when Tanganyika became independent, took different forms. This article charts some of these paths in order to place the African veterans of the Schutztruppe alongside the experiences of other Black veterans of the First World War, whose responses to postwar indignities led them to radicalize. That African Schutztruppe veterans did not become radicals raises intriguing questions about the factors that shaped military veterans\u2019 politics after the First World War, and through the next five decades of the twentieth century.",
+      "references": [
+        "W87107727",
+        "W197658440",
+        "W593906724",
+        "W594904010",
+        "W614630692",
+        "W638467336",
+        "W652126036",
+        "W1975655465",
+        "W1996473352",
+        "W1999596286",
+        "W2128703327",
+        "W2176914219",
+        "W2253244697",
+        "W2279627381",
+        "W2321534362",
+        "W2483382830",
+        "W2559647658",
+        "W2562270733",
+        "W2760855541",
+        "W2808928765",
+        "W2888303370",
+        "W2971841353",
+        "W3127914192",
+        "W3137264608",
+        "W4205801615",
+        "W4239183994",
+        "W4239270420",
+        "W4245176511",
+        "W4245716369",
+        "W4254468568",
+        "W4392046653",
+        "W6905428500",
+        "W6924306294",
+        "W7044105218",
+        "W7052595707",
+        "W7064549251"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2995344219"
+      ],
+      "search_rank": 54,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "About African askari of the German colonial army in World War I and its aftermath, not WWII service.",
+      "cocitation": 0.0,
+      "coupling": 0.027401751854608414,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.4869,
+        "internal": 0.2919,
+        "issr": 0.3473,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 25,
+        "internal": 34,
+        "issr": 23,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W2751963945",
+      "title": "The Phoenix of Colonial War: Race, the Laws of War, and the \u2018Horror on the Rhine\u2019",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Rotem M. Giladi"
+      ],
+      "venue": "Leiden Journal of International Law",
+      "venue_type": "journal",
+      "citations": 39,
+      "doi": "https://doi.org/10.1017/s0922156517000395",
+      "abstract": "The article explores the demise of the \u2018colonial war\u2019 category through the employment of French colonial troops, under the 1918 armistice, to occupy the German Rhineland. It traces the prevalence of \u2013 and the anxieties underpinning \u2013antebellum doctrine on using \u2018Barbarous Forces\u2019 in \u2018European\u2019 war. It then records the silence of postbellum scholars on the \u2018horror on the Rhine\u2019 \u2013 orchestrated allegations of rape framed in racialized terms of humanity and the requirements of the law of civilized warfare. Among possible explanations for this silence, the article follows recent literature that considers this scandal as the embodiment of crises in masculinity, white domination, and European civilization. These crises, like the scandal itself, expressed antebellum jurisprudential anxieties about the capacity \u2013 and implications \u2013 of black soldiers being \u2018drilled white\u2019. They also deprived postbellum lawyers of the vocabulary necessary to address what they signified: breakdown of the laws of war; evident, self-inflicted European barbarity; and the collapse of international law itself, embodied by the Versailles Diktat treating Germany \u2013 as Smuts warned, \u2018as we would not treat a kaffir nation\u2019 \u2013 as a colonial \u2018object\u2019, as Schmitt lamented. Last, the article traces the resurgence of \u2018colonial war\u2019. It reveals how, at the moment of collapse, in the very instrument embodying it, the category found a new life. Article 22(5) of the League of Nations Covenant (the Covenant) reasserted control over the colonial object, furnishing international lawyers with a new vocabulary to address the employment of colonial troops \u2013 yet, now, as part of the \u2018law of peace\u2019. Reclassified, both rule and category re-emerged, were codified, and institutionalized imperial governance.",
+      "references": [
+        "W1516543648",
+        "W1526327536",
+        "W1574635676",
+        "W1580551318",
+        "W1969046431",
+        "W1976509143",
+        "W1977917514",
+        "W1986061110",
+        "W2003334728",
+        "W2008433107",
+        "W2008611080",
+        "W2062415993",
+        "W2079213118",
+        "W2108627694",
+        "W2140114610",
+        "W2143327965",
+        "W2156449135",
+        "W2158299277",
+        "W2161680211",
+        "W2299215805",
+        "W2332849271",
+        "W2335237545",
+        "W2415663124",
+        "W2752920031",
+        "W3004942106",
+        "W3124950209",
+        "W3125290539",
+        "W4237382181",
+        "W4253642700",
+        "W4295168855",
+        "W7008516858",
+        "W7047941473"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2751963945"
+      ],
+      "search_rank": 12,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns French colonial African troops but in the post-WWI Rhineland occupation, not World War II.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.5331,
+        "internal": 0.2331,
+        "issr": 0.2331,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 18,
+        "internal": 35,
+        "issr": 35,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W2737983855",
+      "title": "The Cameroon Press Photo Archive (CPPA) Buea in crisis 1955-2016",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Solomon Kekeisen Nsah"
+      ],
+      "venue": "Vestiges",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.5287/ora-gpvb1bmyy",
+      "abstract": "Based on archival material, this study explores the participation of Swaziland\u2019s combatants in the First World War between 1914 and 1918. At the outbreak of the war it was imperative that Swaziland, as part of the British Empire, supports the British War effort. Caught up in South Africa\u2019s long standing imperial motives, most of the combatants from Swaziland served in the war through the South African Overseas Expeditionary Force. Except for a few individuals who joined the war front in Europe on their own, the rest of the participants had to prove that they had participated in German South West Africa in order to qualify to serve on the war front in Europe. Most of them therefore served in German West Africa and Europe, or in German East Africa and Europe because South Africa had imperial interests in German West Africa and German East Africa. In serving the British Empire, Swaziland\u2019s white combatants implicitly served South Africa\u2019s conceptual or anticipated empire.",
+      "references": [
+        "W566709710",
+        "W2186733463"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2737983855"
+      ],
+      "search_rank": 46,
+      "relevance": 0.25,
+      "overall": 1,
+      "scores": [
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns Swaziland's (mainly white) combatants in WWI, not colonial troops in WWII.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.25,
+        "citations": 0.2643,
+        "internal": 0.175,
+        "issr": 0.175,
+        "cocitation": 0.175
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 37,
+        "internal": 36,
+        "issr": 36,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W4413186710",
+      "title": "Challenging World Wars\u2019 epistemology of Existentialism in Selected Western and South Asian War Fiction",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Faisal Jahangeer",
+        "Mumtaz Ahmad"
+      ],
+      "venue": "ACADEMIA International Journal for Social Sciences",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.63056/acad.004.03.0571",
+      "abstract": "This paper aims to challenge and set out critique, interrogation, and reframing of dominant World Wars\u2019 Epistemology of Existentialism of in selected South Asian and Western war fiction through the Indigenous and decolonial lens by aligning it to the theoretical orientation of Linda Tuhiwai Smith\u2019s Decolonizing Methodologies: Research and Research and Indigenous people. One of the Research objective is to examine the way dominant Western war narratives shape west-centric epistemology of Existentialism in Western war fiction, A Farewell to Arms by the way marginalizing or ignoring Indigenous perspectives of war. This research also aims to cross-examine the way South Asian war experience from Indigenous perspectives offers different narrative and epistemologies in the novels Across the Black Waters by adopting alternative ways of knowing war. By emphasizing relationality, material purpose, and epistemic justice, Indigenous war literature like reconceptualizes war and highlights that war literature is far from a neutral intellectual activity rather a deeply political and epistemologically charged engagement. In this sense, war literature is not merely a record of human conflict but a site of debate over historical memory epistemological legitimacy.",
+      "references": [
+        "W7236838",
+        "W605458294",
+        "W2752065310",
+        "W7000951207",
+        "W7070609436"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4413186710"
+      ],
+      "search_rank": 48,
+      "relevance": 0.167,
+      "overall": 0,
+      "scores": [
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Literary-theoretical analysis of war fiction, only marginally touching South Asian soldiers' war experience.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.167,
+        "citations": 0.1169,
+        "internal": 0.1169,
+        "issr": 0.1169,
+        "cocitation": 0.1169
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 46,
+        "internal": 37,
+        "issr": 38,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W4319603210",
+      "title": "War and Welfare in Colonial Algeria",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Gabriel Koehler\u2010Derrick",
+        "Melissa M. Lee"
+      ],
+      "venue": "International Organization",
+      "venue_type": "journal",
+      "citations": 19,
+      "doi": "https://doi.org/10.1017/s0020818322000376",
+      "abstract": "A distinguishing feature of the modern state is the broad scope of social welfare provision. This remarkable expansion of public assistance was characterized by huge spatial and temporal disparities. What explains the uneven expansion in the reach of social welfare? We argue that social welfare expansion depends in part on the ability of the governed to compel the state to provide rewards in return for military service\u2014and crucially, that marginalized groups faced greater barriers to obtaining those rewards. In colonial states, subjects faced a bargaining disadvantage relative to citizens living in the colony and were less likely to win concessions from the state for their wartime sacrifices. We test this argument using a difference-in-differences research design and a rich data set of local spending before and after World War I in colonial Algeria. Our results reveal that social welfare spending expanded less in communes where the French subject share of the population was greater. This paper contributes to the state-building literature by highlighting the differential ability of the governed to bargain with the state in the aftermath of conflict.",
+      "references": [
+        "W91907952",
+        "W293375322",
+        "W424848145",
+        "W653061619",
+        "W1527749979",
+        "W1537849108",
+        "W1895518694",
+        "W1967559904",
+        "W1996024731",
+        "W2008611080",
+        "W2011061104",
+        "W2025235381",
+        "W2035444031",
+        "W2068140736",
+        "W2086342481",
+        "W2124572564",
+        "W2133352901",
+        "W2143132672",
+        "W2163794050",
+        "W2170836133",
+        "W2241597770",
+        "W2265692798",
+        "W2271145933",
+        "W2476620455",
+        "W2486304368",
+        "W2538560285",
+        "W2605382626",
+        "W2789051288",
+        "W2890868363",
+        "W2913151716",
+        "W3026652622",
+        "W3036650135",
+        "W3123707900",
+        "W3124366560",
+        "W3159378160",
+        "W3163544406",
+        "W3165242252",
+        "W3209236173",
+        "W4232712555",
+        "W4237107750",
+        "W4238620963",
+        "W4242163572",
+        "W4245091829",
+        "W4246769641",
+        "W4247441995",
+        "W4249778408",
+        "W4251186526",
+        "W4253506742",
+        "W4319587676",
+        "W6989708200",
+        "W7001696629",
+        "W7006768736",
+        "W7067293500"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4319603210"
+      ],
+      "search_rank": 14,
+      "relevance": 0.083,
+      "overall": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Studies welfare spending in colonial Algeria tied to WWI military service, not WWII colonial troops.",
+      "cocitation": 0.0,
+      "coupling": 0.002317760086468399,
+      "final": {
+        "relevance": 0.083,
+        "citations": 0.3017,
+        "internal": 0.0581,
+        "issr": 0.0628,
+        "cocitation": 0.0581
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 32,
+        "internal": 38,
+        "issr": 39,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W3134474383",
+      "title": "Fractured Empire: Ideas of Imperial Citizenship in the British Empire after the First World War",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Dan Gorman"
+      ],
+      "venue": "Comparativ",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.26014/j.comp.2016.06.02",
+      "abstract": "Der Erste Weltkrieg brachte B\u00fcrger aus Gro\u00dfbritannien, und Untertanen aus den britischen Dominions und dem Kolonialreich zusammen, sowohl auf dem Schlachtfeld als auch hinter der Kampffont. Er hat sie auch unter einem historischen Rahmen vereinigt, was in den Nachkriegsjahren zu einer intensiven Besch\u00e4ftigung mit den rassischen und legalen Widerspr\u00fcchen der Staatsb\u00fcrgerschaft des Britischen Empire f\u00fchrte. Der Krieg verursachte eine engere Zusammenarbeit zwischen Gro\u00dfbritannien und den Dominions an Fragen von gemeinsamem Interesse, vertieft durch eine gemeinsame Loyalit\u00e4t zum britischen Empire, eine Verbundenheit der wei\u00dfen Rassen, und eine gemeinsame Kriegserfahrung. Immerhin verlangten die Politiker aus den Dominions gr\u00f6\u00dfere Autonomie auf Grund derer Kriegsleistungen und Nationalisten in den Kolonien setzten sich f\u00fcr mehr B\u00fcrgerechte f\u00fcr ihre W\u00e4hlerschaft ein. Dieser Artikel untersucht die rhetorischen, rechtlichen, moralischen, und materiellen Aspekte der Staatsb\u00fcrgerschaft des Britischen Empire w\u00e4hrend des Ersten Weltkriegs und in den Jahren danach. Die verschiedenen Formen der Loyalit\u00e4t zum Britischen Empire und der koloniale Nationalismus, die die Untertanen des Empire zur Teilnahme an Gro\u00dfbritanniens globalen Krieg motivierten, werden erl\u00e4utert. Auch untersucht wird wie der Krieg gr\u00f6\u00dfere Zusammenarbeit sowie mehr Konflikte innerhalb des Britischen Empire verursachte, und die Entstehung in der Zwischenkriegszeit von antikolonialen Loyalit\u00e4ten sowie wei\u00dfen Loyalit\u00e4ten zum Britischen Empire.",
+      "references": [
+        "W138817776",
+        "W764191450",
+        "W1530806900",
+        "W1972239731",
+        "W1978951523",
+        "W1979809244",
+        "W1986251901",
+        "W1996473352",
+        "W2008611080",
+        "W2021515735",
+        "W2035768915",
+        "W2043174132",
+        "W2050382373",
+        "W2056848735",
+        "W2062363461",
+        "W2078273860",
+        "W2096649762",
+        "W2106551857",
+        "W2116314394",
+        "W2134630890",
+        "W2138878196",
+        "W2163480425",
+        "W2300034909",
+        "W2302125394",
+        "W2493122150",
+        "W2694353278",
+        "W4214570718",
+        "W4233570828",
+        "W4254009590",
+        "W4300415818",
+        "W4302777412",
+        "W4380249035",
+        "W7074602847"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3134474383"
+      ],
+      "search_rank": 45,
+      "relevance": 0.083,
+      "overall": 0,
+      "scores": [
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on imperial citizenship after WWI, only tangentially touching colonial subjects' war participation.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.083,
+        "citations": 0.1474,
+        "internal": 0.0581,
+        "issr": 0.0581,
+        "cocitation": 0.0581
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 42,
+        "internal": 39,
+        "issr": 40,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W4386647786",
+      "title": "Broadcasting the \u2018(anti)colonial sublime\u2019: Radio SEAC, Congress Radio, and the Second World War in South Asia",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Isabel Huacuja Alonso"
+      ],
+      "venue": "Modern Asian Studies",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.1017/s0026749x2200049x",
+      "abstract": "This article considers the Second World War\u2019s effects on radio infrastructures and listening cultures in India through a detailed analysis of two radio stations: Radio SEAC and Congress Radio. Radio SEAC was a military radio station based in Ceylon targeting British soldiers stationed in Asia. It housed what was then one of the most wide-reaching transmitters. Congress Radio was a makeshift station in Bombay run by young and largely unknown anticolonial activists. While operating on vastly different scales and with rival goals, these stations\u2019 political ambitions were surprisingly similar. Radio SEAC sought to restore confidence in the empire by invoking an old device of imperialism: what Brian Larkin calls the \u2018colonial sublime\u2019, the use of \u2018technology to represent an overwhelming sense of grandeur\u2019. Radio SEAC\u2019s colonial sublime, however, was not aimed at colonized populations, but at disillusioned British soldiers, whose faith in the empire the station wished to revive. Congress Radio, in contrast, sought to summon what I call the \u2018anticolonial sublime\u2019 by deploying the aura of imperial technology against British rulers. Yet, whereas the colonial sublime required technologies to work smoothly, the anticolonial sublime did not. Congress radio broadcasters celebrated their station\u2019s faulty reception, nurturing an aesthetic of rebelliousness. Analysing these two radio projects together, the article traces how the war shaped technological infrastructures while challenging conventional understandings about how radio connects with audiences. British administrators, like anticolonial activists, sought to bring about change less through programming content than through the aura of technological prowess they hoped their stations would generate.",
+      "references": [
+        "W2170164907",
+        "W2887689579"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4386647786"
+      ],
+      "search_rank": 6,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About wartime radio broadcasting in South Asia, not colonial troops or their service.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1457,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 43,
+        "internal": 40,
+        "issr": 46,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W4415405488",
+      "title": "From Conflict to Catalysis: The Socio-Economic Transformation of Southeast Asia in the Aftermath of World War II",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Chee Kong Yap"
+      ],
+      "venue": "Southeast Asia Development Research",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.63385/sadr.v1i2.303",
+      "abstract": "World War II (WWII) brought devastation in its wake to Southeast Asia (SEA), but it was also the beginning of a profound socio-economic transformation in the region. This review considers how war-time dislocation was a stimulus to post-colonial growth, identifying the long-term structural change initiated after Japanese occupation and the collapse of European imperial powers. The aim of this review is to see how the war enabled the establishment of resilient economies, emerging infrastructure networks, cities, regional clusters, and institutional reform in SEA nations. Through the synthesis of empirical research and historical research, this study examines five general topics: economic restructuring, urbanization, public health reform, political realignment, and regional cooperation. From scholarly literature, the review shows how forced autarky and wartime labour mobilization revealed the weakness of extractive colonial economies and laid the foundation for diversification and export-led industrialization. The article demonstrates how wartime migration and trauma rearranged urban labour markets and public health needs, stimulating long-term investment in social welfare and mental health. It further discusses the influence of nationalist forces, formed amidst resistance to war, on post-war politics and legal modernization. The establishment of ASEAN and mixed legal systems further facilitated the collective trajectory of the region toward stability and integration. This discourse argues that WWII, far from being an era of destruction, was a turning point that shaped the socio-economic trajectories of SEA countries well into the 21st century.",
+      "references": [
+        "W114027576",
+        "W634293907",
+        "W1984220510",
+        "W1996267115",
+        "W2000986960",
+        "W2010054712",
+        "W2021332704",
+        "W2032064298",
+        "W2033826321",
+        "W2038918253",
+        "W2039386192",
+        "W2052892979",
+        "W2062929783",
+        "W2067475627",
+        "W2067671256",
+        "W2076829110",
+        "W2097648374",
+        "W2109981894",
+        "W2110225989",
+        "W2116107810",
+        "W2128605381",
+        "W2137009263",
+        "W2147071827",
+        "W2151298747",
+        "W2156465800",
+        "W2156867630",
+        "W2162684254",
+        "W2286940338",
+        "W2322210642",
+        "W2408384440",
+        "W2411941260",
+        "W2699230193",
+        "W2736201057",
+        "W2964446489",
+        "W3016659879",
+        "W3021369480",
+        "W3021868998",
+        "W3095521030",
+        "W3177704148",
+        "W4239159368",
+        "W4242591433",
+        "W4250610023",
+        "W4378447988",
+        "W4385201038",
+        "W4405343075",
+        "W7133546939",
+        "W7133553341"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4415405488"
+      ],
+      "search_rank": 13,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About post-WWII socio-economic transformation of Southeast Asia, with no focus on colonial troops.",
+      "cocitation": null,
+      "coupling": 0.0021744269101781405,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0564,
+        "internal": 0.0,
+        "issr": 0.0044,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 51,
+        "internal": 41,
+        "issr": 45,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W4386645558",
+      "title": "Rethinking the Second World War in South Asia: Between theatres and beyond battles",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Isabel Huacuja Alonso",
+        "Andrew Amstutz"
+      ],
+      "venue": "Modern Asian Studies",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1017/s0026749x2300015x",
+      "abstract": "In the photograph in Figure 1, a white American soldier stationed in wartime India stands next to two large gramophones outside what appears to be a musical equipment store in Calcutta, possibly on Sudder Street. 1 The photographer, Glenn S. Hensley, was an American serviceman and a professional photographer. Like the unidentified man featured in the photograph, Hensley was among the nearly 200,000 American soldiers stationed in India during the final years of the Second World War. The uniformed man, clearly aware of the camera's presence, somewhat self-consciously points towards the gramophones and to the sound they were likely producing, as stores like this one often tried to draw in customers by playing gramophone records. This photograph is one of few to turn the lens on to the American soldiers themselves in Hensley's collection, which features photographs of Calcutta's street life, train stations, and landscapes. This photograph also gestures to one of the main themes in this special issue: the war's long-term effects on technologies and the arts in South Asia. After all, the image leaves us wondering what the gramophone could have been playing-perhaps a Hindustani classical music concert or one of the songs featured in the film Rattan released that year? Above all, however, the photograph seems like an apt place to begin our study because it can be read as an invitation to listen-to tune in-to the global war and its legacy in South Asia. During the Second World War, India was under British rule and functioned as a military, industrial, and logistical base for Allied operations. The British government mobilized India's resources to pay for the war effort, and the Indian Army expanded dramatically, becoming the largest volunteer army in human history. Nearly two-andhalf million Indian troops served and fought around the world, in all four theatres of the global conflict. Building on the pioneering work of historians Indivar Kamtekar, Yasmin Khan, and Srinath Raghavan, among others, this interdisciplinary special issue 1 We thank Esha Meher for providing this important detail about the possible name of the street.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4386645558"
+      ],
+      "search_rank": 17,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Broad introduction on WWII's cultural and technological effects in South Asia, not on colonial troops' service.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0564,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 52,
+        "internal": 42,
+        "issr": 47,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W2995861489",
+      "title": "The Second World War, Taxation and the failure of Community in Colonial Ilesa Metropolis, Western Nigeria",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Monsuru Olalekan Muritala"
+      ],
+      "venue": "Southern Journal for Contemporary History",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.38140/sjch.v44i2.4179",
+      "abstract": "This research explores the nexus between the Second World War (World War II) and the episode of communal riots that broke out in Ilesa, Western Nigeria in 1941. Ilesa a town populated by the Ijesa, a sub-group of the Yoruba was an extremely vibrant town during the colonial period. It provided opportunities in commerce and industry for both local inhabitants and settlers. However, in 1941, in the face of dwindling resources and acute competition occasioned by the World War II, the Ijesa people descended on the visitors and settlers in their midst. This work, using undocumented oral reconstruction of popular memory in Ilesa and other parts of Western Nigeria, private papers, newspaper accounts and colonial official reports in the National Archives at Ibadan, National Archives in London and secondary sources provides extensive interpretation of the consequences of World War II on identity and inter- group relations in an urban milieu in colonial Nigeria.",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2995861489"
+      ],
+      "search_rank": 20,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About WWII taxation and communal riots in colonial Nigeria, not about colonial troops.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 53,
+        "internal": 43,
+        "issr": 48,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W7142589302",
+      "title": "Decolonization, national consciousness, and nation-building in Africa since World War II",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Anshan Li"
+      ],
+      "venue": "International Journal of Anthropology and Ethnology",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1186/s41257-026-00154-0",
+      "abstract": "The impact of World War II on Africa remains significant to this day. Africa was drawn into the war through three main avenues. The injustice of colonial rule was laid bare during the war, accelerating the process of national independence. A little over a decade later, almost all African countries gained independence. Three events played a crucial role: the unjust treatment of former colonies by European powers, the inspiration of the Bandung Conference, and Egypt\u2019s firm stance in the Suez Canal crisis. The awakening of African national consciousness was particularly prominent in the post-war period. This \u201cnational consciousness\u201d has multiple meanings in the African context, encompassing Pan-African consciousness, Black consciousness, a sense of African unity, regionalism, state-nation consciousness, sub-national consciousness, and cross-state national consciousness. The ambiguous and diverse \u201cnational consciousness\u201d is a product of history, expressing Africans\u2019 resistance to racial discrimination, yearning to break free from colonial rule, exploration of national/state independence, and a wish for African unity. It cannot be ignored that post-independence nation-building has encountered difficulties in many countries for various reasons. Inter-ethnic conflicts involve the continuation of history, the aftereffects of colonial rule, the consequences of realpolitik, and internal factors such as policies, etc. Nation-building requires integrating various elements, not only national consciousness, but also political authority, civil rights, electoral procedures, economic resources, administration and laws, ethnic policies, culture and language, and social harmony.",
+      "references": [
+        "W180441148",
+        "W186404479",
+        "W568584698",
+        "W654875621",
+        "W1965476073",
+        "W1973949349",
+        "W1975655465",
+        "W1989147689",
+        "W1994846024",
+        "W2001470808",
+        "W2029717299",
+        "W2059575881",
+        "W2068245797",
+        "W2081807287",
+        "W2100438895",
+        "W2117558563",
+        "W2129025039",
+        "W2138197853",
+        "W2152677254",
+        "W2158877204",
+        "W2162522881",
+        "W2174171984",
+        "W2585264327",
+        "W2907476219",
+        "W4240472696",
+        "W4251443706",
+        "W4300172255",
+        "W4407380401",
+        "W4409446603",
+        "W4409480206",
+        "W6990153587",
+        "W7018824527",
+        "W7036942769",
+        "W7047479461"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7142589302"
+      ],
+      "search_rank": 21,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About decolonization and nation-building in Africa after WWII, not about colonial troops or their WWII service.",
+      "cocitation": null,
+      "coupling": 0.012432621121613379,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0893,
+        "internal": 0.0,
+        "issr": 0.0251,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 47,
+        "internal": 44,
+        "issr": 42,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W4408533581",
+      "title": "Imperial Gateway: Colonial Taiwan and Japan's Expansion in South China and Southeast Asia, 1895\u20131945",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Seiji Shirane"
+      ],
+      "venue": "Japan focus",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.1017/s1557466022019337",
+      "abstract": "Seiji Shirane's Imperial Gateway: Colonial Taiwan and Japan's Expansion in South China and Southeast Asia, 1895\u20131945 (forthcoming with Cornell University Press in December 2022) explores the political, social, and economic significance of colonial Taiwan in the southern expansion of Japan's empire from 1895 to the end of World War II. Here's the unabridged introduction to the volume.",
+      "references": [
+        "W1583828471",
+        "W2011045267",
+        "W2034478964",
+        "W2131041929",
+        "W2253703633",
+        "W2265743634",
+        "W2343461773",
+        "W2606506977",
+        "W2796048967",
+        "W3082464604",
+        "W3195071867",
+        "W4205640880",
+        "W4206968708",
+        "W4233051806",
+        "W4236575637",
+        "W4240017929",
+        "W4244172288",
+        "W4298160502",
+        "W4389267377",
+        "W4405341294",
+        "W4410180334",
+        "W7160123870"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4408533581"
+      ],
+      "search_rank": 22,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines colonial Taiwan and Japanese expansion, not South Asian or African colonial troops in WWII.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1457,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 44,
+        "internal": 45,
+        "issr": 49,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W7128186601",
+      "title": "Wra\u017cenia: zetkni\u0119cie polskich \u017co\u0142nierzy z Afryk\u0105 Po\u0142udniow\u0105 w czasie II wojny \u015bwiatowej",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Paulina Stanik"
+      ],
+      "venue": "Studia nad Totalitaryzmami i Wiekiem XX",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.12775/stw.2020.04.09",
+      "abstract": "II wojna \u015bwiatowa wywar\u0142a ogromny wp\u0142yw na wszystkich, kt\u00f3rzy jej do\u015bwiadczyli. Dla tych Polak\u00f3w, kt\u00f3rzy w jej wyniku byli zmuszeni przemierza\u0107 ca\u0142e kontynenty, sta\u0142a si\u0119 r\u00f3wnie\u017c okazj\u0105 do poznania rozleg\u0142ych obszar\u00f3w Imperium Brytyjskiego. W drodze powrotnej do Europy cz\u0119sto mieszkali i pracowali oni z lud\u017ami od siebie bardzo odmiennymi. W artykule zosta\u0142a podj\u0119ta pr\u00f3ba analizy prze\u017cy\u0107 polskich \u017co\u0142nierzy, kt\u00f3rzy w czasie wojny znale\u017ali si\u0119 w Zwi\u0105zku Po\u0142udniowej Afryki. Opublikowane wspomnienia daj\u0105 cenny wgl\u0105d w \u00f3wczesn\u0105 sytuacj\u0119 kolonialnego imperium oraz polski stosunek do imperializmu. Jak ten daleki kraj postrzegali \u017co\u0142nierze i jaki wp\u0142yw mia\u0142o na to ich w\u0142asne pochodzenie? Jak sytuowali si\u0119 wobec egzotycznego (i nieegzotycznego) Innego? Celem autorki jest poszukiwanie odpowiedzi na te pytania przez por\u00f3wnanie fragment\u00f3w wybranych relacji wojennych.",
+      "references": [
+        "W1508035455",
+        "W2078273860",
+        "W2314165937",
+        "W2461438408",
+        "W2796512859",
+        "W3049300643",
+        "W6992409281",
+        "W7029469015"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7128186601"
+      ],
+      "search_rank": 23,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Studies Polish soldiers' encounters with South Africa, not colonial troops from South Asia or Africa.",
+      "cocitation": null,
+      "coupling": 0.008111071056538128,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0164,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 54,
+        "internal": 46,
+        "issr": 44,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W3203582309",
+      "title": "Framing colonial war loot",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Nicole M. Hartwell"
+      ],
+      "venue": "Journal of the History of Collections",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.1093/jhc/fhab042",
+      "abstract": "This article investigates the provenance of four artefacts associated with the military commander Kunwar Singh (1777\u20131858), who fought a guerrilla campaign against the British during the Indian Uprising of 1857\u20138. By analysing how these objects were documented and inscribed, it can be shown that, through the invocation of what is characterized here as \u2018martial discourse\u2019, British officers framed the acquisition of the arms, armour and ceremonial possessions of an enemy commander in very specific ways. As an overlooked aspect of nineteenth-century British military culture, an examination of martial discourse helps to clarify how British officers presented acquisitions in colonial military contexts. Fundamental to the examples considered here \u2013 which include \u2018taken in action\u2019, \u2018captured\u2019 and \u2018spolia opima\u2019 \u2013 was an implicit and shared understanding within the British military establishment that artefacts deemed to signify victory and military prowess could be elevated above, and distinguished from those taken during acts of unsanctioned appropriation and looting.",
+      "references": [
+        "W561229290",
+        "W836066445",
+        "W1572261858",
+        "W2017335601",
+        "W2054342802",
+        "W2073103203",
+        "W2080973786",
+        "W2107902483",
+        "W2113646226",
+        "W2134854986",
+        "W2283219634",
+        "W2312236481",
+        "W2505209215",
+        "W2515568749",
+        "W2796939681",
+        "W2971699415",
+        "W3013522410"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3203582309"
+      ],
+      "search_rank": 25,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About British framing of war loot from the 1857 Indian Uprising, not WWII colonial troops.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1457,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 45,
+        "internal": 47,
+        "issr": 50,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W7249988509",
+      "title": "American War of Independence and British Imperialism in South Asia",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Kaushik Roy"
+      ],
+      "venue": "Nuova Antologia Militare",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.36158/979125669174613",
+      "abstract": "Eighteenth century India witnessed the rise of the British East India Company (EIC) and the consequent collapse of the precolonial indigenous polities. This was possible due to British success against both the indigenous powers and the competing European powers like France. The Anglo-French struggle for dominating South Asia and the Indian Ocean became enmeshed with the struggle between the Indian states and the European powers. The EIC supported by a few Indian powers fought against other indigenous polities which were allied with France. The global Anglo-French struggle during the American War of Independence (1775-1783) resulted in intense fighting between Mysore supported by France against the EIC and its indigenous allies. This war is known as the Second Anglo-Mysore War (1780-1784). This paper argues that the Second Anglo-Mysore War was the last chance for France to destroy British rule in India.",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7249988509"
+      ],
+      "search_rank": 26,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns the 18th-century Second Anglo-Mysore War, not World War II colonial troops.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 55,
+        "internal": 48,
+        "issr": 51,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W4220902816",
+      "title": "To Realize Our Decolonization: South Korea\u2019s Deployment of Troops to Vietnam",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Dongil Shin"
+      ],
+      "venue": "International Journal of Korean History",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.22372/ijkh.2022.27.1.213",
+      "abstract": "In the 1960s, less than two decades after its liberation, South Korea was still struggling to establish its position in the postwar international order amid waves of decolonization and the Cold War. As a newly independent country, South Korea had one task it considered to be of utmost importance: gaining international recognition by demonstrating its sovereignty to the world. This article focuses on Korea's nation-building process in this context through the dispatch of its troops to Vietnam, a crucial component of completing its decolonization. The subsequent text assesses what factors influenced South Korea's deployment of troops to Vietnam and how this policy gained greater social acquiescence. Koreans perceived the postwar international order as little changed from the previous era of imperialism, when Korea\u2019s sovereignty had been forcefully usurped by Japan. This colonial experience, I contend, conditioned South Korea\u2019s decision to deploy troops to Vietnam; the South Korean government adopted a method familiar to them of showing off its military power to gain international recognition. This logic also explains why domestic actors generally viewed the troop dispatch as legitimate, including intellectuals and opposing politicians who agreed that their country should pursue international recognition using all possible methods, including force.",
+      "references": [
+        "W2255733689",
+        "W2315542851",
+        "W2898296115",
+        "W2964519482",
+        "W2985907514",
+        "W3024413494",
+        "W3040709112"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4220902816"
+      ],
+      "search_rank": 27,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About South Korea's troop deployment to Vietnam in the 1960s, not WWII or South Asian/African colonial troops.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0893,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 48,
+        "internal": 49,
+        "issr": 52,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W4392749097",
+      "title": "Segregation as a component of african-american military servants daily situation in the World War II (period 1941\u20131943)",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "\u0413\u0435\u043d\u043d\u0430\u0434\u0456\u0439 \u0406\u0433\u043e\u0440\u043e\u0432\u0438\u0447 \u041a\u0430\u0437\u0430\u043a\u043e\u0432"
+      ],
+      "venue": "Cherkasy University Bulletin Historical Sciences",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.31651/2076-5908-2023-2-116-121",
+      "abstract": "The purpose. The article aims to investigate the impact of segregation on the main aspects of the everyday life of an African-American soldier in the conditions of the Second World War. Scientific novelty. The author focuses on the soldiers of the main contingent of the US armed forces, and the chosen chronological period of 1941\u20131943 is due to the stronger manifestations of racism in the army, while starting from 1944, African-Americans began to be integrated into interracial military units. In the first place the study of the \u00abeveryday life of war\u00bb helps to reveal the military conflict not only through the prism of high politics and the course of hostilities, but also through the living conditions and feelings of its main actors, who die at the front and experience all the horrors of war. The analysis of everyday life was carried out primarily by studying the letters of African-American servicemen, in which the conditions in which they found themselves and the internal experiences of the soldiers were noted. Conclusions. It was determined that with the entry of the USA into the Second World War, there was a repetition of the events of the First World War, when African-Americans did not want to be recruited into the ranks of the army or were recruited mostly to perform auxiliary and most unpleasant jobs, reducing their status to service personnel. At the same time, African-Americans are segregated, the manifestations of which can be seen not only in the treatment of them by the rest of the military, but also in terms of material support, food, living conditions, sanitary and hygienic assistance, etc. The author concludes that segregation became the main measure of the daily life of African-American servicemen during Second World War. For them, everyday life was a kind of joint challenge, which should be overcome by joint efforts.",
+      "references": [
+        "W261103673",
+        "W2312594368",
+        "W4292615492"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4392749097"
+      ],
+      "search_rank": 29,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About African-American US soldiers in WWII, who are not colonial troops from South Asia or Africa.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 56,
+        "internal": 50,
+        "issr": 53,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W2472438440",
+      "title": "Peripheries of belonging: military recruitment and the making of a \u2018minority\u2019 in wartime Iraq",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Laura C. Robson"
+      ],
+      "venue": "First World War Studies",
+      "venue_type": "journal",
+      "citations": 23,
+      "doi": "https://doi.org/10.1080/19475020.2016.1159595",
+      "abstract": "In the hinterlands of Mesopotamia in 1915, facing the daunting task of securing the province of Basra and advancing towards Baghdad, British officials charged with the success of the Mesopotamian campaign began to cast around for ways to strengthen their position colonial apparatus there. This tactic permanently stamped Assyrian refugees as prot\u00e9g\u00e9es of the colonial state and created increasingly hostile feeling between them and the mainly Arab Iraqi government and army. Ethnically based military recruitment of refugees during the war thus contributed substantially to the international legitimization of British and League control over post-war Iraq as well as shaping a deleterious relationship between Assyrian communities and the emerging Iraqi state. against the Ottoman army. A British Indian army officer stationed in Nasiriyya hit upon the idea of recruiting local tribesmen for the purposes of \u2018reconnoitering\u2019. Falling somewhere between a military and a police force, these \u2018Levies\u2019 quickly expanded into an important arm of the British military operation in Mesopotamia, encompassing thousands of men by 1919. In the immediate post-war era, following a major anti-colonial revolt, the British saw an opportunity to remake the Levies as a force separate from the emerging Iraqi Arab army whose primary task would be to protect British interests in the new mandate state. They began to incorporate Assyrian refugees from the Turkish and Iranian borderlands into these previously mostly Arab informal forces and use them to put down Kurdish and Arab resistance to British rule, particularly in the northern reaches of the country. By the late 1920s the Levies were entirely Assyrian, and Assyrians had become a target of anti-imperial invective among Arab and Kurdish activists agitating against the imposition of a British mandate state. This wartime and post-war recruitment of Assyrians in the eastern reaches of the Ottoman Empire created the conditions for a long-term military partnership between the Assyrians and the British, and the consequent re-invention of the Assyrian community as a beleaguered ethnic \u2018minority\u2019 in a majority Arab Iraqi state. The British had already tried out the idea of minority military recruitment in other imperial contexts, deliberately isolating ethno-religious communities in order to produce dependencies, create reliable sources of manpower and fracture emerging anti-colonial nationalisms. In Iraq, military recruitment of Assyrians did all these things and something more important as well: it helped to create and sustain a concept of a threatened ethnic \u2018minority\u2019 whose existence and needs could be invoked to legitimize an ongoing British presence in Iraq. During a territorial dispute with Turkey over Mosul in 1924, British officials sought to convince the League to attach Mosul to mandatory Iraq partly by painting the Assyrians as a \u2018minority\u2019 in need of protection in the region, while simultaneously assigning the Levies responsibility for the security of the",
+      "references": [
+        "W397842118",
+        "W426574992",
+        "W570179614",
+        "W572622849",
+        "W587530802",
+        "W591400975",
+        "W615310741",
+        "W1558307584",
+        "W1968206279",
+        "W1974862047",
+        "W1988982669",
+        "W2015046315",
+        "W2079829329",
+        "W2106217648",
+        "W2121186888",
+        "W2149623868",
+        "W2154724965",
+        "W2166450161",
+        "W2278157873",
+        "W2477511702",
+        "W2618196605",
+        "W2797651838",
+        "W2798457593",
+        "W2801001640",
+        "W3108273873",
+        "W4207063423",
+        "W4214694375",
+        "W4230865832",
+        "W4231303665",
+        "W4231712275",
+        "W4234416467",
+        "W4235763935",
+        "W4236914106",
+        "W4242478866",
+        "W4246438795",
+        "W4248660922",
+        "W4256303750",
+        "W4302040023",
+        "W6996202674",
+        "W7000352180",
+        "W7047548432",
+        "W7074644989"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2472438440"
+      ],
+      "search_rank": 30,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About WWI-era recruitment of Assyrians and Iraqi tribesmen, not South Asian/African colonial troops in WWII.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2585,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 38,
+        "internal": 51,
+        "issr": 54,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W4403918307",
+      "title": "World War I and World War II: Their Effects on the Islamic World and Afghanistan",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Nisar Ahmad Hamid",
+        "Esmatullah Asim"
+      ],
+      "venue": "Integrated Journal for Research in Arts and Humanities",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.55544/ijrah.4.5.27",
+      "abstract": "The tremendous effects that World War I and World War II had on the Islamic world are investigated in this research, with a particular focus on Afghanistan. The aftermath of World War I resulted in the breakup of empires, most notably the Ottoman Empire, as well as the restructuring of political boundaries. The study aims to explore and analyze the far-reaching impacts of World War I and World War II on the Islamic world, with a particular focus on Afghanistan. The study seeks to examine how these global conflicts reshaped political, social, and economic dynamics in Muslim-majority regions, leading to the disintegration of empires, the rise of nationalism, and the realignment of power structures. The significance of this study lies in the fact that it shades light on a relatively unexplored facet of world history, namely the manner in which the Islamic world, and Afghanistan in particular, was impacted by the two World Wars. Specifically, it sheds light on the growth of nationalism, decolonization, and geopolitical competition, all of which played a role in shaping the position of Afghanistan, Central Asia, and the Middle East within the global system. This work employs the doctrinal research methodology along with descriptive, explanatory, and analytical research approaches. It is worth mentioning that this research study is entirely based on library sources. Most of the sources are reputable and trustworthy textbooks, scholarly published and unpublished journal articles, law reports, and online websites related to the research area. One of the main findings is Both World Wars accelerated the disintegration of Islamic empires, notably the Ottoman Empire, and paved the way for European colonial powers to carve out new territories in the Middle East, Africa, and South Asia. Afghanistan\u2019s strategic position made it vulnerable to foreign influence, particularly from Britain and Russia. After World War I, Afghanistan gained greater autonomy, but it became a battleground for influence between the Soviet Union and the West following World War II, especially during the Cold War. It is recommended that further research and documents are needed the Islamic world\u2019s experience during both World Wars, which has often been overlooked in global history. Incorporating these perspectives into academic curricula could help reshape understanding of global conflicts from a non-Western perspective.",
+      "references": [
+        "W1593535928",
+        "W2014495344",
+        "W2092763017",
+        "W2100523645",
+        "W2104078802",
+        "W2116621047",
+        "W2463140553",
+        "W4240259821",
+        "W4380764454",
+        "W4402732985"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4403918307"
+      ],
+      "search_rank": 44,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Broad study of the World Wars' effects on the Islamic world and Afghanistan, not colonial troops.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 57,
+        "internal": 53,
+        "issr": 55,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W2884170486",
+      "title": "I.D\u00dcNYA SAVA\u015eI YILLARINDA ASKER ALIMLARI VE R\u00dc\u015eVET",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Ali Ka\u015fiyu\u011fun"
+      ],
+      "venue": "The Journal of Academic Social Science Studies",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.9761/jasss7653",
+      "abstract": "Before entering the last war, the Ottoman State was defeated at the Tripoli and Balkan wars. before the last war, Enver Pasha, who became the Minister of War tried to modernize the army from one side, on the other side he provide troops for the needed the army. For this reason, the reorganization of the army and the inadequacy of the 1909 Law of Obstetrics were observed and a law on the receipt of a new soldier was prepared according to the necessity. According to temporary military Law, which was accepted on 12 May 1914 and remained in force until 1927, all Ottoman citizens were obliged to perform their national duties without discrimination of religion and nationality. In this direction, from the beginning of the war until the end of 1915, approximately two and a half million people will be taken into military service. The objective of this study is to try to reveal the problems of military enlisting and how this has affected the subsequent developments. One of the negativeness is given a bribe in order to get rid of military service. While a parts of bribes were given not to be enlisted ,the other parts of bribes were given in order to be released soldiers. Those who were established to take and give bribes were punished. One of the negativeness is to be finished the draw until the War of the Independence years. When the year became 1917,the 1919 and 1920 draws had been finished. This situation is very important in the way of revealing once more again which conditions of the War of Independence had been happened. BOA archive documents and together with memories, by using the news of term and secondhand resources , the Ottoman State's will try to evaluate the enlistments and living troubles during the First World War.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2884170486"
+      ],
+      "search_rank": 47,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About Ottoman military conscription and bribery during WWI, unrelated to South Asian or African colonial troops.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0893,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 49,
+        "internal": 54,
+        "issr": 56,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W4313651755",
+      "title": "Marshalling a Splintered Society: Censorship, Publicity and Propaganda in South Africa During the Second World War",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Fankie L. Monama"
+      ],
+      "venue": "Historia",
+      "venue_type": "journal",
+      "citations": 7,
+      "doi": "https://doi.org/10.17159/2309-8392/2022/v67n2a2",
+      "abstract": "This article examines several important aspects of state propaganda in South Africa during the Second World War, the country's participation in which was riddled by controversy. The wartime government of General J.C. Smuts lacked broad-based support and contested opposition which was shaped by Nazi influences. Latent South African socio-political friction surfaced, and anti-war violence ensued. In response, the Smuts administration adopted a multi-media publicity and propaganda campaign aimed at mobilising support for its war policy. The article focuses on subversive Nazi efforts within South Africa before and during the war, and on the impact of these on internal political divisions. These are significant because they formed the context for propaganda strategies formulated by the South African authorities. The article also analyses the ways in which the Smuts government deployed propaganda through its direction and censorship of radio, film and the print media, including the creation of a Bureau of Information. It argues that in the long run, state propaganda had limited effect and was ultimately a futile exercise as persistent realities, notably, racial prejudice, socio-economic privation and diverse political loyalties undermined the endeavour to achieve national cohesion and unity. Keywords: Second World War; Smuts; Nazism; censorship; propaganda; radio; print media; film; Bureau of Information.",
+      "references": [
+        "W81160933",
+        "W567783299",
+        "W569849018",
+        "W581376051",
+        "W583848597",
+        "W596838298",
+        "W1480074827",
+        "W1480258459",
+        "W1594219744",
+        "W1746145508",
+        "W1968204365",
+        "W1985776074",
+        "W1992112596",
+        "W1992576736",
+        "W2000845748",
+        "W2024132971",
+        "W2035844167",
+        "W2042196993",
+        "W2083311338",
+        "W2088066605",
+        "W2144974109",
+        "W2169073089",
+        "W2254873880",
+        "W2284396807",
+        "W2286640403",
+        "W2296012283",
+        "W2495771840",
+        "W2554868657",
+        "W2921754382",
+        "W2963089637",
+        "W3158169124",
+        "W3208420916",
+        "W4214753686",
+        "W4254059550",
+        "W4300894725",
+        "W4385575880",
+        "W6998948941",
+        "W7000781719"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4313651755"
+      ],
+      "search_rank": 50,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About South African state propaganda and censorship during WWII, not colonial troops' service.",
+      "cocitation": 0.0,
+      "coupling": 0.011922362781193482,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1691,
+        "internal": 0.0,
+        "issr": 0.0241,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 41,
+        "internal": 55,
+        "issr": 43,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W2890485071",
+      "title": "Transnational Soldiers and Guerrilla Warfare from the Spanish Civil War to the Second World War",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Jorge Marco"
+      ],
+      "venue": "War in History",
+      "venue_type": "journal",
+      "citations": 18,
+      "doi": "https://doi.org/10.1177/0968344518761212",
+      "abstract": "This article analyses how military institutions incorporated innovations in their tactics using the intermediary role of transnational soldiers in the Spanish Civil War. The Soviet experience of guerrilla warfare during the Russian Civil War was transferred to foreign volunteers during the war in Spain thanks to the collaboration of Soviet experts advising the Spanish Republican Army. After the war, these soldiers\u2019 knowledge and experience of guerrilla warfare were invaluable to the Allied Armies during the Second World War. This article analyses the role of International Brigaders in the OSS in the USA, North Africa, and Europe during the Second World War.",
+      "references": [
+        "W576591746",
+        "W589734450",
+        "W2017007063",
+        "W2067891821",
+        "W2069617601",
+        "W2120059250",
+        "W2174271477",
+        "W2426115616",
+        "W2798806723",
+        "W4206981324",
+        "W4253621484"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2890485071"
+      ],
+      "search_rank": 51,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on transnational guerrilla warfare and International Brigaders in the OSS, not colonial troops from South Asia or Africa.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2395,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 40,
+        "internal": 56,
+        "issr": 57,
+        "cocitation": 56
+      }
+    },
+    {
+      "id": "W4360585010",
+      "title": "The Fiercest Battle of World War II",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Salam Irene"
+      ],
+      "venue": "International Relations and Diplomacy",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.17265/2328-2134/2022.06.002",
+      "abstract": "What is unique about the Battle of Imphal during the World War II is that it was the fiercest Battle of the war. Moreover, most inhabitants of the Indian subcontinent had never heard of Imphal, the capital of Manipur. Manipur is located in a North East pocket of the country sharing an international border with Myanmar, and at the time the battle occurred, the British ruling in India was extremely interested in Burma. In this Battle known as \u201cJapan Lan\u201d it was the Japanese Imperial Army that were the aggressors. When they came to Manipur, the Manipuris were surprised to see them\u2014as they had probably never encountered any Japanese, because in physical appearance they resembled one another, and because they did not know the purpose of the Japanese entry into Manipur. This paper highlights why the people of Manipur had empathy for the aggressor, and the reaction of the indigenous communities to the Japanese invasion and the Battle of Imphal.",
+      "references": [
+        "W649175593",
+        "W2089177132",
+        "W2555909440",
+        "W4248566127"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4360585010"
+      ],
+      "search_rank": 55,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns Manipuri civilians' reactions to the Japanese invasion at Imphal, not colonial troops.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 57,
+        "citations": 58,
+        "internal": 57,
+        "issr": 58,
+        "cocitation": 57
+      }
+    },
+    {
+      "id": "W4406379730",
+      "title": "The 1943 West African Editors\u2019 Press Delegation to the United Kingdom: Mediating the Metropole from World War II Nigeria",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Oliver Coates"
+      ],
+      "venue": "Itinerario",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1017/s016511532400038x",
+      "abstract": "The 1943 Tour of Eight West African editors to London formed a major event in World War II United Kingdom\u2013West Africa relations. The tour is often understood in terms of the symbolic importance of Azikiwe's landmark Memorandum on the Atlantic Charter. This article argues that we should reappraise our understandings of the tour and pay closer attention to African actors and networks beyond the Colonial Office. We must understand Britain as a periphery to a West African social, cultural, and political centre. The tour reveals how Britain was mediated in West African terms. Existing historiography focused on Azikiwe's Memorandum or decision-making within Whitehall has ignored both the importance of the tour in West Africa and the diversity of Africans in Britain involved in the tour. The present article focuses on African responses to the tour and, drawing on the historiography of print culture and wartime African mobilities, prioritises African-authored sources. Cumulatively, it situates the tour within an evolving historiography of global mobilities in WWII Nigeria. Rather than simply seeking to unite the metropole and colony in a single field, the article suggests that we must consider more deeply the ways that Africans provincialized the metropole, while centring African colonies.",
+      "references": [
+        "W628546443",
+        "W2001110845",
+        "W2080014194",
+        "W2744780996",
+        "W2785381275",
+        "W4235235255"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4406379730"
+      ],
+      "search_rank": 57,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About West African editors' 1943 press tour of London, not colonial troops or their military service.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0893,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 58,
+        "citations": 50,
+        "internal": 58,
+        "issr": 59,
+        "cocitation": 58
+      }
+    },
+    {
+      "id": "W7154475324",
+      "title": "Women dancers of World War II: performance, autobiography, and emotional histories of war",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Priyanka Basu"
+      ],
+      "venue": "Theatre Research International",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1080/03078833.2026.2649380",
+      "abstract": "The years of World War II witnessed a trans-national network of dancers and theatre artists uplifting the morale of the troops stationed at war zones as well as citizens at home. In Britain, the formation of Entertainment National Services Association (ENSA) created a pool of artists who engaged with common people outside proscenium theatres. Catherine Wells, a distinguished ballet dancer, travelled in Gibraltar, North Africa, and India as part of ENSA, as documented in her autobiography. Other autobiographies by dancers Gillian Lynne and Barbara Stewart, who travelled mostly in Europe and Britain with ENSA also establish the intertextuality among these life narratives as a vital mode of archiving. This paper looks at the dancer as a wartime worker and addresses the complexities in the perception of dancing bodies. Assimilating a range of resources from the UK archives, this study brings the emotional aspects of archival research into writing dance histories. It does so by understanding trans-national cultural encounters, the aspiratory ideals of a woman dancer and the limitations that pain and sickness offer in the physicality of war. It argues that the impingement of aspiratory ideals and physical limitations challenge the heroized ideals of the dancer as a wartime worker.",
+      "references": [
+        "W307501234",
+        "W1897797803",
+        "W2050345622",
+        "W2050833000",
+        "W2080229814",
+        "W2083664770",
+        "W2145865487",
+        "W2145995131",
+        "W2314020777",
+        "W2324215241",
+        "W2970699948",
+        "W2986713460",
+        "W3043893028",
+        "W3048950039",
+        "W3049212335",
+        "W3049346651",
+        "W3049388421",
+        "W4230579959",
+        "W4312944314",
+        "W4389247612"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7154475324"
+      ],
+      "search_rank": 58,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About ENSA women dancers entertaining troops, not colonial troops from South Asia or Africa.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 59,
+        "citations": 59,
+        "internal": 59,
+        "issr": 60,
+        "cocitation": 59
+      }
+    },
+    {
+      "id": "W4409985365",
+      "title": "\u2018This uniform doesn\u2019t mean anything\u2019: Black Second World War soldiers and their experiences in uniform",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Ginger D. Stanciel",
+        "Kelly L. Reddy-Best"
+      ],
+      "venue": "Fashion Style & Popular Culture",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1386/fspc_00320_1",
+      "abstract": "In our research, we prioritize the voices and experiences of Black Second World War soldiers and their experiences while in uniform. We specifically focused on Black men from the Midwest to examine their unique experiences with the South and Jim Crow laws and drew upon all ten oral history transcripts from the University of Kansas\u2019s \u2018World War II: The African American Experience\u2019 project. These included individuals such as John H. Adams, a Tuskegee Airmen pilot who did not see combat, and William Tarlton, a member of the famous all-Black 92nd Army Division. Our analysis involved the constant comparative process using open, axial and selective coding, and we applied concepts from critical race theory to unpack the racial injustices embedded in their experiences. Individual accounts reveal the discriminatory treatment endured by Black soldiers in the United States, highlighting derogatory attitudes and forced relocations. While rank hierarchy occasionally superseded prejudices, the experiences demonstrate the persistent racism faced by Black soldiers despite their significant contributions while in uniform. These stories challenge the glorification of Second World War soldiers and shed light on the complex dynamics of racial interactions, emphasizing the need for awareness and dialogue about enduring disparities.",
+      "references": [
+        "W2124874565",
+        "W2130159178",
+        "W2207331915",
+        "W2791650150",
+        "W6925287246"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4409985365"
+      ],
+      "search_rank": 59,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines African American soldiers in the US Army, who are not colonial troops from South Asia or Africa.",
+      "cocitation": null,
+      "coupling": 0.01821367205045918,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0368,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 60,
+        "citations": 60,
+        "internal": 60,
+        "issr": 41,
+        "cocitation": 60
+      }
+    }
+  ],
+  "removed": []
+}
