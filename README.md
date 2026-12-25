@@ -2,7 +2,7 @@
 
 Describe the research papers you want in plain language, and the agent returns a ranked list with a reason for each one. It ranks papers by how well they match the request and by **co-citation**: how often later papers cite them together with the most relevant results.
 
-## What you need
+## What you need for setup
 
 - Python 3.10 or later
 - A free [OpenAlex API key](https://openalex.org/settings/api)
@@ -88,4 +88,4 @@ The saved results are in `results/`, and the relevance scores for the new querie
 
 ## AI use
 
-The code was written with the help of Claude (Anthropic).
+The code was written with the help of Claude Code.
