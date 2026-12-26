@@ -110,6 +110,7 @@ The saved results are in `results/`, and the relevance scores for the new querie
 
 - The agent can miss papers that OpenAlex does not list or that its searches do not reach.
 - It reads titles and abstracts, not full papers.
+- The baseline files hold scores and target ranks for each query. The full top 10 lists from Find Papers and Google Scholar were not saved.
 - Papers with fewer than five citations get a middle co-citation score, because there is too little data to judge them.
 - The web page is for use on your own computer. It is not set up to be a public website.
 

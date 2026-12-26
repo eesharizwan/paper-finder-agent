@@ -1,32 +1,32 @@
-﻿query id,target paper,first author,Find Papers rank,Google Scholar rank (top 10 only),counted in the report
-Q01,Pregel: A System for Large-Scale Graph Processing,Malewicz,1,,yes
-Q02,Dremel: Interactive Analysis of Web-Scale Datasets,Melnik,1,,yes
-Q03,Monkey: Optimal Navigable Key-Value Store,Dayan,15,,yes
-Q04,The Snowflake Elastic Data Warehouse,Dageville,3,9,yes
-Q05,A Critique of ANSI SQL Isolation Levels,Berenson,13,,yes
-Q05,Serializable Isolation for Snapshot Databases,Cahill,2,4,yes
-Q06,"Neo-Colonialism, the Last Stage of Imperialism",Nkrumah,1,,yes
-Q09,The Economics of World War II,Harrison,3,,yes
-Q11,Racing the Enemy,Hasegawa,,,yes
-Q12,The evolution of commercial drug delivery technologies,Vargason,22,1,yes
-Q14,Error Detecting and Error Correcting Codes,Hamming,1,1,yes
-Q16,From Local to Global: A Graph RAG Approach to Query-Focused Summarization,Edge,,,yes
-Q16,HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models,Gutiérrez,,,yes
-Q17,Kafka: a Distributed Messaging System for Log Processing,Kreps,8,,yes
-Q17,Discretized Streams: Fault-Tolerant Streaming Computation at Scale,Zaharia,,,yes
-Q18,Neural Machine Translation of Rare Words with Subword Units,Sennrich,15,,yes
-Q18,Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates,Kudo,12,,yes
-Q19,The Translation Studies Reader,Venuti,,,yes
-Q19,On Linguistic Aspects of Translation,Jakobson,,,yes
-Q20,The Lion and the Unicorn article (2019),Panoussi,,1,no: added after the test set was fixed
-Q20,Harry Potter and the Classical World (2015),Spencer,,2,no: added after the test set was fixed
-Q21,"Agendas, Alternatives, and Public Policies",Kingdon,32,,yes
-Q21,Agendas and Instability in American Politics,Baumgartner,31,,yes
-Q22,"Global Pop: World Music, World Markets",Taylor,,,yes
-Q22,Globalisation as Hybridisation (1994),Pieterse,"retrieved, below 10",,no: added after the test set was fixed
-Q23,A Dictionary of Andalusi Arabic,Corriente,,,yes
-Q23,A History of the Spanish Language,Penny,,,yes
-Q24,The Construction of Reality in the Child,Piaget,,,yes
-Q24,Object permanence in 3 1/2- and 4 1/2-month-old infants,Baillargeon,7,,yes
-Q25,Gender Differences in ADHD: A Meta-Analysis and Critical Review,Gaub,"retrieved, below 10",,yes
-Q25,Females with ADHD: An expert consensus statement taking a lifespan approach providing guidance for the identification and treatment of attention-deficit/ hyperactivity disorder in girls and women,Young,4,,yes
+﻿query id,target paper,first author,Find Papers rank,Google Scholar rank (top 10 only),counted in the report,note
+Q01,Pregel: A System for Large-Scale Graph Processing,Malewicz,1,,yes,
+Q02,Dremel: Interactive Analysis of Web-Scale Datasets,Melnik,1,,yes,
+Q03,Monkey: Optimal Navigable Key-Value Store,Dayan,15,,yes,
+Q04,The Snowflake Elastic Data Warehouse,Dageville,3,9,yes,
+Q05,A Critique of ANSI SQL Isolation Levels,Berenson,13,,yes,
+Q05,Serializable Isolation for Snapshot Databases,Cahill,2,4,yes,
+Q06,"Neo-Colonialism, the Last Stage of Imperialism",Nkrumah,1,,yes,
+Q09,The Economics of World War II,Harrison,3,,yes,Listed as an alternative to The Wages of Destruction (Tooze); this one was counted
+Q11,Racing the Enemy,Hasegawa,,,yes,
+Q12,The evolution of commercial drug delivery technologies,Vargason,22,1,yes,
+Q14,Error Detecting and Error Correcting Codes,Hamming,1,1,yes,
+Q16,From Local to Global: A Graph RAG Approach to Query-Focused Summarization,Edge,,,yes,
+Q16,HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models,Gutiérrez,,,yes,
+Q17,Kafka: a Distributed Messaging System for Log Processing,Kreps,8,,yes,
+Q17,Discretized Streams: Fault-Tolerant Streaming Computation at Scale,Zaharia,,,yes,
+Q18,Neural Machine Translation of Rare Words with Subword Units,Sennrich,15,,yes,
+Q18,Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates,Kudo,12,,yes,
+Q19,The Translation Studies Reader,Venuti,,,yes,
+Q19,On Linguistic Aspects of Translation,Jakobson,,,yes,
+Q20,The Lion and the Unicorn article (2019),Panoussi,,1,no: added after the test set was fixed,
+Q20,Harry Potter and the Classical World (2015),Spencer,,2,no: added after the test set was fixed,
+Q21,"Agendas, Alternatives, and Public Policies",Kingdon,32,,yes,
+Q21,Agendas and Instability in American Politics,Baumgartner,31,,yes,
+Q22,"Global Pop: World Music, World Markets",Taylor,,,yes,
+Q22,Globalisation as Hybridisation (1994),Pieterse,"retrieved, below 10",,no: added after the test set was fixed,
+Q23,A Dictionary of Andalusi Arabic,Corriente,,,yes,
+Q23,A History of the Spanish Language,Penny,,,yes,
+Q24,The Construction of Reality in the Child,Piaget,,,yes,
+Q24,Object permanence in 3 1/2- and 4 1/2-month-old infants,Baillargeon,7,,yes,
+Q25,Gender Differences in ADHD: A Meta-Analysis and Critical Review,Gaub,"retrieved, below 10",,yes,
+Q25,Females with ADHD: An expert consensus statement taking a lifespan approach providing guidance for the identification and treatment of attention-deficit/ hyperactivity disorder in girls and women,Young,4,,yes,
