@@ -1,0 +1,37 @@
+Q32  search: Canonical earlier works by Korsgaard, O'Neill, Allison, and Schneewind on Kantian autonomy and the categorical imperative are missing.
+      Immanuel Kant                                          - ->   -  not found
+      Kant's Moral Philosophy                                - ->   -  not found
+Q33  search: Noether's original 1918 work and explicit least-action and symmetry-to-conservation papers are still missing.
+      Mechanics                                              - ->   -  not found
+      Theoretical Mechanics of Particles and Continua        - ->   -  not found
+Q34  search: Key earlier formal work (Aghion-Tirole, McCubbins-Noll-Weingast) and Alesina-Tabellini-style delegation to agencies appear missing.
+      Expertise, Subversion, and Bureaucratic Discretion     6 ->  11  meaning
+      Spatial Models of Delegation                           - ->  19  references
+Q35  finish: Results cover MT history, the Georgetown-IBM 1954 demonstration, and the following decade of optimism, spanning key earlier works (1967, 1986) and recent ones (2021, 2024).
+      The Georgetown-IBM Experiment Demonstrated in Janu    11 ->  16  meaning + keywords
+Q36  search: Foundational reader-response pedagogy (Rosenblatt) and origins of resistant reading (Fetterley) appear missing from the current results.
+      Authorizing Readers: Resistance and Respect in the     1 ->   2  meaning
+      The Crafty Reader                                      - ->   -  not found
+Q37  search: Privacy norms and language-driven norm formation are still weakly covered by current results.
+      Can LLMs Keep a Secret? Testing Privacy Implicatio    31 ->  53  keywords
+      Language and Experience: A Computational Model of      - ->   -  not found
+Fresh 6     Retrieved  Without titles   Top 10  Mean 1/rank   (of 11)
+  one round          4               4        2         0.12
+  with loop          5               5        1         0.07
+
+All         Retrieved  Without titles   Top 10  Mean 1/rank   (of 11)
+  one round          4               4        2         0.12
+  with loop          5               5        1         0.07
+
+Is each target in OpenAlex?
+  Q32  Immanuel Kant                                        yes
+  Q32  Kant's Moral Philosophy                              not found
+  Q33  Mechanics                                            not found
+  Q33  Theoretical Mechanics of Particles and Continua      yes
+  Q34  Expertise, Subversion, and Bureaucratic Discretion   yes
+  Q34  Spatial Models of Delegation                         yes
+  Q35  The Georgetown-IBM Experiment Demonstrated in Janu   yes
+  Q36  Authorizing Readers: Resistance and Respect in the   yes
+  Q36  The Crafty Reader                                    yes
+  Q37  Can LLMs Keep a Secret? Testing Privacy Implicatio   yes
+  Q37  Language and Experience: A Computational Model of    yes

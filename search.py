@@ -176,6 +176,15 @@ def find_candidates(queries, titles=(), year_from=None, year_to=None,
     return [papers[i] for i in best]
 
 
+def fetch_papers(ids):
+    """Get up to 50 papers by their OpenAlex ids."""
+    if not ids:
+        return []
+    data = call_openalex({"filter": "openalex:" + "|".join(ids[:50]),
+                          "per_page": 50, "select": FIELDS})
+    return [clean(work) for work in data["results"]]
+
+
 def show(papers, count=20):
     print(f"\nFound {len(papers)} candidates. Top {min(count, len(papers))}:\n")
     for rank, p in enumerate(papers[:count], start=1):

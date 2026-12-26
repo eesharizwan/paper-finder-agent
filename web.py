@@ -11,7 +11,7 @@ import traceback
 import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from agent import run, save
+from agent import EXTRA_ROUNDS, run, save
 from search import HERE, load_env
 
 PORT = 8000
@@ -33,9 +33,10 @@ def for_page(paper):
     }
 
 
-def work(job, request):
+def work(job, request, again):
     try:
-        plan, ranked, removed = run(request, lambda text: job.update(stage=text.strip()))
+        plan, ranked, removed = run(request, lambda text: job.update(stage=text.strip()),
+                                    rounds=EXTRA_ROUNDS if again else 0)
         save(request, plan, ranked, removed)
         job["result"] = {
             "topic": plan["topic"], "criteria": plan["criteria"],
@@ -89,8 +90,10 @@ class Page(BaseHTTPRequestHandler):
             return self.reply(403, {"error": "Not allowed"})
         try:
             size = min(int(self.headers.get("Content-Length", 0)), 20000)
-            request = str(json.loads(self.rfile.read(size))["request"]).strip()[:2000]
-        except (ValueError, KeyError, TypeError):
+            data = json.loads(self.rfile.read(size))
+            request = str(data["request"]).strip()[:2000]
+            again = data.get("again") is True
+        except (ValueError, KeyError, TypeError, AttributeError):
             return self.reply(400, {"error": "The request could not be read."})
         if self.path != "/api/search" or not request:
             return self.reply(400, {"error": "Describe the papers you want first."})
@@ -101,7 +104,7 @@ class Page(BaseHTTPRequestHandler):
         JOBS[name] = {"stage": "Reading your request"}
         while len(JOBS) > 30:
             JOBS.pop(next(iter(JOBS)))
-        threading.Thread(target=work, args=(JOBS[name], request), daemon=True).start()
+        threading.Thread(target=work, args=(JOBS[name], request, again), daemon=True).start()
         self.reply(202, {"id": name})
 
     def log_message(self, *details):

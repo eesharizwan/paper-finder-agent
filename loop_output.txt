@@ -1,0 +1,85 @@
+Q01  finish: Pregel (2010), the paper introducing the vertex-centric superstep message-passing model, is found with perfect relevance alongside both earlier and newer related work.
+      Pregel: A System for Large-Scale Graph Processing      1 ->   1  meaning + title
+Q02  finish: The seminal Dremel paper (relevance 1.00) plus newer work (Dremel decade, CORES, Nested Parquet) cover all criteria: columnar storage, nested protocol-buffer data, interactive queries, and petabyte scale.
+      Dremel: Interactive Analysis of Web-Scale Datasets     1 ->   1  keywords + meaning + title
+Q03  search: Foundational earlier work (original LSM-tree paper, WiscKey, PebblesDB, stepped merge) is still missing.
+      Monkey: Optimal Navigable Key-Value Store              1 ->   1  keywords + meaning + title
+Q04  search: Central system papers from Redshift, BigQuery, Alibaba, and the original Lakehouse work are still missing.
+      The Snowflake Elastic Data Warehouse                   1 ->   1  meaning + title
+Q05  search: The foundational earlier work that defined snapshot isolation and write skew (Berenson et al. 1995, Adya's theory) is missing from the results.
+      A Critique of ANSI SQL Isolation Levels               18 ->  18  meaning + keywords + title
+      Serializable Isolation for Snapshot Databases          1 ->   1  meaning + keywords
+Q06  finish: Nkrumah's foundational 'Neo-Colonialism: The Last Stage of Imperialism' (1967) perfectly matches all criteria, and the results also include newer scholarly work on the topic.
+      Neo-Colonialism, the Last Stage of Imperialism         1 ->   1  title
+Q07  search: Current results lack key empirical growth evaluations and earlier classics linking dependency theory to IMF/World Bank lending.
+Q08  search: Papers on data extraction may use extractivism, data justice, or infrastructure framings instead of colonialism terminology.
+Q09  finish: The results already include the classic works (Harrison's Accounting for War and Barber & Harrison's Soviet Home Front) plus newer studies, covering all criteria.
+      The Economics of World War II                          - ->   -  not found
+Q10  search: French African troops, Gurkhas, and INA/POW experiences are absent from current results.
+Q11  search: Canonical earlier works (Butow, Pape, Asada) and studies of internal Japanese court decision-making are still missing from the results.
+      Racing the Enemy                                       1 ->   2  meaning + title
+Q12  finish: The top result exactly matches the requested review, and the set covers generational history, commercial platforms (controlled release, biologics, nanocarriers), and translation barriers, spanning key earlier works (2004, 2012) through recent ones (2023, 2026).
+      The evolution of commercial drug delivery technolo     1 ->   1  meaning + keywords
+Q13  search: ML work on in vivo/physiological stability is thin and mostly recent, so protein corona and nano-QSAR terminology may uncover key earlier studies.
+Q14  finish: The key classic papers (Hamming 1950 and Hsiao 1970) plus newer SEC-DED work are already found with top relevance, covering all criteria.
+      Error Detecting and Error Correcting Codes             1 ->   2  keywords + title
+Q15  search: Key earlier comparative work (e.g., Gumm, Winters) and studies specifically quantifying phonetic and twin error detection rates are still missing.
+First 15    Retrieved  Without titles   Top 10  Mean 1/rank   (of 11)
+  one round         10               9        9         0.82
+  with loop         10               9        9         0.73
+Q16  search: Key earlier works like RoG, GNN-RAG, and SubgraphRAG appear missing from the current results.
+      From Local to Global: A Graph RAG Approach to Quer     - ->  10  references
+      HippoRAG: Neurobiologically Inspired Long-Term Mem     - ->   -  not found
+Q17  search: Foundational system papers like the original Kafka, Pulsar, Pravega, and LogDevice designs are still missing.
+      Kafka: a Distributed Messaging System for Log Proc     - ->   -  not found
+      Discretized Streams: Fault-Tolerant Streaming Comp     - ->   -  not found
+Q18  search: Key earlier work is missing: the unigram/SentencePiece algorithm, character-aware LMs, and neighboring subword-embedding approaches for OOV handling.
+      Neural Machine Translation of Rare Words with Subw     1 ->   1  meaning + keywords + title
+      Subword Regularization: Improving Neural Network T     2 ->   3  meaning + title
+Q19  search: Foundational earlier works on poetry translation (Holmes, Lefevere, Jakobson, Bassnett) are missing from the mostly recent results.
+      The Translation Studies Reader                         - ->   -  not found
+      On Linguistic Aspects of Translation                   - ->   2  keywords + meaning
+Q20  finish: Top results directly cover katabasis and Aeneid parallels in Harry Potter, plus key earlier works (From Homer to Harry Potter, 2006) and newer studies (2019, 2026) linking modern fantasy to Greco-Roman epic.
+Q21  search: Key empirical work on budget punctuations and the issue-definition literature, which uses different terminology, is still missing.
+      Agendas, Alternatives, and Public Policies             1 ->   1  title
+      Agendas and Instability in American Politics           3 ->   3  meaning + title
+Q22  search: Current results skew heavily toward K-pop; reggaeton, Afrobeats, EDM, and foundational diaspora-theory work on music are still missing.
+      Global Pop: World Music, World Markets                 4 ->   5  meaning + title
+Q23  finish: Results cover lexical borrowing, morphological adaptation, and Mozarabic/Andalusi Arabic contact, spanning key earlier works (1953-1998) and recent studies (2019-2026).
+      A Dictionary of Andalusi Arabic                        - ->   -  not found
+      A History of the Spanish Language                     39 ->  39  title
+Q24  search: Foundational earlier work (Piaget, Kellman & Spelke), Wynn's VOE studies, and methodological critiques/replications of the paradigm are still missing.
+      The Construction of Reality in the Child              20 ->  40  title
+      Object permanence in 3 1/2- and 4 1/2-month-old in     - ->   -  not found
+Q25  search: Landmark earlier works like the Young et al. consensus statement and referral-bias/underrepresentation studies appear missing from the results.
+      Gender Differences in ADHD: A Meta-Analysis and Cr     - ->  75  keywords + meaning
+      Females with ADHD: An expert consensus statement t     1 ->   1  title
+New 10      Retrieved  Without titles   Top 10  Mean 1/rank   (of 17)
+  one round          8               4        6         0.24
+  with loop         11               7        8         0.27
+Q26  search: To catch recent field assessments and papers written with 'socio-legal' or 'sociology of law' terminology not yet used.
+      Law and the Behavioral Sciences: Is There Any Ther     - ->   -  not found
+      Law and Society: Project and Practice                  2 ->   3  meaning + keywords
+Q27  search: Hechter's foundational internal colonialism work and assimilation-theory literature on incorporation are still missing.
+      Colonized and Immigrant Minorities                     4 ->   4  meaning
+      Settlers of Color and "Immigrant" Hegemony: "Local     - ->   -  not found
+Q28  search: The foundational Spectre/Meltdown papers and VM-boundary attacks like Foreshadow are still missing from the results.
+      The Matter of Heartbleed                               - ->   -  not found
+      Meltdown: Reading Kernel Memory from User Space        1 ->   1  keywords + title + meaning
+Q29  search: Coverage of recent work is strong, but key earlier work on downstream/transfer scaling (e.g., pre-2022) appears missing.
+      Revisiting the Scaling Properties of Downstream Me     4 ->   7  keywords + meaning
+      Pre-training under infinite compute                   37 ->  50  keywords
+Q30  search: The field's professionalization and regulatory frameworks like the DSA are still under-covered.
+      Introducing the Journal of Online Trust and Safety     - ->   -  not found
+Q31  search: Results center on social cost of carbon and IAMs; empirical temperature-growth damage studies and carbon pricing design papers are missing.
+      Ten Facts about the Economics of Climate Change an     - ->   -  not found
+      Our Globally Changing Climate                          - ->   -  not found
+Further 6   Retrieved  Without titles   Top 10  Mean 1/rank   (of 11)
+  one round          5               5        4         0.18
+  with loop          5               5        4         0.16
+
+All         Retrieved  Without titles   Top 10  Mean 1/rank   (of 39)
+  one round         23              18       19         0.39
+  with loop         26              21       21         0.37
+
+Saved loop_results.csv

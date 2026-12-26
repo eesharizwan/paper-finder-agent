@@ -1,0 +1,40 @@
+﻿query,target,rank after one round,rank with loop,found by
+Q01,Pregel: A System for Large-Scale Graph Processing,1,1,meaning + title
+Q02,Dremel: Interactive Analysis of Web-Scale Datasets,1,1,keywords + meaning + title
+Q03,Monkey: Optimal Navigable Key-Value Store,1,1,keywords + meaning + title
+Q04,The Snowflake Elastic Data Warehouse,1,1,meaning + title
+Q05,A Critique of ANSI SQL Isolation Levels,18,18,meaning + keywords + title
+Q05,Serializable Isolation for Snapshot Databases,1,1,meaning + keywords
+Q06,"Neo-Colonialism, the Last Stage of Imperialism",1,1,title
+Q09,The Economics of World War II,,,
+Q11,Racing the Enemy,1,2,meaning + title
+Q12,The evolution of commercial drug delivery technologies,1,1,meaning + keywords
+Q14,Error Detecting and Error Correcting Codes,1,2,keywords + title
+Q16,From Local to Global: A Graph RAG Approach to Query-Focused Summarization,,10,references
+Q16,HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models,,,
+Q17,Kafka: a Distributed Messaging System for Log Processing,,,
+Q17,Discretized Streams: Fault-Tolerant Streaming Computation at Scale,,,
+Q18,Neural Machine Translation of Rare Words with Subword Units,1,1,meaning + keywords + title
+Q18,Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates,2,3,meaning + title
+Q19,The Translation Studies Reader,,,
+Q19,On Linguistic Aspects of Translation,,2,keywords + meaning
+Q21,"Agendas, Alternatives, and Public Policies",1,1,title
+Q21,Agendas and Instability in American Politics,3,3,meaning + title
+Q22,"Global Pop: World Music, World Markets",4,5,meaning + title
+Q23,A Dictionary of Andalusi Arabic,,,
+Q23,A History of the Spanish Language,39,39,title
+Q24,The Construction of Reality in the Child,20,40,title
+Q24,Object permanence in 3 1/2- and 4 1/2-month-old infants,,,
+Q25,Gender Differences in ADHD: A Meta-Analysis and Critical Review,,75,keywords + meaning
+Q25,Females with ADHD: An expert consensus statement taking a lifespan approach providing guidance for the identification and treatment of attention-deficit/ hyperactivity disorder in girls and women,1,1,title
+Q26,Law and the Behavioral Sciences: Is There Any There There?,,,
+Q26,Law and Society: Project and Practice,2,3,meaning + keywords
+Q27,Colonized and Immigrant Minorities,4,4,meaning
+Q27,"Settlers of Color and ""Immigrant"" Hegemony: ""Locals"" in Hawai'i",,,
+Q28,The Matter of Heartbleed,,,
+Q28,Meltdown: Reading Kernel Memory from User Space,1,1,keywords + title + meaning
+Q29,Revisiting the Scaling Properties of Downstream Metrics in Large Language Model Training,4,7,keywords + meaning
+Q29,Pre-training under infinite compute,37,50,keywords
+Q30,Introducing the Journal of Online Trust and Safety,,,
+Q31,Ten Facts about the Economics of Climate Change and Climate Policy,,,
+Q31,Our Globally Changing Climate,,,

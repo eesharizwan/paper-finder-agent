@@ -2,6 +2,7 @@
 
 Run:  python3 evaluate.py         the first 15 queries (used to improve the agent)
       python3 evaluate.py --new   the 10 new queries (the fair test)
+These runs use one search round. evaluate_loop.py tests the extra rounds.
 If it stops partway, run it again. Finished answers are saved and reused.
 """
 import csv
@@ -94,7 +95,7 @@ def main():
     for number, (name, request) in enumerate(queries.items(), start=1):
         print(f"\n[{number}/{len(queries)}] {name}", file=sys.stderr)
         try:
-            plan, ranked, removed = run(request)
+            plan, ranked, removed = run(request, rounds=0)
         except RuntimeError as error:
             print(f"Failed: {error}", file=sys.stderr)
             failed.append(name)
