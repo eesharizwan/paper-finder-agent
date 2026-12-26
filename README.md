@@ -12,6 +12,8 @@ Describe the research papers you want in plain language, and the agent returns a
 ## Set it up
 
 ```bash
+git clone https://github.com/eesharizwan/paper-finder-agent.git
+cd paper-finder-agent
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
