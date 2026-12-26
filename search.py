@@ -99,7 +99,9 @@ def surnames(names):
     """Last names in lower case, without accents."""
     simple = ("".join(c for c in unicodedata.normalize("NFKD", name or "")
                       if not unicodedata.combining(c)) for name in names)
-    return {plain(name).split()[-1] for name in simple if plain(name)}
+    # Names can be written "Jakub Krajewski" or "Krajewski, Jakub".
+    last = (plain(name.split(",")[0]) for name in simple)
+    return {name.split()[-1] for name in last if name}
 
 
 def same_author(author, paper):

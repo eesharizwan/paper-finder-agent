@@ -6,7 +6,7 @@ Describe the research papers you want in plain language, and the agent returns a
 
 - Python 3.10 or later
 - A free [OpenAlex API key](https://openalex.org/settings/api)
-- A key for an OpenAI-compatible LLM service. The agent was built and tested with GLM-5.3 on the University of Illinois [Lumen](https://lumen.ncsa.illinois.edu/) service.
+- A key for an OpenAI-compatible LLM service. The agent uses the University of Illinois [Lumen](https://lumen.ncsa.illinois.edu/) service. It was developed with GLM-5.3, which Lumen has since replaced, so the default is now GLM-5.4. Lumen asks you to accept a notice before you first use that model.
 - Optional: a [Semantic Scholar API key](https://www.semanticscholar.org/product/api), used only for the coupling comparison in `evaluate.py`
 
 ## Set it up
@@ -69,6 +69,10 @@ Number of target papers in the top 10:
 | **Relevance + co-citation (final)** | **10** | **8** |
 
 The first 15 queries were used to improve the agent. The new queries were run after the design was fixed. Co-citation improved on relevance alone but did not beat total citation counts.
+
+These results used GLM-5.3. A new run uses GLM-5.4, so its results may differ.
+
+A second version, which also uses co-citation to find papers the search missed, is on the `citation-expansion` branch. It found more targets on the first 25 queries (22 of 28 instead of 19) but no more on six further topics (5 of 11 for both versions), so it was not adopted.
 
 To run the tests again:
 

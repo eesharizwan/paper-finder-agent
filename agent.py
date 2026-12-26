@@ -84,7 +84,7 @@ DATE_WORDS = re.compile(r"\b(after|before|since|from|until|through|between|by|"
 def ask_lumen(prompt):
     """Send one prompt to Lumen and return the JSON object in its answer."""
     base = os.environ.get("LUMEN_BASE_URL", "https://lumen.ncsa.illinois.edu/v1").rstrip("/")
-    model = os.environ.get("LUMEN_MODEL", "glm-5.3")
+    model = os.environ.get("LUMEN_MODEL", "glm-5.4")
     key = os.environ.get("LUMEN_API_KEY")
     if not key:
         raise RuntimeError("LUMEN_API_KEY is missing from your .env file.")
