@@ -99,7 +99,9 @@ def surnames(names):
     """Last names in lower case, without accents."""
     simple = ("".join(c for c in unicodedata.normalize("NFKD", name or "")
                       if not unicodedata.combining(c)) for name in names)
-    return {plain(name).split()[-1] for name in simple if plain(name)}
+    # Names can be written "Jakub Krajewski" or "Krajewski, Jakub".
+    last = (plain(name.split(",")[0]) for name in simple)
+    return {name.split()[-1] for name in last if name}
 
 
 def same_author(author, paper):
@@ -172,6 +174,15 @@ def find_candidates(queries, titles=(), year_from=None, year_to=None,
                   reverse=True)[:limit]
     best.sort(key=lambda i: scores[i], reverse=True)
     return [papers[i] for i in best]
+
+
+def fetch_papers(ids):
+    """Get up to 50 papers by their OpenAlex ids."""
+    if not ids:
+        return []
+    data = call_openalex({"filter": "openalex:" + "|".join(ids[:50]),
+                          "per_page": 50, "select": FIELDS})
+    return [clean(work) for work in data["results"]]
 
 
 def show(papers, count=20):

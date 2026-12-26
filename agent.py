@@ -1,4 +1,5 @@
-"""Paper finder agent: understand, search, score, then rerank by co-citation.
+"""Paper finder agent: understand, search, score, use co-citation to add
+papers the search missed, then rank them by relevance and citation links.
 
 Run:  python3 agent.py "your request here"
 To see where one paper ranks, add:  --find "words from its title"
@@ -14,8 +15,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
-from links import FINAL, METHODS, rank_all
-from search import CACHE, HERE, find_candidates, load_env, plain, surnames
+from links import FINAL, METHODS, missing_papers, rank_all
+from search import (CACHE, HERE, allowed, fetch_papers, find_candidates, load_env,
+                    plain, surnames)
 
 PROMPT = """You plan searches for research papers. Read the request and reply with
 one JSON object and nothing else, using exactly these keys:
@@ -84,7 +86,7 @@ DATE_WORDS = re.compile(r"\b(after|before|since|from|until|through|between|by|"
 def ask_lumen(prompt):
     """Send one prompt to Lumen and return the JSON object in its answer."""
     base = os.environ.get("LUMEN_BASE_URL", "https://lumen.ncsa.illinois.edu/v1").rstrip("/")
-    model = os.environ.get("LUMEN_MODEL", "glm-5.3")
+    model = os.environ.get("LUMEN_MODEL", "glm-5.4")
     key = os.environ.get("LUMEN_API_KEY")
     if not key:
         raise RuntimeError("LUMEN_API_KEY is missing from your .env file.")
@@ -189,12 +191,12 @@ def merge_copies(papers):
                           or (not writers and not p["authors"]))), paper["id"])
         old = kept.get(name)
         if old is None:
-            kept[name] = {**paper, "ids": [paper["id"]]}
+            kept[name] = {**paper, "ids": list(paper.get("ids") or [paper["id"]])}
         else:
             full = max(old, paper, key=lambda p: (len(p["references"]), p["citations"]))
             both = [*old["found_by"], *paper["found_by"]]
             kept[name] = {**full, "found_by": list(dict.fromkeys(both)),
-                          "ids": [*old["ids"], paper["id"]]}
+                          "ids": [*old["ids"], *(paper.get("ids") or [paper["id"]])]}
     return list(kept.values())
 
 
@@ -265,23 +267,61 @@ def run(request, tell=show_progress):
                              plan["year_from"], plan["year_to"], plan["journal_only"])
     papers = merge_copies(papers)
     tell(f"Scoring {len(papers)} papers...")
-    results = score_papers(request, plan, papers, tell)
-    scored = [{**p, "search_rank": n, **results[p["id"]]}
-              for n, p in enumerate(papers, start=1) if p["id"] in results]
-    if len(scored) < len(papers):
-        print(f"Warning: {len(papers) - len(scored)} papers could not be scored.",
-              file=sys.stderr)
-    ranked = [p for p in scored if not p["excluded"]]
-    ranked.sort(key=lambda p: (-p["relevance"], p["search_rank"]))
+    scored = add_scores(request, plan, papers, 0, tell)
+    ranked = by_relevance(scored)
     tell("Checking citation links...")
     plan["trusted_papers"] = rank_all(ranked)
+    for p in ranked:  # kept so the effect of the next step can be measured
+        p["ranks_before"] = p["ranks"]
+
+    tell("Looking for papers the search missed...")
+    extra = find_missing(plan, papers, ranked)
+    if extra:
+        tell(f"Scoring {len(extra)} papers found through citations...")
+        try:
+            scored += add_scores(request, plan, extra, len(papers), tell)
+        except RuntimeError as error:
+            print(f"Warning: the extra papers were skipped. {error}", file=sys.stderr)
+        ranked = by_relevance(scored)
+        plan["trusted_papers"] = rank_all(ranked)
     ranked.sort(key=lambda p: p["ranks"][FINAL])
     return plan, ranked, [p for p in scored if p["excluded"]]
 
 
+def by_relevance(scored):
+    kept = [p for p in scored if not p["excluded"]]
+    return sorted(kept, key=lambda p: (-p["relevance"], p["search_rank"]))
+
+
+def add_scores(request, plan, papers, start, tell):
+    """Score papers and return those that got a score, with their search rank."""
+    results = score_papers(request, plan, papers, tell)
+    if len(results) < len(papers):
+        print(f"Warning: {len(papers) - len(results)} papers could not be scored.",
+              file=sys.stderr)
+    return [{**p, "search_rank": start + n, **results[p["id"]]}
+            for n, p in enumerate(papers, start=1) if p["id"] in results]
+
+
+def find_missing(plan, papers, ranked):
+    """Papers the search missed that are often cited with the trusted ones."""
+    known = {i for p in papers for i in p["ids"]}
+    wanted = missing_papers(ranked, known)
+    try:
+        found = {p["id"]: p for p in fetch_papers(wanted)}
+    except RuntimeError as error:
+        print(f"Warning: could not look for missing papers. {error}", file=sys.stderr)
+        return []
+    extra = [{**found[i], "found_by": ["co-citation"]} for i in wanted if i in found
+             and allowed(found[i], plan["year_from"], plan["year_to"], plan["journal_only"])]
+    # A second record of a paper we already have is not a new paper.
+    merged = merge_copies([*papers, *extra])
+    return [p for p in merged if not known & set(p["ids"])]
+
+
 def save(request, plan, ranked, removed):
     """Keep the full results so they can be compared later."""
-    folder = HERE / "results"
+    folder = HERE / "results_expanded"
     folder.mkdir(exist_ok=True)
     name = "-".join(plain(request).split()[:8])[:80]
     code = hashlib.sha256(request.encode()).hexdigest()[:6]
@@ -310,7 +350,7 @@ if __name__ == "__main__":
     print("\nTrusted papers used for the links:")
     for title in plan["trusted_papers"]:
         print(f"  - {title}")
-    print(f"\nTop {min(10, len(ranked))} of {len(ranked)} papers, ranked with relevance and co-citation:\n")
+    print(f"\nTop {min(10, len(ranked))} of {len(ranked)} papers, ranked with citation links:\n")
     for p in ranked[:10]:
         r = p["ranks"]
         print(f"{r[FINAL]:2}. {p['title']} ({p['year']})")

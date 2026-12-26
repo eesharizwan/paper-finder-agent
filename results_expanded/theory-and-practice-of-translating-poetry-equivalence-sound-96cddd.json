@@ -1,0 +1,4417 @@
+{
+  "request": "theory and practice of translating poetry equivalence sound form and cultural loss",
+  "plan": {
+    "topic": "The theory and practice of translating poetry, covering equivalence, sound, form, and cultural loss.",
+    "queries": [
+      "poetry translation equivalence theory practice",
+      "translating poetic form sound loss",
+      "cultural loss untranslatability verse translation"
+    ],
+    "titles": [
+      {
+        "title": "Translating Poetry: Seven Strategies and a Blueprint",
+        "author": "Lefevere"
+      },
+      {
+        "title": "Translation Studies",
+        "author": "Bassnett"
+      },
+      {
+        "title": "After Babel: Aspects of Language and Translation",
+        "author": "Steiner"
+      }
+    ],
+    "exclude": [],
+    "criteria": [
+      "Concerns the theory or practice of translating poetry",
+      "Addresses equivalence between source and target texts",
+      "Discusses sound, form, or cultural loss in translation"
+    ],
+    "year_from": null,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "ON SOME KEY ISSUES OF POETRY TRANSLATION",
+      "Cultural and Linguistic Constraints: Non-Equivalence and Loss of meanings in Poetry Translation (An analysis of Faiz Ahmed Faiz\u2019s Poetry",
+      "Poetic Translation as Recreation: Direct Translation and the Problem of Equivalence",
+      "TRANSLATING POETRY: CAN YOU LEARN IT?",
+      "Translation of Poetry: A Study of Translatability of Pragmatic and Cultural Elements",
+      "Translating poetry : seven strategies and a blueprint",
+      "Second Finding: A Poetics of Translation",
+      "Artificial Intelligence based Arabic-to-English machine versus human translation of poetry: An analytical study of outcomes",
+      "Pour une critique des traductions: John Donne",
+      "Functional Equivalence Applied in the Translation of Poems"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W588864131",
+      "title": "Pour une critique des traductions: John Donne",
+      "year": 1995,
+      "type": "book",
+      "authors": [
+        "Antoine Berman"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 926,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W588864131"
+      ],
+      "search_rank": 61,
+      "relevance": 0.889,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Berman's foundational translation criticism of French renderings of Donne's poetry analyzes fidelity to the source and its letter (form and sound).",
+      "cocitation": 0.04470899470899471,
+      "coupling": null,
+      "final": {
+        "relevance": 0.889,
+        "citations": 0.8594,
+        "internal": 0.6223,
+        "issr": 0.7534,
+        "cocitation": 0.8845
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 2,
+        "internal": 17,
+        "issr": 2,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W4381195314",
+      "title": "Artificial Intelligence based Arabic-to-English machine versus human translation of poetry: An analytical study of outcomes",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Noha Abdullah Alowedi",
+        "Arif Ahmed Mohammed Hassan Al-Ahdal"
+      ],
+      "venue": "Journal of Namibian Studies: History Politics Culture",
+      "venue_type": "journal",
+      "citations": 71,
+      "doi": "https://doi.org/10.59670/jns.v33i.800",
+      "abstract": "This study discusses the discrepancies between a machine translation and a human translation of Arabic poems to English. The dataset comprises two Arabic poems, Nothing of Note, and One Day. Each of these have English translations achieved by one or more translators working in unison to ensure close translation of the original. The researcher then generated the Artificial Intelligence (AI)-based Machine Translation (MT) versions of these and conducted a critical linguistic examination of the two outputs. Results indicated that the MT fails to capture the cultural context for instance, in the poem, Nothing of Note, the protagonist is uprooted his salary is changed to \"pounds,\" and the use of different adjectives in the MT creates a different meaning than the original. The human translation's use of conjunctive pairs in the same creates a lyrical continuance to the adjectival antonyms, which is not achieved in the MT. The poem's context is also lost in the MT, e.g., \"the dust-dunned street\" is changed to \"dusty street,\" and \"like time would not walk with him\" is changed to \"on the ground, as if he was walking, but time wasn't passing.\" Finally, MT establishes two protagonists, while the human translation does not. In the second analysis of the poem, One Day, the limitations of machine translation are stark in capturing the socio-cultural context of poetry. The critical linguistic analysis comparing human translation to MT, points out that the latter failed to capture the nuances of the poem, including the use of figurative language, historical references, and the genre of the poem. In conclusion, MT is unable to apply meaning beyond its database and lacks the ability to understand the cultural context in which the poetry was created and can therefore, not be a good tool for translation of Arabic poetry to English.",
+      "references": [
+        "W174630521",
+        "W371511123",
+        "W1880002583",
+        "W1964931124",
+        "W1976732479",
+        "W1983590031",
+        "W2133564696",
+        "W2525778437",
+        "W2572487292",
+        "W2736052089",
+        "W2744176680",
+        "W2766730959",
+        "W2788148803",
+        "W2884488303",
+        "W2888520903",
+        "W2951451051",
+        "W2963206679",
+        "W2964896269",
+        "W2967600676",
+        "W2973065121",
+        "W3190730109",
+        "W3199256806",
+        "W4205350935",
+        "W4235627709",
+        "W4283816267",
+        "W4376475408",
+        "W7217752083"
+      ],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W4381195314"
+      ],
+      "search_rank": 69,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Analyzes Arabic-to-English poetry translation in practice, demonstrating loss of cultural context and lyrical nuance between source and target.",
+      "cocitation": 0.03787878787878788,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.8092,
+        "internal": 0.7769,
+        "issr": 0.7719,
+        "cocitation": 0.8829
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 4,
+        "internal": 3,
+        "issr": 1,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W618780343",
+      "title": "Translating poetry : seven strategies and a blueprint",
+      "year": 1975,
+      "type": "book",
+      "authors": [
+        "Andr\u00e9 Lef\u00e8vere"
+      ],
+      "venue": "Van Gorcum eBooks",
+      "venue_type": "ebook platform",
+      "citations": 405,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W618780343"
+      ],
+      "search_rank": 43,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Classic work on translating poetry whose seven strategies directly address rendering sound and form, with equivalence implicit rather than explicit.",
+      "cocitation": 0.02619047619047619,
+      "coupling": null,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.8693,
+        "internal": 0.9608,
+        "issr": 0.7376,
+        "cocitation": 0.8144
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 1,
+        "internal": 1,
+        "issr": 3,
+        "cocitation": 3
+      },
+      "ranks_before": {
+        "relevance": 10,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W4360795286",
+      "title": "ON SOME KEY ISSUES OF POETRY TRANSLATION",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Anna Khachatryan"
+      ],
+      "venue": "Foreign Languages in Higher Education",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.46991/flhe/2020.24.2.003",
+      "abstract": "The paper aims to discuss some key issues of poetry translation, which is considered to be the most complicated variety of literary translation. Achieving equivalence in poetry translation is generally conditioned by the translator\u2019s ability to solve a number of problems, such as the conveyance of the metrical peculiarities of poetic texts, the preservation of their stylistic integrity and cultural specifications. Poetry translation, in general, has its own elaborated approaches and principles, which deserve special consideration and are of primary importance to those interested in both the theory and the practice of this variety of translation.",
+      "references": [
+        "W1494924920",
+        "W2613561936"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4360795286"
+      ],
+      "search_rank": 14,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly addresses theory and practice of poetry translation, equivalence, metrical/formal peculiarities, and cultural specifications.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7241,
+        "internal": 0.7,
+        "issr": 0.7282,
+        "cocitation": 0.7563
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 8,
+        "internal": 5,
+        "issr": 4,
+        "cocitation": 4
+      },
+      "ranks_before": {
+        "relevance": 1,
+        "citations": 4,
+        "internal": 5,
+        "issr": 2,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W7219786076",
+      "title": "POETRY TRANSLATION AND THE PROBLEM OF EQUIVALENCE",
+      "year": 2026,
+      "type": "conference-paper",
+      "authors": [
+        "Begoyim Kholbekova"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.23136734",
+      "abstract": "Poetic translation remains one of the most theoretically complex and aesthetically demanding areas within translation studies due to the inseparable unity of meaning, rhythm, imagery, sound, and cultural symbolism. This article examines the problem of translational adequacy in poetic translation and argues that direct translation from the source language constitutes the most reliable criterion for achieving equivalence.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7219786076"
+      ],
+      "search_rank": 17,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Explicitly examines poetry translation, equivalence, and the unity of rhythm, sound, and cultural symbolism.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7282,
+        "cocitation": 0.7563
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 11,
+        "internal": 6,
+        "issr": 5,
+        "cocitation": 5
+      },
+      "ranks_before": {
+        "relevance": 2,
+        "citations": 8,
+        "internal": 6,
+        "issr": 5,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W1501690199",
+      "title": "Loss and Compensation in Poetry Translation",
+      "year": 2007,
+      "type": "article",
+      "authors": [
+        "\u80e1\u6587\u6210"
+      ],
+      "venue": "\u6c88\u9633\u5927\u5b66\u5b66\u62a5\uff1a\u793e\u4f1a\u79d1\u5b66\u7248",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "\u901a\u8fc7\u68b3\u7406\u201c\u8865\u507f\u201d\u6982\u5ff5\u7684\u63d0\u51fa\u4e0e\u53d1\u5c55\uff0c\u7ed3\u5408\u5bf9\u8bd7\u6b4c\u7ffb\u8bd1\u4e2d\u7f3a\u5931\u73b0\u8c61\u7684\u5206\u6790\uff0c\u5c1d\u8bd5\u5bf9\u7ffb\u8bd1\u8fc7\u7a0b\u4e2d\u201c\u8865\u507f\u201d\u7684\u7406\u8bba\u89c2\u70b9\u8fdb\u4e00\u6b65\u505a\u51fa\u89e3\u91ca\uff0c\u5ed3\u6e05\u8bd7\u6b4c\u7ffb\u8bd1\u4e2d\u7f3a\u5931\u4e0e\u201c\u8865\u507f\u201d\u7684\u5173\u7cfb\u3002\u8ba4\u4e3a\u8bd7\u6b4c\u7ffb\u8bd1\u8fc7\u7a0b\u4e2d\u8981\u8ffd\u6c42\u97f3\u97f5\u3001\u7ed3\u6784\u3001\u610f\u5411\u7684\u91cd\u6784\uff0c\u4f46\u662f\u97f3\u3001\u5f62\u3001\u610f\u7684\u7f3a\u5931\u5728\u6240\u96be\u514d\uff0c\u4e3a\u6b64\u8bd1\u8005\u8981\u7075\u6d3b\u8fd0\u7528\u201c\u8865\u507f\u201d\u7b56\u7565\u5c3d\u53ef\u80fd\u8fbe\u5230\u539f\u8bd7\u4e0e\u8bd1\u8bd7\u5728\u8fd9\u4e09\u65b9\u9762\u7684\u5bf9\u7b49\u3002",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1501690199"
+      ],
+      "search_rank": 34,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly analyzes loss of sound, form, and meaning in poetry translation and compensation strategies to achieve equivalence.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7282,
+        "cocitation": 0.7563
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 12,
+        "internal": 8,
+        "issr": 6,
+        "cocitation": 6
+      },
+      "ranks_before": {
+        "relevance": 4,
+        "citations": 9,
+        "internal": 8,
+        "issr": 6,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W2392978683",
+      "title": "Formal Equivalence as a Criterion in Translation of Ancient Poetry",
+      "year": 2007,
+      "type": "article",
+      "authors": [
+        "HE Hong-li"
+      ],
+      "venue": "Journal of Xiangnan University",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Poetry is a perfect artistic whole of sense,form and sound. By analyzing the interaction between linguistic form and expression mode,the present paper claims that reproduction of some important features of linguistic form is necessary and feasible in translation of Chinese classical poetry. Anyhow,formal equivalence is never the mechanical word-for-word transplantation of the superficial structure of the original poem.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2392978683"
+      ],
+      "search_rank": 36,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues for formal equivalence in translating classical Chinese poetry, addressing the unity of sense, form, and sound.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7282,
+        "cocitation": 0.7563
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 13,
+        "internal": 9,
+        "issr": 7,
+        "cocitation": 7
+      },
+      "ranks_before": {
+        "relevance": 5,
+        "citations": 10,
+        "internal": 9,
+        "issr": 7,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W2361535769",
+      "title": "Rhythmical Equivalence in Poetry Translation and Evaluation",
+      "year": 2007,
+      "type": "article",
+      "authors": [
+        "Ding Ren-lun"
+      ],
+      "venue": "Journal of Hangzhou Dianzi University",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "There is no doubt that rhythm plays an important role in the translating and evaluating of poetry. With the Chinese versions of three English poems as illustrations, and English versions of the Chinese poems, this paper argues that the realization of rhythmical equivalence is not only an essential part in poetry translations but also a valuable and crucial ingredient for the poetry evaluation.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2361535769"
+      ],
+      "search_rank": 37,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Demonstrates that rhythmical (sound) equivalence is essential in poetry translation and its evaluation.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7282,
+        "cocitation": 0.7563
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 14,
+        "internal": 10,
+        "issr": 8,
+        "cocitation": 8
+      },
+      "ranks_before": {
+        "relevance": 6,
+        "citations": 11,
+        "internal": 10,
+        "issr": 8,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W7164342819",
+      "title": "Poetic Translation as Recreation: Direct Translation and the Problem of Equivalence",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Begoyim Kholbekova"
+      ],
+      "venue": "Filologiya m\u0259s\u0259l\u0259l\u0259ri Journal of Philological Issues",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.62837/2026.5.313",
+      "abstract": "Poetic translation remains one of the most theoretically complex and aesthetically demanding areas within translation studies due to the inseparable unity of meaning, rhythm, imagery, sound, and cultural symbolism. This article examines the problem of translational adequacy in poetic translation and argues that direct translation from the source language constitutes the most reliable criterion for achieving equivalence. Proceeding from the axiom that translation is a form of creative activity, the study conceptualizes poetic translation as an act of recreation rather than mechanical reproduction. Through a comparative analysis of Robert Burns's poetry and its Russian, Kazakh, and Uzbek translations, the article demonstrates that indirect translationparticularly translation mediated through a third languagefrequently results in semantic omissions, distortion of imagery, and loss of culturally embedded aesthetic components. The study foregrounds the role of national literary traditions, cultural mentality, and metaphorical systems in shaping translational choices and poetic reception. The findings confirm that while absolute equivalence in poetic translation is unattainable, direct translation provides the most effective means of preserving semantic integrity, aesthetic effect, and cultural resonance. Consequently, the article reaffirms direct translation as a fundamental criterion of adequacy in poetic translation and highlights the creative responsibility of the poet-translator in intercultural literary transfer.",
+      "references": [
+        "W1553168961"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7164342819"
+      ],
+      "search_rank": 50,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly tackles poetic translation, the problem of equivalence, and loss of sound, rhythm, and culturally embedded elements.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7241,
+        "internal": 0.7,
+        "issr": 0.7282,
+        "cocitation": 0.7563
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 9,
+        "internal": 11,
+        "issr": 9,
+        "cocitation": 9
+      },
+      "ranks_before": {
+        "relevance": 7,
+        "citations": 5,
+        "internal": 11,
+        "issr": 9,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W3127774960",
+      "title": "TRANSLATING POETRY: CAN YOU LEARN IT?",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Vesna Sulji\u0107"
+      ],
+      "venue": "Epiphany",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.21533/epiphany.v13i2.347",
+      "abstract": "This paper is an attempt to describe the process through which a translator needs to go when translating poetry. Poetry has been part of human civilization since the earliest times; it has derived from the oral tradition and has evolved through centuries into a distinct genre with particular characteristics in terms of structure, form, style, language and other specific features which differentiate it from prose. In the past, poetry has been translated mostly by poets; nevertheless, it seems possible that an individual who has been properly trained and with some practice and passion can produce good quality translation of poetic works. An exercise in translation of a seventeenth-century poem by Andrew Marvell in this paper is based on theory of equivalence to show several aspects of translating, namely the visual, semantic and aesthetic ones, which could pose challenges for translators but which could be addressed and overcome with adequate training. The translator needs to approach a poem and use equivalent means as much as possible to re-create the work by bridging the gaps pertaining to cultural, historical and linguistic codes. The purpose of this exercise is to draw attention to the need of incorporating translating of poetry into the formal translation studies at universities or other institutions dealing with training translators. It also strives to encourage other translators, as well as students and translating instructors to find more poetic works which have been overlooked in the past and which should be translated so that not only the English speakers can revel in their beauty and enchantment.",
+      "references": [
+        "W1035055846",
+        "W2056885010"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W3127774960"
+      ],
+      "search_rank": 1,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Directly addresses theory and practice of poetry translation through equivalence theory, covering visual/form aspects and cultural gaps, though sound is not explicit.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.6989,
+        "internal": 0.6608,
+        "issr": 0.689,
+        "cocitation": 0.7171
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 15,
+        "internal": 15,
+        "issr": 13,
+        "cocitation": 10
+      },
+      "ranks_before": {
+        "relevance": 8,
+        "citations": 7,
+        "internal": 12,
+        "issr": 11,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W4394752964",
+      "title": "Translation of Poetry: A Study of Translatability of Pragmatic and Cultural Elements",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Suad Abdulaziz Khalil Al-Kadery"
+      ],
+      "venue": "World Journal of English Language",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.5430/wjel.v14n4p276",
+      "abstract": "Poetry is a genre that states more in a few words because much of it is cultural content that is assumed to be comprehended by the reader(s). This very characteristic of poetry of being rooted in cultural ethos makes its translation complex and even \"untranslatable.\" Imr-ul-Qais\u2019s Muallaqa is an Arabic classic which has been a symbol of the shared Arab identity, values, and magnanimity. In addition to its unsurpassed poetic brilliance, it is an epitome of the culture of the pre-Islamic Arab world. There are many translations of this masterpiece into English, though each is unique in terms of interpretations, liberties, and constraints. This study examines three prominent translations of Imr-ul-Qais's Muallaqa by Arberry, Johnson, and Mumayiz with reference to Venuti's (1995) dichotomy of domestication and foreignization. The aim is to identify translators\u2019 strategies in tackling the translational challenges, as well as the implications thereof, in order to bridge the linguistic and cultural divide as well as if and what is the nature of the loss of meaning in the process. Results showed that Arberry aims for a poetic rendition in blank verse, focusing on semantic and syntactic fidelity rather than rhyme and meter. Johnson employed transposition and modulation, resulting in a more prosaic translation that lacks the Arabic ethos. Both translators leaned towards domestication, prioritizing English comprehension over retaining the original sentiment. Mumayiz, a native speaker of Arabic, provides a more rhythmic translation, with greater effort to provide English readers with insights into the original text, hence leant more on foreignization than domesticaion.",
+      "references": [
+        "W635025887",
+        "W1526121453",
+        "W1563858398",
+        "W1943860443",
+        "W1983052986",
+        "W2020676625",
+        "W2036294311",
+        "W2319693583",
+        "W2410813839",
+        "W2589500773",
+        "W2947001969",
+        "W2978451570",
+        "W4206980368",
+        "W4238510996",
+        "W4313450395",
+        "W4381195314",
+        "W4385973624",
+        "W4388737915",
+        "W4388814026",
+        "W4389199612",
+        "W4391599942",
+        "W4404546169",
+        "W7025699745",
+        "W7054420109",
+        "W7220620403"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4394752964"
+      ],
+      "search_rank": 27,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Studies cultural translatability, loss of meaning, and rhyme/meter choices in translating a classic Arabic poem.",
+      "cocitation": null,
+      "coupling": 0.01259881576697424,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.7089,
+        "internal": 0.6608,
+        "issr": 0.7074,
+        "cocitation": 0.7171
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 10,
+        "internal": 16,
+        "issr": 11,
+        "cocitation": 11
+      },
+      "ranks_before": {
+        "relevance": 9,
+        "citations": 6,
+        "internal": 13,
+        "issr": 10,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W2492298132",
+      "title": "On Linguistic Aspects of Translation",
+      "year": 1959,
+      "type": "book-chapter",
+      "authors": [
+        "Roman Jakobson"
+      ],
+      "venue": "Harvard University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 4331,
+      "doi": "https://doi.org/10.4159/harvard.9780674731615.c18",
+      "abstract": "Roman Jakobson\u2019s 1959 essay offers a semiotic reflection on translatability. He conceives of meaning, not as a reference to reality, but as a relation to a potentially endless chain of signs. He describes translation as a process of recoding which \u201cinvolves two equivalent messages in two different codes,\u201d and he distinguishes between three different kinds of translation: \u201cintralingual,\u201d \u201cinterlingual,\u201d and \u201cintersemiotic.\u201d He is mindful of the differences among cultural discourses, especially poetry, where \u201cgrammatical categories carry a high semantic import\u201d and which therefore requires translation that is a \u201ccreative transposition\u201d into a different system of signs.",
+      "references": [
+        "W2019236018",
+        "W2026917131",
+        "W2170842367",
+        "W2552991908"
+      ],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2492298132"
+      ],
+      "search_rank": 73,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Classic essay centered on equivalence between codes that discusses poetry's untranslatability and creative transposition, though not exclusively about poetry.",
+      "cocitation": 0.03512694512694513,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.7961,
+        "internal": 0.7749,
+        "issr": 0.6084,
+        "cocitation": 0.7114
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 5,
+        "internal": 4,
+        "issr": 16,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W3140781098",
+      "title": "Cultural and Linguistic Constraints: Non-Equivalence and Loss of meanings in Poetry Translation (An analysis of Faiz Ahmed Faiz\u2019s Poetry",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Hina Rafique"
+      ],
+      "venue": "Pakistan Social Sciences Review",
+      "venue_type": "journal",
+      "citations": 6,
+      "doi": "https://doi.org/10.35484/pssr.2021(5-i)58",
+      "abstract": "The present study focuses on exploring Linguistic and Cultural constraints in poetry translations within domain of Translation Studies. This study discusses the stylistic devices and translation strategies employed by a translator in attempt to render the exact equivalent translation of target text (Faiz's poetry). The researchers propose that in the act of poetry translation, the absence or loss of exact cultural and aesthetic meanings emerge. To this end, six Urdu poems from Faiz Ahmed Faiz's poetry collection translated by Victor.G. Kiernan into English have been taken to do targeted linguistic analysis. To foster this argument, the concept of non-equivalence from the field of Translation Studies has been taken to strengthen this notion. The study postulates that how beauty of cultural translated words get loss and resultantly, aesthetic and connotative meanings are changed during the process of translation and untranslatability emerges as a concerned phenomenon, which is the pivotal point of the argument in this study. The study recommended that aesthetic and emotive value of the native language of the writer should maintain its supremacy in the translated version. This research is qualitative in design and is based on textual analysis. In this regard, this study will contribute to the domains of Cultural Translation and Comparative literature.",
+      "references": [
+        "W1526121453",
+        "W1573978100",
+        "W1994596547",
+        "W2038121723",
+        "W2073438872",
+        "W2300988102",
+        "W4252738524"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3140781098"
+      ],
+      "search_rank": 21,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly analyzes non-equivalence and loss of cultural and aesthetic meaning in translating Faiz's poetry.",
+      "cocitation": 0.0015015015015015015,
+      "coupling": 0.01259881576697424,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7675,
+        "internal": 0.7,
+        "issr": 0.7228,
+        "cocitation": 0.7088
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 6,
+        "internal": 7,
+        "issr": 10,
+        "cocitation": 13
+      },
+      "ranks_before": {
+        "relevance": 3,
+        "citations": 3,
+        "internal": 7,
+        "issr": 4,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W2617180471",
+      "title": "Second Finding: A Poetics of Translation",
+      "year": 2007,
+      "type": "book",
+      "authors": [
+        "Barbara Folkart"
+      ],
+      "venue": "University of Ottawa Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 85,
+      "doi": "https://doi.org/10.1353/book4447",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2617180471"
+      ],
+      "search_rank": 65,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "A comprehensive poetics of poetry translation centered on re-creating a poem's sound and form in the target text.",
+      "cocitation": 0.005291005291005291,
+      "coupling": null,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.8154,
+        "internal": 0.7769,
+        "issr": 0.6763,
+        "cocitation": 0.6918
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 3,
+        "internal": 2,
+        "issr": 14,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W2511780362",
+      "title": "Sound translation: Poetic and cinematic practices",
+      "year": 2007,
+      "type": "dissertation",
+      "authors": [
+        "Ryan Fraser"
+      ],
+      "venue": "uO Research (University of Ottawa)",
+      "venue_type": "repository",
+      "citations": 17,
+      "doi": "https://doi.org/10.20381/ruor-19746",
+      "abstract": "A text is not merely a pattern of semantic designations. If composed in a phonetic alphabetic, it is also a pattern of graphemes eliciting a pattern of vocal sounds or phonemes, which in turn elicits a pattern of phonating movements. In the typical translating scenario, where a negotiation between natural languages takes place, these vocal sound patterns are virtually always regarded as the variable element in the process. They are deemed expendable, and are summarily transformed for the purpose of constructing semantic affinities between source and target texts. There is a margin of translation activity, however, that has devised strategies and techniques for creating vocal sound affinities between texts, and at varying degrees of expense to both the source text's semantics, as well as to target language convention. This dissertation reflects upon the ways in which translators deal with the sonorous dimension of texts. Four principle questions will guide this reflection: (1) How does inter-linguistic translation typically discard vocal sounds in its conception and rendering of source text form? (2) Does the written word itself, as visual/spatial medium and technique, somehow orient the translator's consciousness away from the oral/aural dimension of the text? (3) How might one conceive modes of reading a text in language sound as opposed to language sense? (4) What are some of the marginal practices that do indeed strive to re-construct a source text's sound pattern? To answer these questions, I will draw on both classical and contemporary language philosophies that illuminate the translator's bias both toward and against the sonorous dimension of language. Under examination as well will be certain revolutionary movements in twentieth century poetics, movements that help conceptualize not only the motivation but also the operative techniques behind many of these marginal sound translation practices. The goal, ultimately, is to make tentative steps toward a theoretical framework in which these marginal practices may be addressed positively and in their own right, rather than simply as lunatic-fringe specimens defined against the norm.",
+      "references": [
+        "W417607647",
+        "W570007132",
+        "W590754527",
+        "W593388195",
+        "W602918485",
+        "W618780343",
+        "W619873968",
+        "W1484109742",
+        "W1505141908",
+        "W1581394576",
+        "W1581768987",
+        "W1585712252",
+        "W1596543028",
+        "W1969880180",
+        "W1970338423",
+        "W1991669513",
+        "W2003715790",
+        "W2010796947",
+        "W2013079569",
+        "W2029213375",
+        "W2031562375",
+        "W2075132952",
+        "W2080678792",
+        "W2095405119",
+        "W2128322873",
+        "W2314356516",
+        "W2331509545",
+        "W2517854437",
+        "W4232550368",
+        "W4247514866",
+        "W4256696278",
+        "W4300032576",
+        "W4300069172"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2511780362"
+      ],
+      "search_rank": 6,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Examines how vocal sound is discarded in translation and practices that reconstruct it, treating equivalence as affinity, though partly cinematic.",
+      "cocitation": 0.014285714285714285,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.6449,
+        "internal": 0.5446,
+        "issr": 0.5865,
+        "cocitation": 0.6284
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 18,
+        "internal": 21,
+        "issr": 19,
+        "cocitation": 15
+      },
+      "ranks_before": {
+        "relevance": 12,
+        "citations": 15,
+        "internal": 16,
+        "issr": 24,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W2050092215",
+      "title": "Functional Equivalence Applied in the Translation of Poems",
+      "year": 2014,
+      "type": "conference-paper",
+      "authors": [
+        "Ma Yu-Ting"
+      ],
+      "venue": "Advances in Intelligent Systems Research",
+      "venue_type": "book series",
+      "citations": 3,
+      "doi": "https://doi.org/10.2991/emtc-14.2014.17",
+      "abstract": "As a translation theory, Nida\u2019s functional equivalence theory plays an important role in translation study. It guides us to the true nature and methods of translation. Poetry, a necessary genre in the field of literature, has been regarded as the very essence of art. Translation of this genre weighs a lot in translation study. Based on Nida\u2019s functional equivalence theory, this paper conducts a study on how to translate poems in different languages and cultures on phonetic level, lexical level, and syntactic level. Translation strategies applied are to be found on these levels.",
+      "references": [
+        "W1579903274"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2050092215"
+      ],
+      "search_rank": 3,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Uses functional equivalence for poetry translation at phonetic, lexical, and syntactic levels, touching on sound but not cultural loss.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5927,
+        "internal": 0.5446,
+        "issr": 0.5728,
+        "cocitation": 0.6009
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 24,
+        "internal": 20,
+        "issr": 24,
+        "cocitation": 16
+      },
+      "ranks_before": {
+        "relevance": 11,
+        "citations": 20,
+        "internal": 15,
+        "issr": 23,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W2745175667",
+      "title": "Textual Equivalence through Pragmatics and the Semiotics of Culture",
+      "year": 2015,
+      "type": "dissertation",
+      "authors": [
+        "Nabhan Ahmad Alsharoua"
+      ],
+      "venue": "DSpace at AUS (American University of Sharjah)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": "https://doi.org/10.82366/355",
+      "abstract": "The science of translation is all about how to transfer the meaning from one language to the target language. This thesis discusses different approaches by some linguists on achieving textual equivalence through interpreting the intended meaning in a given text to emulate the same response at the target text receptor. However, the problem lies in how successful were those approaches in obtaining equivalence in certain text types like poetic and literary texts. This thesis provides a successful methodology to achieve textual equivalence by highlighting the roles of pragmatics and the semiotics of culture in poetry and literature. In this thesis some of Nizar Al Qabbani's poems will be studied to reflect the role of pragmatics and the semiotics of culture in achieving textual equivalence in poetry and literature through the equivalence theories of Nida, Koller, Gutt and many other linguists who highlighted the importance of equivalence. More focused light will be on intertextuality, intratextuality and contratextuality as examples through which pragmatics and the semiotics of culture can be illustrated. Thus, pragmatics and the semiotics of culture are very important textual elements that should be highlighted specially when translating poetry and literary texts.",
+      "references": [
+        "W1541542953",
+        "W1589308753",
+        "W1976628412",
+        "W2018203936",
+        "W2613561936"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2745175667"
+      ],
+      "search_rank": 31,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Achieving textual equivalence in poetry translation through pragmatics and the semiotics of culture, though loss is not explicitly addressed.",
+      "cocitation": null,
+      "coupling": 0.045175395145262566,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5687,
+        "internal": 0.5446,
+        "issr": 0.6388,
+        "cocitation": 0.6009
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 27,
+        "internal": 22,
+        "issr": 15,
+        "cocitation": 17
+      },
+      "ranks_before": {
+        "relevance": 13,
+        "citations": 24,
+        "internal": 17,
+        "issr": 12,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W2528064396",
+      "title": "Ezra Pound's Version of Shijing Translation",
+      "year": 2016,
+      "type": "conference-paper",
+      "authors": [
+        "Hao Zhang"
+      ],
+      "venue": "International Conference on Contemporary Education, Social Sciences and Humanities (ICCESSH)",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": "https://doi.org/10.2991/iccessh-16.2016.114",
+      "abstract": "It is a vexed question in translatology field that whether poetry is translatable. People said that translating is pronouncing sentence of death on understanding and some wiseacre has said that translating is just like the back of a Turkey tapestry. This thesis applies the principles of correspondence to the study of Shijing translation by Pound's versions of Shijing from the aspects of formal equivalence and dynamic equivalence to prove the possibility of poetry translation and provide theoretical guidance function to poetry translation.",
+      "references": [
+        "W1589814219",
+        "W1987445674"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2528064396"
+      ],
+      "search_rank": 32,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Applies formal and dynamic equivalence to Pound's Shijing poetry translation, touching on form but not loss.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5728,
+        "cocitation": 0.6009
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 30,
+        "internal": 23,
+        "issr": 25,
+        "cocitation": 18
+      },
+      "ranks_before": {
+        "relevance": 14,
+        "citations": 26,
+        "internal": 18,
+        "issr": 25,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W7154850318",
+      "title": "LINGUOPRAGMATIC EQUIVALENCE IN THE TRANSLATION OF POETRY",
+      "year": 2026,
+      "type": "other",
+      "authors": [
+        "Maftuna MAJIDOVA"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.19642609",
+      "abstract": "Poetic translation represents one of the most complex forms of intercultural communication, requiring not only linguistic competence but also sensitivity to pragmatic meaning, aesthetic value, and cultural nuance. This article explores the concept of linguopragmatic equivalence in the translation of poetry, focusing on how translators preserve both semantic content and communicative effect. By examining key theoretical approaches and analyzing the interaction between linguistic structures and pragmatic intent, the study highlights the challenges and strategies involved in achieving equivalence. The article argues that linguopragmatic equivalence is essential for maintaining the original poem\u2019s emotional resonance, stylistic features and intended impact on the reader.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7154850318"
+      ],
+      "search_rank": 33,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Centers on linguopragmatic equivalence in poetry translation with attention to cultural nuance and style, but not loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5728,
+        "cocitation": 0.6009
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 31,
+        "internal": 24,
+        "issr": 26,
+        "cocitation": 19
+      },
+      "ranks_before": {
+        "relevance": 15,
+        "citations": 27,
+        "internal": 19,
+        "issr": 19,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W1599285560",
+      "title": "On faithfulness and elegance in the translations of Meeting at Night by equivalence theory",
+      "year": 2006,
+      "type": "article",
+      "authors": [
+        "\u5b59\u5efa\u6c11",
+        "\u8d3e\u6653\u82f1"
+      ],
+      "venue": "\u6cb3\u5317\u5e08\u8303\u5927\u5b66\u5b66\u62a5\uff1a\u54f2\u5b66\u793e\u4f1a\u79d1\u5b66\u7248",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "\u5c24\u91d1\u00b7\u5948\u8fbe\u628a\u4ed6\u7684\u201c\u5bf9\u7b49\u201d\u539f\u5219\u7ec6\u5206\u4e3a\u201c\u5f62\u5f0f\u5bf9\u7b49\u201d\u548c\u201c\u529f\u80fd\u5bf9\u7b49\u201d\u3002\u4ee5\u5948\u8fbe\u7684\u7406\u8bba\u89e3\u8bfb\u201cMeetingat Night\u201d\u7684\u6c49\u8bd1\u53ef\u4ee5\u770b\u51fa\uff0c\u53ea\u91cd\u89c6\u5f62\u5f0f\u800c\u5ffd\u89c6\u529f\u80fd\uff0c\u201c\u5f62\u4f3c\u800c\u795e\u4e0d\u4f3c\u201d\uff0c\u662f\u4e0d\u53ef\u53d6\u7684\u3002\u8bd7\u6b4c\u7ffb\u8bd1\u4e2d\u7684\u201c\u5bf9\u7b49\u201d\u5e76\u975e\u4ea6\u6b65\u4ea6\u8d8b\uff0c\u5f62\u5f0f\u5bf9\u7b49\u5e94\u4ee5\u529f\u80fd\u5bf9\u7b49\u4e3a\u524d\u63d0\uff0c\u5f62\u5f0f\u5bf9\u7b49\u548c\u529f\u80fd\u5bf9\u7b49\u5e76\u5b58\u65f6\u65b9\u53ef\u4ea7\u751f\u4f18\u79c0\u8bd1\u6587\u3002",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1599285560"
+      ],
+      "search_rank": 40,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Uses Nida's formal and functional equivalence to assess a poem's Chinese translations, discussing form but not loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5446,
+        "internal": 0.5446,
+        "issr": 0.5728,
+        "cocitation": 0.6009
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 32,
+        "internal": 25,
+        "issr": 27,
+        "cocitation": 20
+      },
+      "ranks_before": {
+        "relevance": 16,
+        "citations": 28,
+        "internal": 20,
+        "issr": 20,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W2589500773",
+      "title": "Translation of Poetry: Towards a Practical Model for Translation Analysis and Assessment of Poetic Discourse",
+      "year": 2008,
+      "type": "article",
+      "authors": [
+        "Hossein Vahid Dastjerdi",
+        "Haadi Hakimshafaaii",
+        "Zahra Jannessari"
+      ],
+      "venue": "Journal of Universal Language",
+      "venue_type": "journal",
+      "citations": 56,
+      "doi": "https://doi.org/10.22425/jul.2008.9.1.7",
+      "abstract": "Among translation issues, poetry translation is the most problematic area challenging both translators and authorities in the field of translation studies. Translation of poetry as a yet unanalyzed \u2018black box\u2019 (Francis 2006) has been a much debated issue since olden times, with many pros and cons and dichotomist reasoning as to its possibility or impossibility. This is due to the high cultural prestige of poetry which requires time, effort and ingenuity to translate traditional rhyme, rhythm structures and the figurative language involved. In the present study, a Persian piece of poetry by the contemporary Iranian poet, Musavi Garmaroodi, A. (1984) and its English translation by Vahid, D. H. (2006) will be focused upon and descriptively analyzed at both linguistic and extra linguistic levels. The aim is to identify the formative elements of versified discourse in the source and target texts (ST/TT) and to arrive at a tentative model of translation analysis which can serve as a measure for translation assessment of poetic genre.",
+      "references": [
+        "W577679832",
+        "W1526121453",
+        "W1579903274",
+        "W1970223054",
+        "W1989495995",
+        "W2300988102",
+        "W2947001969",
+        "W4237041586",
+        "W4243124406"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2589500773"
+      ],
+      "search_rank": 25,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Develops a practical model for analyzing poetry translation covering rhyme, rhythm, and form, with equivalence only implicit.",
+      "cocitation": 0.0136983736983737,
+      "coupling": 0.10266328314373592,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6457,
+        "internal": 0.6893,
+        "issr": 0.6956,
+        "cocitation": 0.5857
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 17,
+        "internal": 13,
+        "issr": 12,
+        "cocitation": 21
+      },
+      "ranks_before": {
+        "relevance": 28,
+        "citations": 13,
+        "internal": 3,
+        "issr": 3,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W1526121453",
+      "title": "A linguistic theory of translation",
+      "year": 1965,
+      "type": "book",
+      "authors": [
+        "John Catford"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 5669,
+      "doi": null,
+      "abstract": "This book id based on lectures given in the school of Apllied Linguistic at Edinburgh University.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W1526121453"
+      ],
+      "search_rank": 74,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Foundational equivalence-based linguistic theory of translation but not focused on poetry, and the abstract gives no evidence on sound, form, or cultural loss.",
+      "cocitation": 0.05116298116298116,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.5723,
+        "internal": 0.5723,
+        "issr": 0.4223,
+        "cocitation": 0.5723
+      },
+      "ranks": {
+        "relevance": 58,
+        "citations": 26,
+        "internal": 19,
+        "issr": 49,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W3109585797",
+      "title": "Critical Thinking of Applying Nida\u2019s Functional Equivalence to Poetry Translation: A Study Based on English Versions of Lu Zhai by Wang Wei",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Jiang Yiming"
+      ],
+      "venue": "Studies in literature and language",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.3968/11916",
+      "abstract": "Based on the notion that poetry is translatable, this paper will analyze the pros and cons of applying Eugene A. Nida\u00e2\u20ac\u2122s functional equivalence theory to the translation of Lu Zhai, written by a famous Chinese poet Wang Wei in the Tang Dynasty (618-907 CE). Because poetry translation requires translators to transmit both the meaning and beauty of the original poem to the target readers to achieve the similar response. This requirement is consistent with Nida\u00e2\u20ac\u2122s functional equivalence. But there are still limitations. The paper is composed of an introduction, the main body and the conclusion. Chapter One is the introduction of the research goal and significance, and a general introduction of Nida\u00e2\u20ac\u2122s functional equivalence theory, and the Chinese poet Wang Wei as well as his poem Lu Zhai. Chapter Two shows a detailed analysis of the pros and cons of applying Nida\u00e2\u20ac\u2122s functional equivalence theory to the English versions of Lu Zhai. Chapter Three is the conclusion of this paper, which summarizes the relation between translation theories and practice.",
+      "references": [
+        "W593151510",
+        "W1494924920",
+        "W2224535121",
+        "W2802057633"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3109585797"
+      ],
+      "search_rank": 2,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Applies Nida's functional equivalence to poetry translation, but the abstract gives little explicit attention to sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": 0.050507627227610534,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5295,
+        "internal": 0.5054,
+        "issr": 0.6074,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 34,
+        "internal": 27,
+        "issr": 17,
+        "cocitation": 23
+      },
+      "ranks_before": {
+        "relevance": 18,
+        "citations": 29,
+        "internal": 22,
+        "issr": 17,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W1906848015",
+      "title": "Ao que se d\u00e1 o tradutor de poesia",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "Marcelo T\u00e1pia"
+      ],
+      "venue": "Eutomia",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": null,
+      "abstract": "Resumo: O artigo tem o proposito de discutir certas questoes fundamentais relativas a tarefa do tradutor de poesia que permanecem insuperadas na pratica tradutoria, entre elas a nocao de equivalencia. Para tanto toma como referencia alguns trabalhos, publicados em tempo recente, de tradutores que manifestam reflexoes sobre sua atividade. Apontando \u201clugares-comuns\u201d no pensamento sobre traducao e concepcoes a eles contrapostas, o texto argumenta contrariamente a ideia de mutua exclusao das \u201cfidelidades\u201d a dimensao estetica ou a dimensao sem\u00e2ntica, para concluir que, ainda que correspondam parcialmente as caracteristicas de obras \u201coriginais\u201d, diferentes traducoes (de uma mesma obra) realizadas com proposito de recriacao estetica podem ter seu lugar num cenario de multiplos elementos, ao mesmo tempo autonomos e complementares. Palavras-chave : traducao poetica, equivalencia, recriacao. Abstract: The article aims to discuss certain fundamental matters \u2013 yet unsurpassed in translation practice \u2013 concerning the task of the poetry translator, including the notion of equivalence. Thereunto, it takes some reference works, published recently by translators who express reflections about their activity. By pointing out \u201ccommonplaces\u201d within translation thinking, and counterpointing conceptions, the text lays itself contrary to the idea of mutual exclusion of \u201cfidelities\u201d towards either aesthetic or semantic dimensions so to conclude that, though they correspond partially to their \u201coriginals\u201d, different translations (of a same given work) meant to be an aesthetic recreation can fit a place for multiple elements, autonomous and complementary, at the same time. Keywords: poetic translation, equivalence, recreation.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1906848015"
+      ],
+      "search_rank": 9,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Discusses equivalence and aesthetic versus semantic fidelity in poetry translation, but does not explicitly address sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5435,
+        "internal": 0.5054,
+        "issr": 0.5336,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 33,
+        "internal": 30,
+        "issr": 31,
+        "cocitation": 24
+      },
+      "ranks_before": {
+        "relevance": 22,
+        "citations": 25,
+        "internal": 25,
+        "issr": 29,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W2367386578",
+      "title": "Dynamic Equivalence in Translating Tang Poems",
+      "year": 2001,
+      "type": "article",
+      "authors": [
+        "Liu Fu-li"
+      ],
+      "venue": "Songliao Journal Social Science Edition",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "It is universally believed that dynamic functional equivalence theory only applies to the Bible translation and can not be employed in literature translation, needless to say poetry translation. In this thesis, through theoretical exposition and the scholars\u2032 translation practice, I intend to illustrate that this belief is only partially right. Dynamic equivalence also applies to poetry translation.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2367386578"
+      ],
+      "search_rank": 11,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Directly applies dynamic equivalence theory to Tang poetry translation, but the abstract does not address sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5336,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 37,
+        "internal": 31,
+        "issr": 32,
+        "cocitation": 25
+      },
+      "ranks_before": {
+        "relevance": 23,
+        "citations": 34,
+        "internal": 26,
+        "issr": 30,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W2944610675",
+      "title": "A study of the translation of poetry and culture: translating poetry from S\u00e3o Tom\u00e9 and Principe",
+      "year": 2017,
+      "type": "dissertation",
+      "authors": [
+        "Luciana Jane Ruas"
+      ],
+      "venue": "Reposit\u00f3riUM (Universidade do Minho)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "S\u00e3o Tom\u00e9 and Principe is a little-known country, especially in the Anglophone world, as it has few ties with Anglophone countries, a small population and limited literary production. However, its rich history and culturally specific, powerful poetry make the archipelago an interesting subject for the study of the translation of culture. The poetry produced on the islands will be investigated and translated using different strategies suggested for the translation of poetry and culture. The difficulties of the translation of both poetry and culture will be defined, covering what is meant by \u2018cultural language\u2019 and \u2018culture-specific items\u2019 and how they can be approached in terms of translation studies. Next, the translatability of poetry will be discussed to define in which contexts poetry can and should be translated to any extent. In order to analyse the translation of poetry, the history of Lusophone poetry will be analysed, so that Santomean poetry can be placed within the historical and cultural context of Portuguese poetry. In so doing, the differences between the two can be pinpointed, and the aspects that make up Santomean poetry can be isolated, allowing them to be seen within a wider context. Once the Santomean cultural items have been defined, different strategies will be applied to reach different outcomes, investigating the best strategies for the translation of Santomean poetry. These include using footnotes, mimetic form, analogical form, organic form, extraneous form and phonemic translation. Applying the concepts of this area to the translation of such culturally specific poetry will lead to an analysis of the translation of poetry as well as the translation of culture, investigating how these two aspects are intertwined, and leading to the creation of a model for the translation of Santomean poetry.",
+      "references": [
+        "W62101677",
+        "W149585300",
+        "W190177486",
+        "W261037920",
+        "W399938079",
+        "W414742762",
+        "W598793022",
+        "W611860523",
+        "W618780343",
+        "W646542410",
+        "W651662694",
+        "W943338525",
+        "W1502722067",
+        "W1530593638",
+        "W1966301031",
+        "W2017564130",
+        "W2088587784",
+        "W2187648626",
+        "W2320365266",
+        "W2420114485",
+        "W2492298132",
+        "W2589500773",
+        "W2613561936",
+        "W2744176680",
+        "W2779747808",
+        "W4230913045",
+        "W6992427571",
+        "W7004808008",
+        "W7025137750"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2944610675"
+      ],
+      "search_rank": 12,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Strongly covers poetry translation practice with culture-specific items and form strategies, though equivalence is not explicitly discussed.",
+      "cocitation": null,
+      "coupling": 0.02916894071281801,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5295,
+        "internal": 0.5054,
+        "issr": 0.5762,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 35,
+        "internal": 32,
+        "issr": 22,
+        "cocitation": 26
+      },
+      "ranks_before": {
+        "relevance": 24,
+        "citations": 30,
+        "internal": 27,
+        "issr": 18,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W7247523220",
+      "title": "\u0421\u043f\u043e\u0441\u043e\u0431\u044b \u0434\u043e\u0441\u0442\u0438\u0436\u0435\u043d\u0438\u044f \u044d\u043a\u0432\u0438\u0432\u0430\u043b\u0435\u043d\u0442\u043d\u043e\u0441\u0442\u0438 \u043f\u0440\u0438 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0435 \u043f\u043e\u044d\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0442\u0435\u043a\u0441\u0442\u043e\u0432 (\u043d\u0430 \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u0435 \u0440\u0443\u0441\u0441\u043a\u043e\u0433\u043e, \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u043e\u0433\u043e, \u043d\u0435\u043c\u0435\u0446\u043a\u043e\u0433\u043e \u0438 \u0444\u0440\u0430\u043d\u0446\u0443\u0437\u0441\u043a\u043e\u0433\u043e \u044f\u0437\u044b\u043a\u043e\u0432)",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Y. V. Bartosh",
+        "\u0415. \u0412. \u0410\u043b\u0438\u043c\u043f\u0438\u0435\u0432\u0430",
+        "Yakovleva-Yurchak E. N."
+      ],
+      "venue": "Repository of Vitebsk State University named after P.M. Masherov",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "\u0414\u0430\u043d\u043d\u043e\u0435 \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435 \u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d\u043e \u0432 \u0440\u0443\u0441\u043b\u0435 \u0441\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u044b\u0445 \u043d\u0430\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0439 \u0432 \u043b\u0438\u043d\u0433\u0432\u0438\u0441\u0442\u0438\u043a\u0435, \u043b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u043e\u0432\u0435\u0434\u0435\u043d\u0438\u0438, \u0442\u0435\u043e\u0440\u0438\u0438 \u0438 \u043f\u0440\u0430\u043a\u0442\u0438\u043a\u0435 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0430, \u043c\u0435\u0436\u043a\u0443\u043b\u044c\u0442\u0443\u0440\u043d\u043e\u0439 \u043a\u043e\u043c\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u0438 \u0438 \u043f\u043e\u0441\u0432\u044f\u0449\u0435\u043d\u043e \u0438\u0437\u0443\u0447\u0435\u043d\u0438\u044e \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u043e\u0432 \u043f\u043e\u044d\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u0433\u043e \u0442\u0435\u043a\u0441\u0442\u0430 \u043a\u0430\u043a \u0430\u043a\u0442\u0430 \u043a\u043e\u043c\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u0438. \u0426\u0435\u043b\u044c \u0441\u0442\u0430\u0442\u044c\u0438 - \u0432\u044b\u044f\u0432\u0438\u0442\u044c \u043e\u0441\u043d\u043e\u0432\u043d\u044b\u0435 \u0441\u043f\u043e\u0441\u043e\u0431\u044b \u0434\u043e\u0441\u0442\u0438\u0436\u0435\u043d\u0438\u044f \u044d\u043a\u0432\u0438\u0432\u0430\u043b\u0435\u043d\u0442\u043d\u043e\u0441\u0442\u0438 \u043f\u043e\u044d\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0442\u0435\u043a\u0441\u0442\u043e\u0432 \u0438\u0441\u0445\u043e\u0434\u043d\u043e\u0433\u043e (\u0418\u042f) \u0438 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u044f\u0449\u0438\u0445 \u044f\u0437\u044b\u043a\u043e\u0432 (\u041f\u042f) \u043d\u0430 \u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u043d\u043e\u043c, \u043b\u0435\u043a\u0441\u0438\u043a\u043e-\u0441\u0435\u043c\u0430\u043d\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u043c, \u043f\u0440\u0430\u0433\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u043c \u0443\u0440\u043e\u0432\u043d\u044f\u0445; \u043e\u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0437\u043e\u0432\u0430\u0442\u044c \u0444\u0430\u043a\u0442\u043e\u0440\u044b \u0432\u043e\u0437\u043d\u0438\u043a\u043d\u043e\u0432\u0435\u043d\u0438\u044f \u0442\u0440\u0430\u043d\u0441\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0439 \u043f\u0440\u0438 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0435. = The research is carried out in line with modern trends in linguistics, literary studies, translation studies and practice, intercultural communication and deals with the study of translations of a poetic text as an act of communication. The purpose of the article is to identify the main ways to achieve equivalence of poetic texts of the source and target languages at the structural, lexico-semantic, and pragmatic levels; to characterize the factors of transformation in translation.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7247523220"
+      ],
+      "search_rank": 16,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Focuses on achieving equivalence in poetry translation at structural and semantic levels, but sound, form, and cultural loss are not explicitly discussed.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5336,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 38,
+        "internal": 33,
+        "issr": 33,
+        "cocitation": 27
+      },
+      "ranks_before": {
+        "relevance": 25,
+        "citations": 35,
+        "internal": 28,
+        "issr": 31,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W4206085675",
+      "title": "Adequate Translation of the Poetic Text. Is it Equivalence or Correspondence?",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Deimant\u0117 Veli\u010dkien\u0117"
+      ],
+      "venue": "Vertimo studijos",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.15388/vertstud.2021.8",
+      "abstract": "The article addresses the issue of adequate translation of poetry which is understood as the acceptable relationship between the original text and its translation. It provides an overview of the terms that are used in various theories to describe this acceptable relationship in poetry translation, and also of how this relationship is understood in sociosemiotic and hermeneutic translation studies. The article provides a more in-depth analysis of the concepts of equivalence and correspondence which are commonly used to define adequate translation. The author draws a conclusion that the concept of correspondence as a multiple analogue defines the acceptable relationship between the original text and its translation more adequately than the concept of equivalence. Finally, problematic aspects of poetry translation are discussed that the definition of correspondence fails to encompass.",
+      "references": [
+        "W2094549843",
+        "W2805597060",
+        "W2908754683",
+        "W2910165623",
+        "W2958520163",
+        "W4251140632",
+        "W4299714992",
+        "W4313122779"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4206085675"
+      ],
+      "search_rank": 19,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Centers on equivalence versus correspondence in poetry translation, but only vaguely touches on problematic aspects like form or loss.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5336,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 39,
+        "internal": 34,
+        "issr": 34,
+        "cocitation": 28
+      },
+      "ranks_before": {
+        "relevance": 26,
+        "citations": 36,
+        "internal": 29,
+        "issr": 35,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W4224219388",
+      "title": "Conclusion: If Babel Had a Form",
+      "year": 2022,
+      "type": "book-chapter",
+      "authors": [
+        "Tze-Yin Teo"
+      ],
+      "venue": "Fordham University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.5422/fordham/9781531500184.003.0006",
+      "abstract": "The conclusion generalizes the argument for a poetic equivalence made throughout the book, positioning the broader argument within existing theoretical debates in translation studies and comparative literature, and with an especial focus on postcolonial critiques of equivalence and the recent turn to untranslatability. It is also especially attentive to the deconstructive genealogy of recent translation theory, arguing for displacing its convention of radical alterity for a no less radical equivalence. The conclusion also undertakes a meta-cognitive reflection for the theoretical methods and domains that produced the book itself, recasting the argument as an open two-fold heuristic: (i) contesting the place of equivalence in exchange-value, and (ii) grounding equivalence in the historically active aporia of untranslatability.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4224219388"
+      ],
+      "search_rank": 24,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Theoretical conclusion arguing for poetic equivalence and engaging untranslatability, but little explicit treatment of sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5336,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 40,
+        "internal": 35,
+        "issr": 35,
+        "cocitation": 29
+      },
+      "ranks_before": {
+        "relevance": 27,
+        "citations": 37,
+        "internal": 30,
+        "issr": 32,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W2222616079",
+      "title": "Levels of equivalence in the translation of two poems",
+      "year": 2015,
+      "type": "dissertation",
+      "authors": [
+        "Fatima N. Do Carmo"
+      ],
+      "venue": "University of the Witwatersrand, Johannesburg Institutional Repository on DSpace (University of the Witwatersrand, Johannesburg)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "This research project examines the translations of two poems for translation equivalence and shifts in equivalence. After examining types of equivalence as applied to the translation of poetry, the aim will be to Identify that, because the two poems chosen for analysis are of different types, they require equivalence on different levels. The practical analysis and assessment of the two poems and their translations will illustrate the issues raided and establish exactly which levels of equivalence are required and/or possible in the translation of each one of these poems.",
+      "references": [
+        "W33461595",
+        "W628395211",
+        "W636922152",
+        "W1526121453",
+        "W2060810153",
+        "W2076379374",
+        "W2094549843",
+        "W3143537672",
+        "W3214410300"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2222616079"
+      ],
+      "search_rank": 26,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Centrally examines levels of equivalence in poetry translation but gives little explicit attention to sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": 0.027522117762344152,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5738,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 41,
+        "internal": 36,
+        "issr": 23,
+        "cocitation": 30
+      },
+      "ranks_before": {
+        "relevance": 29,
+        "citations": 38,
+        "internal": 31,
+        "issr": 26,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W4414297992",
+      "title": "A Study on Discrepancies in Poetry Translation from the Perspective of Functional Equivalence Theory\u2014A Case Study of Two Chinese Versions of Song of Myself",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "\u6bd4 \u62c9\u529b\u6c5f\u00b7\u827e\u5c3c\u74e6\u5c14"
+      ],
+      "venue": "Modern Linguistics",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.12677/ml.2025.1391012",
+      "abstract": "",
+      "references": [
+        "W1557033683"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4414297992"
+      ],
+      "search_rank": 30,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Applies functional equivalence theory to discrepancies in poetry translation, though sound, form, or cultural loss is not evident from the title.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5336,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 42,
+        "internal": 37,
+        "issr": 36,
+        "cocitation": 31
+      },
+      "ranks_before": {
+        "relevance": 30,
+        "citations": 39,
+        "internal": 32,
+        "issr": 36,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W4252738524",
+      "title": "Translation Studies",
+      "year": 2002,
+      "type": "book",
+      "authors": [
+        "Susan Bassnett"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 1090,
+      "doi": "https://doi.org/10.4324/9780203427460",
+      "abstract": "In the late 1970s a new academic discipline was born: Translation Studies. We could not read literature in translation, it was argued, without asking ourselves if linguistic and cultural phenomena really were 'translatable' and exploring in some depth the concept of 'equivalence'.When Susan Bassnett's Translation Studies appeared in the New Accents series, it quickly became the essential introduction to this new subject. Susan Bassnett tackles the crucial problems of translation and offers a history of translation theory, beginning with the ancient Romans and encompassing key twentieth-century structuralist work. She then explores specific problems of literary translation through a close, practical analysis of texts, and completes her book with extensive suggestions for further reading. Twenty years after publication, the field of translation studies continues to grow. Updated for the second time, Susan Bassnett's Translation Studies remains essential reading for anyone new to the field.",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W4252738524"
+      ],
+      "search_rank": 44,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Broad introductory survey that treats equivalence as central and includes a section on poetry translation covering sound and form.",
+      "cocitation": 0.009607464607464608,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.7482,
+        "internal": 0.6893,
+        "issr": 0.5336,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 7,
+        "internal": 14,
+        "issr": 37,
+        "cocitation": 32
+      },
+      "ranks_before": {
+        "relevance": 31,
+        "citations": 2,
+        "internal": 4,
+        "issr": 22,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W4416040702",
+      "title": "THE UNTRANSLATABLE SOUL: A CULTURAL AND MYSTICAL LOSS IN TRANSLATING GHANI KHAN INTO ENGLISH: A STUDY THROUGH THE LENS OF CULTURAL TRANSLATION THEORY",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Asif Khan",
+        "Altaf Hussain",
+        "Mati Ur Rahman"
+      ],
+      "venue": "Journal of Applied Linguistics and TESOL (JALT)",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.63878/jalt1455",
+      "abstract": "This study explores the challenges of translating the mystical and cultural essence of Ghani Khan\u2019s Pashto poetry into English, focusing on the inevitable phenomenon of cultural and mystical loss. Drawing upon Cultural Translation Theory as articulated by Homi K. Bhabha (1994) and supported by Berman\u2019s (1992) concept of deforming tendencies and Venuti\u2019s (1995) domestication\u2013foreignization model, the research investigates how translation functions as both a linguistic and cultural negotiation. Through a qualitative, descriptive, and interpretive analysis, selected poems from The Pilgrim of Beauty and The Caravans of Life were examined to identify patterns of linguistic, aesthetic, and spiritual transformation. The findings reveal that Ghani Khan\u2019s philosophical and mystical worldview\u2014rooted in Pashtun identity, Sufi tradition, and humanist reflection\u2014undergoes significant distortion when rendered into English. However, translation also opens a \u201cThird Space\u201d (Bhabha, 1994) where new hybrid meanings emerge. The study concludes that while untranslatability persists at the level of spiritual depth and cultural specificity, translation remains a valuable act of intercultural dialogue. It recommends culturally conscious translation strategies and collaborative approaches to preserve the mystical resonance and poetic integrity of Pashto literature.",
+      "references": [
+        "W3140742960",
+        "W3180734673",
+        "W4220920159",
+        "W4230225957",
+        "W4401753341",
+        "W4409554176",
+        "W4412676478",
+        "W4413057809",
+        "W6893249799",
+        "W6903760133",
+        "W7028548242",
+        "W7037388387",
+        "W7072048279",
+        "W7161637760"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4416040702"
+      ],
+      "search_rank": 47,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Study of translating Pashto poetry centered on cultural and mystical loss, though equivalence is only implicit.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5295,
+        "internal": 0.5054,
+        "issr": 0.5336,
+        "cocitation": 0.5617
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 36,
+        "internal": 38,
+        "issr": 38,
+        "cocitation": 33
+      },
+      "ranks_before": {
+        "relevance": 32,
+        "citations": 31,
+        "internal": 33,
+        "issr": 37,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W4387538691",
+      "title": "SONG TRANSLATION OF SPEECHLESS BY NAOMI SCOTT: METAPHOR AND UNTRANSLATABILITY",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Siti Lutfiah Rabiyatul Adawiyah",
+        "Annisa Nurul Firdausi"
+      ],
+      "venue": "Diglossia: Jurnal Kajian Ilmiah Kebahasaan dan Kesusastraan",
+      "venue_type": "journal",
+      "citations": 9,
+      "doi": "https://doi.org/10.26594/diglossia.v15i1.3356",
+      "abstract": "Song is an expressive text which is not an easy task to translate. Many considerations must be taken in order to create a well-produced song translation. In defining the song\u2019s meaning, many procedures are needed to be done. Metaphor and untranslatability need to be presented as the analysis of the song translation. Metaphor which employs hidden and deepen meaning of a text comes along with the song\u2019s expressive feature as a tool to deliver the writer\u2019s feeling and emotions. Translation loss in metaphorical text is also presented while untranslatability deals with the linguistics, cultural, and compensation value of the text. The method used in this research was qualitative descriptive methodology. Metaphorical analysis was done to scrutinize the unseen feature of the text\u2019s meaning. Translation loss in metaphorical view is also being presented in order to reveal the equivalence and inequivalence of the song translation. Two kinds translation loss are found, inevitable and avertable. Untranslatability dealt with the song\u2019s linguistic and cultural phenomenon such as alliteration, assonance, and rhyme. Compensation which deals with untranslatability is also explained in this paper. Compensation in Kind, Compensation in Place, and Compensation in Merging are used to deal with the translation loss of the metaphorical sense of the song.",
+      "references": [
+        "W1964956283",
+        "W2006623613",
+        "W2051419820",
+        "W2098520883",
+        "W2112788592",
+        "W2152048406",
+        "W2725138914",
+        "W3017107347",
+        "W3206841700",
+        "W4233916168"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4387538691"
+      ],
+      "search_rank": 60,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Song translation study covering equivalence, sound devices (alliteration, assonance, rhyme), and cultural loss, closely matching the request though focused on lyrics rather than poetry proper.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.6245,
+        "internal": 0.5446,
+        "issr": 0.5446,
+        "cocitation": 0.5446
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 20,
+        "internal": 26,
+        "issr": 30,
+        "cocitation": 34
+      },
+      "ranks_before": {
+        "relevance": 17,
+        "citations": 16,
+        "internal": 21,
+        "issr": 21,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W2094549843",
+      "title": "On Aboriginal Sufferance: A Process Model of Poetic Translation",
+      "year": 1989,
+      "type": "article",
+      "authors": [
+        "Francis R. Jones"
+      ],
+      "venue": "Target International Journal of Translation Studies",
+      "venue_type": "journal",
+      "citations": 47,
+      "doi": "https://doi.org/10.1075/target.1.2.04jon",
+      "abstract": "This paper presents an empirical model of the processes involved in translating poetry. I suggest three main stages:Understanding, Interpretation and Creation. The Understanding stage involves close ST analysis. At the Interpretation stage the translator works item by item, though with continual reference to ST and TT. An item may participate in one or more textual structures; hence it may be said to carry a number of marked valent features marking its role in the various structures. Valent features may be weighted differently depending on the importance of their structure to the image or the text. I suggest five main strategies of equivalence: Transference\u2014TT item = ST item; Convergence/Divergence\u2014TT item covers larger/smaller semantic space than ST item, but valency remains constant; Improvisation\u2014TT feature is different from ST feature but has similar poetic role; Abandonment of a low-weight for a high-weight feature; Estrangement\u2014equivalent retains an \"untranslated\" ST feature. The Creation stage is that of fashioning the target text as an artefact valid in target-culture terms. This informs and is informed by choices made during the Interpretation phase.",
+      "references": [
+        "W585977601",
+        "W618780343",
+        "W636922152",
+        "W2056364111",
+        "W2938842204",
+        "W4252738524",
+        "W7048813386"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2094549843"
+      ],
+      "search_rank": 5,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Offers a process model of poetry translation with explicit equivalence strategies, but sound, form, and cultural loss are only implicit.",
+      "cocitation": 0.005,
+      "coupling": 0.02040816326530612,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6398,
+        "internal": 0.6893,
+        "issr": 0.5499,
+        "cocitation": 0.5347
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 19,
+        "internal": 12,
+        "issr": 29,
+        "cocitation": 35
+      },
+      "ranks_before": {
+        "relevance": 20,
+        "citations": 14,
+        "internal": 2,
+        "issr": 16,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W3210442186",
+      "title": "INSIGHTS INTO LITERARY TRANSLATION AND ITS AESTHETIC EQUIVALENCE/ \u0533\u0535\u0542\u0531\u0550\u054e\u0535\u054d\u054f\u0531\u053f\u0531\u0546 \u0539\u0531\u0550\u0533\u0544\u0531\u0546\u0548\u0552\u0539\u0545\u0531\u0546 \u0540\u0531\u0544\u0531\u0550\u053a\u0535\u0554\u0548\u0552\u0539\u0545\u0531\u0546 \u0546\u0535\u0550\u0540\u0531\u0545\u0535\u0551\u0548\u0552\u0544\u0546\u0535\u0550/\u041f\u0415\u0420\u0415\u0412\u041e\u0414 \u0418 \u0415\u0413\u041e \u042d\u0421\u0422\u0415\u0422\u0418\u0427\u0415\u0421\u041a\u0410\u042f \u042d\u041a\u0412\u0418\u0412\u0410\u041b\u0415\u041d\u0422\u041d\u041e\u0421\u0422\u042c",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Luiza Gasparyan"
+      ],
+      "venue": "Bulletin of Eurasia International University",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.53614/18294952-2021.1-88",
+      "abstract": "The article outlines the theoretical and practical framework of literary translation as one of the complicated procedure of all times. The work focuses on the principles of translation equivalence, as well as it carries out a comparative research of Edgar Poe\u2019s poetry \u201cAnnabel Lee\u201d and its Armenian translation. The interpretation of meta-language in poetry entails consequences for its full evaluation and equivalent aesthetic translation.",
+      "references": [
+        "W1553523555",
+        "W1579903274",
+        "W1997493851",
+        "W2304806594",
+        "W3000473479",
+        "W3201730653",
+        "W4244381127",
+        "W4246393370",
+        "W7038998971"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3210442186"
+      ],
+      "search_rank": 18,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Literary translation theory with a poetry case study and aesthetic equivalence, but sound, form, and cultural loss are not clearly addressed.",
+      "cocitation": null,
+      "coupling": 0.047619047619047616,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4669,
+        "internal": 0.4669,
+        "issr": 0.5646,
+        "cocitation": 0.5232
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 45,
+        "internal": 42,
+        "issr": 28,
+        "cocitation": 36
+      },
+      "ranks_before": {
+        "relevance": 36,
+        "citations": 41,
+        "internal": 37,
+        "issr": 27,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W2011643267",
+      "title": "Using Expansion Strategies in Making Untranslatable Areas of Poetry Translatable: Sa\u2019di\u2019s Bustan as a Case in Point",
+      "year": 2014,
+      "type": "article",
+      "authors": [
+        "Seyed Alireza Shirinzadeh",
+        "Tengku Sepora Tengku Mahadi"
+      ],
+      "venue": "English Language Teaching",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.5539/elt.v7n8p39",
+      "abstract": "The purpose of this study was to explore poetry translatability and seek to see what the translators do to compensate those untranslatable areas of poetry. In doing so, the researchers chose a literary work, i.e., Bustan, by one of the well-known Iranian poets, that is, Sa\u2019di (Wickens, 1990) and one of its translations, \u201cThe Bustan by Shaikh Muslihu-D-Din Sa\u2019di Shirazi,\u201d by Clarke (1985). They analyzed one hundred verses of his poetry, which were chosen randomly, to see what the translator did to overcome the untranslatable parts of that poetry, i.e., Sa\u2019di\u2019s Bustan. The study showed that the translator used expansion wherein he made some semantic and structural adjustments in his translation so as to make those untranslatable parts translatable and make the translation natural, intelligible and understandable in the receptor language. As a whole, in the selected corpus of the study, ninety two cases of expansion were identified.",
+      "references": [
+        "W1494924920",
+        "W1526121453",
+        "W1729614643",
+        "W1965901246",
+        "W1969091039",
+        "W1974016309",
+        "W1991305145",
+        "W2016221228",
+        "W2022495627",
+        "W2025845618",
+        "W2027244465",
+        "W2086301024",
+        "W2092536069",
+        "W2149333422",
+        "W2486699333",
+        "W2492298132",
+        "W2613561936",
+        "W2617180471",
+        "W4206014809",
+        "W4230073315",
+        "W4231590548",
+        "W4376475538",
+        "W7025137750"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2011643267"
+      ],
+      "search_rank": 20,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines untranslatable aspects (loss) of poetry and structural/semantic compensation strategies, though equivalence is not the focus.",
+      "cocitation": null,
+      "coupling": 0.05934254796358847,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.505,
+        "internal": 0.4669,
+        "issr": 0.5818,
+        "cocitation": 0.5232
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 43,
+        "internal": 43,
+        "issr": 21,
+        "cocitation": 37
+      },
+      "ranks_before": {
+        "relevance": 37,
+        "citations": 33,
+        "internal": 38,
+        "issr": 14,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W2377238070",
+      "title": "An Analysis on the \"Subjectification Equivalence\" in Poetry Translation",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Qian Chen"
+      ],
+      "venue": "Wanxi Xueyuan xuebao",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Poetry language is subjective,and poetry translation is a process in which translators try to achieve the subjectification equivalence. Based on the theories of subjectivity/subjectification concerning four major dimensions scope/background,perspective,prominence and specificity,this paper makes an analysis on the subjectification equivalence in poetry translation.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2377238070"
+      ],
+      "search_rank": 28,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Analyzes subjectification equivalence in poetry translation but shows no evidence on sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4669,
+        "internal": 0.4669,
+        "issr": 0.4951,
+        "cocitation": 0.5232
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 46,
+        "internal": 44,
+        "issr": 42,
+        "cocitation": 38
+      },
+      "ranks_before": {
+        "relevance": 38,
+        "citations": 42,
+        "internal": 39,
+        "issr": 38,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W7217230982",
+      "title": "How to translate poetry",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Radek Mal\u00fd"
+      ],
+      "venue": "Slavica litteraria",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "The study examines how in the Czech tradition translation of poetry has been perceived. The Czech tradition of translation of poetry is specific and translators have high demands. The study is looking for common and different points in the translation of poetry at two opposing theories of translation: the theory of functional equivalence from Ji\u0159\u00ed Lev\u00fd and functionalist concept of translation, which brought into Czech Zbyn\u011bk Fi\u0161er. After a confrontation with other translation theories of J\u00e1n Vilikovsk\u00fd and Milan Hrdli\u010dka can we see, that the area of translation of poetry is so specific and demanding, that it is difficult to apply the scale of individual theories. On the contrary, it seems that just the translation of poetry can be a common ground for all these theories.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7217230982"
+      ],
+      "search_rank": 35,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Compares Czech theories of poetry translation built on functional equivalence, but does not discuss sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4669,
+        "internal": 0.4669,
+        "issr": 0.4951,
+        "cocitation": 0.5232
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 47,
+        "internal": 45,
+        "issr": 43,
+        "cocitation": 39
+      },
+      "ranks_before": {
+        "relevance": 39,
+        "citations": 43,
+        "internal": 40,
+        "issr": 39,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W2780403847",
+      "title": "A BRIEF NOTE ON TRANSLATING POETRY",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "Zulprianto Zulprianto"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "This article presents a brief review of distinctions between a poem\u00a0and other ordinary language based on the lingustic, cultural, and\u00a0aesthetic aspects and ends with offering several procedures in\u00a0translating a poetry. The aesthetic aspects or the forms of a poem are\u00a0particularly the part that a tanslator lose more, but gain less as a\u00a0result of their literary qualities and the poets\u2019 preference and personal style (poetic licence).",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2780403847"
+      ],
+      "search_rank": 38,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Discusses poetry translation procedures and the inevitable loss of aesthetic form, but does not address equivalence.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4669,
+        "internal": 0.4669,
+        "issr": 0.4951,
+        "cocitation": 0.5232
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 48,
+        "internal": 46,
+        "issr": 44,
+        "cocitation": 40
+      },
+      "ranks_before": {
+        "relevance": 40,
+        "citations": 44,
+        "internal": 41,
+        "issr": 40,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W2516553515",
+      "title": "Linguistic Levels of Translation: A Generic Exploration of Translation Difficulties in Literary Textual Corpus",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Magda Madkour"
+      ],
+      "venue": "International Journal of Applied Linguistics & English Literature",
+      "venue_type": "journal",
+      "citations": 17,
+      "doi": "https://doi.org/10.7575/aiac.ijalel.v.5n.6p.99",
+      "abstract": "This case study research was based on a generic exploration of the translation problems that graduate students face in literary translation. Literary translation is fundamental to translation programs at higher education due to the upsurge that has occurred in publishing classical and modern literary works from various cultures. However, literary texts have special characteristics that make the process of transferring them from one language into another a daunting task. Translating literary texts is difficult even for professional translators because misinterpreting the messages of the source texts can lead to distorting the aesthetic aspects of the literary work. Students need to learn various linguistic levels of literary translation as well as strategies and methods of translation. Learning the linguistics levels of translation necessitates providing adequate training that is based on enhancing students\u2019 cognitive abilities. Cognitive-based translation training helps students learn the procedures of solving the problems of translating sound and literary devices. Cognitive approaches are relevant to the translation process since cognition implies mental activities that students can use to understand and synthesize the literary text, and reconstruct it creatively. Therefore, the current study aimed at examining the relationship between cognitive teaching methodologies and students\u2019 performance in literary translation. To examine this relationship, qualitative and quantitative data was collected from graduate students at the College of Languages and Translation at Imam Mohammed bin Saud Islamic University (IMAMU University), Riyadh, Saudi Arabia. In addition, corpus data was gathered from authentic literary texts including, novels, short stories, and poetry, to investigate the effect of linguistic analysis and cognitive strategies on the quality of literary translation. Quantitative data was analyzed using the Statistical Package for the Social Sciences (SPSS), and qualitative data depended on the software NVivo. The results of data analysis indicated a correlation between using cognitive teaching methodology and students\u2019 performance in literary translation. The themes that emerged from the qualitative analysis referred to topics related to causes of translation problems, including lack of experience in the field of literary translation; weakness in literary translation skills; and challenges in interpreting literary devices and eloquence. Data analysis revealed that these problems were due to using traditional teaching methods that were based on giving lectures and direct instructions, and rote learning. The emergent themes concerning ways of resolving these problems include the importance of employing cognitive methods to stimulate students\u2019 creative abilities, and motivate them to improve their analytical and critical thinking. The discussions, presented in the literature review of the present study, focus on five issues: the linguistics levels of literary translation; the characteristics of literary texts; the problems of translating literary texts; the main principles of the cognitive method which makes it appropriate for teaching literary translation; and the relationship between literary translation theories, cognition, and creativity. The research recommendations highlight the importance of bridging the gap between translation theory and practice to provide strategies for solving the problems of translating literary texts. The recommendations also include the procedures for integrating Newmark\u2019s translation theory into cognitive taxonomies to enhance students\u2019 knowledge, and help them acquire refined skills for translating literary texts efficiently.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2516553515"
+      ],
+      "search_rank": 68,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines literary translation difficulties including sound and literary devices, but centers on student cognitive training rather than poetry or equivalence theory.",
+      "cocitation": 0.0402027027027027,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3726,
+        "internal": 0.2723,
+        "issr": 0.3902,
+        "cocitation": 0.508
+      },
+      "ranks": {
+        "relevance": 57,
+        "citations": 56,
+        "internal": 58,
+        "issr": 51,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W2487710156",
+      "title": "Translating the Sound in Poetry: Six Propositions",
+      "year": 2009,
+      "type": "book-chapter",
+      "authors": [
+        "Rosmarie Waldrop"
+      ],
+      "venue": "University of Chicago Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 63,
+      "doi": "https://doi.org/10.7208/chicago/9780226657448.003.0006",
+      "abstract": "Sound cannot be separated from the semantic dimension and sound in poetry is not a simple phonetic matter. Hence, it is impossible to translate the sound in poetry because the union of sound/sense will not be the same in any other language. It is not so delightful when the translator has a mechanical understanding of sound and form. An example of a poem given in this text helps to analyze how sound is used and, more generally, what goes on in the poem and how this relates to its language and tradition. The first step is to analyze what elements are dominant in a poem. There is no fixed rule as each poem requires its own approach and as such no translation is definitive.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2487710156"
+      ],
+      "search_rank": 4,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Centers on translating poetic sound and its near-impossibility, but equivalence between texts is only implicit.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6498,
+        "internal": 0.5054,
+        "issr": 0.5054,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 16,
+        "internal": 28,
+        "issr": 39,
+        "cocitation": 42
+      },
+      "ranks_before": {
+        "relevance": 19,
+        "citations": 12,
+        "internal": 23,
+        "issr": 28,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W7125574529",
+      "title": "CULTURAL TRANSLATABILITY AND UNTRANSLATABILITY: A CASE STUDY OF TRANSLATION OF \u201cROSTAM AND SOHRAB\u201d",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Banafsheh Mohammadi",
+        "Abdollah Keshavarzi"
+      ],
+      "venue": "Journal of Global Research in Education and Social Science",
+      "venue_type": "journal",
+      "citations": 14,
+      "doi": null,
+      "abstract": "The aim of the present study was to explore cultural untranslatability in the Story of \u201cRustam and Sohrab\u201d in Firdowsi\u2019s Shahnameh and its equivalent translation by Helen Zimmern. To this end, the cases containing the untranslatable cultural elements or elements culturally difficult to translate were identified by comparing the Story of \u201cRustam and Sohrab\u201d with its English translation by Zimmern. Besides, strategies used to render cultural and linguistic elements problematic in translation were identified through using categories proposed by Vinay and Darbelent (2000) and Newmark (1988). The results showed nouns including common nouns, name of places, and name of persons accounted for 89.8% of the cultural untranslatable elements while adjectives included only 10.3% of the cultural untranslatable elements. Personal proper names were the most frequent category of cultural untranslatable elements followed by common nouns and names of places. The most common strategies used to render cultural elements were transference and retention through translation and the second most frequently used strategy was replacement. Other strategies being used less frequently were naturalization, synonymy, and literal translation.",
+      "references": [
+        "W1487020473",
+        "W1579903274",
+        "W1994596547",
+        "W2012391029",
+        "W2135659797",
+        "W2149333422",
+        "W4233573380",
+        "W4376475541"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7125574529"
+      ],
+      "search_rank": 8,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Case study of cultural untranslatability (cultural loss) in translating a Persian epic poem, with equivalence only lightly addressed.",
+      "cocitation": 0.0,
+      "coupling": 0.06959771593564085,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5994,
+        "internal": 0.5054,
+        "issr": 0.6071,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 22,
+        "internal": 29,
+        "issr": 18,
+        "cocitation": 43
+      },
+      "ranks_before": {
+        "relevance": 21,
+        "citations": 18,
+        "internal": 24,
+        "issr": 13,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W2036388770",
+      "title": "Cultural loss in the English translation of Chinese poetry",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "Liu Yang"
+      ],
+      "venue": "Babel Revue internationale de la traduction / International Journal of Translation / Revista Internacional de Traducci\u00f3n",
+      "venue_type": "journal",
+      "citations": 18,
+      "doi": "https://doi.org/10.1075/babel.56.2.05liu",
+      "abstract": "Translation is to reproduce the meaning and style of a source language text in a target language text in consideration of the cultural differences. Because of dramatic differences between the cultures, translators have to sacrifice something, such as time, religious connotation, and the wording of the original poem to obtain its aesthetic value and its original beauty. In this paper the author examines the poetry translation focusing on the basic concepts of cultural translation and the difficulties of Chinese poetry translation, and special attentions are paid on losses and the strategies in the translation. Beginning from the basic concepts of cultural translation, the paper expounds the essence of the cultural translation in order to lay a sound foundation for the following analysis of the poetry translation. In Part 2, the paper points out the difficulties of Chinese poetry translation that arise from the differences between Chinese and English cultures .Part 3 is a tentative analysis of the losses in the English translation of Chinese poetry and categorizes the losses into four groups:the loss of time;the loss of religious connotation ;the loss in wording; the loss of allusion. To address the losses, the author proposes several strategies such as free translation , transfer of allusion and annotation.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2036388770"
+      ],
+      "search_rank": 48,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly analyzes cultural loss in English translations of Chinese poetry, but equivalence and sound/form receive little explicit treatment.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6076,
+        "internal": 0.5054,
+        "issr": 0.5054,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 21,
+        "internal": 39,
+        "issr": 40,
+        "cocitation": 44
+      },
+      "ranks_before": {
+        "relevance": 33,
+        "citations": 17,
+        "internal": 34,
+        "issr": 33,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W1496273965",
+      "title": "Semantic and cultural losses in the translation of literary texts",
+      "year": 2004,
+      "type": "dissertation",
+      "authors": [
+        "Hanada Al-Masri"
+      ],
+      "venue": "Purdue e-Pubs (Purdue University System)",
+      "venue_type": "repository",
+      "citations": 14,
+      "doi": null,
+      "abstract": "The present study investigates the nature and causes of semantic and cultural losses occurring in translations of selected literary texts from Arabic to English. Previous research showed that the losses resulted mainly from the lack of equivalence between the source text and the target text. These losses were explained in terms of the lack of functional equivalence and the focus on formal equivalence. The present study proposes, in addition, that losses result from the lack of a balanced equivalence on the semantic and cultural levels. In particular, it stresses the semiotic equivalence approach that significantly accounts for both the semantic and pragmatic factors of the source text. The results of the present study show that linguistic/semantic losses are losses of verbal signs that affect the source text seriously (blocking the understanding of the source message), or moderately/tolerably (affecting its aesthetic values). Cultural losses, on the other hand, are losses of the hidden cultural information that reflect the social norms, religious beliefs, and ideological attitudes of the source text. Whereas semantic losses result from cases of mistranslation, superficial interpretation of the semantic and pragmatic equivalents, and literal translation, cultural losses result from the lack of pragmatic equivalence on the surface level, and/or the deep level of the source text. The results also show that semantic and cultural losses could be marginalized in translation by furnishing the grounds and providing target readers with the background knowledge that facilitates the decoding of source-language situations, and considers the cultural connotations inherent in the source text. Accordingly, it is recommended that before actual translation takes place, the translator should resolve the markedness of the linguistic and cultural elements in the source text by rendering the unfamiliar familiar.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1496273965"
+      ],
+      "search_rank": 51,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        1,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Thoroughly addresses equivalence and semantic/cultural loss in Arabic-English literary translation, but the texts are literary generally, not poetry specifically.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5994,
+        "internal": 0.5054,
+        "issr": 0.5054,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 23,
+        "internal": 40,
+        "issr": 41,
+        "cocitation": 45
+      },
+      "ranks_before": {
+        "relevance": 34,
+        "citations": 19,
+        "internal": 35,
+        "issr": 34,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W2186394326",
+      "title": "Sound Symmetry in Poetic Text: Types and Translation Strategies",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "Veronica Adolfovna Razumovskaya"
+      ],
+      "venue": "SibFU Digital Repository (Siberian Federal University)",
+      "venue_type": "repository",
+      "citations": 8,
+      "doi": null,
+      "abstract": "\u041f\u043e\u044d\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u043f\u0435\u0440\u0435\u0432\u043e\u0434 \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043e\u0434\u043d\u0438\u043c \u0438\u0437 \u0441\u0430\u043c\u044b\u0445 \u0441\u043b\u043e\u0436\u043d\u044b\u0445 \u0432\u0438\u0434\u043e\u0432 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0447\u0435\u0441\u043a\u043e\u0439 \u0434\u0435\u044f\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438, \u0447\u0442\u043e \u043e\u0431\u0443\u0441\u043b\u043e\u0432\u043b\u0435\u043d\u043e \u0444\u043e\u0440\u043c\u0430\u043b\u044c\u043d\u044b\u043c\u0438 \u0438 \u0441\u043e\u0434\u0435\u0440\u0436\u0430\u0442\u0435\u043b\u044c\u043d\u044b\u043c\u0438 \u043e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u044f\u043c\u0438 \u043f\u043e\u044d\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0442\u0435\u043a\u0441\u0442\u043e\u0432, \u0432\u044b\u043f\u043e\u043b\u043d\u044f\u044e\u0449\u0438\u0445 \u044d\u0441\u0442\u0435\u0442\u0438\u0447\u0435\u0441\u043a\u0443\u044e \u0444\u0443\u043d\u043a\u0446\u0438\u044e. \u0424\u043e\u0440\u043c\u0430\u043b\u044c\u043d\u0430\u044f \u0438 \u0441\u043e\u0434\u0435\u0440\u0436\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u0430\u043d\u043e\u043c\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u044c \u043f\u043e\u044d\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0442\u0435\u043a\u0441\u0442\u043e\u0432 \u0432 \u0430\u0441\u043f\u0435\u043a\u0442\u0435 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0430 \u043c\u043e\u0436\u0435\u0442 \u0431\u044b\u0442\u044c \u0440\u0430\u0441\u0441\u043c\u043e\u0442\u0440\u0435\u043d\u0430 \u0441 \u043f\u043e\u0437\u0438\u0446\u0438\u0438 \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0430\u043b\u044c\u043d\u043e\u0439 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0438 \u0441\u0438\u043c\u043c\u0435\u0442\u0440\u0438\u0438. \u0420\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0435\u0433\u043e \u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u044f \u0431\u044b\u043b\u0438 \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u044b \u043f\u0440\u0438 \u0438\u0437\u0443\u0447\u0435\u043d\u0438\u0438 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u0439 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0430 \u043e\u043d\u043e\u043c\u0430\u0442\u043e\u043f\u043e\u0432 \u0438 \u043f\u0430\u0440\u043e\u043d\u0438\u043c\u043e\u0432 \u0432 \u0442\u0435\u043a\u0441\u0442\u0435 \u0440\u043e\u043c\u0430\u043d\u0430 \u0432 \u0441\u0442\u0438\u0445\u0430\u0445 \u0410.\u0421. \u041f\u0443\u0448\u043a\u0438\u043d\u0430 \u00ab\u0415\u0432\u0433\u0435\u043d\u0438\u0439 \u041e\u043d\u0435\u0433\u0438\u043d\u00bb \u043d\u0430 \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u0438\u0439 \u044f\u0437\u044b\u043a.",
+      "references": [
+        "W74827961",
+        "W647638650",
+        "W651111611",
+        "W655085761",
+        "W1579903274",
+        "W2313415413",
+        "W2979404058"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2186394326"
+      ],
+      "search_rank": 55,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3
+      ],
+      "excluded": false,
+      "why": "Focuses on poetry translation strategies for sound symmetry (onomatopoeia, paronyms) and formal features, though equivalence is only implicit.",
+      "cocitation": 0.0,
+      "coupling": 0.05399492471560389,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5817,
+        "internal": 0.5054,
+        "issr": 0.5843,
+        "cocitation": 0.5054
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 25,
+        "internal": 41,
+        "issr": 20,
+        "cocitation": 46
+      },
+      "ranks_before": {
+        "relevance": 35,
+        "citations": 21,
+        "internal": 36,
+        "issr": 15,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W2767774155",
+      "title": "Inevitable Loss of Effect in Translating Poetry",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Khalid Abdullah Al-Shaikhli"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 1,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2767774155"
+      ],
+      "search_rank": 22,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates poetry translation and inevitable loss of effect, but with no abstract there is no evidence on equivalence.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.4518,
+        "internal": 0.4277,
+        "issr": 0.4559,
+        "cocitation": 0.484
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 49,
+        "internal": 48,
+        "issr": 46,
+        "cocitation": 47
+      },
+      "ranks_before": {
+        "relevance": 42,
+        "citations": 45,
+        "internal": 43,
+        "issr": 43,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W7169716275",
+      "title": "AI Translation in Poetry and Prose: Loss, Gain, and the Aesthetics of Machine Voice",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Nyiramukama Diana Kashaka"
+      ],
+      "venue": "NEWPORT INTERNATIONAL JOURNAL OF LAW COMMUNICATION AND LANGUAGES",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.59298/nijlcl/2026/6.2.917",
+      "abstract": "Artificial Intelligence (AI) has transformed the field of literary translation by introducing new possibilities and challenges in the translation of poetry and prose. This study examines the phenomenon of AI-mediated translation through the lens of Translation Studies, focusing on the dynamics of loss, gain, and the emerging aesthetics of machine voice. It explores the long-standing tension between fidelity and creativity and investigates how AI systems influence linguistic, cultural, and aesthetic dimensions of literary texts. The study identifies significant areas of loss, including diminished prosodic patterns, weakened sensory and emotional resonance, and cultural and intertextual gaps that affect the preservation of meaning and literary expression. Conversely, AI translation also offers notable gains, such as expanded multilingual accessibility, wider global circulation of literary works, enhanced efficiency, and the development of new hybrid literary forms. Furthermore, the study analyzes the concept of machine voice as a distinct aesthetic phenomenon that reshapes reader interpretation and challenges traditional notions of authorship and originality. Through theoretical analysis and comparative perspectives on AI- and human-mediated translations, the paper argues that AI translation should not be understood solely as a technological tool but also as a transformative force redefining literary production, reception, and cross-cultural communication. The study concludes that while AI introduces inevitable losses in literary translation, it simultaneously creates new forms of creative and interpretive possibilities that demand continued scholarly engagement. Keywords: Artificial Intelligence Translation, Machine Voice Aesthetics, Literary Translation, Fidelity and Creativity, and Poetry and Prose Translation.",
+      "references": [
+        "W64376130",
+        "W1490005410",
+        "W1528734941",
+        "W2062597961",
+        "W2891861104",
+        "W3122960574",
+        "W3198891452",
+        "W4211128305",
+        "W4213038808",
+        "W4220840189",
+        "W4391806746"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7169716275"
+      ],
+      "search_rank": 49,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Addresses loss of prosody and cultural gaps in AI translation of poetry and prose, but centers on machine-voice aesthetics rather than equivalence.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.4518,
+        "internal": 0.4277,
+        "issr": 0.4559,
+        "cocitation": 0.484
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 50,
+        "internal": 49,
+        "issr": 47,
+        "cocitation": 48
+      },
+      "ranks_before": {
+        "relevance": 43,
+        "citations": 46,
+        "internal": 44,
+        "issr": 44,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W2899979343",
+      "title": "Quantitative Equivalence Level in Poetry Translation",
+      "year": 2018,
+      "type": "conference-paper",
+      "authors": [
+        "Ihor Kulchytskyy",
+        "Larysa Tsiokh",
+        "\u041c\u0430\u0440\u0456\u044f \u041c\u0430\u043b\u0430\u043d\u044e\u043a"
+      ],
+      "venue": "IEEE International Conference on Computer Sciences and Information Technologies (CSIT)",
+      "venue_type": "conference",
+      "citations": 14,
+      "doi": "https://doi.org/10.1109/stc-csit.2018.8526715",
+      "abstract": "The article highlights the problems of literary, especially poetry, translation equivalence. It has been proved that quantitative indicators are able to determine the main vectors of the analysis idiostyle dominants and their correspondences in translation, and this fact gives grounds to talk about the quantitative equivalence level.",
+      "references": [
+        "W7163559860"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2899979343"
+      ],
+      "search_rank": 54,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Directly about equivalence in poetry translation, but the abstract gives no evidence of discussing sound, form, or cultural loss.",
+      "cocitation": 0.0013513513513513514,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5609,
+        "internal": 0.4669,
+        "issr": 0.4709,
+        "cocitation": 0.4748
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 28,
+        "internal": 47,
+        "issr": 45,
+        "cocitation": 49
+      },
+      "ranks_before": {
+        "relevance": 41,
+        "citations": 22,
+        "internal": 42,
+        "issr": 41,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W2360443514",
+      "title": "On the Loss of Beauty in Sound and Form in Translation between Chinese and English",
+      "year": 2005,
+      "type": "article",
+      "authors": [
+        "Liu Wei-hon"
+      ],
+      "venue": "Journal of Zhengzhou Institute of Aeronautical Industry Management",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Chinese and English belong to different language families and develop in different social and cultural backgrounds. Thus in translation the source language is restricted by the target language. This paper is mainly concerned with the loss of beauty in form and the loss of beauty in sound in translation and ends with the analysis of the causes and ways to make up for the loss.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2360443514"
+      ],
+      "search_rank": 29,
+      "relevance": 0.556,
+      "overall": 2,
+      "scores": [
+        1,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly addresses loss of beauty in sound and form in Chinese-English translation, but is not poetry-specific and lacks an equivalence discussion.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.3892,
+        "internal": 0.3892,
+        "issr": 0.4174,
+        "cocitation": 0.4455
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 54,
+        "internal": 50,
+        "issr": 50,
+        "cocitation": 50
+      },
+      "ranks_before": {
+        "relevance": 45,
+        "citations": 49,
+        "internal": 46,
+        "issr": 46,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W2300988102",
+      "title": "STRATEGIES OF POETRY TRANSLATION: RESTRUCTURING CONTENT AND FORM",
+      "year": 2004,
+      "type": "article",
+      "authors": [
+        "J Abasi",
+        "Salar Manafi Anari"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 35,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2300988102"
+      ],
+      "search_rank": 56,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        2
+      ],
+      "excluded": false,
+      "why": "Title indicates poetry translation and restructuring of form, but with no abstract there is no evidence on equivalence or loss.",
+      "cocitation": 0.0009523809523809525,
+      "coupling": null,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.5521,
+        "internal": 0.6116,
+        "issr": 0.4305,
+        "cocitation": 0.4333
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 29,
+        "internal": 18,
+        "issr": 48,
+        "cocitation": 51
+      },
+      "ranks_before": {
+        "relevance": 44,
+        "citations": 23,
+        "internal": 14,
+        "issr": 42,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W3009944688",
+      "title": "Translating poetry: theory and practice",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Jana Grecu"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [
+        "W2788403164",
+        "W3137640568"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3009944688"
+      ],
+      "search_rank": 10,
+      "relevance": 0.5,
+      "overall": 2,
+      "scores": [
+        3,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Title exactly matches the theory and practice of translating poetry, but with no abstract there is no evidence on equivalence or sound/form/cultural loss.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.35,
+        "internal": 0.35,
+        "issr": 0.3782,
+        "cocitation": 0.4063
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 58,
+        "internal": 52,
+        "issr": 53,
+        "cocitation": 52
+      },
+      "ranks_before": {
+        "relevance": 46,
+        "citations": 51,
+        "internal": 47,
+        "issr": 47,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W3021163435",
+      "title": "Literary Translation: Old and New Challenges",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "Tawfiq Yousef"
+      ],
+      "venue": "International Journal of Arabic-English Studies",
+      "venue_type": "journal",
+      "citations": 37,
+      "doi": "https://doi.org/10.33806/ijaes2000.13.1.4",
+      "abstract": "This paper discusses the main challenges that face literary translation and literary translators. These challenges have been divided into three main categories: Linguistic, cultural, and human. The first type of challenges comes from the nature of the discipline itself since it involves the difficult task of dealing with phonological, syntactic, lexical, semantic, stylistic and pragmatic issues occurring in literary texts whose language is additionally characterized by its linguistic deviation from the norm, especially in its use of figurative language. The second source of challenges stems from the fact that literary translation is primarily concerned with translating culture-bound expressions and concepts which pose one of the most difficult tasks for translators when trying to render them into a foreign language. The third type of challenges is related to the barriers facing literary translation including lack of government funding, poor literary translator training, language and cultural hegemony, cultural insularity and indifference towards translated literature. The discussion focuses on the situation of literary translation in the Arab world and in the English-speaking world with some illustrative examples and statistics..",
+      "references": [
+        "W618780343",
+        "W1485814536",
+        "W1984242331",
+        "W2144104993",
+        "W2174594080",
+        "W2492298132",
+        "W3168002004",
+        "W7001843435"
+      ],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W3021163435"
+      ],
+      "search_rank": 72,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Broad literary translation challenges touching on phonological and culture-bound issues but not poetry-specific and with no treatment of equivalence.",
+      "cocitation": 0.030006435006435007,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.3209,
+        "internal": 0.1946,
+        "issr": 0.2826,
+        "cocitation": 0.3705
+      },
+      "ranks": {
+        "relevance": 68,
+        "citations": 61,
+        "internal": 68,
+        "issr": 58,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W643464528",
+      "title": "Translation and empire : postcolonial theories explained",
+      "year": 1997,
+      "type": "book",
+      "authors": [
+        "Douglas J. Robinson"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 441,
+      "doi": null,
+      "abstract": "1. Postcolonial Studies, Translation Studies Translation and empire What does postcolonial mean? The rise of postcolonial theory Hegemony, subjectification and interpellation Language, place and self Beyond nationalism: migrant and border cultures 2. Power Differentials Translating across power differentials Disproportionate translations 'Inscrutable' texts Stereotypes Writing for translation Theorizing across power differentials 3. Translation as Empire: The Theoretical Record Emperors and displaced populations The sublimation of empire: Cicero and Horace Translatio Imperii et Studii Taking the original captive Translation and empire 4. Translation and the Impact of Colonialism Eric Cheyfitz and the colonization of the New World Repression and hierarch Projection Eloquence and dialogue Property Centre and periphery Niranjana and the British interpellation of India Rafael and the Spanish conversion of the Tagalogs The hierarch of languages Confession 5. Resistance, Redirection, and Retranslation Tejaswini Niranjana and retranslation Vicente Rafael and mistranslation Samia Mehrez and metisses 6. Criticisms",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W643464528"
+      ],
+      "search_rank": 64,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Postcolonial translation theory touching on cultural power and critiques of equivalence, but not poetry translation or loss of sound and form.",
+      "cocitation": 0.017142857142857144,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.4445,
+        "internal": 0.2331,
+        "issr": 0.2834,
+        "cocitation": 0.3336
+      },
+      "ranks": {
+        "relevance": 64,
+        "citations": 51,
+        "internal": 64,
+        "issr": 57,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W2582630625",
+      "title": "Einige Bemerkungen zur \u00dcbersetzungstheorie und -praxis mit besonderer Ber\u00fccksichtigung der \u00c4quivalenz-Problematik",
+      "year": 2009,
+      "type": "dissertation",
+      "authors": [
+        "Martina Tome\u010dkov\u00e1"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 3,
+      "doi": null,
+      "abstract": "This Masters thesis examines the theory and practice of translation, the main emphasis is on the issue of equivalence. At the beginning the concepts of Translantion are explained, further clarified the process of translation. The next chapters are dedicated to a translator -his personality, challenges, and aids used for his activities. The following section describes various aspects of translation and deals with the problem of p\u0159ekladatelnosti, which linked the main theme of the work, namely equivalence and its types. In this work are also discussed difficulties in translating works of art, fictional and factual texts.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2582630625"
+      ],
+      "search_rank": 13,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "General translation theory centered on equivalence, but not specifically about poetry and no mention of sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3204,
+        "internal": 0.2723,
+        "issr": 0.3005,
+        "cocitation": 0.3286
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 62,
+        "internal": 53,
+        "issr": 55,
+        "cocitation": 55
+      },
+      "ranks_before": {
+        "relevance": 47,
+        "citations": 53,
+        "internal": 48,
+        "issr": 50,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W4414053634",
+      "title": "Prompting Poetry: Assessing ChatGPT 4o\u2019s Capacity in Poetry Translation",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Naciye Sa\u011flam"
+      ],
+      "venue": "S\u00d6YLEM Filoloji Dergisi",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.29110/soylemdergi.1691014",
+      "abstract": "This study investigates the potential of generative artificial intelligence in the translation of poetry, focusing on Sylvia Plath\u2019s Child as a central case. Guided by Lefevere\u2019s strategies, seven distinct prompts were designed to generate English-to-Turkish translations, aiming to assess how AI responds to targeted instructions and whether it can engage with the specific demands of poetic language. The research employs a qualitative methodology to evaluate the extent to which AI can address the challenges of literary translation. Through this lens, the study provides a perspective on how poetry, traditionally viewed as one of the most translation-resistant forms, is reinterpreted within a digital environment. The analysis assesses AI\u2019s performance across three dimensions: creativity, prompt responsiveness, and literary value. Ultimately, the study highlights the relationship between artificial intelligence and strategic translation processes, contributing to ongoing discussions at the intersection of technology, translation, and literary art.",
+      "references": [
+        "W618780343",
+        "W2001771035",
+        "W2056885010",
+        "W2492507616",
+        "W2773762983",
+        "W3033611163",
+        "W4206324942",
+        "W4247926006",
+        "W4281741710",
+        "W4365517013",
+        "W4376475408",
+        "W4384933744",
+        "W4387904836",
+        "W4392788210",
+        "W4400526125",
+        "W4401876483",
+        "W4402671008",
+        "W4406782520",
+        "W4408651135",
+        "W4408815790",
+        "W4411790717",
+        "W6999340875"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4414053634"
+      ],
+      "search_rank": 15,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "About poetry translation via ChatGPT with focus on AI performance rather than equivalence or sound/form/cultural loss.",
+      "cocitation": null,
+      "coupling": 0.027398024183141818,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3282,
+        "internal": 0.2723,
+        "issr": 0.3405,
+        "cocitation": 0.3286
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 59,
+        "internal": 54,
+        "issr": 54,
+        "cocitation": 56
+      },
+      "ranks_before": {
+        "relevance": 48,
+        "citations": 52,
+        "internal": 49,
+        "issr": 48,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W3148261916",
+      "title": "Equivalence in literary translation",
+      "year": 2018,
+      "type": "article",
+      "authors": [
+        "Belghita Nour Elhouda"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3148261916"
+      ],
+      "search_rank": 23,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns equivalence in literary translation generally, with no evidence of a poetry focus or of sound/form/cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.3005,
+        "cocitation": 0.3286
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 64,
+        "internal": 55,
+        "issr": 56,
+        "cocitation": 57
+      },
+      "ranks_before": {
+        "relevance": 49,
+        "citations": 55,
+        "internal": 50,
+        "issr": 51,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W1983326568",
+      "title": "Problems of machine translation systems: Effect of cultural differences on sentence structure",
+      "year": 1986,
+      "type": "article",
+      "authors": [
+        "Yoshihiko Nitta"
+      ],
+      "venue": "Future Generation Computer Systems",
+      "venue_type": "journal",
+      "citations": 13,
+      "doi": "https://doi.org/10.1016/0167-739x(86)90004-x",
+      "abstract": "",
+      "references": [
+        "W2021254699",
+        "W2242697353"
+      ],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W1983326568"
+      ],
+      "search_rank": 70,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        0,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Machine translation problems arising from cultural differences in sentence structure, unrelated to poetry or equivalence.",
+      "cocitation": 0.02865508365508366,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.247,
+        "internal": 0.1554,
+        "issr": 0.2394,
+        "cocitation": 0.3234
+      },
+      "ranks": {
+        "relevance": 69,
+        "citations": 67,
+        "internal": 69,
+        "issr": 66,
+        "cocitation": 58
+      }
+    },
+    {
+      "id": "W2357276864",
+      "title": "The Application and Practice of Equivalence Theory in Literary Translation",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Ning Min"
+      ],
+      "venue": "\u6d77\u5916\u82f1\u8bed",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": null,
+      "abstract": "The paper studied the application and practice of equivalence theory in literary translation. First, it analyzed the connotation background, current applications and future development of equivalence theory; then, from the theoretical and practical aspects, it discussed the possibility and necessity of equivalence theory in practice; at last, according to the actual translation process and encountered problems, it expounded the translation principles. From the vocabulary, notes, and chapter aspects, this paper comprehensively discussed the literary translation practice of equivalents theory.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2357276864"
+      ],
+      "search_rank": 7,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns equivalence theory in literary translation generally, with no evidence of a poetry focus or discussion of sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2712,
+        "internal": 0.2331,
+        "issr": 0.2613,
+        "cocitation": 0.2894
+      },
+      "ranks": {
+        "relevance": 59,
+        "citations": 65,
+        "internal": 59,
+        "issr": 61,
+        "cocitation": 59
+      },
+      "ranks_before": {
+        "relevance": 53,
+        "citations": 54,
+        "internal": 53,
+        "issr": 53,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W3167925617",
+      "title": "\u00bfDe qu\u00e9 depende la \u201ctraducibilidad\u201d? El t\u00e9rmino \u201cequivalencia\u201d en la teor\u00eda actual.",
+      "year": 2001,
+      "type": "book-chapter",
+      "authors": [
+        "Leticia Herrero"
+      ],
+      "venue": "Dialnet (Universidad de la Rioja)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "espanolEl concepto responsable de la divergencia de opiniones respecto a la posibilidad de traducir ha sido siempre el de equivalencia, un termino eternamente recurrente al hablar de traduccion. Evidentemente, este concepto ha tenido que evolucionar desde que se mencionara por primera vez, y hay quien incluso lo ha desterrado para utilizar en su lugar el mas relativo de adecuacion. Recientes aportaciones teoricas y practicas al campo de la traduccion obligan a eso \u2014a olvidarse de la equivalencia\u2014 y a mucho mas, ya que el concepto mismo de traduccion del que parten estas iniciativas, no es compatible ni tan siquiera con sinonimos de equivalencia, pues su objetivo nunca es que el texto meta sea equivalente al original, sino todo lo contrario. La evolucion de este concepto en las diversas aproximaciones descubre la disparidad que sigue afectando a la nocion de traduccion. Mi ponencia analiza el lugar que ha ocupado la equivalencia en diferentes momentos historicos hasta llegar a la teoria \u2014y la practica\u2014 actual, donde al hablar de traduccion ya no solo cuentan aspectos espacio-temporales, sino tambien sociales e, incluso, de genero. EnglishThe age-old concept of equivalence has led to a wide range of opinions in translation theory. The term has evolved since it was first mentioned and has even been replaced by other more appropriate terms. Recent theoretical and practical alternatives have offered contrary notions showing considerable disparity of opinion. In this paper, I have analysed the place of equivalence in different historic movements until we reach current theory and practice in which translation is not limited to space-time constraints but also social and genre aspects.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3167925617"
+      ],
+      "search_rank": 41,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "General translation theory centered on the concept of equivalence, with no focus on poetry or on sound, form, or cultural loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2572,
+        "internal": 0.2331,
+        "issr": 0.2613,
+        "cocitation": 0.2894
+      },
+      "ranks": {
+        "relevance": 60,
+        "citations": 66,
+        "internal": 60,
+        "issr": 62,
+        "cocitation": 60
+      },
+      "ranks_before": {
+        "relevance": 54,
+        "citations": 56,
+        "internal": 54,
+        "issr": 54,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W7223526820",
+      "title": "\u041f\u0440\u0438\u043c\u0435\u043d\u0435\u043d\u0438\u0435 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0447\u0435\u0441\u043a\u0438\u0445 \u0442\u0440\u0430\u043d\u0441\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u0439 \u043a\u0430\u043a \u0441\u0440\u0435\u0434\u0441\u0442\u0432\u0430 \u0434\u043e\u0441\u0442\u0438\u0436\u0435\u043d\u0438\u044f \u044d\u043a\u0432\u0438\u0432\u0430\u043b\u0435\u043d\u0442\u043d\u043e\u0441\u0442\u0438 \u0432 \u0445\u0443\u0434\u043e\u0436\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u043c \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0435",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Dilafruz Rashidova",
+        "\u0425\u043e\u043c\u0438\u0434\u043e\u0432\u0430 \u0428\u0430\u0445\u043d\u043e\u0437\u0430 \u0410\u0445\u043c\u0430\u0434\u0436\u043e\u043d\u043e\u0432\u043d\u0430"
+      ],
+      "venue": "IN SITU",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "This article examines the theoretical aspects of equivalence in translation and the role of translation transformations in conveying the content of a literary text. Particular attention is paid to the analysis of lexical, semantic, and grammatical transformations used to achieve functional and communicative equivalence. Based on a comparative analysis of the original and translation, the main patterns in choosing translation solutions are identified.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7223526820"
+      ],
+      "search_rank": 42,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines equivalence through translation transformations in literary translation generally, with no poetry focus or discussion of loss.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2613,
+        "cocitation": 0.2894
+      },
+      "ranks": {
+        "relevance": 61,
+        "citations": 68,
+        "internal": 61,
+        "issr": 63,
+        "cocitation": 61
+      },
+      "ranks_before": {
+        "relevance": 55,
+        "citations": 58,
+        "internal": 55,
+        "issr": 55,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W3201032546",
+      "title": "Loss of Cultural Meaning in Translation",
+      "year": 2017,
+      "type": "dissertation",
+      "authors": [
+        "Ajambar Rai"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3201032546"
+      ],
+      "search_rank": 58,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        0,
+        0,
+        3
+      ],
+      "excluded": false,
+      "why": "Title indicates cultural loss in translation, but with no abstract there is no evidence of poetry or equivalence focus.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.2613,
+        "cocitation": 0.2894
+      },
+      "ranks": {
+        "relevance": 63,
+        "citations": 69,
+        "internal": 63,
+        "issr": 64,
+        "cocitation": 62
+      },
+      "ranks_before": {
+        "relevance": 57,
+        "citations": 59,
+        "internal": 57,
+        "issr": 56,
+        "cocitation": 57
+      }
+    },
+    {
+      "id": "W626347594",
+      "title": "The Francophone African Text: Translation and the Postcolonial Experience",
+      "year": 2006,
+      "type": "book",
+      "authors": [
+        "Kwaku Addae Gyasi"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 44,
+      "doi": null,
+      "abstract": "Focusing on the African writer and the language of the former colonial power, The Francophone African Text: Translation and the Postcolonial Experience highlights the writer's re-appropriation of the foreign language in the creative writing process. It calls attention to the African writer's use of French, a process of creative translation in which the writer's words form a hybrid code that compels the original French to refer to the indigenous African language for meaning. Examining a group of works under the theme of translation, this book reveals that a consideration of both ideological and linguistic elements enhances understanding of the subject from the broader perspective of post-colonial discourse.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W626347594"
+      ],
+      "search_rank": 67,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Frames African writers' re-appropriation of French as creative translation and cultural hybridity, but not poetry translation or source-target equivalence.",
+      "cocitation": 0.015238095238095236,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.3267,
+        "internal": 0.1946,
+        "issr": 0.2393,
+        "cocitation": 0.284
+      },
+      "ranks": {
+        "relevance": 67,
+        "citations": 60,
+        "internal": 67,
+        "issr": 67,
+        "cocitation": 63
+      }
+    },
+    {
+      "id": "W2038121723",
+      "title": "The paradox of translating the untranslatable: Equivalence vs. non-equivalence in translating from Arabic into English",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Amira D. Kashgary"
+      ],
+      "venue": "Journal of King Saud University - Languages and Translation",
+      "venue_type": "journal",
+      "citations": 122,
+      "doi": "https://doi.org/10.1016/j.jksult.2010.03.001",
+      "abstract": "The concept of equivalence is believed to be a central issue in translation although its definition, relevance, and applicability within the field of translation theory have caused heated controversies. Several theories on the concept of equivalence have been elaborated within this field in the past fifty years. Vinay and Darbelnet, 1995, Jakobson, 1959, Nida and Taber, 1982, Catford, 1965, House, 1977, Baker, 1992. Indeed, \u201cEquivalence\u201d has provided a useful theoretical and pragmatic foundation for translation processes. However, the notion of equivalence has also been criticized as \u201casymmetric, directional, subject-less, unfashionable imprecise and ill-defined\u201d (Bola\u00f1os, 2005, Snell-Hornby, 1988, Nord, 1997). This paper argues that if equivalence is the essence of translation, non-equivalence constitutes an equally legitimate concept in the translation process. The rationale for this position is that languages articulate or organize the world differently because \u201clanguages do not simply name existing categories, they articulate their own\u201d (Culler, 1976, p. 21). Further, non-equivalence in translation is discussed and substantiated by evidence and examples in the process of translating from Arabic into English, a point that has not been adequately discussed in researches dealing with equivalence. Many researchers have discussed equivalence in translating mainly from English into Arabic (Ghazala, 2004). These two languages belong to two different cultures and hence, provide good evidence for the possibility of translating what is sometimes referred to as \u201cuntranslatable\u201d due to non-equivalence or lack of equivalence. For example, Arabic is rich in culture-specific terms and concepts that have no equivalents in English. Yet, these terms can be translated into English using one of the strategies suggested for translating non-equivalence to convey their conceptual and cultural meanings to the English speaking readers (Baker, 1992). In such cases, I argue that equivalence or translating using equivalence is not necessarily the best strategy, i.e., it does not produce a meaningful rendering of the source term [ST] into the target term [TT]. Rather, purposefully using non-equivalence results in a \u201cbetter\u201d translation. Non-equivalence becomes more relevant than equivalence. In other words, \u201cnon-equivalence\u201d becomes more equivalent than \u201cequivalence.\u201d It is a better strategy in these cases. Hence, it is quite legitimate to discuss non-equivalence and its applicability in translating culture-specific terms and concepts including idioms, metaphors and proverbs.",
+      "references": [
+        "W404564833",
+        "W628395211",
+        "W1129245787",
+        "W1511287940",
+        "W1579903274",
+        "W1906800857",
+        "W2026572864",
+        "W2478092830",
+        "W2492298132",
+        "W2613561936"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2038121723"
+      ],
+      "search_rank": 57,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Theoretical debate on equivalence vs non-equivalence in Arabic-English translation, not poetry-specific and only tangentially touching cultural difference and untranslatability.",
+      "cocitation": 0.0013513513513513514,
+      "coupling": 0.07711922339525956,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.4393,
+        "internal": 0.3884,
+        "issr": 0.3889,
+        "cocitation": 0.2802
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 52,
+        "internal": 51,
+        "issr": 52,
+        "cocitation": 64
+      },
+      "ranks_before": {
+        "relevance": 52,
+        "citations": 40,
+        "internal": 45,
+        "issr": 45,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W2104495355",
+      "title": "After Babel: Aspects of Language and Translation",
+      "year": 1978,
+      "type": "article",
+      "authors": [
+        "James McFarlane",
+        "George Steiner"
+      ],
+      "venue": "The Modern Language Review",
+      "venue_type": "journal",
+      "citations": 330,
+      "doi": "https://doi.org/10.2307/3727282",
+      "abstract": "`Translation has long needed a champion, and at last in George Steiner it has found a scholar who is a match for the task.' Sunday Times First published in 1975, After Babel constituted the first systematic investigation of the theory and processes of translation since the eighteenth century. In mapping out its own field, it quickly established itself as both controversial and seminal, and gave rise to a considerable, and still-growing, body of secondary literature. Even today, with its status as a modern classic beyond question, many of the books insights remain provocative and challenging. For the second edition of After Babel, George Steiner entirely revised the text, added new and expanded notes, provided a substantially updated bibliography (including much Russian and Eastern European material), and wrote a new preface setting the book in the present context of hermeneutics, poetics, and translation studies. `Steiner's subject is extravagantly rich and he ponders it on the most generous scale...his language and his ideas display even-handedness, seriousness without heaviness, learning without pedantry, and sober charm.' New Yorker",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2104495355"
+      ],
+      "search_rank": 45,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Wide-ranging classic of general translation theory touching on poetry, fidelity, and loss, but not focused on poetry translation.",
+      "cocitation": 0.0009523809523809525,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.4737,
+        "internal": 0.2723,
+        "issr": 0.2751,
+        "cocitation": 0.2779
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 44,
+        "internal": 56,
+        "issr": 59,
+        "cocitation": 65
+      },
+      "ranks_before": {
+        "relevance": 50,
+        "citations": 32,
+        "internal": 51,
+        "issr": 49,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W2054161238",
+      "title": "Problems of Translation Theory and Practice: Original and Translated Text Equivalence",
+      "year": 2014,
+      "type": "conference-paper",
+      "authors": [
+        "Saule Burbekova",
+        "Aisulu Nurzhanova"
+      ],
+      "venue": "Procedia - Social and Behavioral Sciences",
+      "venue_type": "conference",
+      "citations": 42,
+      "doi": "https://doi.org/10.1016/j.sbspro.2014.05.300",
+      "abstract": "The conceptual approach to the translation phenomenon is viewed as a deep integration of national cultures, and their interactions. Literary translation should be considered in the context of literary interaction as a part of multi-ethnic factor. Translation Studies in Kazakhstan has had many directions and common issues of prose, poetry and drama, the specifics of the translation process, and the place of translation studies in multicultural literary process has become the subject of translation studies. Literary translation schools reflect the evolution of transferability categories and contain modern concept of communicative equivalence of the original and the translated texts as a norm of translation accuracy. Modern communicative approach to translation is due to the facts of cross-language communication and translation dominants. Expansion of the original and the translated text communicative equivalence should be tolerant to the type of the receiving audience. The problem of interlinear translation was the object of translators\u2019 attention for a long time. So the current study is aimed at several purposes as: establishment of translation freedom and the problems of interlinear translation. linguistic and extra-linguistic factor synthesis (including cultural, psychological, etc.) classification of translation approaches establishing criteria for translation accuracy In the result of qualitative and contrastive analysis we have found out that any text is translatable due to the general principles of translation: the requirement to reproduce the original strophic form, find similar rhythmic forms, maintain the historical and national style.",
+      "references": [
+        "W1486876216",
+        "W4234737284"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2054161238"
+      ],
+      "search_rank": 53,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        1,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Centers on communicative equivalence of original and translated texts, mentioning poetry only among prose and drama, with no sound/form/loss discussion.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.4029,
+        "internal": 0.2723,
+        "issr": 0.2723,
+        "cocitation": 0.2723
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 53,
+        "internal": 57,
+        "issr": 60,
+        "cocitation": 66
+      },
+      "ranks_before": {
+        "relevance": 51,
+        "citations": 47,
+        "internal": 52,
+        "issr": 52,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W4306253353",
+      "title": "Translating Philosophy, Translating Poetry: Comparisons and Contrasts",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "Duncan Large"
+      ],
+      "venue": "\u00c9tudes de lettres",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.4000/edl.3898",
+      "abstract": "Conceptual and poetic language are often assumed to be markedly different in nature, if not radically opposed to one another. A deconstructive approach brings the two together by emphasising the fundamental metaphoricity of all language; this article aims to develop such an approach and bridge the gap between these two kinds of language by focussing on questions of translation and translatability. It takes as its point of departure the observation that similar historical claims have been advanced for the translation of both poetry and philosophy: it is routinely claimed of both that they are particularly \u201cuntranslatable\u201d, and that both require a special kind of expertise on the part of the translator. This article focuses on philosophy and poetry as particular kinds of specialised language use, and suggests that a focus on their translation helps us to illuminate their specificities and commonalities.",
+      "references": [
+        "W107237338",
+        "W358114937",
+        "W641834967",
+        "W1979242935",
+        "W2027974819",
+        "W2046381175",
+        "W2056885010",
+        "W2173511475",
+        "W2251202342",
+        "W2318992782",
+        "W2477164130",
+        "W2738577233",
+        "W2801039101",
+        "W2891488019",
+        "W4213243727",
+        "W4242232509",
+        "W4244991891",
+        "W4250068742",
+        "W4403121366",
+        "W4404378017",
+        "W4409446534",
+        "W7125234138"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4306253353"
+      ],
+      "search_rank": 39,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Compares translating philosophy and poetry around translatability, with no treatment of equivalence or sound/form/cultural loss.",
+      "cocitation": null,
+      "coupling": 0.0215365246126974,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2327,
+        "internal": 0.1946,
+        "issr": 0.2542,
+        "cocitation": 0.2509
+      },
+      "ranks": {
+        "relevance": 65,
+        "citations": 70,
+        "internal": 65,
+        "issr": 65,
+        "cocitation": 67
+      },
+      "ranks_before": {
+        "relevance": 58,
+        "citations": 57,
+        "internal": 58,
+        "issr": 58,
+        "cocitation": 58
+      }
+    },
+    {
+      "id": "W86176792",
+      "title": "Diferentes aproximaciones al concepto de equivalencia en traducci\u00f3n y su aplicaci\u00f3n en la pr\u00e1ctica profesional.",
+      "year": 2008,
+      "type": "article",
+      "authors": [
+        "Nuria Ponce M\u00e1rquez"
+      ],
+      "venue": "Tonos digital: Revista electr\u00f3nica de estudios filol\u00f3gicos",
+      "venue_type": "journal",
+      "citations": 37,
+      "doi": null,
+      "abstract": "Throughout the history of Translation Studies, the concept of \"equivalence\" has played a very important role. After having reviewed Nida\u00b4s theory, experts have come to the conclusion that a distinction must be made between the concepts of \"equivalence\" and \"adequacy\". The question to be posed is whether it is possible to find a total equivalence between two texts belonging to two absolutely different cultures. Palabras clave: equivalencia,",
+      "references": [
+        "W7025137750"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W86176792"
+      ],
+      "search_rank": 52,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        0,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "General theoretical discussion of equivalence in translation with no focus on poetry or on sound, form, or cultural loss.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.3594,
+        "internal": 0.2331,
+        "issr": 0.2331,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 62,
+        "citations": 57,
+        "internal": 62,
+        "issr": 68,
+        "cocitation": 68
+      },
+      "ranks_before": {
+        "relevance": 56,
+        "citations": 50,
+        "internal": 56,
+        "issr": 57,
+        "cocitation": 56
+      }
+    },
+    {
+      "id": "W621290256",
+      "title": "The Sound of Poetry / The Poetry of Sound",
+      "year": 2009,
+      "type": "book",
+      "authors": [
+        "Marjorie G. Perloff",
+        "Craig Douglas Dworkin"
+      ],
+      "venue": "University of Chicago Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 246,
+      "doi": "https://doi.org/10.7208/chicago/9780226657448.001.0001",
+      "abstract": "Sound - one of the central elements of poetry - finds itself all but ignored in the current discourse on lyric forms. The essays collected here by Marjorie Perloff and Craig Dworkin break that critical silence to readdress some of the fundamental connections between poetry and sound - connections that go far beyond traditional metrical studies. Ranging from medieval Latin lyrics to a cyborg opera, sixteenth-century France to twentieth-century Brazil, romantic ballads to the contemporary avant-garde, The Sound of Poetry/The Poetry of Sound explores such subjects as the translatability of lyric sound, the historical and cultural roles of rhyme, the role of sound repetition in novelistic prose, the connections between 'sound poetry' and music and between the visual and the auditory, the role of the body in performance, and the impact of recording technologies on the lyric voice. Along the way, the essays take on the 'ensemble discords' of Maurice Sceve's Delie, Ezra Pound's use of 'Chinese whispers', the alchemical theology of Hugo Ball's Dada performances, Jean Cocteau's modernist radiophonics, and an intercultural account of the poetry reading as a kind of dubbing. A genuinely comparatist study, The Sound of Poetry/The Poetry of Sound is designed to challenge current preconceptions about what Susan Howe has called 'articulations of sound forms in time' as they have transformed the expanded poetic field of the twenty-first century.",
+      "references": [
+        "W596045996",
+        "W2039206611",
+        "W2090063981",
+        "W2135845865",
+        "W2486093876",
+        "W2797059917"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W621290256"
+      ],
+      "search_rank": 46,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "Literary-critical essays on sound in poetry, including translatability of lyric sound, but not about translation theory or equivalence.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.3858,
+        "internal": 0.1946,
+        "issr": 0.1946,
+        "cocitation": 0.1946
+      },
+      "ranks": {
+        "relevance": 66,
+        "citations": 55,
+        "internal": 66,
+        "issr": 69,
+        "cocitation": 69
+      },
+      "ranks_before": {
+        "relevance": 59,
+        "citations": 48,
+        "internal": 59,
+        "issr": 59,
+        "cocitation": 59
+      }
+    },
+    {
+      "id": "W2592333040",
+      "title": "Theoretical, methodological and terminological issues regarding indirect translation: An overview",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Alexandra Assis Rosa",
+        "Hanna Pi\u0119ta",
+        "Rita Bueno Maia"
+      ],
+      "venue": "Translation Studies",
+      "venue_type": "journal",
+      "citations": 217,
+      "doi": "https://doi.org/10.1080/14781700.2017.1285247",
+      "abstract": "This article offers and overview of the current main theoretical, terminological and methodological issues regarding indirect translation defined as a translation of a translation. The first section on terminological issues addresses the terminological and semantic diversity involved in the metalanguage, clarifies terminological discrepancies and patterns, motivations, and consequences. The second section on conceptual issues highlights an array of main variables used to address indirect translation, and produces a classification based mainly on the number of intervening texts, languages and their choice, though considering further variables for the subcategorization of indirectness. The third section on methodological issues stresses the time-consuming nature of a process encompassing contextual and textual analyses, of texts and paratexts, and lists main features symptomatic of indirectness. After a brief presentation of the special issue, the article ends by identifying several open issues and further research avenues to catalyse further research on indirect translation.",
+      "references": [
+        "W82028211",
+        "W273965936",
+        "W407272166",
+        "W603886780",
+        "W1129245787",
+        "W1598280785",
+        "W1966397096",
+        "W1986595783",
+        "W1986858500",
+        "W1989108080",
+        "W1994104086",
+        "W2002989048",
+        "W2036382632",
+        "W2044757047",
+        "W2051134571",
+        "W2087992593",
+        "W2106117860",
+        "W2133733822",
+        "W2169742624",
+        "W2172119200",
+        "W2208453950",
+        "W2210030126",
+        "W2251913356",
+        "W2293260330",
+        "W2317223829",
+        "W2333006710",
+        "W2338349965",
+        "W2468762220",
+        "W2481323585",
+        "W2482078778",
+        "W2484970634",
+        "W2498083059",
+        "W2518675807",
+        "W2549413437",
+        "W2550261455",
+        "W2588866275",
+        "W2593623398",
+        "W2611023942",
+        "W2611148807",
+        "W2884602447",
+        "W2996458890",
+        "W3112971130",
+        "W3195087220",
+        "W4206529016",
+        "W4229766656",
+        "W4230225957",
+        "W4233497094",
+        "W4240350394",
+        "W4243278153",
+        "W4249999815",
+        "W4255525420",
+        "W4291996062",
+        "W4294576310",
+        "W4302079612",
+        "W4302806199",
+        "W4411414715",
+        "W6941041129"
+      ],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2592333040"
+      ],
+      "search_rank": 71,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Overview of indirect translation theory and terminology with no focus on poetry, equivalence, or sound/form/cultural loss.",
+      "cocitation": 0.02865508365508366,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1869,
+        "internal": 0.0,
+        "issr": 0.084,
+        "cocitation": 0.168
+      },
+      "ranks": {
+        "relevance": 74,
+        "citations": 72,
+        "internal": 74,
+        "issr": 70,
+        "cocitation": 70
+      }
+    },
+    {
+      "id": "W2798926827",
+      "title": "The Empire Writes Back",
+      "year": 1989,
+      "type": "book",
+      "authors": [
+        "Bill Ashcroft",
+        "Gareth Griffiths",
+        "Helen Tiffin"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 3177,
+      "doi": "https://doi.org/10.4324/9780203402627",
+      "abstract": "The experience of colonization and the challenges of a post-colonial world have produced an explosion of new writing in English. This diverse and powerful body of literature has established a specific practice of post-colonial writing in cultures as various as India, Australia, the West Indies and Canada, and has challenged both the traditional canon and dominant ideas of literature and culture. The Empire Writes Back was the first major theoretical account of a wide range of post-colonial texts and their relation to the larger issues of post-colonial culture, and remains one of the most significant works published in this field. The authors, three leading figures in post-colonial studies, open up debates about the interrelationships of post-colonial literatures, investigate the powerful forces acting on language in the post-colonial text, and show how these texts constitute a radical critique of Eurocentric notions of literature and language. This book is brilliant not only for its incisive analysis, but for its accessibility for readers new to the field. Now with an additional chapter and an updated bibliography, The Empire Writes Back is essential for contemporary post-colonial studies.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2798926827"
+      ],
+      "search_rank": 62,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Postcolonial literary theory about writing in English, with no treatment of poetry translation, equivalence, or translation loss.",
+      "cocitation": 0.020476190476190474,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2799,
+        "internal": 0.0,
+        "issr": 0.06,
+        "cocitation": 0.1201
+      },
+      "ranks": {
+        "relevance": 71,
+        "citations": 63,
+        "internal": 71,
+        "issr": 71,
+        "cocitation": 71
+      }
+    },
+    {
+      "id": "W4409477720",
+      "title": "African Novels and the Question of Orality",
+      "year": 1992,
+      "type": "book",
+      "authors": [
+        "Eileen Julien"
+      ],
+      "venue": "Indiana University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 223,
+      "doi": "https://doi.org/10.2979/1033.0",
+      "abstract": "\"This is an extremely well written and carefully argued book that is quite persuasive. It should be essential reading for every scholar in African literature.\" -Research in African Literatures\"... a bold challenge and a tool for the student as well as for the scholar in African literature, and also a veritable tour de force in comparative literature.\" -World Literature Today\"Eileen Julien has produced an astute, well-researched, and lucidly written text on issues of orality in African literature.\" -International Journal of African Historical Studies\"... a joy to read because of the precious clarity, infectious liveliness and concision with which Julien writes.\" -African Studies ReviewThe search for oral origins in African literature is a quest for African authenticity. In a critique and revision of the conceptual category of orality as it has been understood and used by scholars, Julien stresses the transformation of narrative genres as an index of sociopolitical relations and authorial vision.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W4409477720"
+      ],
+      "search_rank": 63,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A study of orality in African novels, not of poetry translation or source-target equivalence.",
+      "cocitation": 0.015238095238095236,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1878,
+        "internal": 0.0,
+        "issr": 0.0447,
+        "cocitation": 0.0894
+      },
+      "ranks": {
+        "relevance": 72,
+        "citations": 71,
+        "internal": 72,
+        "issr": 72,
+        "cocitation": 72
+      }
+    },
+    {
+      "id": "W560202922",
+      "title": "Senegalese literature : a critical history",
+      "year": 1984,
+      "type": "book",
+      "authors": [
+        "Dorothy S. Blair"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 53,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W560202922"
+      ],
+      "search_rank": 66,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A critical history of Senegalese literature with no focus on translation.",
+      "cocitation": 0.014047619047619048,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1385,
+        "internal": 0.0,
+        "issr": 0.0412,
+        "cocitation": 0.0824
+      },
+      "ranks": {
+        "relevance": 73,
+        "citations": 73,
+        "internal": 73,
+        "issr": 73,
+        "cocitation": 73
+      }
+    },
+    {
+      "id": "W7155539645",
+      "title": "Echo Otherwise: A Poetics of Sound and Loss in Ancient and Contemporary Poetry",
+      "year": 2026,
+      "type": "book",
+      "authors": [
+        "Jocelyn Saidenberg"
+      ],
+      "venue": "Punctum Books",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.53288/0493.1.00",
+      "abstract": "At the heart of this book is a story about reading, about reading and pedagogy, about pedagogy\u2019s readers, about readers who listen, listening while reading, about poems and their sonic materials, about the demands that poetic sounds make on writers and readers, about seduction, about echoes and repetition, about the resounding qualities of poetic matter. How might the inarticulate (or inarticulable) communicate in the sounds of poetry? And how might poetry teach us to attend to what is beyond language or even beyond figuration? Reading for the excluded or absent, that which remains after erasure, might be said to be a hermeneutical commandment. But how might we \u201cread\u201d for the faint echoes of words, the shared, phonic resonances that remain and continue to sound afterwards? In Echo Otherwise, framed as a series of slow, recursive readerly meditations, Saidenberg sets about attending to these questions by bringing together two writers, Lucretius and Ferdinand de Saussure, whose selected works surprisingly disclose a set of interconnected and overlapping concerns with how sound works and in what sounds and resounds in the universe of poems and atoms, and they are also attentive to what sound tells us about poems and atoms. In addition to her readings of Lucretius and de Saussure on sound in the company of other readers \u2014 as reading, for Saidenberg, is a collective affair \u2014 there are garden walks in Little Sparta with Robert Gl\u00fcck and sustained engagements with m. nourbeSe philip\u2019s Zong!, several works by Saidiya Hartman, and the global pandemic. Ultimately, Echo Otherwise attests to the richness of the encounters that transpire in the process of reading and its transformative effects, encouraging forms of relation that would be receptive to and solicitous of unexpected otherness.",
+      "references": [
+        "W1498282011",
+        "W2013747838",
+        "W2023742042",
+        "W2037449457",
+        "W2058372570",
+        "W2058836607",
+        "W2077934230",
+        "W2325848072",
+        "W2330131232",
+        "W2330629457",
+        "W2330689103",
+        "W2796031234"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7155539645"
+      ],
+      "search_rank": 59,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A poetics study of sound and loss in reading poetry (Lucretius, Saussure), not about translation at all.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0282,
+        "cocitation": 0.0563
+      },
+      "ranks": {
+        "relevance": 70,
+        "citations": 74,
+        "internal": 70,
+        "issr": 74,
+        "cocitation": 74
+      },
+      "ranks_before": {
+        "relevance": 60,
+        "citations": 60,
+        "internal": 60,
+        "issr": 60,
+        "cocitation": 60
+      }
+    }
+  ],
+  "removed": []
+}

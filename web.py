@@ -12,6 +12,7 @@ import uuid
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 from agent import run, save
+from links import FINAL
 from search import HERE, load_env
 
 PORT = 8000
@@ -27,8 +28,8 @@ def for_page(paper):
         "citations": paper["citations"], "why": paper["why"],
         "relevance": paper["relevance"], "link": paper["doi"] or
         f"https://openalex.org/{paper['id']}",
-        "linked": paper.get("cocitation"),
-        "ranks": {m: paper["ranks"][m] for m in ("relevance", "cocitation")}
+        "added": "co-citation" in paper["found_by"],
+        "ranks": {"relevance": paper["ranks"]["relevance"], "final": paper["ranks"][FINAL]}
         if "ranks" in paper else None,
     }
 

@@ -1,0 +1,3890 @@
+{
+  "request": "The classic paper introducing single-error-correcting and double-error-detecting binary linear codes using parity-check matrices and minimum Hamming distance",
+  "plan": {
+    "topic": "The original introduction of single-error-correcting and double-error-detecting binary linear codes constructed with parity-check matrices and analyzed via minimum Hamming distance.",
+    "queries": [
+      "Hamming error detecting correcting codes",
+      "single error correcting double error detecting",
+      "parity check matrix minimum Hamming distance"
+    ],
+    "titles": [
+      {
+        "title": "Error Detecting and Error Correcting Codes",
+        "author": "Hamming"
+      },
+      {
+        "title": "Error-Correcting Codes",
+        "author": "Peterson"
+      },
+      {
+        "title": "The Theory of Error-Correcting Codes",
+        "author": "MacWilliams"
+      }
+    ],
+    "exclude": [],
+    "criteria": [
+      "Introduces or analyzes binary linear error-correcting codes",
+      "Codes correct single errors and detect double errors",
+      "Construction or analysis uses parity-check matrices",
+      "Error-correcting capability is tied to minimum Hamming distance"
+    ],
+    "year_from": null,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "Error Detecting and Error Correcting Codes",
+      "Construction of some binary linear codes of minimum distance five",
+      "Generalized parity-check matrices for SEC-DED codes with fixed parity",
+      "Decoder Design For A New Single Error Correcting/Double Error Detecting Code",
+      "A single error correcting and double error detecting coding scheme for computer memory systems",
+      "Single error correcting and double error detecting coding scheme",
+      "A systematic (12,8) code for correcting single errors and detecting adjacent errors",
+      "Error-Correcting Codes with Byte Error-Detection Capability",
+      "Linear codes and error-correction",
+      "Hamming Codes, Single Error \u2014 Correcting and Cyclic"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W1980073965",
+      "title": "Error Detecting and Error Correcting Codes",
+      "year": 1950,
+      "type": "article",
+      "authors": [
+        "Richard W. Hamming"
+      ],
+      "venue": "Bell System Technical Journal",
+      "venue_type": "journal",
+      "citations": 7881,
+      "doi": "https://doi.org/10.1002/j.1538-7305.1950.tb00463.x",
+      "abstract": "The author was led to the study given in this paper from a consideration of large scale computing machines in which a large number of operations must be performed without a single error in the end result. This problem of \u201cdoing things right\u201d on a large scale is not essentially new; in a telephone central office, for example, a very large number of operations are performed while the errors leading to wrong numbers are kept well under control, though they have not been completely eliminated. This has been achieved, in part, through the use of self-checking circuits. The occasional failure that escapes routine checking is still detected by the customer and will, if it persists, result in customer complaint, while if it is transient it will produce only occasional wrong numbers. At the same time the rest of the central office functions satisfactorily. In a digital computer, on the other hand, a single failure usually means the complete failure, in the sense that if it is detected no more computing can be done until the failure is located and corrected, while if it escapes detection then it invalidates all subsequent operations of the machine. Put in other words, in a telephone central office there are a number of parallel paths which are more or less independent of each other; in a digital machine there is usually a single long path which passes through the same piece of equipment many, many times before the answer is obtained.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "title"
+      ],
+      "ids": [
+        "W1980073965"
+      ],
+      "search_rank": 2,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Hamming's classic 1950 paper introducing single-error-correcting and double-error-detecting codes using parity checks and the distance-capability connection.",
+      "cocitation": 0.1551141832063871,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 1.0,
+        "internal": 1.0,
+        "issr": 0.85,
+        "cocitation": 1.0
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      },
+      "ranks_before": {
+        "relevance": 1,
+        "citations": 1,
+        "internal": 1,
+        "issr": 1,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W2108890712",
+      "title": "Generalized parity-check matrices for SEC-DED codes with fixed parity",
+      "year": 2011,
+      "type": "conference-paper",
+      "authors": [
+        "Valentin Gherman",
+        "Samuel Evain",
+        "Nathaniel Seymour",
+        "Yannick Bonhomme"
+      ],
+      "venue": "IEEE International On-Line Testing Symposium (IOLTS)",
+      "venue_type": "conference",
+      "citations": 33,
+      "doi": "https://doi.org/10.1109/iolts.2011.5993842",
+      "abstract": "Hsiao and extended Hamming parity-check matrices can be used to define systematic linear block codes for Single Error Correction-Double Error Detection (SEC-DED). Their fixed code word parity enables the construction of low density parity-check matrices and fast hardware implementations. Fixed code word parity is enabled by an all-one row in extended Hamming parity-check matrices or by the constraint that the modulo-2 sum of all rows is equal to the all-zero vector in Hsiao parity-check matrices. In this paper, we show that these two constraints are particular instantiations of a more general constraint which involves an arbitrary number of rows in the parity-check matrix. As a consequence, sparser parity-check matrices with faster hardware implementations can be found. Moreover, special instantiations of these matrices enable the detection of all triple-bit and quadruple-bit burst errors.",
+      "references": [
+        "W135280866",
+        "W1980073965",
+        "W2008482633",
+        "W2020368068",
+        "W2021708499",
+        "W2025474944",
+        "W2042151827",
+        "W2086202544",
+        "W2097596884",
+        "W4246578358",
+        "W7247408740"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2108890712"
+      ],
+      "search_rank": 15,
+      "relevance": 0.75,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Directly constructs SEC-DED binary linear codes via generalized parity-check matrices, but is a 2011 generalization rather than the classic introducing paper and lacks minimum-distance framing.",
+      "cocitation": 0.04551414768806073,
+      "coupling": 0.05802588531856595,
+      "final": {
+        "relevance": 0.75,
+        "citations": 0.6429,
+        "internal": 0.525,
+        "issr": 0.6253,
+        "cocitation": 0.613
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 3,
+        "internal": 6,
+        "issr": 4,
+        "cocitation": 2
+      },
+      "ranks_before": {
+        "relevance": 3,
+        "citations": 3,
+        "internal": 6,
+        "issr": 4,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W2146950877",
+      "title": "A single error correcting and double error detecting coding scheme for computer memory systems",
+      "year": 2004,
+      "type": "conference-paper",
+      "authors": [
+        "Parag K. Lala"
+      ],
+      "venue": "IEEE Symposium on Computer Arithmetic (ARITH)",
+      "venue_type": "conference",
+      "citations": 20,
+      "doi": "https://doi.org/10.1109/dftvs.2003.1250117",
+      "abstract": "This paper proposes a new coding technique for single error correction and double error detection in computer memory systems. The number of 1s in the parity check matrix for the proposed coding is fewer than all currently available codes for this purpose. This results in simplified encoding and decoding circuitry for error detection and correction.",
+      "references": [
+        "W1533071485",
+        "W1821730155",
+        "W2021708499"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2146950877"
+      ],
+      "search_rank": 4,
+      "relevance": 0.708,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Proposes a SEC-DED scheme with fewer 1s in the parity-check matrix, but aimed at circuit simplification rather than distance-based code analysis.",
+      "cocitation": 0.03407761209485347,
+      "coupling": 0.14012405377039408,
+      "final": {
+        "relevance": 0.708,
+        "citations": 0.5974,
+        "internal": 0.4956,
+        "issr": 0.6646,
+        "cocitation": 0.5615
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 7,
+        "internal": 8,
+        "issr": 2,
+        "cocitation": 3
+      },
+      "ranks_before": {
+        "relevance": 5,
+        "citations": 7,
+        "internal": 8,
+        "issr": 2,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W2063224037",
+      "title": "Error-Correcting Codes with Byte Error-Detection Capability",
+      "year": 1983,
+      "type": "article",
+      "authors": [
+        "Chin-Long Chen"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 55,
+      "doi": "https://doi.org/10.1109/tc.1983.1676293",
+      "abstract": "Single error-correcting and double error-detecting codes capable of detecting all single byte errors are important for practical applications. They can be used to enhance the reliability and the data integrity of computer memory systems. Here we present the construction of these codes. The construction techniques are developed from the theory of orthogonal flats in finite Euclidean geometry.",
+      "references": [
+        "W1974232663",
+        "W2058617022"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2063224037"
+      ],
+      "search_rank": 25,
+      "relevance": 0.708,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Constructs single-error-correcting, double-error-detecting binary linear codes, matching the topic well, but via orthogonal flats in finite geometry rather than the classic parity-check/distance framing.",
+      "cocitation": 0.02048494983277592,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.708,
+        "citations": 0.6302,
+        "internal": 0.5956,
+        "issr": 0.5154,
+        "cocitation": 0.5352
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 4,
+        "internal": 3,
+        "issr": 6,
+        "cocitation": 4
+      },
+      "ranks_before": {
+        "relevance": 9,
+        "citations": 4,
+        "internal": 3,
+        "issr": 6,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W2133843984",
+      "title": "Construction of some binary linear codes of minimum distance five",
+      "year": 1991,
+      "type": "article",
+      "authors": [
+        "C.L. Chen"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 16,
+      "doi": "https://doi.org/10.1109/18.133262",
+      "abstract": "A method of constructing binary linear codes that have a minimum Hamming distance of five is presented. The author proposes a general formulation of the parity check matrix for the desired code and then derives necessary conditions for the code to have a minimum distance of five. Some new codes that satisfy the necessary conditions are described. Some efficient new codes are obtained. In particular, a (47,36,5) code is obtained that has six more information bits than the best previously known code with 11 check bits.",
+      "references": [
+        "W2039541047",
+        "W2100230274"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2133843984"
+      ],
+      "search_rank": 1,
+      "relevance": 0.75,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Constructs binary linear codes of minimum distance five via parity-check matrices, but targets double-error correction rather than SEC-DED.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.75,
+        "citations": 0.6197,
+        "internal": 0.525,
+        "issr": 0.525,
+        "cocitation": 0.525
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 5,
+        "internal": 5,
+        "issr": 5,
+        "cocitation": 5
+      },
+      "ranks_before": {
+        "relevance": 2,
+        "citations": 5,
+        "internal": 5,
+        "issr": 5,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W2257306028",
+      "title": "Decoder Design For A New Single Error Correcting/Double Error Detecting Code",
+      "year": 2007,
+      "type": "article",
+      "authors": [
+        "M. T. Anwar",
+        "Parag K. Lala",
+        "P. Thenappan"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue_type": "repository",
+      "citations": 6,
+      "doi": "https://doi.org/10.5281/zenodo.1329327",
+      "abstract": "This paper presents the decoder design for the single error correcting and double error detecting code proposed by the authors in an earlier paper. The speed of error detection and correction of a code is largely dependent upon the associated encoder and decoder circuits. The complexity and the speed of such circuits are determined by the number of 1?s in the parity check matrix (PCM). The number of 1?s in the parity check matrix for the code proposed by the authors are fewer than in any currently known single error correcting/double error detecting code. This results in simplified encoding and decoding circuitry for error detection and correction.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2257306028"
+      ],
+      "search_rank": 3,
+      "relevance": 0.708,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "SEC-DED code analyzed through its parity-check matrix, but focused on decoder circuit design with no minimum-distance treatment.",
+      "cocitation": 0.01219153936545241,
+      "coupling": null,
+      "final": {
+        "relevance": 0.708,
+        "citations": 0.5607,
+        "internal": 0.4956,
+        "issr": 0.5074,
+        "cocitation": 0.5192
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 8,
+        "internal": 7,
+        "issr": 7,
+        "cocitation": 6
+      },
+      "ranks_before": {
+        "relevance": 4,
+        "citations": 8,
+        "internal": 7,
+        "issr": 7,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W2119069460",
+      "title": "A systematic (12,8) code for correcting single errors and detecting adjacent errors",
+      "year": 1990,
+      "type": "article",
+      "authors": [
+        "J.W. Schwartz",
+        "Jack K. Wolf"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 22,
+      "doi": "https://doi.org/10.1109/12.61052",
+      "abstract": "A parity check matrix is given for a systematic (12,8) binary code which connects all single errors and detects eight of the nine double adjacent errors within any of the three 4-b nibbles. It is shown that no (12,8) binary systematic parity check code can correct all 12 single errors and simultaneously detect all nine double adjacent errors within 4-b nibbles. A (12,8) binary systematic parity check code is given that corrects all 12 single errors and simultaneously detects eight of the nine double adjacent errors within 4-b nibbles.",
+      "references": [
+        "W1579170506",
+        "W1593683169"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2119069460"
+      ],
+      "search_rank": 7,
+      "relevance": 0.708,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Binary systematic code given by a parity-check matrix that corrects single errors but detects only adjacent double errors, not all double errors.",
+      "cocitation": 0.004310344827586207,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.708,
+        "citations": 0.6004,
+        "internal": 0.7278,
+        "issr": 0.4998,
+        "cocitation": 0.5039
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 6,
+        "internal": 2,
+        "issr": 8,
+        "cocitation": 7
+      },
+      "ranks_before": {
+        "relevance": 7,
+        "citations": 6,
+        "internal": 2,
+        "issr": 8,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W2130555840",
+      "title": "Single error correcting and double error detecting coding scheme",
+      "year": 2005,
+      "type": "article",
+      "authors": [
+        "Parag K. Lala",
+        "P. Thenappan",
+        "M. T. Anwar"
+      ],
+      "venue": "Electronics Letters",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.1049/el:20050614",
+      "abstract": "A new coding technique for single error correction and double error detection in computer memory systems is proposed. The number of 1s in the parity check matrix for the proposed coding is fewer than all currently available codes for this purpose, except in two cases when they are almost equal to that obtained by Hsiao code. This results in simplified encoding and decoding circuitry for error detection and correction.",
+      "references": [
+        "W73207826",
+        "W1821730155",
+        "W2021708499"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2130555840"
+      ],
+      "search_rank": 6,
+      "relevance": 0.708,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "New SEC-DED coding scheme with a sparse parity-check matrix for memory systems, but no minimum-distance discussion and not the classic work.",
+      "cocitation": null,
+      "coupling": 0.14012405377039408,
+      "final": {
+        "relevance": 0.708,
+        "citations": 0.5494,
+        "internal": 0.4956,
+        "issr": 0.6335,
+        "cocitation": 0.4993
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 10,
+        "internal": 9,
+        "issr": 3,
+        "cocitation": 8
+      },
+      "ranks_before": {
+        "relevance": 6,
+        "citations": 10,
+        "internal": 9,
+        "issr": 3,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W3158730796",
+      "title": "Error detection and correction using hamming code",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "AlrifaiRad"
+      ],
+      "venue": "Journal of computing sciences in colleges",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Hamming code is a popular algorithm used in several applications including communication networks, DRAM, and external storage to detect up to two-bit errors and correct one-bit-errors. In this assi...",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3158730796"
+      ],
+      "search_rank": 24,
+      "relevance": 0.708,
+      "overall": 2,
+      "scores": [
+        3,
+        3,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Directly covers Hamming SEC-DED (correct one-bit, detect two-bit errors), but it is a 2020 assignment-style paper rather than the classic introducing work, and minimum distance is not emphasized.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.708,
+        "citations": 0.4956,
+        "internal": 0.4956,
+        "issr": 0.4975,
+        "cocitation": 0.4993
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 15,
+        "internal": 10,
+        "issr": 9,
+        "cocitation": 9
+      },
+      "ranks_before": {
+        "relevance": 8,
+        "citations": 15,
+        "internal": 10,
+        "issr": 9,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W4249912481",
+      "title": "Hamming codes",
+      "year": 1997,
+      "type": "book-chapter",
+      "authors": [
+        "A. D. Houghton"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1007/978-1-4613-0447-0_4",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4249912481"
+      ],
+      "search_rank": 32,
+      "relevance": 0.708,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "A tutorial on Hamming codes, the classic single-error-correcting binary linear codes built from parity-check matrices with minimum distance 3, but not the original classic paper and SEC-DED coverage is uncertain without an abstract.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.708,
+        "citations": 0.4956,
+        "internal": 0.4956,
+        "issr": 0.4975,
+        "cocitation": 0.4993
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 16,
+        "internal": 11,
+        "issr": 10,
+        "cocitation": 10
+      },
+      "ranks_before": {
+        "relevance": 10,
+        "citations": 16,
+        "internal": 11,
+        "issr": 10,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W2903936262",
+      "title": "Linear codes and error-correction",
+      "year": 1994,
+      "type": "dissertation",
+      "authors": [
+        "Karen Brown"
+      ],
+      "venue": "UNI ScholarWorks (University of Northern Iowa)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "The process of encoding information for transmission from one source to another is a vital process in many areas of science and technology. Whenever coded information is sent, there arises a certain possibility that an error will occur, either during transmission or in decoding. Therefore, it is imperative to develop methods to detect and correct errors in a code. The study of coding theory is a \"new\" area of mathematics which is relatively undeveloped. This paper focuses on the properties of linear codes -and their corresponding methods of error-correction. To simplify the issue, only binary block codes are studied; hence all digits are either 0 or 1. The operation of addition is defined over modulo 2. In the decoding process, the principle of \"maximum likelihood decoding\" is used. This principle assumes that a minimum number of errors will occur in each codeword, since the overall probability of error decreases exponentially with the total number of errors. Whenever a string of digits is encoded, the digits are multiplied by a generator matrix, which returns the original digits and a specified number of check digits. The check digits are helpful in detecting and correcting errors. The parity check matrix, H, is also determined from the generator matrix. If the product of Hand the transpose of the received word is 0, then the received word is indeed a codeword. If the product is not 0, but is in fact the ith column of H, then an error occurs in the ith digit of the received string. The Hamming codes are specific linear codes which contain a maximum number of distinguishable columns. Therefore, the Hamming codes are ideal for error-correction, provided that only one error occurs in each codeword. It has been speculated that Hadamard matrices are ideal for the coding process, due to the mutual distinguishability of every row and column of the matrix. An Hadamard matrix is a square matrix of order n whose entries are 1 and -1 , and which satisfies the equation HHT = nl, where I is the identity matrix of order n. It is known that Hadamard matrices exist only for orders n = 1, n = 2 or n=0(mod 4). The rows and columns of the Hadamard matrix are orthogonal and linearly independent, which makes them ideal generator matrices. Hadamard matrices can be constructed using several different methods. In his paper Hadamard Matrices and Doubly Even Self-Dual Error Correcting Codes, Michio Ozeki proposed that if the rows of the generator matrix for a binary [n, k] code C all have weights divisible by 4 and are also orthogonal, then C is a doubly even self-dual code. Furthermore, when C is generated by a Hadamard matrix, the result is a doubly even self-dual linear [2n, n] code. It is now necessary to determine whether two codes will be equivalent if their corresponding Hadamard matrices are equivalent. The remainder of the paper will be devoted finding unique [56, 28] Hadamard codes. It is not known how many different Hadamard matrices exist of order 28. The method of integral equivalence will be used to determine the relationship between two distinct Hadamard matrices. A computer program will generate all of the individual codes.",
+      "references": [
+        "W789681013",
+        "W1957100706",
+        "W1990148868",
+        "W2004129787",
+        "W2016791134",
+        "W2070761706",
+        "W2086506598",
+        "W2088236202",
+        "W2117821571",
+        "W2128839621",
+        "W4246322984"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2903936262"
+      ],
+      "search_rank": 34,
+      "relevance": 0.708,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "An expository treatment of binary linear codes using generator and parity-check matrices with syndrome decoding of single errors, but it is not the classic SEC-DED paper and minimum Hamming distance is not tied to capability.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.708,
+        "citations": 0.4956,
+        "internal": 0.4956,
+        "issr": 0.4975,
+        "cocitation": 0.4993
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 17,
+        "internal": 12,
+        "issr": 11,
+        "cocitation": 11
+      },
+      "ranks_before": {
+        "relevance": 11,
+        "citations": 17,
+        "internal": 12,
+        "issr": 11,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W1606480398",
+      "title": "The Theory of Error-Correcting Codes",
+      "year": 1977,
+      "type": "book",
+      "authors": [
+        "F. J. MacWilliams",
+        "Neil J.A. Sloane"
+      ],
+      "venue": "North-Holland mathematical library",
+      "venue_type": "book series",
+      "citations": 1872,
+      "doi": "https://doi.org/10.1016/s0924-6509(08)x7030-8",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W1606480398"
+      ],
+      "search_rank": 51,
+      "relevance": 0.625,
+      "overall": 1,
+      "scores": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Comprehensive coding-theory book that covers SEC-DED codes, parity-check matrices, and minimum distance, but it is a broad reference rather than the classic introducing paper.",
+      "cocitation": 0.025470605180750106,
+      "coupling": null,
+      "final": {
+        "relevance": 0.625,
+        "citations": 0.6895,
+        "internal": 0.4375,
+        "issr": 0.4621,
+        "cocitation": 0.4868
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 2,
+        "internal": 19,
+        "issr": 14,
+        "cocitation": 12
+      },
+      "ranks_before": {
+        "relevance": 15,
+        "citations": 2,
+        "internal": 19,
+        "issr": 14,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W72188829",
+      "title": "Hamming Codes, Single Error \u2014 Correcting and Cyclic",
+      "year": 1970,
+      "type": "book-chapter",
+      "authors": [
+        "Elwyn R. Berlekamp"
+      ],
+      "venue": "Courses and lectures",
+      "venue_type": "book series",
+      "citations": 1,
+      "doi": "https://doi.org/10.1007/978-3-7091-4325-4_3",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W72188829"
+      ],
+      "search_rank": 29,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        1,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "A classic treatment of single-error-correcting Hamming codes (defined via parity-check matrices with minimum distance 3), but double-error detection is not its focus and it is not the original introducing paper.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.4901,
+        "internal": 0.4669,
+        "issr": 0.4688,
+        "cocitation": 0.4706
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 19,
+        "internal": 14,
+        "issr": 12,
+        "cocitation": 13
+      },
+      "ranks_before": {
+        "relevance": 12,
+        "citations": 19,
+        "internal": 14,
+        "issr": 12,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W2123135523",
+      "title": "A note on \"A systematic (12,8) code for correcting single errors and detecting adjacent errors\"",
+      "year": 1994,
+      "type": "article",
+      "authors": [
+        "Mario Blaum",
+        "Jehoshua Bruck",
+        "Ludo M. G. M. Tolhuizen"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.1109/12.250619",
+      "abstract": "J.W. Schwartz and J.K. Wolf (ibid., vol. 39, no. 11, pp. 1403-1404, Nov. 1990) gave a parity check matrix for a systematic (12,8) binary code that corrects all single errors and detects eight of the nine double adjacent errors within any of the three 4-bit nibbles. We present a parity check matrix for a systematic (12,8) binary code that corrects all single errors and detects any pair of errors within a nibble.",
+      "references": [
+        "W2113142402",
+        "W2119069460",
+        "W2163265741"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2123135523"
+      ],
+      "search_rank": 35,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3,
+        0
+      ],
+      "excluded": false,
+      "why": "Presents parity-check matrices for a binary (12,8) code correcting all single errors and detecting double errors within nibbles, meeting most criteria but it is a specialized note, not the classic construction, with no distance analysis.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5207,
+        "internal": 0.4669,
+        "issr": 0.4688,
+        "cocitation": 0.4706
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 13,
+        "internal": 15,
+        "issr": 13,
+        "cocitation": 14
+      },
+      "ranks_before": {
+        "relevance": 13,
+        "citations": 13,
+        "internal": 15,
+        "issr": 13,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W4313906623",
+      "title": "METHODICAL APPARATUS FOR ENSURING THE CORRECTION OF SINGLE ERRORS AND DETECTION OF DOUBLE ERRORS IN STORAGE DEVICES",
+      "year": 2022,
+      "type": "article",
+      "authors": [
+        "A. A. Pavlov",
+        "A. N. Tsar\u2019kov",
+        "A. Yu. Romanenko",
+        "Yu. A. Romanenko",
+        "M. I. Makeev",
+        "F.A. Pavlov"
+      ],
+      "venue": "Vestnik komp'iuternykh i informatsionnykh tekhnologii",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.14489/vkit.2022.03.pp.051-056",
+      "abstract": "The analysis of errors that occur during the operation of static storage devices (SD) is carried out. The conclusion is drawn that single and double errors are most likely to occur in memory devices (single errors appear with a probability of up to 80 %, double errors up to 20 \u2013 25 %, and errors of other multiplicity account for up to 2 %). Methods for protecting storage devices from single and double errors are considered. It has been established that at present, for the correction of single errors and the detection of double errors, a modified Hamming code is widely used, which uses for this purpose an additional parity bit for all bits of the code set. The necessity of developing a code that corrects single errors and detects double errors while reducing information redundancy is substantiated. Regularities have been identified that make it possible to form rules for encoding information, and when decoding, to form three additional checks for an error sign to determine erroneous bits in the event of indistinguishable error syndromes. The corrective ability of the proposed method of information coding is investigated. It has been established that the proposed code allows correcting all single errors, detecting all double errors and, at the same time, correcting some of the double errors that simultaneously occur in information and check bits. A regular information coding procedure is described for correcting single and detecting double errors while reducing information redundancy by one check bit and, consequently, reducing hardware costs associated with storing the values of check bits in a memory device. A comparative evaluation of the detection ability and information redundancy of the proposed method with a modified Hamming code is carried out using the example of coding an 11-bit information word. It has been established that for the code (15,11), the implementation of the proposed method makes it possible to detect all single and double errors, correct 100 % of single errors and 27 % of double errors, and use four check digits for these purposes (one less check digit than modified Hamming code). The conclusion is made that the reduction of information redundancy makes it possible to increase the code speed and reduce hardware costs associated with storing the values of a given bit in a memory device and, therefore, increase the probability of failure-free operation and reliability of the memory device operation while reducing information and hardware redundancy.",
+      "references": [
+        "W1626967199",
+        "W2040507829",
+        "W2168133003",
+        "W4244972586"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W4313906623"
+      ],
+      "search_rank": 45,
+      "relevance": 0.625,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "Directly develops single-error-correcting, double-error-detecting codes for storage using Hamming-style parity checks and syndromes, but is a modern applied work with no minimum-Hamming-distance framing.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.625,
+        "citations": 0.4375,
+        "internal": 0.4375,
+        "issr": 0.4394,
+        "cocitation": 0.4412
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 26,
+        "internal": 18,
+        "issr": 15,
+        "cocitation": 15
+      },
+      "ranks_before": {
+        "relevance": 14,
+        "citations": 26,
+        "internal": 18,
+        "issr": 15,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W2568342013",
+      "title": "New SEC-DED (Single Error Correcting-Double Error Detecting) Code Implementation in WSNs (Wireless Sensor Networks)",
+      "year": 2016,
+      "type": "conference-paper",
+      "authors": [
+        "Joong-Ho Lee"
+      ],
+      "venue": "Advanced science and technology letters",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": "https://doi.org/10.14257/astl.2016.139.19",
+      "abstract": "",
+      "references": [
+        "W2067449527",
+        "W2103002476",
+        "W2104532741",
+        "W2130403046",
+        "W2140987300",
+        "W2150576257"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2568342013"
+      ],
+      "search_rank": 59,
+      "relevance": 0.583,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Directly concerns SEC-DED codes, matching the error-correcting capability, but is a modern wireless-sensor-network implementation paper with no abstract evidence of parity-check-matrix or minimum-distance analysis.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.583,
+        "citations": 0.4081,
+        "internal": 0.4081,
+        "issr": 0.41,
+        "cocitation": 0.4118
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 28,
+        "internal": 22,
+        "issr": 18,
+        "cocitation": 16
+      },
+      "ranks_before": {
+        "relevance": 18,
+        "citations": 28,
+        "internal": 22,
+        "issr": 18,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W2312630693",
+      "title": "Double Error Correcting Long Code",
+      "year": 2010,
+      "type": "article",
+      "authors": [
+        "Joanne Gomes",
+        "B K Mishra"
+      ],
+      "venue": "International journal of Computer Networks & Communications",
+      "venue_type": "journal",
+      "citations": 10,
+      "doi": "https://doi.org/10.5121/ijcnc.2010.2504",
+      "abstract": "This paper introduces a novel binary, long double error correcting, systematic code (8 2 5) that can detect and correct errors up to two bits in the received vector using simple concept of syndrome decoding. The motivation behind the construction of this code is the idea to achieve 100% error correction on the receiver side and to use the encoder/decoder that is simpler than the existing double error correcting codes. By 100% correction we mean that when the two bits of information (k=2) is transmitted simultaneously over the noisy channel and if the two bits are in the error, in the received vector, then this code can detect and correct errors up to two bits thus recovering both the two bits of information. We show that to achieve this we need to choose long code length, maximum of 8 bits (n=8).We present a generator matrix and a parity check matrix to achieve required Hamming distance by using the concept of long code. The paper also presents the performance bounds satisfied by the said code.",
+      "references": [
+        "W111224693",
+        "W1506290728",
+        "W1619724041",
+        "W1977467261",
+        "W1980073965",
+        "W1993602218",
+        "W1995706541",
+        "W1995875735",
+        "W2070325307",
+        "W2092014767",
+        "W2102251435",
+        "W2131723039",
+        "W2140037935",
+        "W2156938362",
+        "W2166574322",
+        "W4255713959"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2312630693"
+      ],
+      "search_rank": 8,
+      "relevance": 0.583,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Double-error-correcting code with generator/parity-check matrices and Hamming distance, but it corrects rather than detects double errors.",
+      "cocitation": 0.0,
+      "coupling": 0.0107682623063487,
+      "final": {
+        "relevance": 0.583,
+        "citations": 0.4883,
+        "internal": 0.4081,
+        "issr": 0.4186,
+        "cocitation": 0.4081
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 20,
+        "internal": 20,
+        "issr": 17,
+        "cocitation": 17
+      },
+      "ranks_before": {
+        "relevance": 16,
+        "citations": 20,
+        "internal": 20,
+        "issr": 17,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W1568698705",
+      "title": "Introduction to error-correcting codes",
+      "year": 1995,
+      "type": "book",
+      "authors": [
+        "Michael Purser"
+      ],
+      "venue": "Artech House, Inc. eBooks",
+      "venue_type": "ebook platform",
+      "citations": 72,
+      "doi": null,
+      "abstract": "Part 1 Introduction: bit strings and codes codes and error correction erasures and soft decision decoding hamming distance and sphere-packing Shannon's theorem. Part 2 Linear codes: matrix representation the standard array the null-matrix or parity-check matrix the syndrome the columns of the null matrix perfect codes further bounds on linear codes the Varsharmov-Gilbert bound the Plorkin bound bounds in practice nonbinary linear codes nonbinary codes with characteristic 2. Part 3 Cyclic codes: the generating polynomial systematic cyclic codes the roots of g(x) and the null-matrix error detection with cycle codes weight distribution shortened cyclic codes and feedback shift registers error correction with cyclic codes nonbinary cyclic codes. Part 4 BCH codes: minimum polynomials the roots of BCH codes some examples of BCH codes error correction of binary BCH codes practical procedures for solving the equations an example of BCH error correction error correction of nonbinary BCH codes Reed Solomon (RS) codes a worked RS example an example of practical use of RS codes other aspects of RS codes. Part 5 Convolutional codes: tree and trellis codes the Viterbi algorithm linear convolutional codes control of decoding errors.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1568698705"
+      ],
+      "search_rank": 57,
+      "relevance": 0.583,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "General textbook covering linear codes, parity-check matrices, and Hamming distance, but not centered on introducing SEC-DED codes.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.583,
+        "citations": 0.5516,
+        "internal": 0.4081,
+        "issr": 0.4081,
+        "cocitation": 0.4081
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 9,
+        "internal": 21,
+        "issr": 19,
+        "cocitation": 18
+      },
+      "ranks_before": {
+        "relevance": 17,
+        "citations": 9,
+        "internal": 21,
+        "issr": 19,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W2138556575",
+      "title": "Single Byte Error Correcting\u2014Double Byte Error Detecting Codes for Memory Systems",
+      "year": 1982,
+      "type": "article",
+      "authors": [
+        "Kaneda",
+        "Fujiwara"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 78,
+      "doi": "https://doi.org/10.1109/tc.1982.1676056",
+      "abstract": "In a memory that uses byte-organized memory chips, each containing b (\u22652) output bits, a single chip failure is likely to affect many bits within a byte. Single byte error correcting\u2013double byte error detecting codes (SbEC\u2013DbED codes) are used in this kind of memory system to increase reliability.",
+      "references": [
+        "W2021708499",
+        "W2125296084",
+        "W2148575324",
+        "W2159593129",
+        "W2799954157",
+        "W3120934853",
+        "W6983579305",
+        "W7052471137"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2138556575"
+      ],
+      "search_rank": 14,
+      "relevance": 0.458,
+      "overall": 1,
+      "scores": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Byte-level SbEC-DbED codes for memory systems rather than bit-level SEC-DED; check-matrix construction but not the classic binary SEC-DED paper.",
+      "cocitation": 0.03639846743295019,
+      "coupling": 0.07354980694880975,
+      "final": {
+        "relevance": 0.458,
+        "citations": 0.4667,
+        "internal": 0.3206,
+        "issr": 0.4272,
+        "cocitation": 0.391
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 22,
+        "internal": 33,
+        "issr": 16,
+        "cocitation": 19
+      },
+      "ranks_before": {
+        "relevance": 28,
+        "citations": 22,
+        "internal": 33,
+        "issr": 16,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W2191711847",
+      "title": "Permutation-block LDPC codes: influence of Tanner-graph structure on minimum hamming distance",
+      "year": 2011,
+      "type": "dissertation",
+      "authors": [
+        "Benjamin Michael Thorn"
+      ],
+      "venue": "California State University ScholarWorks (system-wide DSpace)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Only since the mid-1990s, with the increase in computational power, has the importance been realized regarding low-density parity-check (LDPC) codes as leading error correcting codes. The work in this thesis primarily studies LDPC codes that are de???ned by a parity-check matrix comprised of r _ r permutation matrix blocks, that is, permutation-block LDPC codes. More specifically, we study their minimum Hamming distance, as this is a parameter that affects the performance of linear codes, and thus LDPC codes. It has been proven that there are upper bounds on the minimum Hamming distance of quasi-cyclic codes, de???ned by a parity-check matrix comprised of r _ r circulant matrix blocks, regardless of how large we allow r. However, we show that if general permutation matrices are used instead of circulant matrices, we are able to exceed the bounds allowed by quasi-cyclic codes. Graphical representations of the codes, called Tanner-graphs, are used in proving many useful results regarding permutation-block LDPC codes and their minimum Hamming distance. We show a characterization of the minimum Hamming distance of these codes and we produce an algorithm for constructing permutation-block LDPC codes with large minimum Hamming distance.",
+      "references": [
+        "W1571565904",
+        "W1572884776",
+        "W2024581747",
+        "W2128765501",
+        "W2133068391",
+        "W2135764410",
+        "W2144758604",
+        "W2341277784",
+        "W2969271653"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2191711847"
+      ],
+      "search_rank": 55,
+      "relevance": 0.542,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Studies minimum Hamming distance of LDPC codes defined by parity-check matrices, but is not about single-error-correcting/double-error-detecting codes.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.542,
+        "citations": 0.3794,
+        "internal": 0.3794,
+        "issr": 0.3813,
+        "cocitation": 0.3831
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 32,
+        "internal": 26,
+        "issr": 20,
+        "cocitation": 20
+      },
+      "ranks_before": {
+        "relevance": 22,
+        "citations": 32,
+        "internal": 26,
+        "issr": 20,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W1964769185",
+      "title": "Multiple error correction by means of parity checks",
+      "year": 1958,
+      "type": "article",
+      "authors": [
+        "Gerald E. Sacks"
+      ],
+      "venue": "IRE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 70,
+      "doi": "https://doi.org/10.1109/iretit.1958.6741947",
+      "abstract": "An n-place binary parity check code which corrects up to and including e errors in each code letter is fully described by its n characteristics, which are r-dimensional vectors, where r is the number of redundant binits in each code letter. It is shown that the characteristics of such a code have the essential property that any subset of 2e of them are linearly independent. An upper bound on r for fixed n and e is obtained by consideration of a systematic procedure for finding the characteristics; this upper bound is always less than, or equal to, twice the lower bound of Hamming.1",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1964769185"
+      ],
+      "search_rank": 11,
+      "relevance": 0.542,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Classic 1958 analysis of binary parity-check codes for multiple error correction via linearly independent check columns, but not specifically SEC-DED and not framed in terms of minimum Hamming distance.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.542,
+        "citations": 0.5219,
+        "internal": 0.3794,
+        "issr": 0.3794,
+        "cocitation": 0.3794
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 12,
+        "internal": 24,
+        "issr": 21,
+        "cocitation": 21
+      },
+      "ranks_before": {
+        "relevance": 19,
+        "citations": 12,
+        "internal": 24,
+        "issr": 21,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W2140276604",
+      "title": "More on the Stopping and Minimum Distances of Array Codes",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Morteza Esmaeili",
+        "Mohammad Hesam Tadayon",
+        "Thomas Aaron Gulliver"
+      ],
+      "venue": "IEEE Transactions on Communications",
+      "venue_type": "journal",
+      "citations": 29,
+      "doi": "https://doi.org/10.1109/tcomm.2011.010411.100240",
+      "abstract": "For q an odd prime and 1\u2264 m \u2264 q, two specific binary qm \u00d7 q2 parity-check matrices denoted by HP(m, q) and HI(m, q) are considered. The corresponding binary codes, CP(m, q) and CI(m, q), respectively, are called proper and improper array codes with parameters m and q. Given a parity-check matrix H representing a binary code C, let s(H) denote the stopping distance of H and d(C) be the minimum Hamming distance of C. It is known that that s(HI(m, q)) = s(HP(m, q)) = d(CI(m, q)) = d(CP(m, q)) for m \u2264 3. In this paper, we show that these equalities do not hold for all values of m and q. In particular, although s(HP(4, 7)) = d(CP(4, 7)) = 8 we have s(HI(4, 7)) = 9 and d(CI(4, 7)) = 10. It is also shown that s(HP(5,1))dCP(5, 11)) = 10 while s(HI(5,11)) = 11 and d(CI(5, 11)) = 12. This suggests that in many cases the improper array codes would perform better than the proper array codes over the AWGN and binary erasure channels. Performance results are given which confirm this claim. The combinatorial structure of the eight-element stopping sets for H(m \u2265 4,q >; 5) is also determined.",
+      "references": [
+        "W2004036066",
+        "W2064527559",
+        "W2079767843",
+        "W2095882513",
+        "W2103495212",
+        "W2107804146",
+        "W2114197496",
+        "W2119990840",
+        "W2127490352",
+        "W2128765501",
+        "W2133068391",
+        "W2133945375",
+        "W2140227657",
+        "W2146422204",
+        "W2167291955",
+        "W2167943285",
+        "W2172152579",
+        "W2533255905",
+        "W4256648168",
+        "W4300188436",
+        "W7218015928"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2140276604"
+      ],
+      "search_rank": 18,
+      "relevance": 0.542,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Studies binary array codes through parity-check matrices and minimum Hamming/stopping distances, but the codes are not single-error-correcting double-error-detecting.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.542,
+        "citations": 0.4931,
+        "internal": 0.4794,
+        "issr": 0.3794,
+        "cocitation": 0.3794
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 18,
+        "internal": 13,
+        "issr": 22,
+        "cocitation": 22
+      },
+      "ranks_before": {
+        "relevance": 20,
+        "citations": 18,
+        "internal": 13,
+        "issr": 22,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W2203282990",
+      "title": "Designing a Self-orthogonal Quasi-cyclic Code with Extended Minimum Hamming Distance",
+      "year": 2006,
+      "type": "article",
+      "authors": [
+        "Makoto Noda"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 6,
+      "doi": null,
+      "abstract": "A method to design a parity-check matrix with a generalized anti-Pasch configuration is developed for a self-orthogonal quasi-cyclic code as a regular low-density parity-check code. This method can be applied to search a parity-check matrix with an arbitrary constant column weight and with an arbitrary number of rows. The minimum Hamming distance of a code designed by this method is at least the column weight plus two for an even column weight and the column weight plus three for an odd column weight. It is shown that the error floor and undetected error probabilities of a code with a high code rate above 0.95 designed by this method are significantly improved compared with those of a conventional self-orthogonal quasi-cyclic code based on finite geometry.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2203282990"
+      ],
+      "search_rank": 26,
+      "relevance": 0.542,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Designs LDPC quasi-cyclic parity-check matrices with minimum Hamming distance bounds, but is not about single-error-correcting/double-error-detecting codes.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.542,
+        "citations": 0.4445,
+        "internal": 0.3794,
+        "issr": 0.3794,
+        "cocitation": 0.3794
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 25,
+        "internal": 25,
+        "issr": 23,
+        "cocitation": 23
+      },
+      "ranks_before": {
+        "relevance": 21,
+        "citations": 25,
+        "internal": 25,
+        "issr": 23,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W2149231487",
+      "title": "Minimum-distance bounds by graph analysis",
+      "year": 2001,
+      "type": "article",
+      "authors": [
+        "R. Michael Tanner"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 99,
+      "doi": "https://doi.org/10.1109/18.910591",
+      "abstract": "The parity-check matrix of a linear code is used to define a bipartite code constraint (Tanner) graph in which bit nodes are connected to parity-check nodes. The connectivity properties of this graph are analyzed using both local connectivity and the eigenvalues of the associated adjacency matrix. A simple lower bound on the minimum distance of the code is expressed in terms of the two largest eigenvalues. For a more powerful bound, local properties of the subgraph corresponding to a minimum-weight word in the code are used to create an optimization problem whose solution is a lower bound on the code's minimum distance. Linear programming gives one bound. The technique is illustrated by applying it to sparse block codes with parameters [7,3,4] and [42,23,6].",
+      "references": [
+        "W147465018",
+        "W2033633322",
+        "W2135393523",
+        "W2135764410",
+        "W2149185827",
+        "W2169732368",
+        "W2293231900",
+        "W4300188436"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2149231487"
+      ],
+      "search_rank": 56,
+      "relevance": 0.542,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Derives minimum-distance bounds for linear codes from parity-check-matrix Tanner graphs, with no SEC-DED code focus.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.542,
+        "citations": 0.5334,
+        "internal": 0.3794,
+        "issr": 0.3794,
+        "cocitation": 0.3794
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 11,
+        "internal": 27,
+        "issr": 24,
+        "cocitation": 24
+      },
+      "ranks_before": {
+        "relevance": 23,
+        "citations": 11,
+        "internal": 27,
+        "issr": 24,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W2004036066",
+      "title": "On the Stopping Distance of Array Code Parity-Check Matrices",
+      "year": 2009,
+      "type": "article",
+      "authors": [
+        "Morteza Esmaeili",
+        "Mohammad Javad Amoshahy"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 34,
+      "doi": "https://doi.org/10.1109/tit.2009.2023736",
+      "abstract": "For q an odd prime and 1 les m les q, we study two binary qm times q2 parity check matrices for binary array codes. For both parity check matrices, we determine the stopping distance and the minimum distance of the associated code for 2 les m les 3, and for (m, q)=(4, 5). In the case (m, q)=(4, 7), the stopping distance and the related minimum distance are also determined for one of the given parity check matrices. Moreover, we give a lower bound on the stopping distances for m > 3 and q > 3.",
+      "references": [
+        "W2064527559",
+        "W2079767843",
+        "W2095882513",
+        "W2103495212",
+        "W2107804146",
+        "W2114197496",
+        "W2119298271",
+        "W2119990840",
+        "W2127490352",
+        "W2128765501",
+        "W2133068391",
+        "W2133945375",
+        "W2140227657",
+        "W2146422204",
+        "W2153388015",
+        "W2167291955",
+        "W2167943285",
+        "W2172152579",
+        "W2533255905",
+        "W4256648168",
+        "W4300188436",
+        "W7218015928"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2004036066"
+      ],
+      "search_rank": 60,
+      "relevance": 0.542,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Determines stopping and minimum distances of binary array codes from their parity-check matrices, but is not about SEC-DED codes.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.542,
+        "citations": 0.4983,
+        "internal": 0.5794,
+        "issr": 0.3794,
+        "cocitation": 0.3794
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 14,
+        "internal": 4,
+        "issr": 25,
+        "cocitation": 25
+      },
+      "ranks_before": {
+        "relevance": 24,
+        "citations": 14,
+        "internal": 4,
+        "issr": 25,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W2163265741",
+      "title": "Optimal codes for correcting single errors and detecting adjacent errors",
+      "year": 1992,
+      "type": "article",
+      "authors": [
+        "Tuvi Etzion"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 21,
+      "doi": "https://doi.org/10.1109/18.144716",
+      "abstract": "Optimal codes that correct single errors and detect double errors within nibbles of power of two length are presented. For each n, a code of length n with the largest possible dimension which corrects single errors and detects double adjacent errors is presented. The problem of constructing optimal codes which correct single errors and detect double adjacent errors within nibbles of length l is discussed.",
+      "references": [
+        "W1533071485",
+        "W2063224037",
+        "W2119069460",
+        "W2142157400",
+        "W2147743511"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2163265741"
+      ],
+      "search_rank": 21,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Optimal single-error-correcting codes that detect only double adjacent errors within nibbles, with no explicit parity-check matrix or minimum distance discussion in the abstract.",
+      "cocitation": 0.04436865816176161,
+      "coupling": 0.03688555567816587,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.3953,
+        "internal": 0.4504,
+        "issr": 0.3706,
+        "cocitation": 0.3777
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 30,
+        "internal": 17,
+        "issr": 26,
+        "cocitation": 26
+      },
+      "ranks_before": {
+        "relevance": 34,
+        "citations": 30,
+        "internal": 17,
+        "issr": 26,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W2171825114",
+      "title": "A class of systematic codes for non-independent errors",
+      "year": 1959,
+      "type": "article",
+      "authors": [
+        "Norman Abramson"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 139,
+      "doi": "https://doi.org/10.1109/tit.1959.1057524",
+      "abstract": "A class of systematic codes has been obtained which will correct all single errors and all double errors which occur in adjacent digits. These codes use significantly fewer checking digits than codes which correct all double errors. In addition, because of inherent regularities in their structure, these codes may be instrumented in a strikingly simple fashion.",
+      "references": [
+        "W1980073965",
+        "W2049182389",
+        "W2121417875",
+        "W2122164576",
+        "W2165731899",
+        "W3089501184"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2171825114"
+      ],
+      "search_rank": 54,
+      "relevance": 0.458,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Classic systematic codes correcting all single errors and double adjacent errors, but it corrects adjacent double errors rather than detecting arbitrary double errors.",
+      "cocitation": 0.018901660280970626,
+      "coupling": 0.017584498711333246,
+      "final": {
+        "relevance": 0.458,
+        "citations": 0.4858,
+        "internal": 0.3206,
+        "issr": 0.3559,
+        "cocitation": 0.3572
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 21,
+        "internal": 36,
+        "issr": 28,
+        "cocitation": 27
+      },
+      "ranks_before": {
+        "relevance": 31,
+        "citations": 21,
+        "internal": 36,
+        "issr": 28,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W2014257270",
+      "title": "Class of linear binary codes",
+      "year": 1974,
+      "type": "article",
+      "authors": [
+        "Abdullah A. Hashim",
+        "Anthony George Constantinides"
+      ],
+      "venue": "Proceedings of the Institution of Electrical Engineers",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1049/piee.1974.0132",
+      "abstract": "A class of algebraic linear codes is introduced in which the parity-check matrix of the code is constructed by using a subset of the Abelian group of Walsh functions. These codes meet the Helgert and Stinaff upper bounds on minimum Hamming distance, and all the codes of this class are easily decodable by a one-step majority-logic algorithm.",
+      "references": [
+        "W4299922813"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2014257270"
+      ],
+      "search_rank": 43,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Introduces binary linear codes via Walsh-function parity-check matrices with good minimum Hamming distance, but says nothing about single-error correction/double-error detection and is not the classic paper.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.3964,
+        "internal": 0.35,
+        "issr": 0.3519,
+        "cocitation": 0.3537
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 29,
+        "internal": 30,
+        "issr": 29,
+        "cocitation": 28
+      },
+      "ranks_before": {
+        "relevance": 26,
+        "citations": 29,
+        "internal": 30,
+        "issr": 29,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W4411198775",
+      "title": "A Class of Binary Linear Codes with Optimal Stopping Redundancy",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "Yingnan QI",
+        "Chuhong TANG",
+        "Haiyang Liu",
+        "Lianrong Ma"
+      ],
+      "venue": "IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1587/transfun.2025eal2024",
+      "abstract": "In this letter, we construct a class of binary parity-check matrices with column weight 3 and show that these matrices have full-rank. Then we prove that the stopping distance of each binary parity-check matrix is equal to the minimum distance of the code specified by the parity-check matrix. Taken together, we obtain a new class of binary linear codes with optimal stopping redundancy.",
+      "references": [
+        "W1964402820",
+        "W2064527559",
+        "W2095882513",
+        "W2100305297",
+        "W2140227657",
+        "W2140798218",
+        "W2150570316",
+        "W2172152579",
+        "W2401170156",
+        "W2554256204",
+        "W4404232277",
+        "W7218015928"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4411198775"
+      ],
+      "search_rank": 46,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Constructs binary linear codes through parity-check matrices linking stopping distance to minimum distance, but involves no SECDED capability and is not the classic paper.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.3732,
+        "internal": 0.35,
+        "issr": 0.3519,
+        "cocitation": 0.3537
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 34,
+        "internal": 31,
+        "issr": 30,
+        "cocitation": 29
+      },
+      "ranks_before": {
+        "relevance": 27,
+        "citations": 34,
+        "internal": 31,
+        "issr": 30,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W2077542512",
+      "title": "On the Minimum/Stopping Distance of Array Low-Density Parity-Check Codes",
+      "year": 2014,
+      "type": "article",
+      "authors": [
+        "Eirik Rosnes",
+        "Marcel Adrian Ambroze",
+        "Martin Tomlinson"
+      ],
+      "venue": "IEEE Transactions on Information Theory",
+      "venue_type": "journal",
+      "citations": 30,
+      "doi": "https://doi.org/10.1109/tit.2014.2333519",
+      "abstract": "In this paper, we study the minimum/stopping distance of array low-density parity-check (LDPC) codes. An array LDPC code is a quasi-cyclic LDPC code specified by two integers q and m, where q is an odd prime and m q. In the literature, the minimum/stopping distance of these codes (denoted by d(q, m) and h(q, m), respectively) has been thoroughly studied for m 5. Both exact results, for small values of q and m, and general (i.e., independent of q) bounds have been established. For m = 6, the best known minimum distance upper bound, derived by Mittelholzer, is d(q, 6) 32. In this paper, we derive an improved upper bound of d(q, 6) 20 and a new upper bound d(q, 7) 24 by using the concept of a template support matrix of a codeword/stopping set. The bounds are tight with high probability in the sense that we have not been able to find codewords of strictly lower weight for several values of q using a minimum distance probabilistic algorithm. Finally, we provide new specific minimum/stopping distance results for m 7 and low-to-moderate values of q \u226479.",
+      "references": [
+        "W1760355913",
+        "W2004036066",
+        "W2076838340",
+        "W2079767843",
+        "W2102105592",
+        "W2103495212",
+        "W2109491150",
+        "W2140276604",
+        "W2152956478",
+        "W2153292363",
+        "W2156660752",
+        "W2170998175"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2077542512"
+      ],
+      "search_rank": 19,
+      "relevance": 0.5,
+      "overall": 1,
+      "scores": [
+        3,
+        0,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Minimum/stopping distance analysis of array LDPC codes; no SEC-DED code focus.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.5,
+        "citations": 0.4648,
+        "internal": 0.35,
+        "issr": 0.35,
+        "cocitation": 0.35
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 23,
+        "internal": 29,
+        "issr": 31,
+        "cocitation": 30
+      },
+      "ranks_before": {
+        "relevance": 25,
+        "citations": 23,
+        "internal": 29,
+        "issr": 31,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W4401394773",
+      "title": "Parity-check codes from disjunct matrices",
+      "year": 2024,
+      "type": "article",
+      "authors": [
+        "Kathryn Haymaker",
+        "Emily McMillon"
+      ],
+      "venue": "Advances in Mathematics of Communications",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.3934/amc.2024034",
+      "abstract": "The matrix representations of linear codes have been well-studied for use as disjunct matrices. However, no connection has previously been made between the properties of disjunct matrices and the parity-check codes obtained from them. This paper makes this connection for the first time. We provide some fundamental results on parity-check codes from general disjunct matrices (in particular, a minimum distance bound). We then consider three specific constructions of disjunct matrices and provide parameters of their corresponding parity-check codes including rate, distance, girth, and density. We show that, by choosing the correct parameters, the codes we construct have the best possible error-correction performance after one round of bit-flipping decoding with regard to a modified version of Gallager's bit-flipping decoding algorithm.",
+      "references": [
+        "W7241855",
+        "W1531951778",
+        "W1548269849",
+        "W1965275036",
+        "W1967059227",
+        "W1968160142",
+        "W1975680434",
+        "W1990807929",
+        "W2002667599",
+        "W2095882513",
+        "W2128765501",
+        "W2133068391",
+        "W2521231262",
+        "W2606334051",
+        "W2784141095",
+        "W2911389346",
+        "W2919177835",
+        "W3080877079",
+        "W3080991685",
+        "W3141937829",
+        "W4224317301"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4401394773"
+      ],
+      "search_rank": 30,
+      "relevance": 0.458,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Analyzes parity-check codes from disjunct matrices with a minimum distance bound, but has nothing to do with single-error-correcting, double-error-detecting codes.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.458,
+        "citations": 0.3573,
+        "internal": 0.3206,
+        "issr": 0.3225,
+        "cocitation": 0.3243
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 35,
+        "internal": 34,
+        "issr": 33,
+        "cocitation": 31
+      },
+      "ranks_before": {
+        "relevance": 29,
+        "citations": 35,
+        "internal": 34,
+        "issr": 33,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W2295216913",
+      "title": "Multi-level error correcting codes",
+      "year": 1992,
+      "type": "dissertation",
+      "authors": [
+        "Robert H. Morelos-Zaragoza"
+      ],
+      "venue": "ScholarSpace (University of Hawaii at Manoa)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "This dissertation investigates algebraic block codes with multiple levels of error protection on the information messages, also known as unequal-error-protection (UEP) codes. New constructions of multi-level error correcting linear block codes specified by their generator matrices and by their parity-check matrices are presented and discussed. A family of nonbinary optimal LUEP codes, capable of correcting any t or less random errors affecting the most significant information symbols, while correcting any single random error in the least significant information symbols, is constructed and analyzed. This class of codes is constructed by specifying their parity check matrices, which are combinations of parity check matrices of Reed-Solomon codes and shortened nonbinary Hamming codes. Near optimal binary LUEP codes, constructed by appending (also known as time-sharing) cosets of sub-codes of shorter linear Hamming codes, are proposed and analyzed. This class of LUEP codes is specified by their generator matrices. By computing the Hamming bound on binary LUEP codes with the same dimension and error correcting capabilities as the optimal binary LUEP codes, it is shown that this family of LUEP codes requires at most one additional redundant bit. Furthermore, constructions of LUEP codes by specifying their generator matrices allow the use of multi-stage decoding methods, with reduced decoding complexity, as shown in this work. Certain families of known linear block codes are analyzed to determine their UEP capabilities. We derive conditions for which some shortened Hamming codes, some non-primitive BCH codes and some cyclic codes of composite length are LUEP codes. Bounds on the multi-level error correcting capabilities of these families of linear codes are derived. The error performance of some binary multi-level error-correcting codes over binary symmetric channels and over additive white Gaussian noise channels with BPSK modulation is considered. Some new block coded modulation (BCM) systems using LUEP codes as component codes are presented. It is shown that these schemes offer multiple values of minimum squared Euclidean distances, one for each message part to be protected. In addition, the error performance of a BCM system using LUEP codes and QPSK modulation with Gray mapping between 2-bit symbols and signals, is analyzed. In this dissertation, we also present a new multi-stage soft-decision decoding, based on the trellis structure of LUEP codes.",
+      "references": [
+        "W1965435948",
+        "W1973930760",
+        "W1988586785",
+        "W1989975678",
+        "W2001095731",
+        "W2012070269",
+        "W2022271272",
+        "W2033631959",
+        "W2044244685",
+        "W2066924980",
+        "W2069942572",
+        "W2107551540",
+        "W2108067556",
+        "W2111446259",
+        "W2115368393",
+        "W2115789360",
+        "W2133152344",
+        "W2144730981",
+        "W2153883055",
+        "W2154075508",
+        "W2156452863",
+        "W2165205968",
+        "W2165406488",
+        "W2166919563",
+        "W2167560842",
+        "W2167635214",
+        "W2168977482",
+        "W2296441616",
+        "W3194602862"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2295216913"
+      ],
+      "search_rank": 52,
+      "relevance": 0.458,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Constructs unequal-error-protection codes via parity-check matrices, but focuses on multi-level protection rather than classic single-error-correcting, double-error-detecting codes.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.458,
+        "citations": 0.3438,
+        "internal": 0.3206,
+        "issr": 0.3225,
+        "cocitation": 0.3243
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 38,
+        "internal": 35,
+        "issr": 34,
+        "cocitation": 32
+      },
+      "ranks_before": {
+        "relevance": 30,
+        "citations": 38,
+        "internal": 35,
+        "issr": 34,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W2383900717",
+      "title": "SINGLE BYTE ERROR CORRECTING DOUBLE BYTE ERROR DETECTING CODES",
+      "year": 1982,
+      "type": "article",
+      "authors": [
+        "Linzhi Shen"
+      ],
+      "venue": "Chinese Journal of Computers",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Byte error correcting codes are demanded in byte-oriented systems such as main memory, data transfer path, etc.. In this paper a class of single byte error correcting double byte error detecting codes (Sb/EC Db/ED codes) generated by means of the recursive process is presented. If the byte length is b, the length of checking part of the code is m bytes, the length of information part of the code is k bytes, then the maximal code length will be n=m+k=2m-2 (2b-1+1) bytes. In case of b= 1, these codes are the same with the ordinary binary Hamming SBC DED codes. Furthermore, another class of Sb/EC Db/BD rotation codes is produced with a computer. The length of such a code is longer than that of the previous one as the length of the checking part is increased.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2383900717"
+      ],
+      "search_rank": 10,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Byte-level analog of SEC-DED codes built by a recursive process, not the binary bit-level classic, with no parity-check matrix or Hamming distance analysis shown.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.2919,
+        "internal": 0.2919,
+        "issr": 0.2938,
+        "cocitation": 0.2956
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 45,
+        "internal": 37,
+        "issr": 37,
+        "cocitation": 33
+      },
+      "ranks_before": {
+        "relevance": 32,
+        "citations": 45,
+        "internal": 37,
+        "issr": 37,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W2170091972",
+      "title": "Parity Check Matrix Approach to Linear Block Codes",
+      "year": 2014,
+      "type": "book-chapter",
+      "authors": [
+        "Giovanni Cancellieri"
+      ],
+      "venue": "Signals and communication technology",
+      "venue_type": "book series",
+      "citations": 3,
+      "doi": "https://doi.org/10.1007/978-3-319-01727-3_5",
+      "abstract": "",
+      "references": [
+        "W149695902",
+        "W1982892983",
+        "W2101637789",
+        "W2122237925",
+        "W2144253890",
+        "W2151771884",
+        "W2162442687",
+        "W4242536966",
+        "W4256264271"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2170091972"
+      ],
+      "search_rank": 31,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "excluded": false,
+      "why": "Title indicates a parity-check-matrix treatment of linear block codes, but with no abstract there is no evidence of a single-error-correcting/double-error-detecting focus or distance-capability analysis.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.3383,
+        "internal": 0.3919,
+        "issr": 0.2938,
+        "cocitation": 0.2956
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 39,
+        "internal": 23,
+        "issr": 38,
+        "cocitation": 34
+      },
+      "ranks_before": {
+        "relevance": 35,
+        "citations": 39,
+        "internal": 23,
+        "issr": 38,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W7168186332",
+      "title": "Upper bounds on the minimum distance of LDPC codes with double diagonal parity checks",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Fran\u00e7ois Arnault",
+        "Philippe Gaborit",
+        "Wouter Rozendaal",
+        "Nicolas Saussay",
+        "Gilles Z\u00e9mor"
+      ],
+      "venue": "Advances in Mathematics of Communications",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.3934/amc.2026055",
+      "abstract": "We investigate the minimum distance of structured binary Low-Density Parity-Check (LDPC) codes whose parity-check matrices are of the form $ [ \\mathbf{C} \\, \\vert \\, \\mathbf{M}] $ where $ \\mathbf{C} $ is circulant and of column weight $ 2 $, and $ \\mathbf{M} $ has fixed column weight $ r \\geq 3 $ and row weight at least $ 1 $. These codes are of interest because they are LDPC codes which come with a natural linear-time encoding algorithm. We show that the minimum distance of these codes is in $ O(n^{\\frac{r-2}{r-1} + \\epsilon}) $, where $ n $ is the code length and $ \\epsilon > 0 $ is arbitrarily small. This improves the previously known upper bound in $ O(n^{\\frac{r-1}{r}}) $ on the minimum distance of such codes. Additionally, we show that the new upper bound also applies to the class of repeat-accumulate codes.",
+      "references": [
+        "W147465018",
+        "W1964402820",
+        "W1996226010",
+        "W2122703296",
+        "W2604847669",
+        "W3190233621",
+        "W4311322189"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7168186332"
+      ],
+      "search_rank": 40,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Bounds the minimum distance of structured binary LDPC codes via parity-check matrices, but has no connection to single-error-correcting/double-error-detecting capability.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.3151,
+        "internal": 0.2919,
+        "issr": 0.2938,
+        "cocitation": 0.2956
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 43,
+        "internal": 40,
+        "issr": 39,
+        "cocitation": 35
+      },
+      "ranks_before": {
+        "relevance": 37,
+        "citations": 43,
+        "internal": 40,
+        "issr": 39,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W2092014767",
+      "title": "A systematic (16,8) code for correcting double errors and detecting triple-adjacent errors",
+      "year": 1993,
+      "type": "article",
+      "authors": [
+        "Thomas Aaron Gulliver",
+        "V.K. Bhargava"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 27,
+      "doi": "https://doi.org/10.1109/12.192220",
+      "abstract": "A double error correcting systematic (16,8) quasi-cycle (QC) code that can detect all triple-adjacent errors within each 8-b byte is presented. This code is useful in computer memory applications where adjacent errors are more likely than random errors. As an alternative, a systematic (24,16) QC code is given which corrects single errors, and detects all double errors in addition to all triple-adjacent and quadruple-adjacent errors. A third code, a systematic (32,16) QC code, is presented which corrects all triple errors and detects all quadruple errors. Decoding can be achieved either by syndrome generation and table lookup or by majority logic.",
+      "references": [
+        "W2013148565",
+        "W2053593130",
+        "W2062909403",
+        "W2097385238",
+        "W2100230274",
+        "W2119069460",
+        "W2170829963",
+        "W4245256025"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2092014767"
+      ],
+      "search_rank": 22,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Mainly a double-error-correcting code; only an alternative (24,16) code offers single-error correction with double-error detection, and no minimum distance analysis is given.",
+      "cocitation": 0.017094017094017096,
+      "coupling": 0.03571428571428571,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.3739,
+        "internal": 0.4625,
+        "issr": 0.3137,
+        "cocitation": 0.2956
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 33,
+        "internal": 16,
+        "issr": 35,
+        "cocitation": 36
+      },
+      "ranks_before": {
+        "relevance": 39,
+        "citations": 33,
+        "internal": 16,
+        "issr": 35,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W2669982516",
+      "title": "Error detection and correction by hamming code",
+      "year": 2016,
+      "type": "conference-paper",
+      "authors": [
+        "Anil Kumar Singh"
+      ],
+      "venue": "International Conference on Global Trends in Signal Processing, Information Computing and Communication",
+      "venue_type": "conference",
+      "citations": 53,
+      "doi": "https://doi.org/10.1109/icgtspicc.2016.7955265",
+      "abstract": "In the process of communication the information gets corrupted. Therefore, the signals received by the receiver which is different than the actual information signal. This paper stated that how receiver detect the errors in received signals and how does receiver rectify that error by using hamming code method. We have illustrated with the help of examples that how receiver identified which bit is corrupted and how do it correct by them. This paper will help to students and research scholars to understand the shortcut method of hamming code by which we can easily correct the single bit error.",
+      "references": [
+        "W2064759901",
+        "W2183818281"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2669982516"
+      ],
+      "search_rank": 12,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "Tutorial on Hamming codes for single-bit error correction; no double-error detection focus and no minimum Hamming distance discussion.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.4253,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 27,
+        "internal": 38,
+        "issr": 40,
+        "cocitation": 37
+      },
+      "ranks_before": {
+        "relevance": 33,
+        "citations": 27,
+        "internal": 38,
+        "issr": 40,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W1997383857",
+      "title": "Further Results on the Stopping Distance of Array LDPC Matrices",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "Haiyang Liu",
+        "Lu HE",
+        "Jie Chen"
+      ],
+      "venue": "IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences",
+      "venue_type": "journal",
+      "citations": 6,
+      "doi": "https://doi.org/10.1587/transfun.e95.a.918",
+      "abstract": "Given an odd prime q and an integer m \u2264 q, an array-based parity-check matrix H(m,q) can be constructed for a quasi-cyclic low-density parity-check (LDPC) code C(m,q). For m = 4 and q \u2265 11, we prove the stopping distance of H(4,q) is 10, which is equal to the minimum Hamming distance of the associated code C(4,q). In addition, a tighter lower bound on the stopping distance of H(m,q) is also given for m > 4 and q \u2265 11.",
+      "references": [
+        "W15432375",
+        "W2004036066",
+        "W2079767843",
+        "W2095882513",
+        "W2102105592",
+        "W2103495212",
+        "W2115193201",
+        "W2127108424",
+        "W2128765501",
+        "W2140227657",
+        "W2147392818",
+        "W2164585870"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1997383857"
+      ],
+      "search_rank": 38,
+      "relevance": 0.417,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Analyzes stopping distance and minimum Hamming distance of array LDPC parity-check matrices, but is not about single-error-correcting/double-error-detecting codes.",
+      "cocitation": 0.0,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.417,
+        "citations": 0.357,
+        "internal": 0.2919,
+        "issr": 0.2919,
+        "cocitation": 0.2919
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 36,
+        "internal": 39,
+        "issr": 41,
+        "cocitation": 38
+      },
+      "ranks_before": {
+        "relevance": 36,
+        "citations": 36,
+        "internal": 39,
+        "issr": 41,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W2130590204",
+      "title": "A class of (12, 8) codes for correcting single errors and detecting double errors within a nibble",
+      "year": 1993,
+      "type": "article",
+      "authors": [
+        "R. Johansson"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.1109/12.260641",
+      "abstract": "A class of (12, 8) codes is given that corrects all single errors, and detects all double errors in the three nibbles. It is shown that there exist three distinct solutions to this problem. One of these can be implemented with an LS636/7 chip. It is also shown that there do not exist any other codes except these three which correct all single errors and detect adjacent double errors confined to a nibble.",
+      "references": [
+        "W2119069460"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2130590204"
+      ],
+      "search_rank": 20,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Presents (12,8) codes correcting single and detecting double errors, but only within nibbles and with no parity-check matrix or minimum distance framing in the abstract.",
+      "cocitation": 0.012820512820512822,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.3224,
+        "internal": 0.2625,
+        "issr": 0.2749,
+        "cocitation": 0.2873
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 41,
+        "internal": 42,
+        "issr": 44,
+        "cocitation": 39
+      },
+      "ranks_before": {
+        "relevance": 38,
+        "citations": 41,
+        "internal": 42,
+        "issr": 44,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W1965758622",
+      "title": "Comments on \"A systematic (16, 8) code for correcting double errors and detecting triple-adjacent errors\" [with reply]",
+      "year": 1995,
+      "type": "article",
+      "authors": [
+        "Rajendra S. Katti",
+        "Thomas Aaron Gulliver",
+        "V.K. Bhargava"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 5,
+      "doi": "https://doi.org/10.1109/12.477254",
+      "abstract": "We first present a systematic (16,8) code that can correct double errors and detect all triple-adjacent errors. The restriction of detecting triple-adjacent errors in 8-bit bytes has been removed. We also present a systematic (16, 8) code that can correct all 16 single errors, correct 113 of the 120 double errors, detect seven double errors, correct seven of 14 triple adjacent errors, detect seven triple adjacent errors, and correct all quadrupole adjacent errors.",
+      "references": [
+        "W2092014767"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1965758622"
+      ],
+      "search_rank": 37,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on double-error correction and triple-adjacent-error detection for (16,8) codes, not single-error correction with double-error detection.",
+      "cocitation": 0.004273504273504274,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.3224,
+        "internal": 0.2625,
+        "issr": 0.2666,
+        "cocitation": 0.2708
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 42,
+        "internal": 44,
+        "issr": 45,
+        "cocitation": 40
+      },
+      "ranks_before": {
+        "relevance": 41,
+        "citations": 42,
+        "internal": 44,
+        "issr": 45,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W2124579556",
+      "title": "Single b-bit byte error correcting and double bit error detecting codes for high-speed memory systems",
+      "year": 2003,
+      "type": "conference-paper",
+      "authors": [
+        "Eiji Fujiwara",
+        "M. Hamada"
+      ],
+      "venue": "IEEE International Symposium on Fault-Tolerant Computing",
+      "venue_type": "conference",
+      "citations": 8,
+      "doi": "https://doi.org/10.1109/ftcs.1992.243584",
+      "abstract": "The authors propose a novel design method for single b-bit byte error correcting and double bit error detecting code, called Sb EC-DED code, suitable for high-speed memory systems using byte organized RAM chips. This type of byte error control code is practical from the viewpoint of having less redundancy and stronger error control capability than the existing codes. A code design method using elements from a coset of a subfield under addition gives the practical Sb EC-DED code with 64 information bits and 4-bit byte length which has the same check-bit length, 12 bits, as that of the single byte error correcting code. This also has very high error detection capabilities of random double byte errors and of random triple bit errors.",
+      "references": [
+        "W1533071485",
+        "W1970833169",
+        "W2127957019",
+        "W2129151613"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2124579556"
+      ],
+      "search_rank": 23,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        2,
+        2,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "A byte-error variant (single byte error correcting, double bit error detecting) for memory systems, not the classic binary bit-level SEC-DED construction, with no minimum distance tie.",
+      "cocitation": 0.0038314176245210726,
+      "coupling": 0.04123930494211613,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.336,
+        "internal": 0.2625,
+        "issr": 0.3062,
+        "cocitation": 0.2699
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 40,
+        "internal": 43,
+        "issr": 36,
+        "cocitation": 41
+      },
+      "ranks_before": {
+        "relevance": 40,
+        "citations": 40,
+        "internal": 43,
+        "issr": 36,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W2064759901",
+      "title": "Error-Correcting Codes.",
+      "year": 1962,
+      "type": "article",
+      "authors": [
+        "Robert G. Gallager",
+        "W. W. Peterson"
+      ],
+      "venue": "Mathematics of Computation",
+      "venue_type": "journal",
+      "citations": 265,
+      "doi": "https://doi.org/10.2307/2003832",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2064759901"
+      ],
+      "search_rank": 50,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "General 1962 error-correcting codes work with no abstract; by Peterson and Gallager it likely covers binary linear codes, but there is no evidence it is the classic SECDED introduction.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.4492,
+        "internal": 0.3625,
+        "issr": 0.2625,
+        "cocitation": 0.2625
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 24,
+        "internal": 28,
+        "issr": 47,
+        "cocitation": 42
+      },
+      "ranks_before": {
+        "relevance": 42,
+        "citations": 24,
+        "internal": 28,
+        "issr": 47,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W2544901393",
+      "title": "Hamming codes as error-reducing codes",
+      "year": 2016,
+      "type": "conference-paper",
+      "authors": [
+        "William Rurik",
+        "Arya Mazumdar"
+      ],
+      "venue": "IEEE Information Theory Workshop (ITW)",
+      "venue_type": "conference",
+      "citations": 37,
+      "doi": "https://doi.org/10.1109/itw.2016.7606865",
+      "abstract": "Hamming codes are the first nontrivial family of error-correcting codes that can correct one error in a block of binary symbols. In this paper we extend the notion of error-correction to error-reduction and present several decoding methods with the goal of improving the error-reducing capabilities of Hamming codes. First, the error-reducing properties of Hamming codes with standard decoding are demonstrated and explored. We show a lower bound on the average number of errors present in a decoded message when two errors are introduced by the channel for general Hamming codes. Other decoding algorithms are investigated experimentally, and it is found that these algorithms improve the error reduction capabilities of Hamming codes beyond the aforementioned lower bound of standard decoding.",
+      "references": [
+        "W1673328976",
+        "W1980073965",
+        "W2052181759",
+        "W2067500519",
+        "W2087895821",
+        "W2122419821",
+        "W2895239415"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2544901393"
+      ],
+      "search_rank": 58,
+      "relevance": 0.375,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Analyzes error-reducing decoding of Hamming codes under two channel errors, not the introduction or distance-based analysis of SEC-DED codes.",
+      "cocitation": 0.0,
+      "coupling": 0.01628008235137685,
+      "final": {
+        "relevance": 0.375,
+        "citations": 0.3841,
+        "internal": 0.2625,
+        "issr": 0.2783,
+        "cocitation": 0.2625
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 31,
+        "internal": 45,
+        "issr": 43,
+        "cocitation": 43
+      },
+      "ranks_before": {
+        "relevance": 43,
+        "citations": 31,
+        "internal": 45,
+        "issr": 43,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W2053878603",
+      "title": "Construction of binary minimal product parity-check matrices",
+      "year": 2008,
+      "type": "article",
+      "authors": [
+        "Morteza Esmaeili"
+      ],
+      "venue": "Applicable Algebra in Engineering, Communication and Computing",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1007/s00200-008-0069-x",
+      "abstract": "",
+      "references": [
+        "W2122227456",
+        "W2129031807",
+        "W2133068391",
+        "W2143781601",
+        "W2146694142",
+        "W2895239415"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2053878603"
+      ],
+      "search_rank": 27,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns construction of binary product parity-check matrices; with no abstract there is no evidence of SEC-DED codes or minimum distance analysis.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2698,
+        "internal": 0.2331,
+        "issr": 0.235,
+        "cocitation": 0.2368
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 48,
+        "internal": 47,
+        "issr": 49,
+        "cocitation": 44
+      },
+      "ranks_before": {
+        "relevance": 45,
+        "citations": 48,
+        "internal": 47,
+        "issr": 49,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W2129151613",
+      "title": "Single Byte Error Correcting - Double Bit Error Detecting (Sbec-ded) Codes",
+      "year": 2005,
+      "type": "conference-paper",
+      "authors": [
+        "Eiji Fujiwara",
+        "T. Gohya"
+      ],
+      "venue": "IEEE International Symposium on Information Theory (ISIT)",
+      "venue_type": "conference",
+      "citations": 2,
+      "doi": "https://doi.org/10.1109/isit.1991.695196",
+      "abstract": "",
+      "references": [
+        "W1533071485",
+        "W1970833169"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2129151613"
+      ],
+      "search_rank": 33,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns single-byte-error-correcting, double-bit-error-detecting codes, a byte-level memory variant rather than the classic bit-level binary SEC-DED codes.",
+      "cocitation": null,
+      "coupling": 0.058321184351980436,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2698,
+        "internal": 0.3331,
+        "issr": 0.2916,
+        "cocitation": 0.2368
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 49,
+        "internal": 32,
+        "issr": 42,
+        "cocitation": 45
+      },
+      "ranks_before": {
+        "relevance": 46,
+        "citations": 49,
+        "internal": 32,
+        "issr": 42,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W7145489810",
+      "title": "Single Byte Error Correcting - Double Byte Error Detecting Codes for Memory Systems",
+      "year": 1980,
+      "type": "conference-paper",
+      "authors": [
+        "\u82f1\u4e8c \u85e4\u539f"
+      ],
+      "venue": "Institutional Repositories DataBase (IRDB)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W7145489810"
+      ],
+      "search_rank": 36,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Byte-oriented single-byte-error-correcting, double-byte-error-detecting codes for memory systems, not the classic bit-level binary SEC-DED codes.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.235,
+        "cocitation": 0.2368
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 55,
+        "internal": 48,
+        "issr": 50,
+        "cocitation": 46
+      },
+      "ranks_before": {
+        "relevance": 47,
+        "citations": 55,
+        "internal": 48,
+        "issr": 50,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W1971476300",
+      "title": "Two-Layer Error Control Codes Combining Rectangular and Hamming Product Codes for Cache Error",
+      "year": 2014,
+      "type": "article",
+      "authors": [
+        "Meilin Zhang",
+        "Paul Ampadu"
+      ],
+      "venue": "Journal of Low Power Electronics and Applications",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.3390/jlpea4010044",
+      "abstract": "We propose a novel two-layer error control code, combining error detection capability of rectangular codes and error correction capability of Hamming product codes in an efficient way, in order to increase cache error resilience for many core systems, while maintaining low power, area and latency overhead. Based on the fact of low latency and overhead of rectangular codes and high error control capability of Hamming product codes, two-layer error control codes employ simple rectangular codes for each cache line to detect cache errors, while loading the extra Hamming product code checks bits in the case of error detection; thus enabling reliable large-scale cache operations. Analysis and experiments are conducted to evaluate the cache fault-tolerant capability of various existing solutions and the proposed approach. The results show that the proposed approach can significantly increase Mean-Error-To-Failure (METF) and Mean-Time-To-failure (MTTF) up to 2.8\u00d7, reduce storage overhead by over 57%, and increase instruction per-cycle (IPC) up to 7%, compared to complex four-way 4EC5ED; and it increases METF and MTTF up to 133\u00d7, reduces storage overhead by over 11%, and achieves a similar IPC compared to simple eight-way single-error correcting double-error detecting (SECDED). The cost of the proposed approach is no more than 4% external memory access overhead.",
+      "references": [
+        "W1753784006",
+        "W2013543375",
+        "W2045115736",
+        "W2047693419",
+        "W2070235663",
+        "W2080019739",
+        "W2090338683",
+        "W2103415152",
+        "W2103498248",
+        "W2104886115",
+        "W2105551398",
+        "W2109824347",
+        "W2111026284",
+        "W2116252189",
+        "W2119306084",
+        "W2120017516",
+        "W2122334461",
+        "W2125169487",
+        "W2134736007",
+        "W2136444750",
+        "W2142301594",
+        "W2144289559",
+        "W2145544452",
+        "W2146018705",
+        "W2151529344",
+        "W2161522487",
+        "W2161648335",
+        "W2168133003",
+        "W2543171663",
+        "W3145579537",
+        "W4231535434",
+        "W4238002809",
+        "W4250256394"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1971476300"
+      ],
+      "search_rank": 41,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Applied cache-reliability paper combining rectangular and Hamming product codes; SECDED appears only as a comparison, with no parity-check-matrix construction or minimum-distance analysis.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2563,
+        "internal": 0.2331,
+        "issr": 0.235,
+        "cocitation": 0.2368
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 52,
+        "internal": 49,
+        "issr": 51,
+        "cocitation": 47
+      },
+      "ranks_before": {
+        "relevance": 48,
+        "citations": 52,
+        "internal": 49,
+        "issr": 51,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W1557234699",
+      "title": "IMPLEMENTATION OF 16-BIT HAMMING CODE ENCODER AND DECODER FOR SINGLE BIT ERROR DETECTOR AND CORRECTOR",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "S. Srikanth"
+      ],
+      "venue": "Research Journal of Information Technology & Software Management",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": null,
+      "abstract": "The search for correcting codes led to the Hamming code perfect 1-bit Error Correcting Codes and then extended. Hamming code 1-bit Error Correcting and 2-bit Error Detecting Codes. In mathematical terms, Hamming codes are a class of binary linear codes. For each integer p>2, there is a code with \u2018p\u2019 parity bits and ((2^p)-p-1) data bits. The main aspect of this Hamming encoder and decoder is to know how a code can be encoded and decoded using Hamming code. This project is implemented for Hamming code single \u2013 bit error detection and single \u2013 bit error correction. For Implementing this Single bit error detector and corrector Xilinx ISE 12.1i and the Micro wind Layout Editor Tools was used. Hamming codes are widely used in computing, telecommunications and other applications. It can only detect and correct the number of bits but cannot solve the problem.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1557234699"
+      ],
+      "search_rank": 44,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "FPGA/layout implementation project for Hamming single-error correction; mentions SECDED codes but presents no parity-check-matrix construction or minimum-distance analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2698,
+        "internal": 0.2331,
+        "issr": 0.235,
+        "cocitation": 0.2368
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 50,
+        "internal": 50,
+        "issr": 52,
+        "cocitation": 48
+      },
+      "ranks_before": {
+        "relevance": 49,
+        "citations": 50,
+        "internal": 50,
+        "issr": 52,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W2023744230",
+      "title": "Memory Package Error Detection and Correction",
+      "year": 1983,
+      "type": "article",
+      "authors": [
+        "Varanasi Varanasi",
+        "Rao",
+        "Son Pham"
+      ],
+      "venue": "IEEE Transactions on Computers",
+      "venue_type": "journal",
+      "citations": 4,
+      "doi": "https://doi.org/10.1109/tc.1983.1676338",
+      "abstract": "Single error correcting-double error detecting (SEC-DED) codes have been successfully used in computer memories for reliability. In the present-day technology of very large scale integration storage arrays bit error correction as well as byte error detection/byte error correction become extremely important. We devise here classes of cyclic codes with generator of the form (xb -1) p(x) for some suitable irreducible polynomial p(x) which provide 1) single byte error correction (SBEC), and 2) single error correction, double error detection, and byte error detection (SEC-DED-BED) codes. The codes have high information rate and are easy to implement. This general class of codes combines elegantly the results of several researchers and in some cases extends their results.",
+      "references": [
+        "W1974232663",
+        "W2058617022",
+        "W2130229411"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2023744230"
+      ],
+      "search_rank": 47,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Builds cyclic SEC-DED-BED memory codes from generator polynomials, touching single-error correction and double-error detection but without parity-check matrices or distance analysis.",
+      "cocitation": null,
+      "coupling": 0.11664236870396087,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2869,
+        "internal": 0.2331,
+        "issr": 0.3482,
+        "cocitation": 0.2368
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 46,
+        "internal": 51,
+        "issr": 32,
+        "cocitation": 49
+      },
+      "ranks_before": {
+        "relevance": 50,
+        "citations": 46,
+        "internal": 51,
+        "issr": 32,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W2592530952",
+      "title": "Error Detection and Correction Using Hamming and Cyclic Codes in a Communication Channel",
+      "year": 2017,
+      "type": "article",
+      "authors": [
+        "Irene Ndanu John",
+        "P. Kamaku",
+        "Dishon Kahuthu Macharia",
+        "Nicholas Muthama Mutua"
+      ],
+      "venue": "Pure and Applied Mathematics Journal",
+      "venue_type": "journal",
+      "citations": 6,
+      "doi": "https://doi.org/10.11648/j.pamj.20160506.17",
+      "abstract": "This paper provides an overview of two types of linear block codes: Hamming and cyclic codes. We have generated, encoded and decoded these codes as well as schemes and/or algorithms of error-detecting and error-correcting of these codes. We have managed to detect and correct errors in a communication channel using error detection and correction schemes of hamming and cyclic codes.",
+      "references": [
+        "W1581232847",
+        "W1972274001",
+        "W1980073965",
+        "W2182371836",
+        "W2342204193",
+        "W2989628585",
+        "W7098274283"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2592530952"
+      ],
+      "search_rank": 16,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "General overview of Hamming and cyclic codes for error detection and correction in a channel, not specifically SEC-DED or distance-based.",
+      "cocitation": 0.0,
+      "coupling": 0.01628008235137685,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2982,
+        "internal": 0.2331,
+        "issr": 0.2489,
+        "cocitation": 0.2331
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 44,
+        "internal": 46,
+        "issr": 48,
+        "cocitation": 50
+      },
+      "ranks_before": {
+        "relevance": 44,
+        "citations": 44,
+        "internal": 46,
+        "issr": 48,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W2131922235",
+      "title": "Binary set functions and parity check matrices",
+      "year": 1990,
+      "type": "article",
+      "authors": [
+        "W. Edwin Clark",
+        "Larry A. Dunning",
+        "Douglas G. Rogers"
+      ],
+      "venue": "Discrete Mathematics",
+      "venue_type": "journal",
+      "citations": 10,
+      "doi": "https://doi.org/10.1016/0012-365x(90)90245-d",
+      "abstract": "",
+      "references": [
+        "W2021708499",
+        "W2069942572",
+        "W2100230274",
+        "W2144730981"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2131922235"
+      ],
+      "search_rank": 5,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract; title indicates mathematical work on binary set functions and parity-check matrices with no evidence of SEC-DED or distance analysis.",
+      "cocitation": 0.0019157088122605363,
+      "coupling": 0.1545227617245402,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2846,
+        "internal": 0.2044,
+        "issr": 0.3563,
+        "cocitation": 0.2081
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 47,
+        "internal": 52,
+        "issr": 27,
+        "cocitation": 51
+      },
+      "ranks_before": {
+        "relevance": 51,
+        "citations": 47,
+        "internal": 52,
+        "issr": 27,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W3022920249",
+      "title": "Sparsifying parity-check matrices",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Lu\u00eds M. S.Russo",
+        "Tobias Dietz",
+        "Jos\u00e9 Rui Figueira",
+        "Alexandre Paulo Francisco",
+        "Stefan Ruzika"
+      ],
+      "venue": "Applied Soft Computing",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1016/j.asoc.2020.106601",
+      "abstract": "",
+      "references": [
+        "W40541681",
+        "W1644601915",
+        "W1969287452",
+        "W1970755778",
+        "W1980073965",
+        "W1995875735",
+        "W2017393964",
+        "W2024060531",
+        "W2033490419",
+        "W2033546746",
+        "W2035929826",
+        "W2039059460",
+        "W2046312276",
+        "W2051540665",
+        "W2076620199",
+        "W2083774980",
+        "W2089745384",
+        "W2099143789",
+        "W2121606987",
+        "W2135512436",
+        "W2140250923",
+        "W2148575324",
+        "W2154061444",
+        "W2170091972",
+        "W2172211108",
+        "W2892198099",
+        "W3119473442",
+        "W3216147140",
+        "W7249061153"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W3022920249"
+      ],
+      "search_rank": 9,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract; title suggests algorithmic work on sparsifying parity-check matrices with no evident SEC-DED or minimum-distance content.",
+      "cocitation": null,
+      "coupling": 0.00799846444222649,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2276,
+        "internal": 0.2044,
+        "issr": 0.214,
+        "cocitation": 0.2081
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 56,
+        "internal": 53,
+        "issr": 53,
+        "cocitation": 52
+      },
+      "ranks_before": {
+        "relevance": 52,
+        "citations": 56,
+        "internal": 53,
+        "issr": 53,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W1559876163",
+      "title": "Adjacent Double Bit Error Correcting Codes with Single Byte Error Detecting Capability for Memory Systems",
+      "year": 2002,
+      "type": "article",
+      "authors": [
+        "Ganesan Umanesan",
+        "Eiji Fujiwara"
+      ],
+      "venue": "IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1559876163"
+      ],
+      "search_rank": 28,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on adjacent double-bit error correction with single byte error detection for memories, not classic SEC-DED, and no abstract shows parity-check or distance analysis.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2411,
+        "internal": 0.2044,
+        "issr": 0.2063,
+        "cocitation": 0.2081
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 53,
+        "internal": 54,
+        "issr": 54,
+        "cocitation": 53
+      },
+      "ranks_before": {
+        "relevance": 53,
+        "citations": 53,
+        "internal": 54,
+        "issr": 54,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W1621758944",
+      "title": "Parity Check Matrix Recognition from Noisy Codewords",
+      "year": 2012,
+      "type": "preprint",
+      "authors": [
+        "Yasser Karimian",
+        "Saeideh Ziapour",
+        "Mahmoud Ahmadian\u2010Attari"
+      ],
+      "venue": "arXiv",
+      "venue_type": "repository",
+      "citations": 4,
+      "doi": "https://doi.org/10.48550/arxiv.1205.4641",
+      "abstract": "We study recovering parity check relations for an unknown code from intercepted bitstream received from Binary Symmetric Channel in this paper. An iterative column elimination algorithm is introduced which attempts to eliminate parity bits in codewords of noisy data. This algorithm is very practical due to low complexity and use of XOR operator. Since, the computational complexity is low, searching for the length of code and synchronization is possible. Furthermore, the Hamming weight of the parity check words are only used in threshold computation and unlike other algorithms, they have negligible effect in the proposed algorithm. Eventually, experimental results are presented and estimations for the maximum noise level allowed for recovering the words of the parity check matrix are investigated.",
+      "references": [
+        "W1535801681",
+        "W2076585565",
+        "W2089523480",
+        "W2099250555",
+        "W2128400194",
+        "W2135706797",
+        "W2172143515",
+        "W2191067752"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1621758944"
+      ],
+      "search_rank": 42,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "About reverse-engineering parity-check matrices of unknown codes from noisy data, not introducing or analyzing SECDED codes or distance-based error capability.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2582,
+        "internal": 0.2044,
+        "issr": 0.2063,
+        "cocitation": 0.2081
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 51,
+        "internal": 55,
+        "issr": 55,
+        "cocitation": 54
+      },
+      "ranks_before": {
+        "relevance": 54,
+        "citations": 51,
+        "internal": 55,
+        "issr": 55,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W2050373506",
+      "title": "A New Approach for Detecting and Correcting Errors in the Satellite Communications Based on Hamming Error Correcting Code",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Ashkan Masoomi",
+        "Roozbeh Hamzehyan"
+      ],
+      "venue": "International Journal of Computer Theory and Engineering",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.7763/ijcte.2013.v5.683",
+      "abstract": "\u2014This paper presents a novel model to detect and correct Single Event Upsets in on-board implementations of the AES algorithm, which is based on Hamming error correcting code. The encrypted satellite data can get corrupted before reaching the ground station due to various faults. One major source of faults is the harsh radiation environment, Therefore any electronic systems used on-board satellites such as processors, memories etc. are very susceptible to faults induced by radiation. Single Even Upset (SEU) faults can occur on-board during encryption due to radiation. A detailed analysis of the effect of SEUs on the imaging data during on-board encryption using the modes of AES is carried out. Faults in the data can also occur during transmission to the ground station due to noisy transmission channels. In this paper the impact of these faults on the data is discussed and compared for all the five modes of AES. From five modes of AES, CRT mode is selected to encrypt satellite video and image links. A detailed analysis of the effect of SEUs on the imaging data during on-board encryption using the modes of AES is carried out.",
+      "references": [
+        "W147005573",
+        "W2074224700",
+        "W2122742911",
+        "W2154667225",
+        "W2167720990",
+        "W2335880410"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2050373506"
+      ],
+      "search_rank": 53,
+      "relevance": 0.292,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Applies Hamming codes to protect AES satellite encryption against single-event upsets, with no parity-check-matrix construction or minimum-distance analysis.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.292,
+        "citations": 0.2411,
+        "internal": 0.2044,
+        "issr": 0.2063,
+        "cocitation": 0.2081
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 54,
+        "internal": 56,
+        "issr": 56,
+        "cocitation": 55
+      },
+      "ranks_before": {
+        "relevance": 55,
+        "citations": 54,
+        "internal": 56,
+        "issr": 56,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W110662641",
+      "title": "A new double error correcting long code for 100% correction",
+      "year": 2011,
+      "type": "book-chapter",
+      "authors": [
+        "Joanne Gomes",
+        "B. K. Mishra"
+      ],
+      "venue": "Springer eBooks",
+      "venue_type": "ebook platform",
+      "citations": 2,
+      "doi": "https://doi.org/10.1007/978-81-8489-989-4_47",
+      "abstract": "",
+      "references": [
+        "W1534925464",
+        "W1980073965",
+        "W1993602218",
+        "W1995706541",
+        "W2041404167",
+        "W2092014767",
+        "W2166574322",
+        "W4255713959"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W110662641"
+      ],
+      "search_rank": 13,
+      "relevance": 0.25,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract; the title indicates a double-error-correcting (not SEC-DED) code with no evidence of parity-check matrix or distance analysis.",
+      "cocitation": null,
+      "coupling": 0.015228622596829316,
+      "final": {
+        "relevance": 0.25,
+        "citations": 0.2117,
+        "internal": 0.175,
+        "issr": 0.1916,
+        "cocitation": 0.1787
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 57,
+        "internal": 57,
+        "issr": 60,
+        "cocitation": 56
+      },
+      "ranks_before": {
+        "relevance": 56,
+        "citations": 57,
+        "internal": 57,
+        "issr": 60,
+        "cocitation": 56
+      }
+    },
+    {
+      "id": "W2342204193",
+      "title": "ERROR DETECTING AND ERROR CORRECTING CODES",
+      "year": 2014,
+      "type": "article",
+      "authors": [
+        "Neha Chauhan",
+        "Pooja Yadav",
+        "Preeti Kumari"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 176,
+      "doi": null,
+      "abstract": "In most communication system convolutional encoders are used and AWGN introduces errors during transmission. In this paper all error detecting and error correcting mechanisms are studied and best mechanism on the basis of accuracy, complexity and power consumption is selected. Error detection and correction mechanisms are vital and numerous techniques exist for reducing the effect of bit - errors and trying to ensure that the receiver eventually gets an error free version of the packet. In order to protect memories against MCUs as well as SEUs is to make use of advanced Error detecting and correcting codes that can correct more than one error per word. There should be tradeoff between complexity of hardware and power consumption in decoder. Index Term:- Error correcting codes, error detecting codes, hamming codes, block codes INTRODUCTION: Error detection and correction mechanisms are vital and numerous techniques exist for reducing the effect of bit -errors and trying to ensure that the receiver eventually gets an error free version of the packet. The major techniques used are error detection with Automatic Repeat Request, Forward Error Correction and hybrid forms. Forward Error Correction is the method of transmitting error correction information along with the message. To prevent soft errors from causing data corruption, memories are typically protected with error correction codes. Error correcting codes (ECCs) are commonly used to protect against soft errors and thereby enhance system reliability and data integrity. Single error detecting and single error correcting codes are used for this purpose, these codes are able to correct single bit errors and detect double bit errors in a codeword. The code is often designed first with the goal of minimizing the gap from Shannon capacity and attaining the target error probability. ECC protects against undetected data corruption, and is used in computers where such corruption is unacceptable, as with some scientific and financial computing applications and as file servers. ECC also reduces the number of crashes, particularly unacceptable in multi-user server applications and maximum-availability systems. Error detection is most commonly realized using a suitable hash function (or checksum algorithm). A hash function adds a fixed-length tag to a message, which enables receivers to verify the delivered message by recomputing the tag and comparing it with the one provided.",
+      "references": [
+        "W1570344249",
+        "W1990202733",
+        "W1995875735",
+        "W2104321198",
+        "W2144572396",
+        "W2322341134",
+        "W4246578358"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2342204193"
+      ],
+      "search_rank": 17,
+      "relevance": 0.25,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Broad survey of error detection and correction mechanisms; shares the classic paper's title but is not the classic SEC-DED work.",
+      "cocitation": 0.0019157088122605363,
+      "coupling": 0.01628008235137685,
+      "final": {
+        "relevance": 0.25,
+        "citations": 0.3481,
+        "internal": 0.275,
+        "issr": 0.1927,
+        "cocitation": 0.1787
+      },
+      "ranks": {
+        "relevance": 57,
+        "citations": 37,
+        "internal": 41,
+        "issr": 59,
+        "cocitation": 57
+      },
+      "ranks_before": {
+        "relevance": 57,
+        "citations": 37,
+        "internal": 41,
+        "issr": 59,
+        "cocitation": 57
+      }
+    },
+    {
+      "id": "W1798333406",
+      "title": "Single Unidirectional Byte Error Correcting And Double Unidirectional Byte Error Detecting Codes",
+      "year": 2005,
+      "type": "conference-paper",
+      "authors": [
+        "Yuichi Saitoh",
+        "Hirotaka Imai"
+      ],
+      "venue": "IEEE International Symposium on Information Theory (ISIT)",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": "https://doi.org/10.1109/isit.1991.695197",
+      "abstract": "",
+      "references": [
+        "W1533071485",
+        "W1593683169",
+        "W2035891789",
+        "W2119372894"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1798333406"
+      ],
+      "search_rank": 39,
+      "relevance": 0.25,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Unidirectional byte-error-correcting and detecting codes, which are byte-level and likely nonlinear, far from the classic binary linear SEC-DED request.",
+      "cocitation": null,
+      "coupling": 0.09174693216972665,
+      "final": {
+        "relevance": 0.25,
+        "citations": 0.175,
+        "internal": 0.175,
+        "issr": 0.2659,
+        "cocitation": 0.1787
+      },
+      "ranks": {
+        "relevance": 58,
+        "citations": 59,
+        "internal": 58,
+        "issr": 46,
+        "cocitation": 58
+      },
+      "ranks_before": {
+        "relevance": 58,
+        "citations": 59,
+        "internal": 58,
+        "issr": 46,
+        "cocitation": 58
+      }
+    },
+    {
+      "id": "W2163353283",
+      "title": "Single byte error control codes with double bit within a block error correcting capability for semiconductor memory systems",
+      "year": 2002,
+      "type": "conference-paper",
+      "authors": [
+        "Ganesan Umanesan",
+        "Eiji Fujiwara"
+      ],
+      "venue": "Proceedings",
+      "venue_type": "conference",
+      "citations": 2,
+      "doi": "https://doi.org/10.1109/dftvs.2000.887157",
+      "abstract": "Computer memory systems when exposed to strong electromagnetic waves or radiation are highly vulnerable to multiple random bit errors. Under this situation, we cannot apply existing SEC-DED or SbEC capable codes because they provide insufficient error control performance. This correspondence considers the situation where two random bits in a memory chip are corrupted by strong electromagnetic waves or radioactive particles and proposes two classes of codes that are capable of correcting random double bit errors occurring within a chip. The proposed codes, called Double bit within a block Error Correcting-Single byte Error Detecting ((DEC)B-SbED) code and Double bit within a block Error Correcting-Single byte Error Correcting ((DEC)B-SbEC) code, are suitable for recent computer memory systems.",
+      "references": [
+        "W1533071485",
+        "W2009557890",
+        "W2025474944",
+        "W2166287616",
+        "W7034628009"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2163353283"
+      ],
+      "search_rank": 48,
+      "relevance": 0.208,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Proposes double-bit-within-block error-correcting and byte-error-control codes for memory, a different capability from SECDED with no parity-check-matrix or distance treatment.",
+      "cocitation": null,
+      "coupling": 0.056148408891401366,
+      "final": {
+        "relevance": 0.208,
+        "citations": 0.1823,
+        "internal": 0.1456,
+        "issr": 0.202,
+        "cocitation": 0.1493
+      },
+      "ranks": {
+        "relevance": 59,
+        "citations": 58,
+        "internal": 59,
+        "issr": 57,
+        "cocitation": 59
+      },
+      "ranks_before": {
+        "relevance": 59,
+        "citations": 58,
+        "internal": 59,
+        "issr": 57,
+        "cocitation": 59
+      }
+    },
+    {
+      "id": "W2132451578",
+      "title": "Single byte error control codes with adjacent double bit error correcting capability for computer memory systems",
+      "year": 2002,
+      "type": "conference-paper",
+      "authors": [
+        "Ganesan Umanesan",
+        "Eiji Fujiwara"
+      ],
+      "venue": "IEEE International Symposium on Information Theory (ISIT)",
+      "venue_type": "conference",
+      "citations": 0,
+      "doi": "https://doi.org/10.1109/isit.2001.936134",
+      "abstract": "We propose a class of codes called adjacent double bit error correcting-single byte error detecting (ADEC-SbED) codes for high speed semiconductor memory systems.",
+      "references": [
+        "W1533071485",
+        "W2009557890",
+        "W2163265741"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2132451578"
+      ],
+      "search_rank": 49,
+      "relevance": 0.208,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "One-sentence abstract on adjacent double-bit-error-correcting byte codes for memory; no evidence of SECDED, parity-check-matrix, or minimum-distance content.",
+      "cocitation": null,
+      "coupling": 0.047619047619047616,
+      "final": {
+        "relevance": 0.208,
+        "citations": 0.1456,
+        "internal": 0.1456,
+        "issr": 0.1937,
+        "cocitation": 0.1493
+      },
+      "ranks": {
+        "relevance": 60,
+        "citations": 60,
+        "internal": 60,
+        "issr": 58,
+        "cocitation": 60
+      },
+      "ranks_before": {
+        "relevance": 60,
+        "citations": 60,
+        "internal": 60,
+        "issr": 58,
+        "cocitation": 60
+      }
+    }
+  ],
+  "removed": []
+}

@@ -1,0 +1,4365 @@
+{
+  "request": "Historical papers that challenge or revise the traditional view that the atomic bombings of Hiroshima and Nagasaki were solely responsible for Japan's surrender in 1945",
+  "plan": {
+    "topic": "Historical scholarship challenging the view that the atomic bombings of Hiroshima and Nagasaki alone caused Japan's surrender in 1945.",
+    "queries": [
+      "Soviet entry Japan surrender 1945",
+      "atomic bombs Japan surrender revisionist historiography",
+      "Hiroshima surrender myth Manchuria invasion"
+    ],
+    "titles": [
+      {
+        "title": "Racing the Enemy: Stalin, Truman, and the Surrender of Japan",
+        "author": "Hasegawa"
+      },
+      {
+        "title": "The Winning Weapon? Rethinking Nuclear Weapons in Light of Hiroshima",
+        "author": "Wilson"
+      },
+      {
+        "title": "Japan's Decision to Surrender",
+        "author": "Butow"
+      }
+    ],
+    "exclude": [],
+    "criteria": [
+      "Examines Japan's decision to surrender in 1945",
+      "Challenges or revises the view that the atomic bombings were solely responsible for Japan's surrender",
+      "Proposes alternative explanations such as Soviet entry into the war or internal Japanese decision-making"
+    ],
+    "year_from": null,
+    "year_to": null,
+    "journal_only": false,
+    "rejected": [],
+    "trusted_papers": [
+      "The Atomic Bombs and the Soviet Invasion: What Drove Japan's Decision to Surrender?",
+      "What role did the atomic bombings of Hiroshima and Nagasaki and Soviet entry into the war play in Japan's decision to surrender in the Pacific War? Conversations with Tsuyoshi Hasegawa",
+      "What role did the atomic bombings of Hiroshima and Nagasaki and Soviet entry into the war play in Japan's decision to surrender in the Pacific War? Conversations with Tsuyoshi Hasegawa",
+      "Racing the Enemy: Stalin, Truman, and the Surrender of Japan",
+      "The Winning Weapon? Rethinking Nuclear Weapons in Light of Hiroshima",
+      "The end of the Pacific war : reappraisals",
+      "The Japanese Approach to the End of the Pacific War",
+      "The Specter of Revolution: Reconsidering Japan's Decision to Surrender",
+      "Racing the enemy: Stalin, Truman, and the surrender of Japan",
+      "Was There a Diplomatic Alternative? The Atomic Bombing and Japan's Surrender"
+    ]
+  },
+  "ranked": [
+    {
+      "id": "W2051011780",
+      "title": "The Winning Weapon? Rethinking Nuclear Weapons in Light of Hiroshima",
+      "year": 2007,
+      "type": "article",
+      "authors": [
+        "Ward Wilson"
+      ],
+      "venue": "International Security",
+      "venue_type": "journal",
+      "citations": 56,
+      "doi": "https://doi.org/10.1162/isec.2007.31.4.162",
+      "abstract": "This article reexamines the widely held presumption that nuclear weapons played a decisive role in winning the war in the Pacific. Based on new research from Japanese, Soviet, and U.S. archives, it concludes that the atomic bombing of Hiroshima on August 6, 1945, played virtually no role in this outcome. A comparison of the responses of high-level Japanese officials to the bombing and the Soviet invasion on August 9 makes clear that the Soviet intervention touched off a crisis, while the bombing of Hiroshima did not. The article examines the evidence that, to save face, Japanese leaders blamed the bomb for losing the war. Finally, it sketches the profound impact this reappraisal may have on how nuclear weapons will be viewed in the future.",
+      "references": [
+        "W1998240939",
+        "W2121771587",
+        "W2314143349",
+        "W2549587045"
+      ],
+      "found_by": [
+        "meaning",
+        "title"
+      ],
+      "ids": [
+        "W2051011780"
+      ],
+      "search_rank": 14,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues Hiroshima played virtually no role in Japan's surrender and that the Soviet invasion touched off the decisive crisis for Japanese leaders.",
+      "cocitation": 0.05714285714285714,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.8317,
+        "internal": 0.85,
+        "issr": 0.8426,
+        "cocitation": 0.9853
+      },
+      "ranks": {
+        "relevance": 6,
+        "citations": 2,
+        "internal": 2,
+        "issr": 3,
+        "cocitation": 1
+      },
+      "ranks_before": {
+        "relevance": 6,
+        "citations": 2,
+        "internal": 2,
+        "issr": 3,
+        "cocitation": 1
+      }
+    },
+    {
+      "id": "W1969348034",
+      "title": "The Specter of Revolution: Reconsidering Japan's Decision to Surrender",
+      "year": 2012,
+      "type": "article",
+      "authors": [
+        "Jeremy A. Yellen"
+      ],
+      "venue": "The International History Review",
+      "venue_type": "journal",
+      "citations": 12,
+      "doi": "https://doi.org/10.1080/07075332.2012.742450",
+      "abstract": "Existing studies of the Pacific War tend to focus on the adverse military situation in explaining Japan's decision to surrender. Special emphasis has been placed on both the atomic bombings of Hiroshima and Nagasaki and the Soviet entry into the war. Although these are no doubt critical to understanding the end of the Pacific War, they fail to tell the whole story. This paper seeks to broaden the scope of the scholarly debate by focusing on Japan's domestic situation as a major factor behind the decision to surrender. It argues that a near-obsessive fear of social revolution among Japan's conservative ruling elite played an important role in prompting Japanese elites to make the decision to end the war.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W1969348034"
+      ],
+      "search_rank": 65,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly reconsiders Japan's 1945 surrender decision, arguing that fear of domestic revolution among ruling elites mattered beyond the bombs and Soviet entry.",
+      "cocitation": 0.04188712522045856,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7836,
+        "internal": 0.85,
+        "issr": 0.8046,
+        "cocitation": 0.9091
+      },
+      "ranks": {
+        "relevance": 13,
+        "citations": 4,
+        "internal": 3,
+        "issr": 4,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W3217784215",
+      "title": "Racing the Enemy: Stalin, Truman, and the Surrender of Japan",
+      "year": 2005,
+      "type": "book",
+      "authors": [
+        "Tsuyoshi Hasegawa"
+      ],
+      "venue": "Harvard University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 148,
+      "doi": "https://doi.org/10.4159/9780674038400",
+      "abstract": "Hasegawa rewrites the history of the end of World War II in the Pacific by integrating the key actors in the story\u2014the US, the USSR, and Japan. From April 1945, when Stalin broke the Soviet-Japanese Neutrality Pact and Truman assumed the presidency, to the final Soviet military actions against Japan, he reveals the real reasons Japan surrendered.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "title"
+      ],
+      "ids": [
+        "W3217784215"
+      ],
+      "search_rank": 12,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Hasegawa's influential study integrating US, Soviet, and Japanese sources to argue Soviet entry was decisive in Japan's surrender.",
+      "cocitation": 0.03659611992945326,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.863,
+        "internal": 1.0,
+        "issr": 0.7914,
+        "cocitation": 0.8827
+      },
+      "ranks": {
+        "relevance": 5,
+        "citations": 1,
+        "internal": 1,
+        "issr": 5,
+        "cocitation": 3
+      },
+      "ranks_before": {
+        "relevance": 5,
+        "citations": 1,
+        "internal": 1,
+        "issr": 4,
+        "cocitation": 2
+      }
+    },
+    {
+      "id": "W4408533500",
+      "title": "What role did the atomic bombings of Hiroshima and Nagasaki and Soviet entry into the war play in Japan's decision to surrender in the Pacific War? Conversations with Tsuyoshi Hasegawa",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Tsuyoshi Hasegawa"
+      ],
+      "venue": "Japan focus",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1017/s1557466023028681",
+      "abstract": "Tsuyoshi Hasegawa, a US citizen who was born in Japan, has taught in both countries. Applying his specialized knowledge of Russian history to an analysis of the US decision to drop atomic bombs on Japan, he challenges the prevailing American view that the US decision to drop the atomic bombs on Hiroshima and Nagasaki was justified. The prevailing view is based on two premises: first, the use of the atomic bombs was the only option available to the US government to avoid launching a costly invasion of the Japanese homeland; and second, the atomic bombings had an immediate and direct impact on Japan's decision to surrender. Dr. Hasegawa rebuts both assumptions. He also assesses a third \u2013 and often hidden \u2013 justification for dropping the bombs, namely, the American desire for revenge. He argues that, even before the atomic bombings, the United States had already crossed the moral high ground that it had held. He views the US use of atomic bombs as a war crime. But he asserts that this action must be understood in the context of Japan's responsibility for starting the war of aggression and committing atrocities in the Asia\u2013Pacific War.",
+      "references": [
+        "W1546791283",
+        "W4245295548",
+        "W7017454416"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4408533500"
+      ],
+      "search_rank": 2,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Conversation centered on the relative roles of the bombs and Soviet entry in Japan's surrender, rebutting the premise that the bombs had a direct, decisive impact.",
+      "cocitation": null,
+      "coupling": 0.15491933384829668,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7358,
+        "internal": 0.7,
+        "issr": 0.9262,
+        "cocitation": 0.8525
+      },
+      "ranks": {
+        "relevance": 2,
+        "citations": 7,
+        "internal": 6,
+        "issr": 1,
+        "cocitation": 4
+      },
+      "ranks_before": {
+        "relevance": 2,
+        "citations": 6,
+        "internal": 5,
+        "issr": 1,
+        "cocitation": 3
+      }
+    },
+    {
+      "id": "W4408501321",
+      "title": "What role did the atomic bombings of Hiroshima and Nagasaki and Soviet entry into the war play in Japan's decision to surrender in the Pacific War? Conversations with Tsuyoshi Hasegawa",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Hibiki Yamaguchi",
+        "Fumihiko Yoshida",
+        "Radomir Compel"
+      ],
+      "venue": "Japan focus",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1017/s1557466019015547",
+      "abstract": "Tsuyoshi Hasegawa, a US citizen who was born in Japan, has taught in both countries. Applying his specialized knowledge of Russian history to an analysis of the US decision to drop atomic bombs on Japan, he challenges the prevailing American view that the US decision to drop the atomic bombs on Hiroshima and Nagasaki was justified. The prevailing view is based on two premises: first, the use of the atomic bombs was the only option available to the US government to avoid launching a costly invasion of the Japanese homeland; and second, the atomic bombings had an immediate and direct impact on Japan's decision to surrender. Dr. Hasegawa rebuts both assumptions. He also assesses a third \u2013 and often hidden \u2013 justification for dropping the bombs, namely, the American desire for revenge. He argues that, even before the atomic bombings, the United States had already crossed the moral high ground that it had held. He views the US use of atomic bombs as a war crime. But he asserts that this action must be understood in the context of Japan's responsibility for starting the war of aggression and committing atrocities in the Asia\u2013Pacific War.",
+      "references": [
+        "W1546791283",
+        "W1972265109",
+        "W3217784215",
+        "W4245295548",
+        "W7017454416"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4408501321"
+      ],
+      "search_rank": 3,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Hasegawa interview explicitly framing Soviet entry alongside the bombs as the key question in Japan's surrender decision.",
+      "cocitation": null,
+      "coupling": 0.15491933384829668,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.9262,
+        "cocitation": 0.8525
+      },
+      "ranks": {
+        "relevance": 3,
+        "citations": 8,
+        "internal": 7,
+        "issr": 2,
+        "cocitation": 5
+      },
+      "ranks_before": {
+        "relevance": 3,
+        "citations": 8,
+        "internal": 6,
+        "issr": 2,
+        "cocitation": 4
+      }
+    },
+    {
+      "id": "W2310477347",
+      "title": "Reassessing crisis for Japanese surrender in WWII : propaganda leaflets, atomic bombs and soviet entry",
+      "year": 2016,
+      "type": "report",
+      "authors": [
+        "Alson Yun Hao Tan"
+      ],
+      "venue": "DR-NTU (Nanyang Technological University)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "This FYP focuses on the use of Allied propaganda leaflets in World War II as a lens to understand what compelled Japan to accept the terms of the Potsdam Declaration. By evaluating the leaflets as primary sources, it can be deduced that the Allied propaganda offices had invested huge amount of resources into devising ways to instigate Japanese surrender on the ground level. However, traditional school of thought has always attributed the use of atomic bombs in Hiroshima and Nagasaki, as the fundamental reason that led to the capitulation of the Japanese war cabinet. This paper rejects this commonly accepted historiography that is tainted with a US triumphal narrative. Instead, it is more credible to assert that the Soviet Union\u2019s entry into the Pacific War had played a more important role in forcing Japanese surrender than previously thought. It was the key reason that compelled a divisive Japanese War Cabinet to finally come to terms with their inevitable defeat. This was because, unlike the atomic bombs, the Soviet entry into the Pacific War created a state of crisis that demanded the necessity to end the war.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2310477347"
+      ],
+      "search_rank": 11,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly argues that Soviet entry into the Pacific War, not the atomic bombs, created the crisis that forced Japan's surrender.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7762,
+        "cocitation": 0.8525
+      },
+      "ranks": {
+        "relevance": 4,
+        "citations": 9,
+        "internal": 8,
+        "issr": 6,
+        "cocitation": 6
+      },
+      "ranks_before": {
+        "relevance": 4,
+        "citations": 9,
+        "internal": 7,
+        "issr": 5,
+        "cocitation": 5
+      }
+    },
+    {
+      "id": "W7137563624",
+      "title": "The Specter of Revolution: The Domestic Sources of Japan's Decision to Surrender",
+      "year": 2005,
+      "type": "article",
+      "authors": [
+        "Jeremy A. Yellen"
+      ],
+      "venue": "ResearchWorks at the University of Washington (University of Washington)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Japan took a bold gamble in initiating the Pacific War against the United States, an adversary that possessed a potential strength many times that of Japan. Though Japan initially succeeded in conquering a large portion of the Asia-Pacific, in the long run the gamble failed to pay off. By 1944, it had become clear that the Japanese Empire could not muster the wherewithal to match the United States' war machine. But the Japanese persisted in the war - no matter how steeply the scales of war tipped against them - until a large portion of the home islands were destroyed and the nation's industrial capacity was crippled. It took an intervention by the Emperor in mid-August 1945, after the atomic bombings of Hiroshima and Nagasaki and the Soviet declaration of war against Japan to bring about a Japanese decision to surrender. With such military power arrayed against Japan, it is no wonder that scholarly treatment of Japan's decision to surrender highlight mainly the adverse military situation. Special emphasis has been placed on a wide variety of military issues, from the strategic bombing campaign to the naval blockade, the atomic bombings that obliterated Hiroshima and Nagasaki, and the shock of the Soviet entry into the Pacific War. Even Robert J.C. Butow's seminal work, Japan's Decision to Surrender, which has long been regarded the traditional interpretation of the end of the Pacific War, implicity emphasizes the military dimensions of the political decision to surrender. Butow argues that the worsening military situation divided the wartime ruling elite into a hardliner faction that wanted to fight to the finish and a peace faction that pressed for a prompt end to the hostilities; it took the atomic bombings and the Soviet entry to create an atmosphere where the Emperor could intervene to end the war. These interpretations shed light on the decision to surrender. But by focusing on the foreign dimension of the political decision to end the war while excluding a broader analysis of the domestic dimension, Butow and others only tell one, albeit critical, portion of the story. The military situation was not the Japanese leaders' only concern by 1945. As the war became a desperate struggle for Japan, many key decision-makers began to perceive that they were fighting a losing battle on two fronts: foreign and domestic. On the foreign front, the Japanese military's fighting power and discipline steadily deteriorated in the face of Anglo-American might. The only way to counter the steady stream of military losses, military leaders reasoned, was to engage in Ketsu-Go, an all-out decisive battle for the homeland. On the domestic front, many elites were increasingly worried about both a communist fifth column waiting to destroy the kokutai (national polity) from within and a deteriorating national morale that could be mobilized for the same purpose. Their only means of dealing with these fears of social revolution was to arrest increasing numbers of subversives for promoting \u2018dangerous thoughts,' but as we shall see, this had the opposite effect of making the elites feel more apprehensive. Scholarly works that deal with Japanese leaders' concerns for the foreign front abound. Conversely, the fear of Japan;s domestic situation as a motivation factor for capitulation has been left relatively unexplored.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7137563624"
+      ],
+      "search_rank": 30,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines Japan's 1945 surrender decision and argues domestic factors\u2014the specter of revolution\u2014beyond the bombs and Soviet entry drove it.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7762,
+        "cocitation": 0.8525
+      },
+      "ranks": {
+        "relevance": 8,
+        "citations": 10,
+        "internal": 10,
+        "issr": 7,
+        "cocitation": 7
+      },
+      "ranks_before": {
+        "relevance": 8,
+        "citations": 10,
+        "internal": 9,
+        "issr": 6,
+        "cocitation": 6
+      }
+    },
+    {
+      "id": "W2995737853",
+      "title": "The Japanese Approach to the End of the Pacific War",
+      "year": 2000,
+      "type": "report",
+      "authors": [
+        "Atsuo Hirano"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.15760/etd.7172",
+      "abstract": "Before World War II ended with the Japanese surrender to the Allied Nations on August 15, 1945, the United States dropped the atomic bomb on a Japanese city of Hiroshima. For fifty years, the question of whether the atomic bomb was necessary to end the war has been discussed by historians and journalists. The purpose of this thesis is to clarify the Japanese situation in the spring and summer of 1945 by reading the statements and ideas of the Japanese Emperor, government officials and military officers at the time. Since the Japanese Emperor was believed to have played a significant role in ending the war, it is necessary to examine his power and the nature of his decision making. Also, the Japanese Army still wielded significant influence on the Japanese government, it is indispensable to examine what the Army men thought and said at the time. In the final stage of the war, the Japanese leadership came to realize that the retention of the Imperial System would be the only demand from the Allied Nations they could insist on. The American leadership knew this circumstance in Japan, and thought that the war could be ended by giving the Japanese the assurance of retaining the Emperor. After the May 8th German surrender, the Japanese feared the Soviet entry into the war against Japan. They knew that Japan could not fight against all the world. Also, the Japanese feared the spread of communism through Soviet advance toward Japan. So the Japanese asked for the Soviet maintenance of neutrality and mediation in the war. Even when the Japanese were asking for the Soviet mediation, they had the alternative plan of asking for the direct negotiation with the United States in case the Soviet route was to be closed. Through considering all these factors, it is concluded that in the summer of 1945 the Japanese were unable to continue the war and were seeking a way to end the war.",
+      "references": [
+        "W2151970061",
+        "W2802144962",
+        "W4300053160"
+      ],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2995737853"
+      ],
+      "search_rank": 32,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines Japanese leaders' end-of-war decision-making, questions whether the bomb was necessary, and stresses Soviet entry and the Imperial-system issue.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7762,
+        "cocitation": 0.8525
+      },
+      "ranks": {
+        "relevance": 9,
+        "citations": 11,
+        "internal": 11,
+        "issr": 8,
+        "cocitation": 8
+      },
+      "ranks_before": {
+        "relevance": 9,
+        "citations": 11,
+        "internal": 10,
+        "issr": 7,
+        "cocitation": 7
+      }
+    },
+    {
+      "id": "W2349495279",
+      "title": "Far East Strategy of the US and the USSR in the Pacific Battlefield and Japan's Surrender\u2014\u2014Concurrent Talk about the Reason of Japan's Surrender",
+      "year": 2011,
+      "type": "article",
+      "authors": [
+        "Yan Jing"
+      ],
+      "venue": "Journal of Xichang College",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "During the latter stage of World War II,in the light of the special status of the Far East in the Postwar World,the US and the USSR had their own axes to grind in the Pacific theater. The Japanese Government declared that they would tak eMokusatsu to The Potsdam Declaration. The US dropped two atomic bombs on Japan immediately. The Soviet Union sent troops to northeastern China,dealing a crushing blow to the Kwantung Army of Japan. Then Japan surrendered. Unsuccessful fighting,failure of diplomacy,the double crisis of domestic politics and economy,these were all reality factors that led to Japan's surrender,while the sense of hierarchy of the Japanese nation and the reservation of the Emperor of Japan were the reasonable factors.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2349495279"
+      ],
+      "search_rank": 38,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Explicitly analyzes multiple causes of Japan's surrender\u2014Soviet entry, military and diplomatic failure, and domestic crisis\u2014beyond the atomic bombs.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7762,
+        "cocitation": 0.8525
+      },
+      "ranks": {
+        "relevance": 10,
+        "citations": 12,
+        "internal": 12,
+        "issr": 9,
+        "cocitation": 9
+      },
+      "ranks_before": {
+        "relevance": 10,
+        "citations": 12,
+        "internal": 11,
+        "issr": 8,
+        "cocitation": 8
+      }
+    },
+    {
+      "id": "W7225326554",
+      "title": "Japan's Strategy for Surrender",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Yukiko Koshiro"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4324/9781003208495-28",
+      "abstract": "In the last phase of the Second World War, Imperial Japan\u2019s leaders debated whether to surrender to the United States before or after an expected invasion of Manchukuo and Korea by the Soviet Union. Until the defeat of Germany, a de facto armistice existed between Japan and the Soviets, but it was unlikely to hold. Crafting a strategy for surrender was intended to preserve some degree of Imperial Japanese influence on the Asian continent in the future world order\u2014and possibly secure concessions toward retaining imperial possession\u2014by playing off the two Allies against each other. Amidst contending views and despite the atomic bombings, Japan waited until the Soviet declaration of war to surrender. Although this strategy failed to retain Japan\u2019s pre-war possessions, it may have preserved the emperor\u2019s position as head of state.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7225326554"
+      ],
+      "search_rank": 41,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Directly examines Japan's surrender strategy, arguing Japan waited for the Soviet declaration of war despite the atomic bombs, emphasizing internal decision-making and Soviet entry.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7762,
+        "cocitation": 0.8525
+      },
+      "ranks": {
+        "relevance": 11,
+        "citations": 13,
+        "internal": 13,
+        "issr": 10,
+        "cocitation": 10
+      },
+      "ranks_before": {
+        "relevance": 11,
+        "citations": 13,
+        "internal": 12,
+        "issr": 9,
+        "cocitation": 9
+      }
+    },
+    {
+      "id": "W3006253917",
+      "title": "Five Things You'd Want to Know in Explaining Japan's Surrender in 1945",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Sheldon M. Garon",
+        "Yukiko Koshiro"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "To most Americans, it is perfectly obvious that the two atomic bombs ended World War II. Yet at least four other developments helped persuade Japanese leaders to surrender. The Soviet Union\u2019s entry into the war against Japan on August 8 may have been more decisive, some historians argue. However, the other three factors are rarely discussed. The Allied blockade increasingly deprived the Japanese home front of food and fuel. In its final phase called \u201cOperation Starvation\u201d, the U.S. aerial mining campaign stopped nearly all food imports, resulting in widespread malnutrition. Nor have historians fully considered the expansion of the U.S. firebombing campaign to nearly 60 small and medium cities during summer 1945. Bombing and food shortages led millions to flee the cities, crippling Japan\u2019s capacity to wage total war. Finally, Japanese officials and industrialists closely followed the recent defeat of Nazi Germany, which had fought to the finish. Influential elites passionately wished to avoid a similar Allied invasion, and they pressed top leaders to end the war before Japan\u2019s infrastructure and its people were obliterated.",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W3006253917"
+      ],
+      "search_rank": 49,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Explicitly argues that factors beyond the atomic bombs, including Soviet entry, blockade, firebombing, and the German defeat example, persuaded Japan to surrender.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.7,
+        "internal": 0.7,
+        "issr": 0.7762,
+        "cocitation": 0.8525
+      },
+      "ranks": {
+        "relevance": 12,
+        "citations": 14,
+        "internal": 14,
+        "issr": 11,
+        "cocitation": 11
+      },
+      "ranks_before": {
+        "relevance": 12,
+        "citations": 14,
+        "internal": 13,
+        "issr": 10,
+        "cocitation": 10
+      }
+    },
+    {
+      "id": "W606957726",
+      "title": "The end of the Pacific war : reappraisals",
+      "year": 2007,
+      "type": "book",
+      "authors": [
+        "\u6bc5 \u9577\u8c37\u5ddd"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 11,
+      "doi": null,
+      "abstract": "Over sixty years after the end of the Pacific War, the United States and Japan have still not come to terms with the consequences; despite their postwar alliance, memories of Pearl Harbor and Hiroshima-Nagasaki continue to remind that the decision to drop the bomb remains a contentious issue. While many Americans believe the bombing directly influenced Japan's decision to surrender, the bombing's impact on Japan's decision making, as well as the role of the Soviet Union, have yet to be fully explored. This book offers state-of-the-art reinterpretations of the reasons for Japan's decision to surrender: Which was the critical factor, the atomic bombing of Hiroshima and Nagasaki, or the Soviet Union's entry into the war? Writing from the perspective of three different nationalities and drawing on newly available documents from Japan, the United States, and the former Soviet Union, five distinguished historians review the evidence and the arguments-and agree to disagree. The contributors are Barton J. Bernstein, Richard Frank, Sumio Hatano, Tsuyoshi Hasegawa, and David Holloway.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W606957726"
+      ],
+      "search_rank": 17,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Edited volume of reappraisals directly debating whether the atomic bombs or Soviet entry was the critical factor in Japan's surrender.",
+      "cocitation": 0.03042328042328042,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.781,
+        "internal": 0.7,
+        "issr": 0.7759,
+        "cocitation": 0.8519
+      },
+      "ranks": {
+        "relevance": 7,
+        "citations": 6,
+        "internal": 9,
+        "issr": 12,
+        "cocitation": 12
+      },
+      "ranks_before": {
+        "relevance": 7,
+        "citations": 4,
+        "internal": 8,
+        "issr": 11,
+        "cocitation": 11
+      }
+    },
+    {
+      "id": "W2238732337",
+      "title": "The Atomic Bombs and the Soviet Invasion: What Drove Japan's Decision to Surrender?",
+      "year": 2007,
+      "type": "article",
+      "authors": [
+        "Tsuyoshi Hasegawa"
+      ],
+      "venue": "Japan focus",
+      "venue_type": "journal",
+      "citations": 11,
+      "doi": "https://doi.org/10.1017/s1557466007021742",
+      "abstract": "Almost immediately following the end of World War II, Americans began to question the use of the atomic bomb and the circumstances surrounding the end of the Pacific War. More than half a century later, books and articles on the atomic bomb still provoke storms of debate among readers and the use of atomic weapons remains a sharply contested subject. As the 1995 controversy over the Enola Gay exhibit at the Smithsonian's National Air and Space Museum revealed, the issues connected with the dropping of the bombs on Hiroshima and Nagasaki continue to touch a sensitive nerve in Americans. Among scholars, disagreement remains no less heated. But, on the whole, this debate has been strangely parochial, centering almost exclusively on how the U.S. leadership made the decision to drop the bombs.",
+      "references": [
+        "W2111109050"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2238732337"
+      ],
+      "search_rank": 1,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Hasegawa directly compares the atomic bombs and the Soviet invasion as drivers of Japan's surrender decision, explicitly challenging the bombs-only narrative.",
+      "cocitation": 0.029982363315696647,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.781,
+        "internal": 0.7,
+        "issr": 0.7748,
+        "cocitation": 0.8497
+      },
+      "ranks": {
+        "relevance": 1,
+        "citations": 5,
+        "internal": 5,
+        "issr": 13,
+        "cocitation": 13
+      },
+      "ranks_before": {
+        "relevance": 1,
+        "citations": 3,
+        "internal": 4,
+        "issr": 12,
+        "cocitation": 12
+      }
+    },
+    {
+      "id": "W2587240249",
+      "title": "Racing the enemy: Stalin, Truman, and the surrender of Japan",
+      "year": 2006,
+      "type": "book-review",
+      "authors": [],
+      "venue": "Choice Reviews Online",
+      "venue_type": "journal",
+      "citations": 13,
+      "doi": "https://doi.org/10.5860/choice.43-4179",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2587240249"
+      ],
+      "search_rank": 70,
+      "relevance": 1.0,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Hasegawa's Racing the Enemy directly examines Japan's 1945 surrender decision and argues Soviet entry into the war, not the atomic bombs, was the decisive factor.",
+      "cocitation": 0.023809523809523808,
+      "coupling": null,
+      "final": {
+        "relevance": 1.0,
+        "citations": 0.786,
+        "internal": 0.7,
+        "issr": 0.7594,
+        "cocitation": 0.8189
+      },
+      "ranks": {
+        "relevance": 14,
+        "citations": 3,
+        "internal": 15,
+        "issr": 14,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W4408534193",
+      "title": "Was There a Diplomatic Alternative? The Atomic Bombing and Japan's Surrender",
+      "year": 2021,
+      "type": "article",
+      "authors": [
+        "Jeremy Kuzmarov",
+        "Roger Peace"
+      ],
+      "venue": "Japan focus",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1017/s1557466021031429",
+      "abstract": "This article assesses the evidence for claims that the dropping of the atomic bombs were essential for securing Japan's surrender and offers an alternative interpretation.",
+      "references": [
+        "W1996703732",
+        "W2078676123",
+        "W7015858868"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4408534193"
+      ],
+      "search_rank": 5,
+      "relevance": 0.944,
+      "overall": 3,
+      "scores": [
+        3,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Directly challenges the claim that the bombs were essential to Japan's surrender and offers an alternative, diplomatic interpretation.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.944,
+        "citations": 0.6608,
+        "internal": 0.6608,
+        "issr": 0.737,
+        "cocitation": 0.8133
+      },
+      "ranks": {
+        "relevance": 15,
+        "citations": 15,
+        "internal": 16,
+        "issr": 15,
+        "cocitation": 15
+      },
+      "ranks_before": {
+        "relevance": 13,
+        "citations": 15,
+        "internal": 14,
+        "issr": 13,
+        "cocitation": 13
+      }
+    },
+    {
+      "id": "W4236200094",
+      "title": "Compelling Japan\u2019s Surrender Without the Abomb, Soviet Entry, or Invasion: Reconsidering the US Bombing Survey\u2019s Early-Surrender Conclusions",
+      "year": 2007,
+      "type": "book-chapter",
+      "authors": [
+        "Barton J. Bernstein"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4324/9781315237145-17",
+      "abstract": "In August 1945, even after the atomic bombings and Soviet entry, as the Suzuki government moved toward surrender, some military men outside Tokyo had pushed for a last battle, perhaps partly to undercut the peace move. When US Admiral William F. Halsey later read Toyoda's testimony, he found it supporting his own belief that the A-bomb had been unnecessary, that Soviet entry was not important, and that the planned invasion of Kyushu would have been avoided. On 11 December, Hisatsune Sakomizu, the Chief Cabinet Secretary in the Suzuki government, was interrogated. His answers stressed the role of the A-bomb in producing Japan's surrender in mid-August 1945. The critical examination of the United States Strategic Bombing Survey (USSBS) early-surrender counterfactuals focuses primarily on the pre-November 1945 conclusion, which has been heavily used by analysts of the A-bomb decision, and only secondarily and briefly on the less interesting thesis about a pre-31 December 1945 surrender, which has seldom been employed by such analysts.",
+      "references": [],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4236200094"
+      ],
+      "search_rank": 22,
+      "relevance": 0.889,
+      "overall": 3,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Directly reconsiders what compelled Japan's surrender, critically examining A-bomb necessity claims, Soviet entry, and Japanese testimony, though its main target is the USSBS counterfactual.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.889,
+        "citations": 0.6223,
+        "internal": 0.6223,
+        "issr": 0.6985,
+        "cocitation": 0.7748
+      },
+      "ranks": {
+        "relevance": 16,
+        "citations": 18,
+        "internal": 18,
+        "issr": 18,
+        "cocitation": 16
+      },
+      "ranks_before": {
+        "relevance": 14,
+        "citations": 18,
+        "internal": 16,
+        "issr": 16,
+        "cocitation": 14
+      }
+    },
+    {
+      "id": "W2094867175",
+      "title": "Understanding the Atomic Bomb and the Japanese Surrender: Missed Opportunities, Little-Known Near Disasters, and Modern Memory",
+      "year": 1995,
+      "type": "article",
+      "authors": [
+        "Barton J. Bernstein"
+      ],
+      "venue": "Diplomatic History",
+      "venue_type": "journal",
+      "citations": 79,
+      "doi": "https://doi.org/10.1111/j.1467-7709.1995.tb00657.x",
+      "abstract": "",
+      "references": [
+        "W1988384611",
+        "W1990762147",
+        "W1998240939",
+        "W1999801495",
+        "W2013777160",
+        "W2019048088",
+        "W2030289398",
+        "W2059983366",
+        "W2078676123",
+        "W2142537475",
+        "W2145326714",
+        "W2319395161",
+        "W2319432681",
+        "W2321196255",
+        "W2322303885",
+        "W2322365157",
+        "W2329477530",
+        "W2332054035",
+        "W2335273588",
+        "W2335444134",
+        "W2415557577",
+        "W2796730481",
+        "W4254045218"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2094867175"
+      ],
+      "search_rank": 15,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Bernstein's analysis of the bomb and Japan's surrender emphasizes missed opportunities and multiple contributing factors, though the missing abstract leaves its exact claims less certain.",
+      "cocitation": 0.04807256235827664,
+      "coupling": 0.0374405100190511,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.6482,
+        "internal": 0.6554,
+        "issr": 0.6617,
+        "cocitation": 0.7454
+      },
+      "ranks": {
+        "relevance": 23,
+        "citations": 16,
+        "internal": 17,
+        "issr": 19,
+        "cocitation": 17
+      },
+      "ranks_before": {
+        "relevance": 21,
+        "citations": 5,
+        "internal": 15,
+        "issr": 17,
+        "cocitation": 15
+      }
+    },
+    {
+      "id": "W2176356635",
+      "title": "China's War of National Liberation and the Defeat of Imperialist Japan: The Soviet Role",
+      "year": 1985,
+      "type": "article",
+      "authors": [
+        "V. I. Achkasov",
+        "M. F. I\ufe20U\ufe21r\u02b9ev"
+      ],
+      "venue": "Soviet Studies in History",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.2753/rsh1061-1983240339",
+      "abstract": "Late summer and early fall of 1945 have passed into history as the time of Imperial Japan's collapse and the end of the Second World War. Japan's colonial empire, embracing enormous expanses of East and Southeast Asia, from northern China to the approaches of Australia, from Korea to the frontiers of India, fell to pieces. The Soviet armed forces dealt the decisive blow to the Japanese military machine, destroying in less than a month the million-man Kwantung Army in Manchuria and thereby precluding further Japanese military operations on the Asiatic continent. The Japanese government was compelled to capitulate.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2176356635"
+      ],
+      "search_rank": 59,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        3
+      ],
+      "excluded": false,
+      "why": "Argues the Soviet invasion and destruction of the Kwantung Army compelled Japan's capitulation, directly challenging the bombs-only narrative with the Soviet-entry explanation.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.5672,
+        "internal": 0.5446,
+        "issr": 0.6208,
+        "cocitation": 0.6971
+      },
+      "ranks": {
+        "relevance": 18,
+        "citations": 20,
+        "internal": 21,
+        "issr": 20,
+        "cocitation": 18
+      },
+      "ranks_before": {
+        "relevance": 16,
+        "citations": 20,
+        "internal": 19,
+        "issr": 19,
+        "cocitation": 18
+      }
+    },
+    {
+      "id": "W2155969788",
+      "title": "Japan's Decision to Surrender",
+      "year": 1968,
+      "type": "book-review",
+      "authors": [],
+      "venue": "International Affairs",
+      "venue_type": "journal",
+      "citations": 19,
+      "doi": "https://doi.org/10.1093/ia/44.1.160c",
+      "abstract": "Journal Article Japan's Decision to Surrender Get access Japan's Decision to Surrender. By Robert J.C. Butow Foreword by Edwin O. Reischauer Stanford, Calif.: Stanford University Press; London: Oxford University Press. 1967. 259 pp. Biblog. Index. (Stanford Paperback, 55.) $2.65. 21s. International Affairs, Volume 44, Issue 1, January 1968, Page 160, https://doi.org/10.1093/ia/44.1.160c Published: 01 January 1968",
+      "references": [],
+      "found_by": [
+        "title"
+      ],
+      "ids": [
+        "W2155969788"
+      ],
+      "search_rank": 45,
+      "relevance": 0.778,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        3
+      ],
+      "excluded": false,
+      "why": "Butow's classic study centers on internal Japanese decision-making behind the surrender, complicating a bombs-only account, though it predates the explicit revisionist debate.",
+      "cocitation": 0.026077097505668934,
+      "coupling": null,
+      "final": {
+        "relevance": 0.778,
+        "citations": 0.6422,
+        "internal": 0.5446,
+        "issr": 0.6097,
+        "cocitation": 0.6748
+      },
+      "ranks": {
+        "relevance": 17,
+        "citations": 17,
+        "internal": 20,
+        "issr": 21,
+        "cocitation": 19
+      },
+      "ranks_before": {
+        "relevance": 15,
+        "citations": 7,
+        "internal": 18,
+        "issr": 18,
+        "cocitation": 16
+      }
+    },
+    {
+      "id": "W2523236631",
+      "title": "Operation atomic candour",
+      "year": 1990,
+      "type": "article",
+      "authors": [
+        "Joseph Rotblat"
+      ],
+      "venue": "Physics World",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1088/2058-7058/3/2/31",
+      "abstract": "For the past four decades it had been axiomatically accepted that World War II was brought to an end, and half a million American lives saved, thanks to the dropping of the atom bombs on Hiroshima and Nagasaki. Doubts about this, however, were expressed quite early \u2013 Clement Attlee confirmed in 1946 that the Japanese were suing for peace well before the atom bombs were dropped. But it was only recently that new evidence came to light which seems to demolish this tenet of the nuclear age. Apparently, Japan was ready to surrender on the same terms as were later accepted \u2013 in May 1945, but President Harry Truman rejected these approaches, and deliberately prolonged the war until the atom bomb was ready and its devastating power demonstrated, for the purpose of making the Soviets more manageable.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2523236631"
+      ],
+      "search_rank": 7,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Explicitly challenges the axiom that the bombs ended the war by arguing Japan was suing for peace earlier, but focuses on Truman's prolongation of the war rather than analyzing Japan's decision.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5816,
+        "cocitation": 0.6579
+      },
+      "ranks": {
+        "relevance": 20,
+        "citations": 24,
+        "internal": 22,
+        "issr": 22,
+        "cocitation": 20
+      },
+      "ranks_before": {
+        "relevance": 18,
+        "citations": 22,
+        "internal": 20,
+        "issr": 20,
+        "cocitation": 19
+      }
+    },
+    {
+      "id": "W7141359862",
+      "title": "Ending the Pacific War",
+      "year": 2026,
+      "type": "book-chapter",
+      "authors": [
+        "Richard B. Frank"
+      ],
+      "venue": "Wiley eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.1002/9781394208647.ch20",
+      "abstract": "Frank reexamines the end of the Second World War in the Pacific, focusing on the atomic bombings of Hiroshima and Nagasaki. Drawing on newly available sources\u2014Soviet archives, declassified Japanese radio intelligence, and U.S. records\u2014he challenges both the \u201cPatriotic Orthodoxy\u201d and revisionist interpretations. He explores debates over unconditional surrender, casualty estimates, Japanese diplomatic strategy, and decoded communications. Frank reveals that Japan sought to preserve imperial authority, the Soviets were preparing to invade, and surrender was neither total nor immediate. His work enriches historiography by grounding contested narratives in newly uncovered evidence, offering a more complex understanding of Japan's road to surrender.",
+      "references": [
+        "W59940654",
+        "W560877300",
+        "W1546791283",
+        "W1557413049",
+        "W1607656367",
+        "W2121771587",
+        "W2142537475",
+        "W2158292685",
+        "W7017454416",
+        "W7047609235"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7141359862"
+      ],
+      "search_rank": 8,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Reexamines Japan's road to surrender using multiple factors, but challenges both orthodox and revisionist views rather than specifically revising the bombs-only narrative.",
+      "cocitation": null,
+      "coupling": 0.13435082785885813,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.7117,
+        "cocitation": 0.6579
+      },
+      "ranks": {
+        "relevance": 21,
+        "citations": 25,
+        "internal": 23,
+        "issr": 16,
+        "cocitation": 21
+      },
+      "ranks_before": {
+        "relevance": 19,
+        "citations": 23,
+        "internal": 21,
+        "issr": 14,
+        "cocitation": 20
+      }
+    },
+    {
+      "id": "W2947952256",
+      "title": "Can the Atomic Bombings on Japan Be Justified? A Conversation with Dr. Tsuyoshi Hasegawa",
+      "year": 2019,
+      "type": "article",
+      "authors": [
+        "Hibiki Yamaguchi",
+        "Fumihiko Yoshida",
+        "Radomir Compel"
+      ],
+      "venue": "Journal for Peace and Nuclear Disarmament",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1080/25751654.2019.1625112",
+      "abstract": "Tsuyoshi Hasegawa, a US citizen who was born in Japan, has taught in both countries. Applying his specialized knowledge of Russian history to an analysis of the US decision to drop atomic bombs on Japan, he challenges the prevailing American view that the US decision to drop the atomic bombs on Hiroshima and Nagasaki was justified. The prevailing view is based on two premises: first, the use of the atomic bombs was the only option available to the US government without launching a costly homeland invasion; and second, the atomic bombings had an immediate and direct impact on Japan\u2019s decision to surrender. Dr. Hasegawa rebuts both assumptions. He also sets out the third \u2013 and often hidden \u2013 justification for dropping the bombs, namely, America\u2019s sense of revenge. He argues that, even before the atomic bombings, the United States had already crossed the moral high ground that it had held. He views the US use of atomic bombs to be a war crime. But he asserts that this action must be understood in the context of Japan\u2019s responsibility for starting the war of aggression and committing atrocities in the Asia\u2013Pacific War.",
+      "references": [
+        "W3217784215",
+        "W4245295548",
+        "W4300987865",
+        "W7034822542"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W2947952256"
+      ],
+      "search_rank": 10,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        2,
+        3,
+        2
+      ],
+      "excluded": false,
+      "why": "Hasegawa rebuts the premise that the bombs directly caused Japan's surrender, but the piece is framed around the moral justification of the bombings.",
+      "cocitation": null,
+      "coupling": 0.12264812168246181,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5506,
+        "internal": 0.5054,
+        "issr": 0.7004,
+        "cocitation": 0.6579
+      },
+      "ranks": {
+        "relevance": 22,
+        "citations": 22,
+        "internal": 24,
+        "issr": 17,
+        "cocitation": 22
+      },
+      "ranks_before": {
+        "relevance": 20,
+        "citations": 19,
+        "internal": 22,
+        "issr": 15,
+        "cocitation": 21
+      }
+    },
+    {
+      "id": "W1969780812",
+      "title": "Racing the Enemy: Stalin, Truman, and the Surrender of Japan",
+      "year": 2007,
+      "type": "book-review",
+      "authors": [
+        "Ralph B. Levering"
+      ],
+      "venue": "Journal of American History",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.2307/25094908",
+      "abstract": "This is an important book, but it is also deeply flawed in its argumentation and unconvincing in its central argument relating to U.S. policy. It is important, first, because of its fascinating, contentious subject: how and why Japanese leaders slowly and reluctantly moved toward surrendering in the summer of 1945, and how the words and actions of U.S. and Soviet leaders contributed to the decision reached on August 14, 1945 (Japanese time) and announced the next day. It also is important for its groundbreaking, highly persuasive analysis of Japan's relations with the Soviet Union in 1945, based largely on primary sources from both nations. To summarize a detailed, nuanced argument: many Japanese leaders na\u00efvely wanted Russia\u2014which was neutral until August 9\u2014to help end the Pacific war on terms at least somewhat favorable to Japan; Soviet officials, while giving the impression of openness to Japanese initiatives and implying a desire to maintain neutrality, secretly intended to join the war in order to seize as much territory as possible. In the book's most original chapter, Tsuyoshi Hasegawa details the Soviet military campaigns against Japanese forces\u2014and the lands occupied\u2014during the three weeks after Japan's surrender on August 15. Finally, this book is important because Hasegawa argues persuasively that, to most Japanese leaders, the unexpected Soviet entry into the war was at least as significant as the dropping of the atomic bombs in precipitating the decision to surrender.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W1969780812"
+      ],
+      "search_rank": 16,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "A review of Hasegawa's book that engages with the argument that Soviet entry was at least as significant as the bombs, but is not itself original research.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.5054,
+        "internal": 0.5054,
+        "issr": 0.5816,
+        "cocitation": 0.6579
+      },
+      "ranks": {
+        "relevance": 24,
+        "citations": 26,
+        "internal": 25,
+        "issr": 23,
+        "cocitation": 23
+      },
+      "ranks_before": {
+        "relevance": 22,
+        "citations": 24,
+        "internal": 23,
+        "issr": 21,
+        "cocitation": 22
+      }
+    },
+    {
+      "id": "W2111109050",
+      "title": "Compelling Japan's surrender without the a\u2010bomb, soviet entry, or invasion: Reconsidering the us bombing survey's early\u2010surrender conclusions",
+      "year": 1995,
+      "type": "article",
+      "authors": [
+        "Barton J. Bernstein"
+      ],
+      "venue": "Journal of Strategic Studies",
+      "venue_type": "journal",
+      "citations": 12,
+      "doi": "https://doi.org/10.1080/01402399508437595",
+      "abstract": "(1995). Compelling Japan's surrender without the a\u2010bomb, soviet entry, or invasion: Reconsidering the us bombing survey's early\u2010surrender conclusions. Journal of Strategic Studies: Vol. 18, No. 2, pp. 101-148.",
+      "references": [
+        "W649392532",
+        "W1557413049",
+        "W1966472532",
+        "W1972181371",
+        "W1981650991",
+        "W1988384611",
+        "W2019048088",
+        "W2138747545",
+        "W2142537475",
+        "W2322365157",
+        "W2331894117",
+        "W2727392170",
+        "W2796730481",
+        "W4207061679",
+        "W7015287269",
+        "W7018876106"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2111109050",
+        "W4242616465"
+      ],
+      "search_rank": 4,
+      "relevance": 0.722,
+      "overall": 2,
+      "scores": [
+        3,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines what compelled Japan's surrender and whether the bombs were necessary, but centers on reassessing the USSBS early-surrender claim rather than proposing Soviet or internal alternatives.",
+      "cocitation": 0.02441421012849584,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.722,
+        "citations": 0.589,
+        "internal": 0.7431,
+        "issr": 0.5663,
+        "cocitation": 0.6273
+      },
+      "ranks": {
+        "relevance": 19,
+        "citations": 19,
+        "internal": 4,
+        "issr": 24,
+        "cocitation": 24
+      },
+      "ranks_before": {
+        "relevance": 17,
+        "citations": 16,
+        "internal": 3,
+        "issr": 22,
+        "cocitation": 24
+      }
+    },
+    {
+      "id": "W2121771587",
+      "title": "The Shock of the Atomic Bomb and Japan's Decision to Surrender: A Reconsideration",
+      "year": 1998,
+      "type": "article",
+      "authors": [
+        "Sadao Asada"
+      ],
+      "venue": "Pacific Historical Review",
+      "venue_type": "journal",
+      "citations": 61,
+      "doi": "https://doi.org/10.2307/3641184",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2121771587"
+      ],
+      "search_rank": 13,
+      "relevance": 0.444,
+      "overall": 1,
+      "scores": [
+        3,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Closely examines Japan's 1945 surrender decision but argues the atomic bombs were the decisive shock, largely defending rather than challenging the bomb-centric view.",
+      "cocitation": 0.0582010582010582,
+      "coupling": null,
+      "final": {
+        "relevance": 0.444,
+        "citations": 0.4453,
+        "internal": 0.6108,
+        "issr": 0.4561,
+        "cocitation": 0.6014
+      },
+      "ranks": {
+        "relevance": 31,
+        "citations": 27,
+        "internal": 19,
+        "issr": 31,
+        "cocitation": 25
+      },
+      "ranks_before": {
+        "relevance": 28,
+        "citations": 21,
+        "internal": 17,
+        "issr": 25,
+        "cocitation": 17
+      }
+    },
+    {
+      "id": "W3041070882",
+      "title": "Understanding the Atomic Bomb and the Japanese Surrender: Missed Opportunities, Little-Known Near Disasters, and Modern Memory",
+      "year": 2013,
+      "type": "book-chapter",
+      "authors": [
+        "Edward R. Beauchamp"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3041070882"
+      ],
+      "search_rank": 23,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Historiographical essay on the atomic bomb and Japanese surrender touching on missed opportunities, but with no abstract its treatment of alternative explanations is unclear.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.4277,
+        "internal": 0.4277,
+        "issr": 0.5039,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 26,
+        "citations": 28,
+        "internal": 27,
+        "issr": 27,
+        "cocitation": 26
+      },
+      "ranks_before": {
+        "relevance": 24,
+        "citations": 26,
+        "internal": 25,
+        "issr": 26,
+        "cocitation": 25
+      }
+    },
+    {
+      "id": "W7154579999",
+      "title": "On the Proposition That the Atomic Bombings of Hiroshima and Nagasaki Led to Japan's Surrender and Saved Hundreds of Thousands of Lives",
+      "year": 2025,
+      "type": "article",
+      "authors": [
+        "A. Oganesyan"
+      ],
+      "venue": "International Affairs",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.65240/iaf.110194230",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7154579999"
+      ],
+      "search_rank": 26,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Directly interrogates the proposition that the bombings produced surrender and saved lives, but with no abstract its stance and any alternative explanations are unclear.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.4277,
+        "internal": 0.4277,
+        "issr": 0.5039,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 27,
+        "citations": 29,
+        "internal": 28,
+        "issr": 28,
+        "cocitation": 27
+      },
+      "ranks_before": {
+        "relevance": 25,
+        "citations": 27,
+        "internal": 26,
+        "issr": 27,
+        "cocitation": 26
+      }
+    },
+    {
+      "id": "W2558961732",
+      "title": "The Nearly Established but Collapsed Consensus on the Atomic Bombings of Japan: A Historiographical Essay",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Yasuhiro Yamada"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "This paper aims to survey literature published in the past 70 years on the use of atomic bombs on Japan in 1945. By the end of the 1980s, 15 years after the three major lines of interpretation of atomic bombings of Japan appeared, many, if not all, historians seemed to come to agree on the middle ground which reflected all the three lines of interpretation. However, in the1990s and after, the consensus among historians collapsed and historians have engaged themselves in heated debates on three issues related to the use of the atomic bomb: (1) the casualty estimates for the planned invasion of Japan, (2) why U. S. President Truman did not promise to the Japanese government of the retention of the emperor in the Potsdam Proclamation, and (3) how the U.S. decision makers evaluated the consequences of the Soviet entry into the war against Japan. Now at the end of 2015, the consensus seems to be something remote. In the meantime, historians have managed to present new lines of interpretation and new perspectives on some points before the 70th anniversary of the atomic bombings of Japan arrived. \u300e\u5e83\u5cf6\u5e73\u548c\u79d1\u5b66\u300f37 (2015) pp. 19-31 ISSN0386-3565",
+      "references": [
+        "W627671662",
+        "W655871107",
+        "W1525636062",
+        "W1600645849",
+        "W1972124181",
+        "W1972873015",
+        "W1976812394",
+        "W1987982331",
+        "W1988384611",
+        "W2013280946",
+        "W2015234996",
+        "W2019048088",
+        "W2019773367",
+        "W2020003902",
+        "W2022636051",
+        "W2024514578",
+        "W2049618267",
+        "W2053588620",
+        "W2066837841",
+        "W2070346932",
+        "W2071552818",
+        "W2078676123",
+        "W2087642701",
+        "W2094867175",
+        "W2103493898",
+        "W2121771587",
+        "W2133399577",
+        "W2134434817",
+        "W2138747545",
+        "W2139472110",
+        "W2142537475",
+        "W2158292685",
+        "W2315198310",
+        "W2320587880",
+        "W2321196255",
+        "W2328296386",
+        "W2330140328",
+        "W2333704250",
+        "W2335711381",
+        "W2472637322",
+        "W2498297626",
+        "W2799955759",
+        "W2801356022",
+        "W2886052088"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2558961732"
+      ],
+      "search_rank": 29,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        1,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Historiographical survey of atomic-bomb debates including Soviet entry's role, though centered on the US decision rather than Japan's surrender decision.",
+      "cocitation": null,
+      "coupling": 0.02706944402038164,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.4277,
+        "internal": 0.4277,
+        "issr": 0.5301,
+        "cocitation": 0.5802
+      },
+      "ranks": {
+        "relevance": 28,
+        "citations": 30,
+        "internal": 29,
+        "issr": 25,
+        "cocitation": 28
+      },
+      "ranks_before": {
+        "relevance": 26,
+        "citations": 28,
+        "internal": 27,
+        "issr": 24,
+        "cocitation": 27
+      }
+    },
+    {
+      "id": "W2324970982",
+      "title": "Hiroshima in History and Memory",
+      "year": 1997,
+      "type": "article",
+      "authors": [
+        "Richard H. Minear",
+        "Michael J. Hogan"
+      ],
+      "venue": "Journal of Japanese Studies",
+      "venue_type": "journal",
+      "citations": 20,
+      "doi": "https://doi.org/10.2307/133140",
+      "abstract": "Illustrations Preface The authors 1. Hiroshima in history and memory: an introduction Michael J. Hogan 2. The decision to use the bomb: a historiographical update J. Samuel Walker 3. Understanding the atomic bomb and the Japanese surrender: missed opportunities, little-known near disasters and modern memory Barton J. Bernstein 4. Japan's delayed surrender: a reinterpretation Herbert P. Bix 5. The bombed: Hiroshimas and Nagasakis in Japanese memory John W. Dower 6. Exotic resonances: Hiroshima in American memory Paul Boyer 7. The quest for a peace culture: the A-bomb survivors' long struggle and the new movement for redressing foreign victims of Japan's war Seiitsu Tachibana 8. History, collective memory and the decision to use the bomb J. Samuel Walker 8. The Enola Gay controversy: history, memory and the politics of presentation Michael J. Hogan.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2324970982"
+      ],
+      "search_rank": 6,
+      "relevance": 0.667,
+      "overall": 2,
+      "scores": [
+        2,
+        2,
+        2
+      ],
+      "excluded": false,
+      "why": "Review of an edited volume whose chapters (Bix, Bernstein, Walker) engage the surrender debate, but it spans memory and politics well beyond challenging the bombs-only view.",
+      "cocitation": 0.018140589569160998,
+      "coupling": null,
+      "final": {
+        "relevance": 0.667,
+        "citations": 0.5661,
+        "internal": 0.4669,
+        "issr": 0.5122,
+        "cocitation": 0.5575
+      },
+      "ranks": {
+        "relevance": 25,
+        "citations": 21,
+        "internal": 26,
+        "issr": 26,
+        "cocitation": 29
+      },
+      "ranks_before": {
+        "relevance": 23,
+        "citations": 17,
+        "internal": 24,
+        "issr": 23,
+        "cocitation": 23
+      }
+    },
+    {
+      "id": "W2463376822",
+      "title": "Contemporary Scholarship and New Light on the A-bomb Decision",
+      "year": 2009,
+      "type": "article",
+      "authors": [
+        "Sean L. Malloy"
+      ],
+      "venue": "Historia scientiarum. Second series : international journal of the History of Science Society of Japan",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "This essay will offer an overview of the English-language scholarship on the American decision to use atomic bombs against Hiroshima and Nagasaki in August 1945 with a particular emphasis on recent works that seek to transcend the narrow and often bitter historiographical debate on this subject. The first fifty years of A-bomb historiography were dominated by a dispute between orthodox and revisionist historians who disagreed on the role of the bomb in ending the Pacific War and the importance of anti-Soviet factors in U.S. decision making. In the last 15 years, a number of scholars have sought to break the orthodox-revisionist deadlock by exploring new directions in A-bomb research. Two important trends chronicled in this article are the growth of a truly international history of the bomb and a closer integration of the history of science and technology with the political and military narrative of the A-bomb decision.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2463376822"
+      ],
+      "search_rank": 40,
+      "relevance": 0.556,
+      "overall": 2,
+      "scores": [
+        1,
+        2,
+        1
+      ],
+      "excluded": false,
+      "why": "Reviews the historiographical debate over the bomb's role in ending the Pacific War, but centers on the American decision rather than Japan's surrender.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.556,
+        "citations": 0.3892,
+        "internal": 0.3892,
+        "issr": 0.4654,
+        "cocitation": 0.5417
+      },
+      "ranks": {
+        "relevance": 30,
+        "citations": 32,
+        "internal": 33,
+        "issr": 30,
+        "cocitation": 30
+      },
+      "ranks_before": {
+        "relevance": 27,
+        "citations": 29,
+        "internal": 29,
+        "issr": 28,
+        "cocitation": 28
+      }
+    },
+    {
+      "id": "W2126157740",
+      "title": "Strategic Surrender: The Politics of Victory and Defeat",
+      "year": 1958,
+      "type": "book-review",
+      "authors": [
+        "Herbert Feis",
+        "Paul Kecskemeti"
+      ],
+      "venue": "The American Historical Review",
+      "venue_type": "journal",
+      "citations": 20,
+      "doi": "https://doi.org/10.1086/ahr/64.1.78",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2126157740"
+      ],
+      "search_rank": 63,
+      "relevance": 0.611,
+      "overall": 2,
+      "scores": [
+        2,
+        1,
+        2
+      ],
+      "excluded": false,
+      "why": "Examines the politics of surrender including Japan's 1945 decision and internal decision-making around surrender terms, though not primarily framed against the bomb-only view.",
+      "cocitation": 0.018140589569160998,
+      "coupling": null,
+      "final": {
+        "relevance": 0.611,
+        "citations": 0.5269,
+        "internal": 0.4277,
+        "issr": 0.473,
+        "cocitation": 0.5183
+      },
+      "ranks": {
+        "relevance": 29,
+        "citations": 23,
+        "internal": 30,
+        "issr": 29,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W2798458856",
+      "title": "The Pacific War, 1931-1945",
+      "year": 1978,
+      "type": "book",
+      "authors": [
+        "Sabur\u014d Ienaga"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 127,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2798458856"
+      ],
+      "search_rank": 60,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        1
+      ],
+      "excluded": false,
+      "why": "General survey of the Pacific War that covers the surrender and internal Japanese politics but does not focus on challenging the bomb-only explanation.",
+      "cocitation": 0.0491307634164777,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.3527,
+        "internal": 0.1946,
+        "issr": 0.3172,
+        "cocitation": 0.4399
+      },
+      "ranks": {
+        "relevance": 44,
+        "citations": 34,
+        "internal": 45,
+        "issr": 35,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W1604712688",
+      "title": "The surrender of Japan",
+      "year": 2004,
+      "type": "book",
+      "authors": [
+        "S. Woodburn Kirby",
+        "M. R. Roberts",
+        "G. T. Wards",
+        "N. L. Desoer"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1604712688"
+      ],
+      "search_rank": 27,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Official narrative history of Japan's surrender covering multiple factors but not framed as a challenge to the atomic-bomb explanation.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.2723,
+        "internal": 0.2723,
+        "issr": 0.3485,
+        "cocitation": 0.4248
+      },
+      "ranks": {
+        "relevance": 32,
+        "citations": 37,
+        "internal": 34,
+        "issr": 33,
+        "cocitation": 33
+      },
+      "ranks_before": {
+        "relevance": 29,
+        "citations": 35,
+        "internal": 30,
+        "issr": 30,
+        "cocitation": 29
+      }
+    },
+    {
+      "id": "W7130522536",
+      "title": "Learning from Truman's Decision: The Atomic Bomb and Japan's Surrender",
+      "year": 2006,
+      "type": "article",
+      "authors": [
+        "George P. Brown"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.65959/eaa.704",
+      "abstract": "A ugust 6 through 9 of 2005 marked the sixtieth anniversary of the atomic bombings of Hiroshima and Nagasaki. These bombings stand as a watershed event in modern history because they brought to a decisive conclusion the greatest and most devastating conflict in human history, and because they ushered in a new age, the era of nuclear weapons and the policies of \"massive retaliation\" and \"mutual assured destruction\"-which at the height of the cold war brought with them the very real potential for the destruction of modern civilization in a large-scale nuclear war. The decision to use the bomb has generated profound and continuing controversy among historians, military analysts, scientists, educators, and concerned citizens. Some have justified the bombings on the basis of military need or the imperatives of global power politics, while others condemn them as at best unnecessary and therefore tragic, and at worst as a wartime atrocity. The controversy ultimately hinges on whether the decision to use atomic weapons on Hiroshima and Nagasaki was based on military necessity or on political expedience. Like many important historical controversies, the analysis of the decision is complex and multifaceted, and requires a historical review of the situation in the summer of 1945. Germany surrendered on May 8, 1945 leaving Japan alone in an increasingly hopeless war against the United States and its allies. By the summer of 1945, most of Japan's navy was lying on the bottom of the Pacific Ocean, and its armies were scattered throughout the remnants of the country's short-lived empire. The Japanese army was bogged down in China, had been defeated in numerous costly island battles, and American forces were now aiming directly for the Japanese homeland. Okinawa had been lost to Japan in an enormously bloody battle in April, May, and June, and since March, waves of American bombers had relentlessly pounded and incinerated much of urban Japan. Deprived of overseas sources of oil, iron, coal, and even food, Japan's wartime economy was grinding to a halt: it could no longer produce ships or airplanes, and there was almost no aviation fuel left for the 6,000 to 8,000 airplanes that were held in reserve for final kamikaze attacks in defense of Japan's home islands. 1 By August, the Japanese people were reduced to near starvation, over 330,000 civilians had been killed in the air raids since March, with over 500,000 additional casualties, and millions more were made homeless by the fire bombings. The United States Strategic Bombing Survey Report revealed that from March through August, 104,000 tons of bombs had been dropped on sixty-six urban areas, destroying approximately forty percent of Japan's urban infrastructure.2 Despite the overwhelming evidence that defeat was inevitable, Japan's Prime Minister Suzuki apparently rejected the LEARNING FROM TRUMAN'S DECISION The Atomic Bomb and Japan's Surrender By George P. Brown Japan's Prime Minister Suzuki apparently rejected the Potsdam Declaration, an ultimatum calling for Japan's",
+      "references": [
+        "W2033182955",
+        "W2078676123",
+        "W4251037747"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W7130522536"
+      ],
+      "search_rank": 9,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Focuses on Truman's decision and the military-necessity-versus-politics controversy, not on revising the bombs-only account of Japan's surrender.",
+      "cocitation": null,
+      "coupling": 0.05555555555555555,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2331,
+        "internal": 0.2331,
+        "issr": 0.3631,
+        "cocitation": 0.3856
+      },
+      "ranks": {
+        "relevance": 34,
+        "citations": 42,
+        "internal": 35,
+        "issr": 32,
+        "cocitation": 34
+      },
+      "ranks_before": {
+        "relevance": 31,
+        "citations": 38,
+        "internal": 31,
+        "issr": 29,
+        "cocitation": 31
+      }
+    },
+    {
+      "id": "W2299558182",
+      "title": "Hiroshima and the Historians: History as Relative Truth",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "Kenneth B. Pyle"
+      ],
+      "venue": "Asia-Pacific Review",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.1080/13439006.2015.1107260",
+      "abstract": "As is clear from the historiography of the US decision to use the atomic bomb on Hiroshima, the judgments of historians are relative to the time, place, and perspective from which they are writing. There are four major schools of historical interpretation of the decision. First is the orthodox view that was offered by the participants in the decision. Second is the revisionist view of historians writing during the era of the Vietnam war who adopted a much more critical interpretation. Third is an interpretive school that gives weight to the Japanese role and responsibility. Finally, the author's view is found in a more long-range perspective that finds the momentum created by President Roosevelt's unconditional surrender policy as the decisive factor. This policy provoked unconditional resistance in the Japanese military. By 1945 the legacy of Roosevelt's policy was firmly embedded in American public opinion. Historians have reached no consensus among these different interpretive schools.",
+      "references": [],
+      "found_by": [
+        "keywords",
+        "meaning"
+      ],
+      "ids": [
+        "W2299558182"
+      ],
+      "search_rank": 25,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Historiography of the US decision to use the bomb; only lightly touches Japanese agency and the surrender-causation debate.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2783,
+        "internal": 0.2331,
+        "issr": 0.3093,
+        "cocitation": 0.3856
+      },
+      "ranks": {
+        "relevance": 35,
+        "citations": 36,
+        "internal": 36,
+        "issr": 36,
+        "cocitation": 35
+      },
+      "ranks_before": {
+        "relevance": 32,
+        "citations": 30,
+        "internal": 32,
+        "issr": 32,
+        "cocitation": 32
+      }
+    },
+    {
+      "id": "W1877000481",
+      "title": "Bombs Bursting in Air",
+      "year": 2013,
+      "type": "book-chapter",
+      "authors": [
+        "Mark Selden"
+      ],
+      "venue": "Palgrave Macmillan US eBooks",
+      "venue_type": "ebook platform",
+      "citations": 1,
+      "doi": "https://doi.org/10.1057/9781137364166_6",
+      "abstract": "This chapter assesses and compares the impact and historical significance of the firebombing and atomic bombing of Japanese cities in the history of both war and disaster. Japan\u2019s decision to surrender, pivoting on issues of firebombing and atomic bombing, Soviet entry into the war, and the origins of Soviet-American confrontation, is the most fiercely debated subject in twentieth-century American global history. The surrender issue, however, is addressed only in passing here. The focus is rather on the human and social consequences of the bombings, and their legacy in the history of warfare and historical memory in the long twentieth century. The first part provides an overview of the calculus that culminated in the final year of the war in a US strategy centered on the bombing of civilians and assesses its impact. The second part examines the bombing in Japanese and American collective memory including in history, literature, commemoration, and education. What explains the power of the designation of the postwar as the atomic era while the area bombing of civilians by fire and napalm, which would so profoundly shape the future of warfare in general and American wars in particular, would fade to virtual invisibility in Japanese, American, and global consciousness?",
+      "references": [
+        "W619273910",
+        "W640200747",
+        "W1492624026",
+        "W1530040340",
+        "W1530105334",
+        "W1548355340",
+        "W1976947715",
+        "W2006447358",
+        "W2010853404",
+        "W2131112736",
+        "W2614805446",
+        "W4206116391",
+        "W4241891074",
+        "W4410181666",
+        "W4410182022",
+        "W4410182827",
+        "W4410183233",
+        "W7026793956"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1877000481"
+      ],
+      "search_rank": 42,
+      "relevance": 0.333,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "The surrender debate and Soviet entry are mentioned only in passing; the focus is on the human consequences and memory of the bombings.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.333,
+        "citations": 0.2557,
+        "internal": 0.2331,
+        "issr": 0.3093,
+        "cocitation": 0.3856
+      },
+      "ranks": {
+        "relevance": 36,
+        "citations": 38,
+        "internal": 37,
+        "issr": 37,
+        "cocitation": 36
+      },
+      "ranks_before": {
+        "relevance": 33,
+        "citations": 34,
+        "internal": 33,
+        "issr": 33,
+        "cocitation": 33
+      }
+    },
+    {
+      "id": "W560877300",
+      "title": "The Columbia Guide to Hiroshima and the Bomb",
+      "year": 2007,
+      "type": "book",
+      "authors": [
+        "Michael G. Kort"
+      ],
+      "venue": "Columbia University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 38,
+      "doi": "https://doi.org/10.7312/kort13016",
+      "abstract": "Few aspects of American military history have been as vigorously debated as Harry Truman's decision to use atomic bombs against Japan. In this carefully crafted volume, Michael Kort describes the wartime circumstances and thinking that form the context for the decision to use these weapons, surveys the major debates related to that decision, and provides a comprehensive collection of key primary source documents that illuminate the behavior of the United States and Japan during the closing days of World War II. Kort opens with a summary of the debate over Hiroshima as it has evolved since 1945. He then provides a historical overview of thye events in question, beginning with the decision and program to build the atomic bomb. Detailing the sequence of events leading to Japan's surrender, he revisits the decisive battles of the Pacific War and the motivations of American and Japanese leaders. Finally, Kort examines ten key issues in the discussion of Hiroshima and guides readers to relevant primary source documents, scholarly books, and articles.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W560877300"
+      ],
+      "search_rank": 55,
+      "relevance": 0.389,
+      "overall": 1,
+      "scores": [
+        2,
+        1,
+        1
+      ],
+      "excluded": false,
+      "why": "Guide surveys events leading to Japan's surrender and the scholarly debates, but does not itself challenge the bombs-centered narrative.",
+      "cocitation": 0.020861678004535145,
+      "coupling": null,
+      "final": {
+        "relevance": 0.389,
+        "citations": 0.3917,
+        "internal": 0.4223,
+        "issr": 0.3244,
+        "cocitation": 0.3765
+      },
+      "ranks": {
+        "relevance": 33,
+        "citations": 31,
+        "internal": 31,
+        "issr": 34,
+        "cocitation": 37
+      },
+      "ranks_before": {
+        "relevance": 30,
+        "citations": 25,
+        "internal": 28,
+        "issr": 31,
+        "cocitation": 30
+      }
+    },
+    {
+      "id": "W650604044",
+      "title": "The atomic bomb in history and memory",
+      "year": 2003,
+      "type": "book",
+      "authors": [
+        "Walter L. Hixson"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 3,
+      "doi": null,
+      "abstract": "Bernstein, Barton J. Understanding the Atomic Bomb and the Japanese Surrender: Missed Opportunities, Little-Known Near Disasters, and Modern Memory. Diplomatic History 19 (Spring 1995). Bix, Herbert P. Japan's Delayed Surrender: A Reinterpretation. Diplomatic History 19 (Spring 1995). Pape, Robert A. Why Japan Surrendered. International Security (Fall 1993). Goldberg, Stanley. Racing to the Finish: The Decision to Bomb Hiroshima and Nagasaki. The Journal of American-East Asian Relations 3 (Summer 1995). Miles, Rufus E., Jr. Hiroshima: The Strange Myth of Half a Million Lives Saved. International Security 9 (Fall 1985). Mohan, Uday and Tree, Sanho Hiroshima, the American Media, and the Construction of Conventional Wisdom. The Journal of American-East Asian Relations 3 (Summer 1995). Marshall, Robert. The Atomic Bomb-and the Lag in Historical Understanding. Intelligence and National Security 6 (April 1991). Burnham, Alexander. Okinawa, Harry Truman, and the Atomic Bomb. The Virginia Quarterly Review (Summer 1995). Walker, J. Samuel. History, Collective Memory, and the Decision to Use the Bomb. Diplomatic History 19 (Spring 1995). Minear, Richard H. Atomic Holocaust, Nazi Holocaust. Diplomatic History 19 (Spring 1995). Dower, John W. Triumphal and Tragic Narratives of the War in Asia. The Journal of American History 81 (December 1995). Boyer, Paul. Exotic Resonances: Hiroshima in American Memory. Diplomatic History 19 (Spring 1995). Burnham, Alexander. Okinawa, Harry Truman, and the Atomic Bomb. Virginia Quarterly Review 71 (Summer 1995). Coox, Alvin D. The Enola Gay and Japan's Struggle to Surrender. The Journal of American-East Asian Relations 3 (Summer 1995). Bernstein, Barton J. The Atomic Bombings Reconsidered. Foreign Affairs 74 (January/February 1995).",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W650604044"
+      ],
+      "search_rank": 18,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "A bibliographic survey of atomic bomb literature that touches on the surrender debate but does not itself examine the decision or propose alternatives.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2398,
+        "internal": 0.1946,
+        "issr": 0.2708,
+        "cocitation": 0.3471
+      },
+      "ranks": {
+        "relevance": 37,
+        "citations": 40,
+        "internal": 38,
+        "issr": 39,
+        "cocitation": 38
+      },
+      "ranks_before": {
+        "relevance": 34,
+        "citations": 32,
+        "internal": 34,
+        "issr": 35,
+        "cocitation": 34
+      }
+    },
+    {
+      "id": "W2466242149",
+      "title": "The dropping of the atomic bombs on Japan : a brief status report of recent interpretations",
+      "year": 2015,
+      "type": "article",
+      "authors": [
+        "\u7fa9\u52dd \u6797"
+      ],
+      "venue": "Nanzan review of American studies",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.15119/00000682",
+      "abstract": "The aim of this short essay is to introduce briefly recent interpretations regarding reasons why the Harry S. Truman administration dropped the atomic bombs on Hiroshima and Nagasaki at the beginning of August in 1945. The present author will focus on arguments advocated mainly among American scholars and pick up some of the controversial and significant interpretations from his own viewpoint. Therefore, this is not by any means a comprehensive survey dealing with the reasons for the dropping of the atomic bombs. 1 Harry S. Truman issued a message on the way back to Washington D.C. from Potsdam to the American people that the United States had dropped a special bomb on Hiroshima on August 6. He informed them of the bomb which \"had more power than 20,000 tons of TNT,\" and continued that \"the Japanese began the war from the air at Pearl Harbor. They have been repaid many fold.\" Subsequently, he confessed that the special bomb was \"an atomic bomb.\" Truman added that \"it was to spare the Japanese people from utter destruction that the ultimatum of July 26 was issued at Potsdam. Their leaders promptly rejected that",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2466242149"
+      ],
+      "search_rank": 24,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Surveys interpretations of why the US dropped the bombs rather than examining Japan's surrender decision or alternatives to the bomb explanation.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2172,
+        "internal": 0.1946,
+        "issr": 0.2708,
+        "cocitation": 0.3471
+      },
+      "ranks": {
+        "relevance": 39,
+        "citations": 43,
+        "internal": 40,
+        "issr": 40,
+        "cocitation": 39
+      },
+      "ranks_before": {
+        "relevance": 36,
+        "citations": 36,
+        "internal": 36,
+        "issr": 36,
+        "cocitation": 35
+      }
+    },
+    {
+      "id": "W2030140172",
+      "title": "Reclaiming Realism for the Left: Gar Alperovitz and the Decision to Use the Atomic Bomb",
+      "year": 2013,
+      "type": "article",
+      "authors": [
+        "Peter N. Kirstein"
+      ],
+      "venue": "Advances in Historical Studies",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.4236/ahs.2013.22008",
+      "abstract": "Sixty-seven years after the decision to use the atomic bomb in World War II, controversy remains whether the United States was justified in using fission bombs in combat. Gar Alperovitz, the great revisionist historian, in his Atomic Diplomacy and The Decision to Use the Atomic Bomb transformed our knowledge of the geopolitical motives behind the atomic attack against Japan at the end of World War II. These uranium and plutonium-core bombs were political, not primarily military in purpose and motive behind their deployment. His analysis will be compared to realists such as Hans Morgenthau, Kenneth Waltz, Henry Kissinger and George Kennan who for the most part questioned unrestrained violence and offered nuanced views on the wisdom of using such indiscriminate, savage weapons of war. The paper will explore Alperovitz\u2019s classic argument that out of the ashes of Hiroshima and Nagasaki, the A-bomb drove the incipient Cold War conflict. American national-security elites construed the bomb as a political-diplomatic lever to contain Soviet power as much as a military weapon to subdue Japan. The views of various political and military leaders, President Truman, Henry Stimson, James Byrnes, General George C. Marshall, Admiral William Leahy and General Dwight Eisenhower are assessed.",
+      "references": [
+        "W627836646",
+        "W1542352659",
+        "W1972265109",
+        "W1990762147",
+        "W2019048088",
+        "W2019773367",
+        "W2028043779",
+        "W2040041619",
+        "W2089213969",
+        "W2335711381",
+        "W2482822262",
+        "W2889502375",
+        "W2953500958",
+        "W4408180010",
+        "W6997345214",
+        "W7066230332"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2030140172"
+      ],
+      "search_rank": 36,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        0,
+        2,
+        0
+      ],
+      "excluded": false,
+      "why": "Champions Alperovitz's revisionist account of US political motives for using the bomb, but does not examine Japan's surrender or alternative surrender explanations.",
+      "cocitation": null,
+      "coupling": 0.018633899812498248,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2172,
+        "internal": 0.1946,
+        "issr": 0.2889,
+        "cocitation": 0.3471
+      },
+      "ranks": {
+        "relevance": 40,
+        "citations": 44,
+        "internal": 41,
+        "issr": 38,
+        "cocitation": 40
+      },
+      "ranks_before": {
+        "relevance": 37,
+        "citations": 37,
+        "internal": 37,
+        "issr": 34,
+        "cocitation": 36
+      }
+    },
+    {
+      "id": "W1500543793",
+      "title": "Japan surrenders, 1945",
+      "year": 1989,
+      "type": "book",
+      "authors": [
+        "Richard Herbert"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1500543793"
+      ],
+      "search_rank": 50,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Title indicates coverage of Japan's 1945 surrender, but with no abstract there is no evidence it challenges the bombs-only explanation or offers alternatives.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.1946,
+        "internal": 0.1946,
+        "issr": 0.2708,
+        "cocitation": 0.3471
+      },
+      "ranks": {
+        "relevance": 41,
+        "citations": 47,
+        "internal": 42,
+        "issr": 41,
+        "cocitation": 41
+      },
+      "ranks_before": {
+        "relevance": 38,
+        "citations": 40,
+        "internal": 38,
+        "issr": 37,
+        "cocitation": 37
+      }
+    },
+    {
+      "id": "W2982090448",
+      "title": "Review of The Most Controversial Decision: Truman, the Atomic Bombs, and the Defeat of Japan and Hiroshima: Why America Dropped the Atomic Bomb",
+      "year": 2016,
+      "type": "article",
+      "authors": [
+        "Alicia Espinosa"
+      ],
+      "venue": "Armstrong Undergraduate Journal of History",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.20429/aujh.2016.060208",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2982090448"
+      ],
+      "search_rank": 51,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Review of books on Truman's decision to drop the bombs touches on the debate but centers on American motives rather than Japan's surrender decision or alternative explanations for it.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.1946,
+        "internal": 0.1946,
+        "issr": 0.2708,
+        "cocitation": 0.3471
+      },
+      "ranks": {
+        "relevance": 42,
+        "citations": 48,
+        "internal": 43,
+        "issr": 42,
+        "cocitation": 42
+      },
+      "ranks_before": {
+        "relevance": 39,
+        "citations": 41,
+        "internal": 39,
+        "issr": 38,
+        "cocitation": 38
+      }
+    },
+    {
+      "id": "W1566652536",
+      "title": "Hiroshima in history: the myths of revisionism",
+      "year": 2008,
+      "type": "book-review",
+      "authors": [],
+      "venue": "Choice Reviews Online",
+      "venue_type": "journal",
+      "citations": 3,
+      "doi": "https://doi.org/10.5860/choice.45-3967",
+      "abstract": "When President Harry Truman authorized the use of atomic weapons against Japan, he did so to end a bloody war that would have been bloodier still had the planned invasion of Japan proved necessary. Revisionists claim that Truman s real interest was a power play with the Soviet Union and that the Japanese would have surrendered even earlier had the retention of their imperial system been assured. Truman wanted the war to continue, they insist, in order to show off America s powerful new weapon. This anthology exposes revisionist fallacies about Truman s motives, the cost of an invasion, and the question of Japan s surrender. Essays by prominent military and diplomatic historians reveal the hollowness of revisionist claims, exposing the degree to which these agenda-driven scholars have manipulated the historical record to support their contentions. They show that, although some Japanese businessmen and minor officials indicated a willingness to negotiate peace, no one in a governmental decision-making capacity even suggested surrender. And although casualty estimates for an invasion vary considerably, the more authoritative approximations point to the very bloodbath that Truman sought to avoid. Volume editor Robert Maddox first examines the writings of revisionist Gar Alperovitz to expose the unscholarly methods Alperovitz employed to support his claims, then distinguished Japanese historian Sadao Asada reveals how difficult it was for his country s peace faction to prevail even after the bombs had been dropped. Other contributors point to continuing Japanese military buildups, analyze the revisionists low casualty estimates for an invasion, reveal manipulations of the Strategic Bombing Survey of 1946, and show how even the exhibit commemorating the fiftieth anniversary of the bombing at the Smithsonian National Air and Space Museum hewed to the revisionist line. And a close reading of Tsuyoshi Hasegawa s acclaimed Racing the Enemy exposes many grave discrepancies between that recent revisionist text and its sources. The use of atomic bombs against Japan remains one of the most controversial issues in American history. Gathered in a single volume for the first time, these insightful readings take a major step toward settling that controversy by showing how insubstantial Hiroshima revisionism really is and that sometimes history cannot proceed without decisive action, however regrettable.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W1566652536"
+      ],
+      "search_rank": 56,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Engages Japan's surrender question but defends the traditional view against revisionists rather than revising it.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.2398,
+        "internal": 0.1946,
+        "issr": 0.2708,
+        "cocitation": 0.3471
+      },
+      "ranks": {
+        "relevance": 43,
+        "citations": 41,
+        "internal": 44,
+        "issr": 43,
+        "cocitation": 43
+      },
+      "ranks_before": {
+        "relevance": 40,
+        "citations": 33,
+        "internal": 40,
+        "issr": 39,
+        "cocitation": 39
+      }
+    },
+    {
+      "id": "W1972265109",
+      "title": "The Making of the Atomic Bomb",
+      "year": 1986,
+      "type": "book",
+      "authors": [
+        "Richard C. Rhodes III"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 1195,
+      "doi": null,
+      "abstract": "Describes in human, political, and scientific detail the complete story of how the bomb was developed, from the turn-of-the-century discovery of the power of the atom, to the first bombs dropped on Japan.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W1972265109"
+      ],
+      "search_rank": 61,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on the development of the atomic bomb and only touches on Japan's surrender at the end, without challenging the bomb-centered narrative.",
+      "cocitation": 0.03295540438397581,
+      "coupling": null,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.3863,
+        "internal": 0.3931,
+        "issr": 0.2377,
+        "cocitation": 0.3199
+      },
+      "ranks": {
+        "relevance": 48,
+        "citations": 33,
+        "internal": 32,
+        "issr": 44,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W4388887133",
+      "title": "Japan Surrenders",
+      "year": 2016,
+      "type": "book-chapter",
+      "authors": [],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.5040/9798400656040.ch-010",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4388887133"
+      ],
+      "search_rank": 28,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Title-only entry with no author or abstract; no evidence it examines the causes of the surrender decision or the bomb debate.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.1554,
+        "internal": 0.1554,
+        "issr": 0.2316,
+        "cocitation": 0.3079
+      },
+      "ranks": {
+        "relevance": 45,
+        "citations": 52,
+        "internal": 46,
+        "issr": 45,
+        "cocitation": 45
+      },
+      "ranks_before": {
+        "relevance": 41,
+        "citations": 43,
+        "internal": 41,
+        "issr": 41,
+        "cocitation": 40
+      }
+    },
+    {
+      "id": "W4280606941",
+      "title": "\"I Thought of Carthage\": Disentangling Moral and Military Aspects of the Hiroshima and Nagasaki Bombings",
+      "year": 2022,
+      "type": "preprint",
+      "authors": [
+        "Steffen Adrian W\u00f6ll"
+      ],
+      "venue": "SocArXiv (OSF Preprints)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.31235/osf.io/m3pj4",
+      "abstract": "When Japan signed its Instrument of Surrender aboard the USS Missouri, the war in the Pacific officially ended. To achieve this victory, the US had deployed two atomic bombs against the cities of Hiroshima and Nagasaki, killing hundreds of thousands of civilians. President Truman's decision has ever since been the subject of controversies, confronting researchers with the dilemma of taking morals as a basis for military necessities. Acknowledging the productive impulses of disentangling the moral and tactical aspects of the bombings, this article proposes that such a disentanglement is desired neither by conservative historians nor by policy makers.",
+      "references": [
+        "W1987982331",
+        "W1990762147",
+        "W2019048088",
+        "W2019773367",
+        "W2051011780",
+        "W2083158489",
+        "W2797669954",
+        "W4251037747",
+        "W4299854859",
+        "W4389657008"
+      ],
+      "found_by": [
+        "meaning",
+        "keywords"
+      ],
+      "ids": [
+        "W4280606941"
+      ],
+      "search_rank": 34,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on moral-versus-military framing of the bombing decision, not Japan's surrender or alternative causes of it.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.1554,
+        "internal": 0.1554,
+        "issr": 0.2316,
+        "cocitation": 0.3079
+      },
+      "ranks": {
+        "relevance": 46,
+        "citations": 53,
+        "internal": 47,
+        "issr": 46,
+        "cocitation": 46
+      },
+      "ranks_before": {
+        "relevance": 42,
+        "citations": 44,
+        "internal": 42,
+        "issr": 42,
+        "cocitation": 41
+      }
+    },
+    {
+      "id": "W2016808136",
+      "title": "Der Endspurt: Zu den Hintergr\u00fcnden der Entscheidung f\u00fcr den Bombenabwurf auf Hiroshima und Nagasaki",
+      "year": 1995,
+      "type": "article",
+      "authors": [
+        "S. Goldberg"
+      ],
+      "venue": "Physikalische Bl\u00e4tter",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1002/phbl.19950510906",
+      "abstract": "Als vor f\u00fcnfzig Jahren, am 6. und 9. August 1945, US\u2010amerikanische Atombomben die japanischen St\u00e4dte Hiroshima und Nagasaki zerst\u00f6rten, wurde dieser Einsatz offiziell damit begr\u00fcndet, auf diese Weise die japanische Kapitulation erzwungen und eine verlustreiche Invasion der japanischen Hauptinsel unn\u00f6tig gemacht zu haben. Da\u00df es bei den Atombombenabw\u00fcrfen aber nicht nur um die Rettung von (amerikanischen) Menschenleben ging, sondern auch um Machtpolitik \u2014 ein rasches Kriegsende mu\u00dfte die Teilhabe der Sowjetunion am Sieg \u00fcber Japan minimieren \u2010, darauf hatten amerikanische Historiker schon seit den sechziger Jahren hingewiesen (vergl. z. B. G. Alperovitz: \u201eTrumpfkarte im Spiel gegen Stalin\u201d\ufe01, DIE ZEIT vom 14. Juli 1995, S. 28) Einen weiteren Aspekt dieser bis heute anhaltenden Debatte \u00fcber die Hintergr\u00fcnde des Atombombeneinsatzes behandelt der nachstehende Artikel des amerikanischen Wissenschaftshistorikers Stanley Goldberg: Auch die zivilen und milit\u00e4rischen Verantwortlichen des Manhattan\u2010Projekts selbst hatten ein gro\u00dfes Interesse an einem \u201eerfolgreichen\u201d\ufe01, d. h. milit\u00e4rischen Einsatz der Bombe. Nur so konnten sie aus ihrer Sicht ihr Ansehen wahren und peinlichen Befragungen durch den Kongre\u00df entgehen. Dies belegt Goldberg anhand seiner intimen Kenntnis des amerikanischen Atombombenprojekts und des Lebens von General Leslie R. Groves (eine Biographie dieses milit\u00e4rischen Leiters des Manhattan\u2010Projekts von Goldberg steht kurz vor dem Abschlu\u00df). Der vorliegende Aufsatz beleuchtet aber nicht nur den historischen Aspekt des beispiellosen Unternehmens der ersten amerikanischen Atombombe, sondern greift zudem in eine sehr aktuelle und h\u00f6chst brisante Debatte ein, die derzeit in der amerikanischen \u00d6ffentlichkeit entbrannt ist: Im Fr\u00fchjahr dieses Jahres mu\u00dfte eine geplante Ausstellung zum Atombombenabwurf im Washingtoner Air and Space Museum der Smithsonian Institution abgesagt werden, weil den Kritikern die differenzierte Art und Weise, wie man dort das Ereignis hinterfragen und analysieren wollte, zu weit ging. Goldberg, der zum wissenschaftshistorischen Beraterstab dieser Ausstellung geh\u00f6rte, mochte den alsbald gefundenen und von \u201epolitical correctness\u201d\ufe01 gepr\u00e4gten Kompromi\u00df nicht mittragen und erkl\u00e4rte seinen R\u00fccktritt von dieser Funktion. Der Kompromi\u00df besteht darin, an das Ereignis zu erinnern, indem lediglich die \u201eEnola Gay\u201d\ufe01 ausgestellt wird, also jenes Flugzeug, aus dem heraus die Hiroshima\u2010Bombe abgeworfen wurde. (Red.)",
+      "references": [
+        "W586876831",
+        "W1489866323",
+        "W2495185644",
+        "W2947166425",
+        "W6980986281",
+        "W6990201027"
+      ],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W2016808136"
+      ],
+      "search_rank": 35,
+      "relevance": 0.222,
+      "overall": 1,
+      "scores": [
+        0,
+        1,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines US and Manhattan Project motives for dropping the bombs rather than Japan's surrender decision.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.222,
+        "citations": 0.1912,
+        "internal": 0.1554,
+        "issr": 0.2316,
+        "cocitation": 0.3079
+      },
+      "ranks": {
+        "relevance": 47,
+        "citations": 50,
+        "internal": 48,
+        "issr": 47,
+        "cocitation": 47
+      },
+      "ranks_before": {
+        "relevance": 43,
+        "citations": 39,
+        "internal": 43,
+        "issr": 43,
+        "cocitation": 42
+      }
+    },
+    {
+      "id": "W2802144962",
+      "title": "War without Mercy: Race and Power in the Pacific War",
+      "year": 1986,
+      "type": "article",
+      "authors": [
+        "Gaddis Smith",
+        "John W. Dower"
+      ],
+      "venue": "Foreign Affairs",
+      "venue_type": "journal",
+      "citations": 176,
+      "doi": "https://doi.org/10.2307/20042905",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2802144962"
+      ],
+      "search_rank": 71,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Dower's book is about race and propaganda in the Pacific War, not Japan's 1945 surrender decision or the atomic bomb narrative.",
+      "cocitation": 0.060090702947845805,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1687,
+        "internal": 0.15,
+        "issr": 0.15,
+        "cocitation": 0.3
+      },
+      "ranks": {
+        "relevance": 71,
+        "citations": 51,
+        "internal": 49,
+        "issr": 49,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W2335113566",
+      "title": "The 1941 De Facto Embargo on Oil to Japan: A Bureaucratic Reflex",
+      "year": 1975,
+      "type": "article",
+      "authors": [
+        "Irvine H. Anderson"
+      ],
+      "venue": "Pacific Historical Review",
+      "venue_type": "journal",
+      "citations": 32,
+      "doi": "https://doi.org/10.2307/3638003",
+      "abstract": "",
+      "references": [
+        "W600435285",
+        "W1549868671",
+        "W1807451783",
+        "W1967161753",
+        "W1981391042",
+        "W2101134466",
+        "W2129096052",
+        "W2165685768",
+        "W2312490610",
+        "W2335216172",
+        "W2509142418",
+        "W2573012475",
+        "W2578604348",
+        "W2582488563",
+        "W2902980832",
+        "W2970614855"
+      ],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2335113566"
+      ],
+      "search_rank": 66,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About the 1941 US oil embargo on Japan, unrelated to the 1945 surrender.",
+      "cocitation": 0.04414210128495843,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1139,
+        "internal": 0.0,
+        "issr": 0.1102,
+        "cocitation": 0.2204
+      },
+      "ranks": {
+        "relevance": 67,
+        "citations": 55,
+        "internal": 68,
+        "issr": 52,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W4300824589",
+      "title": "A Preponderance of Power: National Security, the Truman Administration, and the Cold War",
+      "year": 1992,
+      "type": "book",
+      "authors": [
+        "Melvyn P. Leffler"
+      ],
+      "venue": "Stanford University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 767,
+      "doi": "https://doi.org/10.1515/9781503621930",
+      "abstract": "In the United States the Cold War shaped our political culture, our institutions, and our national priorities. Abroad, it influenced the destinies of people everywhere. It divided Europe, split Germany, and engulfed the Third World. It led to a feverish arms race and massive sales of military equipment to poor nations. For at least four decades it left the world in a chronic state of tension where a miscalculation could trigger nuclear holocaust. Documents, oral histories, and memoirs illuminating the goals, motives, and fears of contemporary U.S. officials were already widely circulated and studied during the Cold War, but in the 1970s a massive declassification of documents from the Army, Navy, Air Force, the Joint Chiefs of Staff, the Department of Defense, and some intelligence agencies reinvigorated historical study of this war which became the definitive conflict of its time. While many historians used these records to explore specialized topics, this author marshals the considerable available evidence on behalf of an overall analysis of national security policy during the Truman years. To date, it is the most comprehensive history of that administration's progressive embroilment in the Cold War.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W4300824589"
+      ],
+      "search_rank": 62,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A history of US Cold War national security policy under Truman, not about Japan's 1945 surrender decision.",
+      "cocitation": 0.04126984126984127,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2165,
+        "internal": 0.0,
+        "issr": 0.103,
+        "cocitation": 0.206
+      },
+      "ranks": {
+        "relevance": 65,
+        "citations": 45,
+        "internal": 66,
+        "issr": 53,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W603977953",
+      "title": "The surrender and occupation of Japan",
+      "year": 1982,
+      "type": "book",
+      "authors": [
+        "Robin Kay"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 5,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W603977953"
+      ],
+      "search_rank": 21,
+      "relevance": 0.278,
+      "overall": 1,
+      "scores": [
+        2,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Appears to be a narrative account of Japan's surrender and occupation with no evidence it questions the atomic-bomb explanation or proposes alternatives.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.278,
+        "citations": 0.253,
+        "internal": 0.1946,
+        "issr": 0.1946,
+        "cocitation": 0.1946
+      },
+      "ranks": {
+        "relevance": 38,
+        "citations": 39,
+        "internal": 39,
+        "issr": 48,
+        "cocitation": 51
+      },
+      "ranks_before": {
+        "relevance": 35,
+        "citations": 31,
+        "internal": 35,
+        "issr": 40,
+        "cocitation": 43
+      }
+    },
+    {
+      "id": "W7215414007",
+      "title": "14 DE AGOSTO DE 1945. EL EMPERADOR HIROHITO DECLARA LA RENDICI\u00d3N DEL IMPERIO JAPON\u00c9S.",
+      "year": 2020,
+      "type": "article",
+      "authors": [
+        "Equipo Editorial"
+      ],
+      "venue": "Breviario en Relaciones Internacionales",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Se conmemoran 75 a\u00f1os de la proclamaci\u00f3n de rendici\u00f3n del Imperio japon\u00e9s, por parte de Hirohito, frente a los Estados Unidos en el contexto de la II Guerra Mundial. El emperador Hirohito naci\u00f3 en 1901 y a temprana edad fue separado de sus padres para dar comienzo a su educaci\u00f3n, tal como indicaba la tradici\u00f3n imperial japonesa. Tras el fallecimiento de su padre, el emperador Yoshihito, su primog\u00e9nito hered\u00f3 el trono japon\u00e9s en 1926, bajo el t\u00edtulo de Sh\u014dwa, hasta su propia muerte en el a\u00f1o 1989. Dos a\u00f1os antes de su asunci\u00f3n como emperador, contrajo matrimonio con la princesa Kuni Nagako y tuvieron 7 hijos. El m\u00e1s importante de ellos fue Akihito, quien se convertir\u00eda en el 125\u00b0 emperador de Jap\u00f3n, hasta su abdicaci\u00f3n en 2019. En un principio, los emperadores eran considerados como tal por derecho divino. Con el paso del tiempo, esta creencia fue debilit\u00e1ndose y, hoy en d\u00eda, hablamos de una monarqu\u00eda hereditaria cuyo gobernante es Naruhito. El emperador Hirohito, a pesar de ser bastante reservado, tuvo mucha implicancia al momento de decidir si Jap\u00f3n ingresaba a la II Guerra Mundial. Algunos de sus motivos se sustentaban, por ejemplo, en el hecho de que varios Estados occidentales relegaban a Jap\u00f3n de estos asuntos internacionales. Ahora bien, la \u201cGuerra Total\u201d hab\u00eda comenzado oficialmente el 1ero de septiembre de 1939, pero Jap\u00f3n entrar\u00eda reci\u00e9n en el a\u00f1o 1941 al iniciar el ataque a\u00e9reo a la base naval norteamericana de Pearl Harbor. El Imperio japon\u00e9s fue uno de los tres principales integrantes pertenecientes al grupo de las Potencias del Eje (junto a Alemania e Italia), enfrentados al grupo de los Aliados (entre los cuales se encontraba Estados Unidos). Por otro lado, surge una nueva raz\u00f3n que justifica la ofensiva japonesa. Se sostiene que Jap\u00f3n decidi\u00f3 atacar Pearl Harbor porque Estados Unidos le hab\u00eda impuesto un embargo petrolero. Sin embargo, no se descarta la posibilidad de otro tipo de motivos, especialmente aquellos relacionados con el poder\u00edo pol\u00edtico y militar de dicho Estado. Este plan de atacar dicha base naval fue planeado por el militar Yamamoto y el almirante Chuichi Nagumo fue quien comand\u00f3 aquella misi\u00f3n. \u00bfC\u00f3mo finaliz\u00f3 la guerra para Jap\u00f3n? D\u00edas despu\u00e9s de que se llevaran a cabo los ataques a\u00e9reos a Hiroshima y Nagasaki en 1945, poniendo fin a la misma, el emperador Hirohito present\u00f3 la rendici\u00f3n del Imperio japon\u00e9s. Al finalizar la guerra, se llev\u00f3 a cabo la firma del \u201cActa de Rendici\u00f3n Japonesa\u201d, en la Bah\u00eda de Tokio el 2 de septiembre de 1945. La misma fue firmada por el Imperio Japon\u00e9s, Estados Unidos, la Rep\u00fablica de China, el Reino Unido, la URSS, entre otros. Ana Sofia NotaColaboradora de la Red Federal de Historia de las Relaciones Internacionales (CoFEI)Departamento de HistoriaIRI \u2013 UNLP",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W7215414007"
+      ],
+      "search_rank": 44,
+      "relevance": 0.056,
+      "overall": 0,
+      "scores": [
+        1,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A commemorative, largely biographical piece on Hirohito that mentions the surrender proclamation but offers no analysis challenging the bomb-centered explanation.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.056,
+        "citations": 0.0392,
+        "internal": 0.0392,
+        "issr": 0.1154,
+        "cocitation": 0.1917
+      },
+      "ranks": {
+        "relevance": 49,
+        "citations": 59,
+        "internal": 50,
+        "issr": 51,
+        "cocitation": 52
+      },
+      "ranks_before": {
+        "relevance": 44,
+        "citations": 50,
+        "internal": 44,
+        "issr": 45,
+        "cocitation": 44
+      }
+    },
+    {
+      "id": "W2013279389",
+      "title": "The Meiji Restoration",
+      "year": 1972,
+      "type": "book",
+      "authors": [
+        "W. G. Beasley"
+      ],
+      "venue": "Stanford University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 365,
+      "doi": "https://doi.org/10.1515/9780804779906",
+      "abstract": "First, there are questions concerning the role and relative importance of internal and external factors in the pattern of events. Did the activities of the Western powers prompt changes in Japan that would not otherwise have taken place? Or did they merely hasten a process that had already begun? Similarly, did Western civilization give a new direction to Japanese development, or do no more than provide the outward forms through which indigenous change could manifest itself? Was it a matrix, or only a shopping list? Second, how far was the evolution of modern Japan in some sense inevitable? Were the main features of Meiji society already implicit in the Tempo reforms, only awaiting an appropriate trigger to bring them into being? More narrowly, was the character of Meiji institutions determined by the social composition of the anti-Tokugawa movement, or did it derive from a situation that took shape only after the Bakufu was overthrown? This is to pose the problem of the relationship between day-to-day politics and long-term socioeconomic change. One can argue, paraphrasing Toyama, that the political controversy about foreign affairs provided the means by which basic socioeconomic factors became effective; or one can say, with Sakata, that the relevance of socioeconomic change is that it helped to decide the manner in which the fundamentally political ramifications of the foreign question were worked out. The difference of emphasis is significant. Finally, have recent historians, in their preoccupation with other issues, lost sight of something important in their relative neglect of ideas qua ideas? Ought we perhaps to stop treating loyalty to the Emperor as simply a manifestation of something else? After all, the men whose actions are the object of our study took that loyalty seriously enough, certainly as an instrument of politics, if not as an article of faith.",
+      "references": [
+        "W1927640602",
+        "W1971247715",
+        "W1976171178",
+        "W1981684762",
+        "W2000317738",
+        "W2006241783",
+        "W2007872541",
+        "W2021502290",
+        "W2036506990",
+        "W2049915044",
+        "W2078976794",
+        "W2090637662",
+        "W2101663621",
+        "W2105998439",
+        "W2123462974",
+        "W2132400556",
+        "W2135090375",
+        "W2136455307",
+        "W2143084606",
+        "W2146016208",
+        "W2155273384",
+        "W2163423993",
+        "W2202210590",
+        "W2312548155",
+        "W2314048639",
+        "W2315272612",
+        "W2327977551",
+        "W2801665981",
+        "W2903482066",
+        "W2915847125",
+        "W3042685420"
+      ],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2013279389"
+      ],
+      "search_rank": 68,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "A study of the 1868 Meiji Restoration, unrelated to World War II's end.",
+      "cocitation": 0.036281179138321996,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1923,
+        "internal": 0.0,
+        "issr": 0.0906,
+        "cocitation": 0.1811
+      },
+      "ranks": {
+        "relevance": 69,
+        "citations": 49,
+        "internal": 70,
+        "issr": 54,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W4248485140",
+      "title": "The Sources of Soviet Conduct",
+      "year": 1947,
+      "type": "article",
+      "authors": [
+        "X."
+      ],
+      "venue": "Foreign Affairs",
+      "venue_type": "journal",
+      "citations": 746,
+      "doi": "https://doi.org/10.2307/20030065",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W4248485140"
+      ],
+      "search_rank": 67,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Kennan's analysis of Soviet conduct and containment policy, not about Japan's surrender.",
+      "cocitation": 0.03265306122448979,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.2156,
+        "internal": 0.0,
+        "issr": 0.0815,
+        "cocitation": 0.163
+      },
+      "ranks": {
+        "relevance": 68,
+        "citations": 46,
+        "internal": 69,
+        "issr": 56,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W7208817649",
+      "title": "A Reassessment of the U.S. Strategic Bombing Survey in Japan",
+      "year": 2026,
+      "type": "article",
+      "authors": [
+        "Dylan J. Plung"
+      ],
+      "venue": "The International History Review",
+      "venue_type": "journal",
+      "citations": 0,
+      "doi": "https://doi.org/10.1080/07075332.2026.2727371",
+      "abstract": "Thousands of interrogations of ordinary Japanese men and women, conducted by the U.S. Strategic Bombing Survey (USSBS) in the autumn of 1945, have yet to receive sustained examination. This article arrives at a more balanced appraisal of the Survey\u2019s operations and legacy by focusing on the encounter between Japanese American soldiers and their everyday Japanese subjects; on the shifting definitions of morale that shaped what could be said; on the Survey\u2019s place within a longer history of state surveillance in Japan stretching from the early 1930s to the immediate postwar period; and by comparing the 1945 record with retrospective accounts, gathered in 1975, from former subjects of the Bombing Survey. The civilian archive cannot be assumed to reliably index popular consciousness, but it can be read for how civilians spoke, what they were permitted to say, and where their answers run counter to the Survey\u2019s prescribed categories and conclusions.",
+      "references": [
+        "W583988061",
+        "W1969348034",
+        "W2006447358",
+        "W2065665895",
+        "W2111109050",
+        "W2129890959",
+        "W2329605287",
+        "W2468951949",
+        "W2799517829",
+        "W3007784502",
+        "W4234785889",
+        "W4251383978",
+        "W4408501080",
+        "W6996842300",
+        "W7018876106"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7208817649"
+      ],
+      "search_rank": 19,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on the U.S. Strategic Bombing Survey's interrogation of Japanese civilians and morale, not on the surrender decision or the bombs' role in it.",
+      "cocitation": null,
+      "coupling": 0.043033148291193514,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.1179,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 50,
+        "citations": 64,
+        "internal": 51,
+        "issr": 50,
+        "cocitation": 55
+      },
+      "ranks_before": {
+        "relevance": 45,
+        "citations": 51,
+        "internal": 45,
+        "issr": 44,
+        "cocitation": 45
+      }
+    },
+    {
+      "id": "W2198695664",
+      "title": "The Smithsonian?Enola Gay Controversy: Including Wisconsin Perspectives on the Exhibit and the Atomic Bombings",
+      "year": 2012,
+      "type": "dissertation",
+      "authors": [
+        "Justin Aukema"
+      ],
+      "venue": "Minds at UW (University of Wisconsin)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "This paper examines the Smithsonian-Enola Gay controversy, an event which took place between 1993 and 1995. The controversy had broad implications for the field of history and the arena of American public consciousness. In an attempt to portray the end of World War II, the atomic bombings of Hiroshima and Nagasaki, and the nuclear arms race, the National Air and Space Museum ran into great opposition from various military groups and certain members of Congress. Each of these groups supported their own agendas; however, they all centered their arguments on what they say as a lack of balance in the Smithsonian exhibit. Scholars have noted, however, that the real issue at stake was a difference in the way America's role in history was viewed. The Smithsonian wished to portray an accurate picture, even at the cost of exposing America's not so innocent past. The events sparked conversation about the atomic bombings and around the United States people discussed the events. In Wisconsin, there was lively debate and discussion.",
+      "references": [],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2198695664"
+      ],
+      "search_rank": 20,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Concerns the Smithsonian Enola Gay exhibit controversy and American public memory, not Japan's decision to surrender.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 51,
+        "citations": 65,
+        "internal": 52,
+        "issr": 57,
+        "cocitation": 56
+      },
+      "ranks_before": {
+        "relevance": 46,
+        "citations": 52,
+        "internal": 46,
+        "issr": 47,
+        "cocitation": 46
+      }
+    },
+    {
+      "id": "W2613417127",
+      "title": "Relocation of culture: American images of Japan 1945-1994",
+      "year": 2016,
+      "type": "dissertation",
+      "authors": [
+        "Raymond Waters"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": "https://doi.org/10.17077/etd.jy5v8pke",
+      "abstract": "My dissertation investigates American images of Japan in the aftermath of World War Two. My premise: Japan represents America\u2019s last clear victory, militarily and culturally. In the decades since the cessation of active hostilities, Japan has served in the American regard as an Other that reinforces and perpetuates an American mythos that is rooted in masculine narratives that depict righteous, regenerative violence. I emphasize images that legitimate American excesses during World War Two, reflecting earlier \u201cYellow Peril\u201d periods of anti-Japanese immigration scares. American excess is sanitized during the SCAP Occupation period, after which American\u2014and ancillary\u2014images posit Japan as an exoticized site for Western self-affirmation. Japan remains thus marginalized until the late eighties, at which point Japan\u2019s burgeoning economic power engenders American images that regress to the demonization of wartime propaganda. My hope for the dissertation is to assert American images of Japan as a negative paradigm. The example of how Japan has been manipulated for American purposes should be considered cautionary. America must be concerned about the ramifications of its continued reliance on a mythos narrative of redemptive masculine violence. The relocation of Japanese culture may prove prescient if America does not learn how to deal more appropriately with other Others that do not conform to America\u2019s mythos-based Self-sustaining narrative.",
+      "references": [
+        "W586842212",
+        "W642177093",
+        "W654634939",
+        "W659518705",
+        "W1490945825",
+        "W1552851028",
+        "W1568970643",
+        "W1569024944",
+        "W1571327720",
+        "W1599309833",
+        "W1600110365",
+        "W1868871970",
+        "W1974678050",
+        "W1994966324",
+        "W2004436699",
+        "W2006342812",
+        "W2018106006",
+        "W2072069831",
+        "W2164273044",
+        "W2270192830",
+        "W2325029334",
+        "W2325652954",
+        "W2332929007",
+        "W2501357623",
+        "W3006104887",
+        "W3156421411",
+        "W4210489169",
+        "W4229824450",
+        "W4231743105",
+        "W4242826326",
+        "W4302077009",
+        "W4412876648",
+        "W6989729007",
+        "W7001304304",
+        "W7015758646",
+        "W7018819774",
+        "W7027398333",
+        "W7038372748",
+        "W7038595730",
+        "W7043384697",
+        "W7048411127",
+        "W7051204812",
+        "W7062777732",
+        "W7112780229"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2613417127"
+      ],
+      "search_rank": 31,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Studies postwar American cultural images of Japan, not Japan's 1945 surrender decision.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 52,
+        "citations": 66,
+        "internal": 53,
+        "issr": 58,
+        "cocitation": 57
+      },
+      "ranks_before": {
+        "relevance": 47,
+        "citations": 53,
+        "internal": 47,
+        "issr": 48,
+        "cocitation": 47
+      }
+    },
+    {
+      "id": "W756014512",
+      "title": "Laughter Louder Than Bombs: American Anti-Nuke Satire in the Cold War, 1946-59.",
+      "year": 2015,
+      "type": "dissertation",
+      "authors": [
+        "Brandon Webb"
+      ],
+      "venue": "Spectrum Research Repository (Concordia University)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "This study investigates US political cartoons during the 1940s and 1950s that critiqued \u201cCold War culture\u201d by incorporating nuclear themes into their satire. The cartoonists analyzed in this study\u2014Herbert Block of the Washington Post and the Village Voice\u2019s Jules Feiffer\u2014used \u201cthe bomb\u201d as a framing device to explore contested issues related to the arms race, civil defense, and atmospheric testing. In doing so both Block and Feiffer forged a \u201cvisual vocabulary\u201d that reimagined the sources of conflict between the Soviet Union and the US as a self-imposed struggle that informed Americans needed to confront in a critical matter. In this way both cartoonists re-appropriated the bomb\u2019s projection as a cultural symbol of postwar American power, and refashioned its symbolic meaning to read as a threat to individual liberties in order to register their objections to US nuclear policy. The critiques embedded in their cartoons also furnished a sub-culture of humorous dissent that signalled to readers that satire remained an effective means of voicing opposition and venting frustrations during the Cold War era\u2019s stultifying political climate.",
+      "references": [
+        "W587282578",
+        "W611299837",
+        "W615285263",
+        "W616639157",
+        "W628657183",
+        "W1969456751",
+        "W1980793988",
+        "W1993459796",
+        "W2047610653",
+        "W2048025595",
+        "W2065480447",
+        "W2068347000",
+        "W2079140135",
+        "W2081927953",
+        "W2094467523",
+        "W2110784843",
+        "W2146666027",
+        "W2170087156",
+        "W2248234170",
+        "W2313552472",
+        "W2334393766",
+        "W2336825260",
+        "W2391063140",
+        "W2949562761",
+        "W4205518946",
+        "W4244843554",
+        "W4388403563",
+        "W4389589266",
+        "W4389657008",
+        "W4409477627",
+        "W6980181991",
+        "W6987141288",
+        "W7033859234",
+        "W7036804073",
+        "W7037783872",
+        "W7054980178",
+        "W7057644064",
+        "W7064013704"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W756014512"
+      ],
+      "search_rank": 33,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About Cold War anti-nuclear political cartoons, unrelated to Japan's surrender.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 53,
+        "citations": 67,
+        "internal": 54,
+        "issr": 59,
+        "cocitation": 58
+      },
+      "ranks_before": {
+        "relevance": 48,
+        "citations": 54,
+        "internal": 48,
+        "issr": 49,
+        "cocitation": 48
+      }
+    },
+    {
+      "id": "W4410180638",
+      "title": "Sugihara Chiune and the Japanese Conscience: Lest we forget",
+      "year": 2005,
+      "type": "article",
+      "authors": [
+        "Roger Pulvers"
+      ],
+      "venue": "Japan focus",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1017/s1557466005002627",
+      "abstract": "Sixty years ago, during the evening of Aug. 14, 1945, Emperor Hirohito recorded the speech of surrender to be broadcast to the Japanese nation the next day at noon. Aug. 15, 1945 found Sugihara Chiune, his wife, Yukiko, and their three little children in Romania, interned there by the Red Army. It was unclear what their fate would be. Japan had been officially at war with the Soviet Union, albeit for only a few days.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4410180638"
+      ],
+      "search_rank": 37,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About diplomat Sugihara Chiune; the surrender and Soviet entry appear only as incidental background.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0226,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 54,
+        "citations": 61,
+        "internal": 55,
+        "issr": 60,
+        "cocitation": 59
+      },
+      "ranks_before": {
+        "relevance": 49,
+        "citations": 47,
+        "internal": 49,
+        "issr": 50,
+        "cocitation": 49
+      }
+    },
+    {
+      "id": "W7241805823",
+      "title": "Cold war and nuclear weapons strategy competition between the United States and the Soviet Union (1945-1963)",
+      "year": 2018,
+      "type": "dissertation",
+      "authors": [
+        "SANGAR SARDAR AHMAD AL-ZANGANA"
+      ],
+      "venue": "Istanbul University - AVESIS",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": null,
+      "abstract": "Bu tez, Amerika Birle\u015fik Devletleri ve Sovyetler Birli\u011fi aras\u0131ndaki n\u00fckleer strateji ve So\u011fuk Sava\u015f aras\u0131ndaki \u00e7at\u0131\u015fmay\u0131 ara\u015ft\u0131r\u0131yor. ABD ve SSCB aras\u0131nda n\u00fckleer silah stratejisi rekabetinin kural\u0131. \u0130kinci D\u00fcnya Sava\u015f\u0131'ndan sonra, her iki \u00fclke de, n\u00fckleer silahlar\u0131n ortaya \u00e7\u0131kmas\u0131ndan dolay\u0131, art\u0131k sava\u015f silahlar\u0131na ba\u011fl\u0131 kalmad\u0131klar\u0131 i\u00e7in, \u00f6zellikle Nazizm'in yok edilmesinden sonra, d\u00fcnyay\u0131 kontrol etmek i\u00e7in d\u0131\u015f politikalar\u0131n\u0131 de\u011fi\u015ftirdiler. \u0130kinci D\u00fcnya Sava\u015f\u0131'ndan sonra, Sovyetler Birli\u011fi ve Amerika Birle\u015fik Devletleri ba\u015fta olmak \u00fczere m\u00fcttefikler aras\u0131ndaki ili\u015fkilerde yeni bir a\u015fama ortaya \u00e7\u0131kt\u0131; tarih\u00e7ilerin \u00e7o\u011funlu\u011fu \"so\u011fuk sava\u015f\" \u0131n \u00f6z\u00fcnde, iki yerel antagonist sistemin siyasi, ekonomik, ideolojik ve askeri \u00e7at\u0131\u015fmas\u0131 s\u00f6z konusudur. Kapitalizm ve Sosyalizm bildi\u011fimiz gibi atom bombas\u0131 ve n\u00fckleer silahlar Amerika Birle\u015fik Devletleri ve Sovyetler Birli\u011fi aras\u0131ndaki So\u011fuk Sava\u015f rekabetinin hayati bir unsuru. \u0130lk ba\u015fta, n\u00fckleer silah sahibi Amerika Birle\u015fik Devletleri Hiro\u015fima ve Nagazaki' de b\u00fcy\u00fck bir y\u0131k\u0131m yapt\u0131 \u0130kinci D\u00fcnya Sava\u015f\u0131 sonunda Japonya' ya kar\u015f\u0131 kulland\u0131, Bu silah ve Japonya'ya kar\u015f\u0131 tehdit sonras\u0131 tek \u00fclke vard\u0131r, Amerika Birle\u015fik Devletleri d\u00fcnyaya g\u00fcc\u00fcn\u00fc g\u00f6sterdi. Ba\u015fka bir tarafta da bu silah Sovyetler Birli\u011fi \u00fczerinde b\u00fcy\u00fck bir etkiye sahip de\u011fildir, \u00e7\u00fcnk\u00fc d\u00fcnyada g\u00fc\u00e7 dengesini korumak i\u00e7in ayn\u0131 g\u00fcc\u00fc ve silah\u0131 almak istiyorlar. Bu nedenle Sovyetler Birli\u011fi buna sahip olmaya kalk\u0131\u015ft\u0131, buna ek olarak, tamamlanmalar\u0131 da burada ba\u015flad\u0131. v Bu d\u00f6nemde (1945-1963), Ben Sovyetler Birli\u011fi'nin Amerika Birle\u015fik Devletleri'nden n\u00fckleer silahtan daha fazla yararland\u0131\u011f\u0131n\u0131 savunuyorum. \u0130kisi de g\u00fc\u00e7lerini d\u00fcnyaya empoze etmek i\u00e7in birbirleriyle yar\u0131\u015fmaya kalk\u0131\u015ft\u0131lar. Bu arada Avrupa'da, Asya'da ve Latin Amerika'da bir\u00e7ok sorun ve kriz ya\u015fand\u0131. \u00d6rne\u011fin, Berlin ablukas\u0131 (1948\u2013 1949) So\u011fuk Sava\u015f\u0131n ilk ger\u00e7ek kriziydi. 1949'da kom\u00fcnist \u00c7in'in kurulmas\u0131. Bu arada, 1950-1953 Kore Sava\u015f\u0131, \u00e7at\u0131\u015fmas\u0131 iki s\u00fcper g\u00fc\u00e7ler aras\u0131nda geni\u015fletildi. Amerika Birle\u015fik Devletleri ve Sovyetler Birli\u011fi, Latin Amerika'da ve \u00f6zellikle 1962'de K\u00fcba f\u00fcze krizi ile etkilendi. Vietnam sava\u015f\u0131 vs... Bu tez, Amerika Birle\u015fik Devletleri ile Sovyetler Birli\u011fi aras\u0131ndaki m\u00fccadele ve 1960'larda ortaya \u00e7\u0131kan ve \u00dc\u00e7\u00fcnc\u00fc D\u00fcnya sava\u015f\u0131na yol a\u00e7aca\u011f\u0131 d\u00fc\u015f\u00fcn\u00fclen K\u00fcba f\u00fcze krizi nedeniyle Kore Sava\u015f\u0131 d\u00fc\u015fmesini sa\u011flayan 1950-1953 Kore sava\u015f\u0131na odaklanm\u0131\u015ft\u0131r. Sonu\u00e7 olarak, n\u00fckleer silah iki g\u00fc\u00e7l\u00fc \u00fclkenin d\u0131\u015f politikalar\u0131n\u0131 in\u015fa etmek i\u00e7in \u00f6nemli bir rol oynamaktad\u0131r. Ve bunu \u00e7ok net bir \u015fekilde Kore Sava\u015f\u0131nda ve K\u00fcba f\u00fcze krizinde g\u00f6rd\u00fck. Anahtar Kelimeler: (So\u011fuk Sava\u015f, N\u00fckleer Silahlar, Atom Bombas\u0131, Termon\u00fckleer Silah, Kar\u015f\u0131l\u0131kl\u0131 G\u00fcvence Tahribat\u0131 (KGT), ABD, SSCB).",
+      "references": [
+        "W337982140",
+        "W587354892",
+        "W2052043870",
+        "W2335535505",
+        "W2488744163",
+        "W4300006811"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W7241805823"
+      ],
+      "search_rank": 39,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About US-Soviet nuclear strategy rivalry 1945-63, with only passing mention of the bombings.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 55,
+        "citations": 68,
+        "internal": 56,
+        "issr": 61,
+        "cocitation": 60
+      },
+      "ranks_before": {
+        "relevance": 50,
+        "citations": 55,
+        "internal": 50,
+        "issr": 51,
+        "cocitation": 50
+      }
+    },
+    {
+      "id": "W1490898168",
+      "title": "Armchair occupation: American wartime planning for postwar Japan, 1937-1945",
+      "year": 2013,
+      "type": "dissertation",
+      "authors": [
+        "Dayna L. Barnes"
+      ],
+      "venue": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science)",
+      "venue_type": "repository",
+      "citations": 1,
+      "doi": null,
+      "abstract": "By the late 1930s, it became clear to informed Americans that the international system in East Asia had failed. The outbreak of war between Japan and China in 1937 demonstrated that the current system could no longer provide stability in the region. Four years later, Japan\u2019s surprise attack on Pearl Harbor ended American neutrality and united the regional conflict with the World War. Even as war raged, Japanese aggression raised questions for the future. If Imperial Japan, the most powerful country in Asia, were defeated, what might replace its regional dominance? What would become of its colonies? What had caused Japanese militarism, and how could its resurgence be prevented? If America were to emerge from the war powerful enough to reshape global politics, what future for Japan would best serve American interests? The story of how these questions were answered and why a particular set of responses became American policy is the subject of this dissertation. This work provides an account of the post-war planning process and the deliberative period which shaped American policy towards Japan after surrender in 1945. It will look at how these questions came to be answered, both in terms of the formulation of actual policies implemented after the war and the inputs and environment in which responses developed. Much has been written on the outcome of these choices, there have been many histories of the postwar occupation of Japan and postwar US-Japan relations. But very little attention has been given to where the eventual policy came from. By bringing the aims and intentions of the planners to light, this work provides a new perspective on the policy that the United States imposed on Japan during the occupation period and after.",
+      "references": [
+        "W59940654",
+        "W142920230",
+        "W173843241",
+        "W563824500",
+        "W631801471",
+        "W636524235",
+        "W1510109167",
+        "W1534140627",
+        "W1552851028",
+        "W1554508990",
+        "W1886621428",
+        "W1966661385",
+        "W1966791954",
+        "W1976619884",
+        "W1986436805",
+        "W1995689924",
+        "W2000899294",
+        "W2006210670",
+        "W2014299589",
+        "W2018498011",
+        "W2019949168",
+        "W2027076886",
+        "W2028216882",
+        "W2030140330",
+        "W2039561398",
+        "W2048748939",
+        "W2056421618",
+        "W2058883015",
+        "W2062440539",
+        "W2065397400",
+        "W2068950602",
+        "W2077398647",
+        "W2080407783",
+        "W2083323520",
+        "W2085429239",
+        "W2134434817",
+        "W2135945850",
+        "W2144384138",
+        "W2148310657",
+        "W2156083110",
+        "W2158292685",
+        "W2165789982",
+        "W2261657915",
+        "W2316210115",
+        "W2322305833",
+        "W2324512986",
+        "W2325023546",
+        "W2327572189",
+        "W2327619193",
+        "W2334294261",
+        "W2375992092",
+        "W2540927792",
+        "W2999402829",
+        "W3217784215",
+        "W4205485826",
+        "W4210965210",
+        "W4211010760",
+        "W4233951859",
+        "W4235592758",
+        "W4246062795",
+        "W4299531494",
+        "W4301666934",
+        "W4302604455",
+        "W4388358300",
+        "W4410181583",
+        "W4410181713",
+        "W4415263775",
+        "W6991530320",
+        "W6999739538",
+        "W7007979916",
+        "W7014294743",
+        "W7015431986",
+        "W7034835771",
+        "W7045690144",
+        "W7164939117"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1490898168"
+      ],
+      "search_rank": 43,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on American wartime planning for the postwar occupation of Japan, not on Japan's surrender decision or the bomb narrative.",
+      "cocitation": null,
+      "coupling": 0.008606629658238704,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0226,
+        "internal": 0.0,
+        "issr": 0.0846,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 56,
+        "citations": 62,
+        "internal": 57,
+        "issr": 55,
+        "cocitation": 61
+      },
+      "ranks_before": {
+        "relevance": 51,
+        "citations": 48,
+        "internal": 51,
+        "issr": 46,
+        "cocitation": 51
+      }
+    },
+    {
+      "id": "W2324686208",
+      "title": "Between Pearl Harbor and Hiroshima/Nagasaki: A psychological vicious circle",
+      "year": 1995,
+      "type": "article",
+      "authors": [
+        "Laura Hein"
+      ],
+      "venue": "Bulletin of Concerned Asian Scholars",
+      "venue_type": "journal",
+      "citations": 2,
+      "doi": "https://doi.org/10.1080/14672715.1995.10413063",
+      "abstract": "Today, fifty years after the Pacific War ended, crucial differences in the way the war is recalled in Japan and in the United States are coming to light. Of course even now when Japanese people criticize the United States for dropping the atomic bombs on Hiroshima and Nagasaki, they are met with the rejoinder \u201cremember Pearl Harbor.\u201d This can be called the long-term vicious circle of wartime imagery in both countries, but now, exactly fifty years after the end of the war, it is especially striking.",
+      "references": [
+        "W1963882216",
+        "W7062792218"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W2324686208"
+      ],
+      "search_rank": 46,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Examines mutual Japanese-American war memory and 'remember Pearl Harbor' rhetoric, not the causes of Japan's surrender.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0358,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 57,
+        "citations": 60,
+        "internal": 58,
+        "issr": 62,
+        "cocitation": 62
+      },
+      "ranks_before": {
+        "relevance": 52,
+        "citations": 46,
+        "internal": 52,
+        "issr": 52,
+        "cocitation": 52
+      }
+    },
+    {
+      "id": "W3118371458",
+      "title": "The Invasion of Manchuria",
+      "year": 2010,
+      "type": "book-chapter",
+      "authors": [
+        "Ching-Chun Wang"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 0,
+      "doi": null,
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W3118371458"
+      ],
+      "search_rank": 47,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "No abstract and the title alone provides no evidence it examines the 1945 surrender decision or challenges the atomic bomb narrative.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 58,
+        "citations": 69,
+        "internal": 59,
+        "issr": 63,
+        "cocitation": 63
+      },
+      "ranks_before": {
+        "relevance": 53,
+        "citations": 56,
+        "internal": 53,
+        "issr": 53,
+        "cocitation": 53
+      }
+    },
+    {
+      "id": "W172304928",
+      "title": "The Atomic Bomb: Reflections in Japanese Manga and Anime",
+      "year": 2012,
+      "type": "dissertation",
+      "authors": [
+        "Frank Robert Fuller"
+      ],
+      "venue": "Atlanta University Center Robert W. Woodruff Library (Atlanta University Center Robert W. Woodruff Library)",
+      "venue_type": "repository",
+      "citations": 4,
+      "doi": null,
+      "abstract": "This study examines post-World War II \u201canime\u201d and manga based on the bomb\u2019s after-effects and changes in Japanese mindsets resulting from the War, especially as inspired by Osamu Tezuka and later artists influenced by his works. This study theorized that Japanese political culture elements, through particular plotlines, could be traced in manga and anime themes carrying hidden messages repeatedly referencing the bomb\u2019s effects on Japan, citing Tezuka\u2019s influence, in the 1945-65 and 1985-95 periods, in the post-apocalyptic, science fiction, and fantasy genres. Case studies were used to qualitatively assess data for historical evidence of Tezuka\u2019s influence across specific genres, from scholarly studies and reviews of manga, comics, and related media. Evidence of Tezuka-inspired themes, such as hope out of endless devastation (the phoenix analogy) and man\u2019s destructive obsession with technology by conquering nature (dependent variables), were analyzed from a comparativist, historical viewpoint, as influenced by atomic bomb-related themes. The researcher explains the Japanese fascination with technology and why many anime show status quo disagreements. Japan absorbed trauma from the bomb, was invaded by foreigners, and faced a complete overhaul. Post-war, the economy grew rapidly, but Japan must reduce rigidity and social conformity. The Japanese are aware of the US role in their dual defense arrangement; Japan felt discomfort as a junior-partner in the 1950s-60s. The US monitored Japan on defense and foreign policy as it rebuilt itself. Tezuka\u2019s work show insight into the defense arrangement and technology\u2019s societal role. Conclusions suggest manga artists drew from Tezuka\u2019s works that the bomb\u2019s devastation changed Japan significantly, launching powerful themes referencing these events in postwar science fiction, fantasy, and futuristic post-apocalyptic genres, relating to Japanese history, political components from ethical technology perspectives, relations between nations, and conducting foreign policy (independent variables). Japan must look to the future, as after the war, rising from the ashes. Balancing Mother Nature, technology\u2019s place in society, and hope for rebuilding relate to the 2011 nuclear crisis and survival. Japan prevailed once before, recovering from a disastrous early 1900s earthquake; if Japan once survived devastation, certainly it could again. Just as manga and anime unite fans globally (especially once US Comics Code restrictions were lifted), mankind assists others in crisis and settles disagreements; we can universally transcend nation. Tezuka\u2019s message of bettering humanity to avoid a dark future depends on our ability to settle differences, respecting nature for its simple beauty in our lives.",
+      "references": [
+        "W262235702",
+        "W302688390",
+        "W576923139",
+        "W633025266",
+        "W1644697920",
+        "W2002716258",
+        "W2002732974",
+        "W2005196886",
+        "W2006948156",
+        "W2015042427",
+        "W2016268777",
+        "W2030485081",
+        "W2038449889",
+        "W2053882692",
+        "W2063180608",
+        "W2068494117",
+        "W2080834358",
+        "W2139680489",
+        "W2164710773",
+        "W2171550283",
+        "W2258500339",
+        "W2313042757",
+        "W2313899381",
+        "W2334167980",
+        "W2584044544",
+        "W2620060579",
+        "W2797159836",
+        "W2800072116",
+        "W3004689708",
+        "W4234104178",
+        "W4409350549",
+        "W4409391881",
+        "W4410181867",
+        "W6908311457"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W172304928"
+      ],
+      "search_rank": 48,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Studies atomic bomb themes in manga and anime and postwar Japanese culture, not the surrender decision.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0524,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 59,
+        "citations": 58,
+        "internal": 60,
+        "issr": 64,
+        "cocitation": 64
+      },
+      "ranks_before": {
+        "relevance": 54,
+        "citations": 45,
+        "internal": 54,
+        "issr": 54,
+        "cocitation": 54
+      }
+    },
+    {
+      "id": "W1515701333",
+      "title": "Buddhism, Resistance, and Collaboration in Manchuria",
+      "year": 2009,
+      "type": "article",
+      "authors": [
+        "James H. Carter"
+      ],
+      "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "venue_type": "repository",
+      "citations": 0,
+      "doi": "https://doi.org/10.5281/zenodo.1306875",
+      "abstract": "article published in Journal of Global Buddhism; Vol 10 (2009): Special Focus: Buddhist Activism and Chinese Modernity",
+      "references": [
+        "W1526318345",
+        "W2095299461",
+        "W2152675364",
+        "W2156034760",
+        "W2316580873",
+        "W4244924498"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W1515701333"
+      ],
+      "search_rank": 52,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "About Buddhist activism and collaboration in Manchuria, with no bearing on Japan's 1945 surrender decision.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 60,
+        "citations": 70,
+        "internal": 61,
+        "issr": 65,
+        "cocitation": 65
+      },
+      "ranks_before": {
+        "relevance": 55,
+        "citations": 57,
+        "internal": 55,
+        "issr": 55,
+        "cocitation": 55
+      }
+    },
+    {
+      "id": "W4303859842",
+      "title": "A Japanese American Critique of the Atomic Bomb and Its Up Againstness",
+      "year": 2022,
+      "type": "book-chapter",
+      "authors": [
+        "Crystal Uchino"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.4324/9781003266396-11",
+      "abstract": "On June 28, 1995, Enola Gay, an exhibition featuring the fuselage of the Enola Gay-the infamous B29 Superfortress bomber that dropped the bomb on Hiroshima-and several photographs of its crew, opened at the National Air and Space Museum (NASM). Dramatically different from the (canceled) original planned exhibit that would have presented the warplane alongside artifacts borrowed from Hiroshima and Nagasaki, the installation represented an attempt to preserve the threatened legitimacy of the narrative of America's heroic past.",
+      "references": [
+        "W12459009",
+        "W431926497",
+        "W435734114",
+        "W632108236",
+        "W639891445",
+        "W1988609530",
+        "W2063711381",
+        "W2075948036",
+        "W2101921352",
+        "W2134469270",
+        "W2316380583",
+        "W2318832841",
+        "W2495978034",
+        "W2534013647",
+        "W2741147787",
+        "W2755671466",
+        "W2799014938",
+        "W2899125848",
+        "W2971741312",
+        "W4230150754",
+        "W4230283414",
+        "W4231988474",
+        "W4236150910",
+        "W4246060642",
+        "W4408501343",
+        "W7034822542",
+        "W7066230332"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4303859842"
+      ],
+      "search_rank": 54,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Critiques the Enola Gay exhibition and American memory politics, not the causes of Japan's surrender.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 62,
+        "citations": 71,
+        "internal": 63,
+        "issr": 66,
+        "cocitation": 66
+      },
+      "ranks_before": {
+        "relevance": 57,
+        "citations": 58,
+        "internal": 57,
+        "issr": 56,
+        "cocitation": 56
+      }
+    },
+    {
+      "id": "W4375818820",
+      "title": "A Decade of Wars, 1938\u20131948",
+      "year": 2016,
+      "type": "book-chapter",
+      "authors": [
+        "Ian Nish"
+      ],
+      "venue": "Routledge eBooks",
+      "venue_type": "ebook platform",
+      "citations": 0,
+      "doi": "https://doi.org/10.5117/9781898823421-11",
+      "abstract": "FOR A DECADE after 1938 Manchuria was enveloped in a fog of war. Over the border in the Chinese heartland the war was under way with Japan against the background of the ongoing civil war between the Kuomintang government and the Communists. Within Manchuria there was recurrent fighting on the periphery between the Soviet Union and the Japanese where border disputes led dramatically to the Soviet invasion of the country in 1945. These were strategically significant but they were small in scale compared to the global issues which were arising in connection with the European conflict of 1939, the German invasion of Russia (Barbarossa) in 1941 or the Asia-Pacific conflict which also began in 1941. It might have been possible to stop our story in 1937 but that would have meant leaving out of our account the important effects in Manchuria of the dropping of the atomic bombs on Hiroshima and Nagasaki and the emergence of the civil war on the Manchurian plain. But it is a complex many-sided story and we can only give a concise account of it here. An important theme in the early part of this chapter is Soviet-Japanese relations in Manchuria. Partly this was an inter-state confrontation in north Manchuria between countries with conflicting commercial and political interests. Partly it was the outcome of ideological differences. Under the strong influence of the army, especially the Kwantung army, Japan had followed an anti-Soviet policy which justified her in keeping large numbers of troops in Manchuria and her colony of Korea. Sharing her anti-Soviet policies was Nazi Germany. To that end Japan had entered into the Anti-Comintern Pact with Germany on 25 November 1936. Fearing that this was not enough, a group emerged which advocated converting the existing treaty into a military alliance with Germany and Italy. There were prominent lobbies opposed to this, especially after the outbreak of the European war (September 1939) and the signing of the Nazi-Soviet Non-aggression Pact (27 September). Eventually, Japan entered into an alliance with the Axis powers in September 1940. But loyalties were shallow in war; and outcomes were unpredictable.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4375818820"
+      ],
+      "search_rank": 57,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Broad account of Manchuria's wars and Soviet-Japanese border relations, not an analysis of why Japan surrendered.",
+      "cocitation": null,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 63,
+        "citations": 72,
+        "internal": 64,
+        "issr": 67,
+        "cocitation": 67
+      },
+      "ranks_before": {
+        "relevance": 58,
+        "citations": 59,
+        "internal": 58,
+        "issr": 57,
+        "cocitation": 57
+      }
+    },
+    {
+      "id": "W4388827580",
+      "title": "Paving the road to the apocalypse: Oppenheimer and Hiroshima",
+      "year": 2023,
+      "type": "article",
+      "authors": [
+        "Paul Scott"
+      ],
+      "venue": "Gal\u00e1xia (S\u00e3o Paulo)",
+      "venue_type": "journal",
+      "citations": 1,
+      "doi": "https://doi.org/10.1590/1982-2553202363781",
+      "abstract": "Christopher Nolan Oppenheimer theatrical release was 21 July 2023. It has received stellar reviews. As of November 2023, the movie has not been released in Japan and there is speculation that it may never be. Japanese critics have been quick to point out that the three hour long movie did not show the death and destruction in Hiroshima and Nagasaki. The over 200,000 dead and the survivors are largely absent from the movie. Finally, while the movie is not a celebration of the man dubbed the \u201cfather of the atomic bomb\u201d it nevertheless paints him as sympathetic character. This treatment may be objectionable to some. Nolan\u2019s movie is not about the decision to drop two nuclear weapons on Japan. It is not a documentary. Yet Oppenheimer the scientist can never be separated from atomic weapons and the slaughter of civilians. That he was tortured by the result of his work is true, but he was aware at what he was doing. An underlying theme of this essay is the dangers of hubris. This essay attempts to demonstrate how both the memory of Hiroshima and Oppenheimer are linked as both being contested icons. Nolan made this movie in a hyperpolarized America. The didactic functions would have to resonate with his audience. Oppenheimer, a brilliant erudite leftwing Jewish intellectual from New York, was humiliated and hounded out of public life in an era hysterical anti-communist rightwing politics. The specter of rightwing populism hangs over the movie and is thread throughout this essay. Oppenheimer is a cautionary tale about the deliberate and blind paths taken towards an apocalypse.",
+      "references": [
+        "W181840999",
+        "W566805210",
+        "W632002180",
+        "W2335711381",
+        "W2475636399",
+        "W2987799915"
+      ],
+      "found_by": [
+        "keywords"
+      ],
+      "ids": [
+        "W4388827580"
+      ],
+      "search_rank": 58,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Essay on the Oppenheimer film and contested memory of Hiroshima, not on Japan's surrender decision.",
+      "cocitation": null,
+      "coupling": 0.0,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.0226,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 64,
+        "citations": 63,
+        "internal": 65,
+        "issr": 68,
+        "cocitation": 68
+      },
+      "ranks_before": {
+        "relevance": 59,
+        "citations": 49,
+        "internal": 59,
+        "issr": 58,
+        "cocitation": 58
+      }
+    },
+    {
+      "id": "W2127287880",
+      "title": "Japan's Quest for Autonomy: National Security and Foreign Policy, 1930-1938",
+      "year": 1967,
+      "type": "book",
+      "authors": [
+        "James Buckley Crowley"
+      ],
+      "venue": "Princeton University Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 79,
+      "doi": "https://doi.org/10.1515/9781400877904",
+      "abstract": "",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2127287880"
+      ],
+      "search_rank": 64,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Covers Japanese foreign policy 1930-1938, well before the 1945 surrender.",
+      "cocitation": 0.03053665910808768,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1428,
+        "internal": 0.0,
+        "issr": 0.0762,
+        "cocitation": 0.1525
+      },
+      "ranks": {
+        "relevance": 66,
+        "citations": 54,
+        "internal": 67,
+        "issr": 69,
+        "cocitation": 69
+      }
+    },
+    {
+      "id": "W2492051097",
+      "title": "Commander in Chief: FDR's Battle with Churchill, 1943",
+      "year": 2017,
+      "type": "reference-entry",
+      "authors": [
+        "Nigel Hamilton"
+      ],
+      "venue": "The SHAFR Guide Online",
+      "venue_type": "repository",
+      "citations": 26,
+      "doi": "https://doi.org/10.1163/2468-1733_shafr_sim130080054",
+      "abstract": "Here Warren Kimball explores Roosevelt's vision of the postwar world by laying out the nature and development of FDR's war aims--his long-range political goals. As the face of eastern Europe and the world changes before our eyes, Roosevelt's goals, dismissed during the Cold War as impractical, seem less unrealistic today.",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2492051097"
+      ],
+      "search_rank": 69,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Focuses on FDR's leadership in 1943, before the atomic bombings or Japan's surrender.",
+      "cocitation": 0.028344671201814057,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1074,
+        "internal": 0.0,
+        "issr": 0.0708,
+        "cocitation": 0.1415
+      },
+      "ranks": {
+        "relevance": 70,
+        "citations": 56,
+        "internal": 71,
+        "issr": 70,
+        "cocitation": 70
+      }
+    },
+    {
+      "id": "W2068869385",
+      "title": "The Strategy of Conflict",
+      "year": 1960,
+      "type": "book",
+      "authors": [
+        "Thomas C. Schelling"
+      ],
+      "venue": null,
+      "venue_type": null,
+      "citations": 9966,
+      "doi": null,
+      "abstract": "I. Elements of a Theory of Strategy 1. The Retarded Science of International Strategy 2. An Essay on Bargaining 3. Bargaining, Communication, and Limited War II. A Reorientation of Game Theory 4. Toward a Theory of Interdependent Decision 5. Enforcement, Communication, and Strategic Moves 6. Game Theory and Experimental Research III. Strategy with a Random Ingredient 7. Randomization of Promises and Threats 8. The Threat That Leaves Something to Chance IV. Surprise Attack: A Study in Mutual Distrust 9. The Reciprocal Fear of Surprise Attack 10. Surprise Attack and Disarmament Appendices A. Nuclear Weapons and Limited War B. For the Abandonment of Symmetry in Game Theory C. Re-interpretation of a Solution Concept for Noncooperative Games Index",
+      "references": [],
+      "found_by": [
+        "co-citation"
+      ],
+      "ids": [
+        "W2068869385"
+      ],
+      "search_rank": 72,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Schelling's work is a game theory and strategic bargaining treatise with no focus on Japan's surrender in 1945.",
+      "cocitation": 0.02509448223733938,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.3,
+        "internal": 0.0,
+        "issr": 0.0626,
+        "cocitation": 0.1253
+      },
+      "ranks": {
+        "relevance": 72,
+        "citations": 35,
+        "internal": 72,
+        "issr": 71,
+        "cocitation": 71
+      }
+    },
+    {
+      "id": "W4234632075",
+      "title": "Memory Maps: The State and Manchuria in Postwar Japan",
+      "year": 2008,
+      "type": "book",
+      "authors": [
+        "Mariko Asano Tamanoi"
+      ],
+      "venue": "University of Hawaii Press eBooks",
+      "venue_type": "ebook platform",
+      "citations": 23,
+      "doi": "https://doi.org/10.21313/hawaii/9780824832674.001.0001",
+      "abstract": "Between 1932 and 1945, more than 320,000 Japanese emigrated to Manchuria in northeast China with the dream of becoming land-owning farmers. Following the Soviet invasion of Manchuria and Japan's surrender in August 1945, their dream turned into a nightmare. Since the late 1980s, popular Japanese conceptions have overlooked the disastrous impact of colonization and resurrected the utopian justification for creating Manchukuo, as the puppet state was known. This re-remembering, the book argues, constitutes a source of friction between China and Japan today. The book tells the compelling story of ... More Between 1932 and 1945, more than 320,000 Japanese emigrated to Manchuria in northeast China with the dream of becoming land-owning farmers. Following the Soviet invasion of Manchuria and Japan's surrender in August 1945, their dream turned into a nightmare. Since the late 1980s, popular Japanese conceptions have overlooked the disastrous impact of colonization and resurrected the utopian justification for creating Manchukuo, as the puppet state was known. This re-remembering, the book argues, constitutes a source of friction between China and Japan today. The book tells the compelling story of both the promise of a utopia and the tragic aftermath of its failure. The book refers to four created \u201cmemory maps\u201d that draw on the recollections of former Japanese settlers, their children who were left in China and later repatriated, and Chinese who lived under Japanese rule in Manchuria. They are: the oral histories of farmers who emigrated from Nagano, Japan, to Manchuria between 1932 and 1945 and returned home after the war;Hikiage-mono (autobiographies); the memories of the children of Japanese settlers who were left behind at the war's end but returned to Japan after relations between China and Japan were normalized in 1972; and the memories of Chinese who lived the age of empire in Manchuria. The final chapter attempts to integrate the four memory maps in the transnational space covering Japan and China.",
+      "references": [],
+      "found_by": [
+        "meaning"
+      ],
+      "ids": [
+        "W4234632075"
+      ],
+      "search_rank": 53,
+      "relevance": 0.0,
+      "overall": 0,
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "excluded": false,
+      "why": "Studies postwar Japanese memory of Manchuria colonization, not the decision to surrender in 1945.",
+      "cocitation": 0.0,
+      "coupling": null,
+      "final": {
+        "relevance": 0.0,
+        "citations": 0.1036,
+        "internal": 0.0,
+        "issr": 0.0,
+        "cocitation": 0.0
+      },
+      "ranks": {
+        "relevance": 61,
+        "citations": 57,
+        "internal": 62,
+        "issr": 72,
+        "cocitation": 72
+      },
+      "ranks_before": {
+        "relevance": 56,
+        "citations": 42,
+        "internal": 56,
+        "issr": 59,
+        "cocitation": 59
+      }
+    }
+  ],
+  "removed": []
+}

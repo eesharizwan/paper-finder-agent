@@ -1,7 +1,8 @@
 """Run the test queries and compare the five rankings.
 
 Run:  python3 evaluate.py         the first 15 queries (used to improve the agent)
-      python3 evaluate.py --new   the 10 new queries (the fair test)
+      python3 evaluate.py --new   the 10 queries that tested the first version
+      python3 evaluate.py --final the 6 queries that test the added papers
 If it stops partway, run it again. Finished answers are saved and reused.
 """
 import csv
@@ -9,8 +10,10 @@ import random
 import sys
 
 from agent import run, save
-from links import METHODS
+from links import FINAL, METHODS
 from search import HERE, load_env, same_author, same_title
+
+OLD = "cocitation"  # the ranking used by the first version
 
 QUERIES = {
     "Q01": "The paper introducing a distributed graph processing model where computation is expressed as vertex-centric iterations with message passing",
@@ -77,7 +80,29 @@ NEW_TARGETS = [
     ("Q25", "Gender Differences in ADHD: A Meta-Analysis and Critical Review", "Gaub"),
     ("Q25", "Females with ADHD: An expert consensus statement taking a lifespan approach providing guidance for the identification and treatment of attention-deficit/ hyperactivity disorder in girls and women", "Young"),
 ]
-SCORED = ("relevance", "internal", "cocitation")  # rankings that need your scores
+# Written after the ranking of the second version was chosen. "Abuse Types" (Q30)
+# was left out before the run because it is a web page, not a paper.
+FINAL_QUERIES = {
+    "Q26": "critique of law and society scholarship gap between intellectual ambitions and empirical research practice",
+    "Q27": "colonialism and incorporation distinguishing immigrant minorities from colonized and indigenous populations",
+    "Q28": "unauthorized disclosure of protected memory across security boundaries systemic vulnerability measurement and mitigation",
+    "Q29": "scaling laws for predicting downstream language model performance under fixed data and compute budgets",
+    "Q30": "online trust and safety field organization platform abuse taxonomy and policy frameworks",
+    "Q31": "climate science evidence economic impacts and climate policy design intersection",
+}
+FINAL_TARGETS = [
+    ("Q26", "Law and the Behavioral Sciences: Is There Any There There?", "Macaulay"),
+    ("Q26", "Law and Society: Project and Practice", "Abel"),
+    ("Q27", "Colonized and Immigrant Minorities", "Blauner"),
+    ("Q27", "Settlers of Color and \"Immigrant\" Hegemony: \"Locals\" in Hawai'i", "Trask"),
+    ("Q28", "The Matter of Heartbleed", "Durumeric"),
+    ("Q28", "Meltdown: Reading Kernel Memory from User Space", "Lipp"),
+    ("Q29", "Revisiting the Scaling Properties of Downstream Metrics in Large Language Model Training", "Krajewski"),
+    ("Q29", "Pre-training under infinite compute", "Kim"),
+    ("Q30", "Introducing the Journal of Online Trust and Safety", "Cryst"),
+    ("Q31", "Ten Facts about the Economics of Climate Change and Climate Policy", "Nunn"),
+    ("Q31", "Our Globally Changing Climate", "Wuebbles"),
+]
 
 
 def safe(text):
@@ -88,8 +113,11 @@ def safe(text):
 
 def main():
     load_env()
-    new = "--new" in sys.argv[1:]
-    queries, targets = (NEW_QUERIES, NEW_TARGETS) if new else (QUERIES, TARGETS)
+    queries, targets, sheet_name = QUERIES, TARGETS, "to_score.csv"
+    if "--new" in sys.argv[1:]:
+        queries, targets, sheet_name = NEW_QUERIES, NEW_TARGETS, "to_score_new.csv"
+    if "--final" in sys.argv[1:]:
+        queries, targets, sheet_name = FINAL_QUERIES, FINAL_TARGETS, "to_score_final.csv"
     answers, failed = {}, []
     for number, (name, request) in enumerate(queries.items(), start=1):
         print(f"\n[{number}/{len(queries)}] {name}", file=sys.stderr)
@@ -108,8 +136,15 @@ def main():
               f"{plan['journal_only']}, rejected {plan['rejected']}, excluded {len(removed)}, "
               f"kept {len(ranked)}")
 
-    print("\nRank of each target paper (- means it was not in the results)\n")
-    print(f"{'':4} {'Target':<42}" + "".join(f"{m:>11}" for m in METHODS) + "  found by")
+    print("\nPapers added by co-citation: " + ", ".join(
+        f"{name} {sum('co-citation' in p['found_by'] for p in ranked)}"
+        for name, (_, ranked, _) in answers.items()))
+    print("\nRank of each target paper (- means it was not in the results)")
+    print("'v1' is the first version. 'v2' is the second version, which adds papers.")
+    print("'v1+int' uses v2's ranking without the added papers.\n")
+    before = {OLD: [], FINAL: []}
+    print(f"{'':4} {'Target':<42}" + f"{'v1':>5}{'v2':>5}{'v1+int':>8} |"
+          + "".join(f"{m:>11}" for m in METHODS) + "  found by")
     ranks = {m: [] for m in METHODS}
     for name, title, author in targets:
         if name not in answers:
@@ -119,22 +154,37 @@ def main():
         row = {m: min((p["ranks"][m] for p in hits), default=None) for m in METHODS}
         for m in METHODS:
             ranks[m].append(row[m])
+        old = {m: min((p["ranks_before"][m] for p in hits if "ranks_before" in p),
+                      default=None) for m in before}
+        for m in before:
+            before[m].append(old[m])
         if hits:
             note = " + ".join(dict.fromkeys(w for p in hits for w in p["found_by"]))
         else:
             note = ("removed by exclusions"
                     if any(same_title(title, p["title"]) for p in removed) else "not found")
-        print(f"{name:4} {title[:40]:<42}"
+        print(f"{name:4} {title[:40]:<42}{old[OLD] or '-':>5}{row[FINAL] or '-':>5}{old[FINAL] or '-':>8} |"
               + "".join(f"{row[m] or '-':>11}" for m in METHODS) + f"  {note}")
     total = len(ranks["relevance"])
     if total:
-        print(f"\n{'':4} {'In the top 10 (of ' + str(total) + ')':<42}"
+        def top10(values):
+            return sum(bool(r) and r <= 10 for r in values)
+
+        def mean(values):
+            return sum(1 / r for r in values if r) / total
+
+        found = "Found at any rank (of " + str(total) + ")"
+        print(f"\n{'':4} {found:<42}{sum(map(bool, before[OLD])):>5}"
+              f"{sum(map(bool, ranks[FINAL])):>5}{sum(map(bool, before[FINAL])):>8} |")
+        print(f"{'':4} {'In the top 10 (of ' + str(total) + ')':<42}"
+              + f"{top10(before[OLD]):>5}{top10(ranks[FINAL]):>5}{top10(before[FINAL]):>8} |"
               + "".join(f"{sum(bool(r) and r <= 10 for r in ranks[m]):>11}" for m in METHODS))
         print(f"{'':4} {'Average of 1/rank (higher is better)':<42}"
+              + f"{mean(before[OLD]):>5.2f}{mean(ranks[FINAL]):>5.2f}{mean(before[FINAL]):>8.2f} |"
               + "".join(f"{sum(1 / r for r in ranks[m] if r) / total:>11.2f}" for m in METHODS))
 
-    # A blind scoring sheet: every paper in the top 10 of a scored ranking, shuffled, no ranks shown.
-    sheet = HERE / ("to_score_new.csv" if new else "to_score.csv")
+    # A blind scoring sheet: every paper in either version's top 10, shuffled, no ranks shown.
+    sheet = HERE / sheet_name
     count = 0
     started = False
     if sheet.exists():
@@ -149,7 +199,8 @@ def main():
             writer.writerow(["query", "request", "paper_id", "title", "year", "venue",
                              "type", "abstract", "score (0, 1 or 2)"])
             for name, (_, ranked, _) in answers.items():
-                pool = [p for p in ranked if min(p["ranks"][m] for m in SCORED) <= 10]
+                pool = [p for p in ranked if p["ranks"][FINAL] <= 10
+                        or p.get("ranks_before", {}).get(OLD, 99) <= 10]
                 random.Random(name).shuffle(pool)
                 for p in pool:
                     writer.writerow([name, queries[name], p["id"], safe(p["title"]), p["year"],

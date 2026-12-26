@@ -7,6 +7,7 @@ agent.py uses this file. It compares five rankings of the same papers:
   issr         relevance + co-citation and coupling with the top papers
   cocitation   relevance + co-citation with the top papers, without coupling
 """
+import collections
 import hashlib
 import json
 import math
@@ -20,11 +21,13 @@ import requests
 from search import CACHE, call_openalex
 
 METHODS = ("relevance", "citations", "internal", "issr", "cocitation")
-FINAL = "cocitation"  # the ranking the agent shows, chosen after the first 15 queries
+FINAL = "internal"   # the ranking the agent shows, chosen using the first 25 queries
 WEIGHT = 0.3        # share of the final score that comes from citation signals
 SEEDS = 10          # how many top papers act as the trusted group
 SEED_MINIMUM = 0.6  # lowest relevance score a trusted paper can have
 SAMPLE = 100        # how many citing papers to check for each trusted paper
+EXPAND = 15         # how many missing papers co-citation may add
+MIN_TOGETHER = 3    # a missing paper must be cited with trusted papers this often
 S2_URL = "https://api.semanticscholar.org/graph/v1/paper/batch"
 
 
@@ -108,13 +111,39 @@ def fill(values):
     return [middle if v is None else v for v in values]
 
 
+def trusted(papers):
+    """The most relevant papers. papers must be sorted by relevance."""
+    return [p for p in papers if p["relevance"] >= SEED_MINIMUM
+            and (p["references"] or p["citations"])][:SEEDS]
+
+
+def missing_papers(papers, known):
+    """Ids of papers often cited together with trusted ones but not found yet.
+
+    Uses the same co-citation score as the ranking. A paper must appear with at
+    least two trusted papers, so that one unusual paper cannot decide.
+    """
+    seeds = trusted(papers)
+    if len(seeds) < 3:
+        return []
+    score, times, partners = (collections.Counter() for _ in range(3))
+    for seed in seeds:
+        lists = citing_papers(seed)
+        counts = collections.Counter(r for refs in lists for r in refs if r not in known)
+        for paper, n in counts.items():
+            score[paper] += n / (len(lists) + 5)
+            times[paper] += n
+            partners[paper] += 1
+    good = [p for p in score if times[p] >= MIN_TOGETHER and partners[p] >= 2]
+    return sorted(good, key=lambda p: (-score[p], p))[:EXPAND]
+
+
 def link_scores(papers):
     """Score each paper's links to the trusted group. 
 
     Returns (ISSR scores, co-citation-only scores, trusted papers).
     """
-    seeds = [p for p in papers if p["relevance"] >= SEED_MINIMUM
-             and (p["references"] or p["citations"])][:SEEDS]
+    seeds = trusted(papers)
     if len(seeds) < 3:
         return None, None, seeds
     citers = {s["id"]: citing_papers(s) for s in seeds}

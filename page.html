@@ -64,7 +64,7 @@ details{margin-top:28px;font-size:15px}summary{cursor:pointer;font-weight:600}de
   <section>
     <div class="top"><h2 id="count"></h2>
       <div class="pick" role="group" aria-label="Rank papers by">
-        <button data-by="cocitation" aria-pressed="true">With citation links</button>
+        <button data-by="final" aria-pressed="true">With citation links</button>
         <button data-by="relevance" aria-pressed="false">Relevance only</button></div></div>
     <p class="note" id="note"></p>
     <ol id="list"></ol>
@@ -76,7 +76,7 @@ details{margin-top:28px;font-size:15px}summary{cursor:pointer;font-weight:600}de
 </main>
 <script>
 const $=s=>document.querySelector(s);
-let data=null,by="cocitation",shown=10;
+let data=null,by="final",shown=10;
 // Titles and abstracts come from outside sources, so they are only ever added as plain text.
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
 const say=(text,bad)=>{$("#state").textContent=text;$("#state").className=bad?"error":""};
@@ -87,8 +87,10 @@ function stage(text){
   const m=text.match(/scored (\d+) of (\d+)/);
   if(m)return["Reading and scoring papers: "+m[1]+" of "+m[2],20+65*m[1]/Math.max(1,m[2])];
   if(/^Searching/.test(text))return["Searching for papers",10];
+  if(/found through/.test(text))return["Scoring papers found through citations",95];
   if(/^Scoring/.test(text))return["Reading and scoring papers",20];
   if(/^Checking/.test(text))return["Checking which papers are cited together",90];
+  if(/^Looking/.test(text))return["Looking for papers the search missed",92];
   return[text,4];
 }
 async function call(url,options){
@@ -108,7 +110,7 @@ async function find(){
       if(job.result){data=job.result;break}
       const[text,n]=stage(job.stage);if($("#state").textContent!==text)say(text);bar(n);
     }
-    say("");by="cocitation";shown=10;show();
+    say("");by="final";shown=10;show();
   }catch(e){say(e.message,true)}
   bar(null);$("#go").disabled=false;
 }
@@ -120,10 +122,10 @@ function row(p){
   const who=p.authors.slice(0,3).join(", ")+(p.authors.length>3?" and others":"");
   d.append(el("div","by",[who,p.venue,p.year].filter(Boolean).join(", ")));
   if(p.why)d.append(el("div","why",p.why));
-  const f=el("div","facts"),gain=p.ranks.relevance-p.ranks.cocitation;
+  const f=el("div","facts"),gain=p.ranks.relevance-p.ranks.final;
   f.append(el("span",null,"Relevance "+Math.round(p.relevance*100)+"%"),el("span",null,plural(p.citations,"citation")));
-  if(by==="cocitation"&&gain>0)f.append(el("span","move","Up "+plural(gain,"place")+" from citation links"));
-  if(by==="cocitation"&&p.linked==null)f.append(el("span",null,"Too few citations to check links"));
+  if(by==="final"&&gain>0&&!p.added)f.append(el("span","move","Up "+plural(gain,"place")+" from citation links"));
+  if(p.added)f.append(el("span","move","Found through citation links"));
   d.append(f);li.append(d);return li;
 }
 function draw(){
@@ -131,7 +133,7 @@ function draw(){
   const papers=[...data.papers].sort((a,b)=>a.ranks[by]-b.ranks[by]).slice(0,shown);
   list.replaceChildren(...papers.map(row));
   $("#more").hidden=shown>=data.papers.length;
-  $("#note").textContent=by==="cocitation"?"Papers rise when later work cites them together with the most relevant results.":"Papers are ordered only by how well their text matches your request.";
+  $("#note").textContent=by==="final"?"Papers rise when other papers in these results cite them.":"Papers are ordered only by how well their text matches your request.";
   document.querySelectorAll("[data-by]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.by===by));
   if(old.size&&!matchMedia("(prefers-reduced-motion: reduce)").matches)for(const e of list.children){
     const from=old.has(e.dataset.id)?old.get(e.dataset.id)-e.getBoundingClientRect().top:0;
